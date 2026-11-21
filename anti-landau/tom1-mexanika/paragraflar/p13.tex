@@ -1,0 +1,118 @@
+% =====================================================================
+\section{Keltirilgan massa}
+\asl{§13. Приведенная масса}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Ikki jism masalasi (o'zaro ta'sirlashuvchi ikki zarra) bitta zarraning tashqi
+        maydondagi harakatiga keltiriladi.
+  \item Bu zarraning massasi --- \emph{keltirilgan massa} $m=m_1m_2/(m_1+m_2)$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Ikki jism masalasi}
+
+Ikki zarradan iborat yopiq sistema, o'zaro ta'sir faqat masofaga bog'liq:
+\begin{equation}
+  L=\frac{m_1\dot{\vb r}_1^2}{2}+\frac{m_2\dot{\vb r}_2^2}{2}-U(|\vb r_1-\vb r_2|).
+  \label{eq:13-L12}
+\end{equation}
+6 ta erkinlik darajasi. Impulsning saqlanishidan foydalanib, ularning uchtasini darhol
+«ajratib» tashlash mumkin.
+
+Nisbiy radius-vektorni kiritamiz:
+\begin{equation}
+  \vb r=\vb r_1-\vb r_2,
+  \label{eq:13-r}
+\end{equation}
+va koordinata boshini inersiya markaziga joylashtiramiz: $m_1\vb r_1+m_2\vb r_2=0$.
+
+\begin{ochib}[$\vb r_1$ va $\vb r_2$ ni $\vb r$ orqali ifodalash]
+Ikki tenglama: $\vb r_1-\vb r_2=\vb r$ va $m_1\vb r_1+m_2\vb r_2=0$.
+Ikkinchisidan $\vb r_2=-\frac{m_1}{m_2}\vb r_1$; birinchisiga qo'yamiz:
+$\vb r_1\bigl(1+\frac{m_1}{m_2}\bigr)=\vb r$, ya'ni
+\begin{equation}
+  \vb r_1=\frac{m_2}{m_1+m_2}\vb r,\qquad \vb r_2=-\frac{m_1}{m_1+m_2}\vb r .
+  \label{eq:13-r12}
+\end{equation}
+Kinetik energiya:
+\[
+  \frac{m_1}{2}\frac{m_2^2}{(m_1+m_2)^2}\dot{\vb r}^2+\frac{m_2}{2}\frac{m_1^2}{(m_1+m_2)^2}\dot{\vb r}^2
+  =\frac{m_1m_2(m_2+m_1)}{2(m_1+m_2)^2}\dot{\vb r}^2=\frac12\,\frac{m_1m_2}{m_1+m_2}\,\dot{\vb r}^2 .
+\]
+\end{ochib}
+
+Natija:
+\begin{equation}
+  \boxed{\ L=\frac{m\dot{\vb r}^2}{2}-U(r),\qquad m=\frac{m_1m_2}{m_1+m_2}\ }
+  \label{eq:13-L}
+\end{equation}
+$m$ --- \textbf{keltirilgan massa}. \eqref{eq:13-L} --- massasi $m$ bo'lgan bitta zarraning
+qo'zg'almas markaz atrofidagi markaziy maydondagi Lagranj funksiyasi. Ikki jism masalasi
+bitta jism masalasiga keltirildi. Uni yechib $\vb r(t)$ ni topsak, \eqref{eq:13-r12} orqali
+haqiqiy traektoriyalar $\vb r_1(t)$, $\vb r_2(t)$ topiladi: ular bir-biriga o'xshash,
+inersiya markazi atrofida, o'lchamlari massalarga teskari proporsional.
+
+\begin{ochib}[inersiya markazi koordinata boshida bo'lmasa]
+Umumiy holda $\vb R=\frac{m_1\vb r_1+m_2\vb r_2}{m_1+m_2}$ va
+$\vb r_1=\vb R+\frac{m_2}{M}\vb r$, $\vb r_2=\vb R-\frac{m_1}{M}\vb r$, $M=m_1+m_2$.
+Kinetik energiyaga qo'yganda aralash hadlar $\dot{\vb R}\cdot\dot{\vb r}\,(m_1m_2/M-m_2m_1/M)=0$
+qisqaradi:
+\[
+  L=\frac{M\dot{\vb R}^2}{2}+\frac{m\dot{\vb r}^2}{2}-U(r).
+\]
+$\vb R$ --- siklik koordinata (§7); unga mos impuls $M\dot{\vb R}=\vb P$ saqlanadi,
+inersiya markazi tekis harakatlanadi, va $\vb r$ uchun tenglamalar \eqref{eq:13-L} dagi bilan bir xil.
+\end{ochib}
+
+\begin{manosi}
+\begin{itemize}
+  \item Agar $m_2\gg m_1$ bo'lsa, $m\approx m_1\bigl(1-\frac{m_1}{m_2}\bigr)\approx m_1$:
+        og'ir jism deyarli qo'zg'almaydi, yengil jism uning atrofida aylanadi
+        (Quyosh--Yer: $m_\oplus/m_\odot\approx3\cdot10^{-6}$).
+  \item Teng massalar: $m=m_1/2$.
+  \item Vodorod atomida $m_p/m_e\approx1836$, va keltirilgan massa elektron massasidan
+        $\approx0{,}05\%$ ga kichik. Bu kichik farq spektroskopiyada aniq ko'rinadi:
+        vodorod va deyteriy spektr chiziqlari bir-biridan aynan keltirilgan massa farqi
+        tufayli siljigan. Deyteriy 1931 yilda aynan shu siljish orqali kashf qilingan.
+\end{itemize}
+\end{manosi}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Sistema massasi $M$ bo'lgan bitta zarra va massalari $m$ bo'lgan $n$ ta zarradan iborat.
+Inersiya markazi harakatini chiqarib tashlab, masalani $n$ ta zarra harakatiga keltiring.
+\end{masala}
+\begin{yechim}
+$\vb R$ --- $M$ zarraning radius-vektori, $\vb R_a$ ($a=1,\dots,n$) --- qolganlarniki.
+Nisbiy koordinatalar $\vb r_a=\vb R_a-\vb R$. Koordinata boshi inersiya markazida:
+\[
+  M\vb R+m\sum_a\vb R_a=0\ \Rightarrow\ M\vb R+m\sum_a(\vb R+\vb r_a)=0\ \Rightarrow\
+  \vb R=-\frac{m}{\mu}\sum_a\vb r_a,\qquad \mu=M+nm .
+\]
+Tezliklar: $\dot{\vb R}=-\frac m\mu\vb S$, bunda $\vb S\equiv\sum_a\vb v_a$, $\vb v_a=\dot{\vb r}_a$;
+va $\dot{\vb R}_a=\dot{\vb R}+\vb v_a$. Kinetik energiya:
+\[
+  T=\frac M2\dot{\vb R}^2+\frac m2\sum_a(\dot{\vb R}+\vb v_a)^2
+   =\frac{\mu}{2}\dot{\vb R}^2+m\dot{\vb R}\cdot\vb S+\frac m2\sum_av_a^2 .
+\]
+$\dot{\vb R}=-\frac m\mu\vb S$ ni qo'yamiz:
+$\frac\mu2\frac{m^2}{\mu^2}S^2-\frac{m^2}{\mu}S^2=-\frac{m^2}{2\mu}S^2$. Demak,
+\[
+  L=\frac m2\sum_av_a^2-\frac{m^2}{2\mu}\Bigl(\sum_a\vb v_a\Bigr)^2-U .
+\]
+$n=1$ da: $\frac m2v^2\bigl(1-\frac{m}{M+m}\bigr)=\frac12\frac{mM}{M+m}v^2$ --- keltirilgan massa,
+mos keladi. $n>1$ da qo'shimcha had $\propto(\sum\vb v_a)^2$ zarralar tezliklarini
+«bog'laydi» --- bu yadro harakatining hisobi (atom fizikasida «massa qutblanish effekti»).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\vb r=\vb r_1-\vb r_2$, $\vb r_1=\frac{m_2}{m_1+m_2}\vb r$, $\vb r_2=-\frac{m_1}{m_1+m_2}\vb r$.
+  \item $L=\frac{m\dot{\vb r}^2}{2}-U(r)$, $m=\frac{m_1m_2}{m_1+m_2}$.
+\end{itemize}
+\end{xulosa}

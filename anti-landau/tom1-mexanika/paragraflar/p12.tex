@@ -1,0 +1,150 @@
+% =====================================================================
+\section{Potensial energiyani tebranish davri bo'yicha aniqlash}
+\asl{§12. Определение потенциальной энергии по периоду колебаний}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item \emph{Teskari masala}: tebranish davrining energiyaga bog'liqligi $T(E)$ ma'lum.
+        Potensial chuqurlikning shaklini topish mumkinmi?
+  \item Javob: chuqurlikning \emph{kengligi} $x_2(U)-x_1(U)$ bir qiymatli topiladi
+        (Abel integral tenglamasi), lekin chuqurlikning o'zi --- yo'q.
+  \item Natija: davri amplitudaga bog'liq bo'lmagan (izoxron) potensiallar faqat parabola emas.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Masalaning qo'yilishi}
+
+§11 da biz $U(x)$ dan $T(E)$ ni topdik. Endi teskarisini so'raymiz. Bu savol amaliy:
+tajribada ko'pincha tebranish chastotalarini (masalan, spektroskopiyada) o'lchash mumkin,
+potensialni esa to'g'ridan-to'g'ri o'lchab bo'lmaydi.
+
+$U(x)$ --- bitta minimumli potensial chuqurlik bo'lsin, minimum qiymati nolga teng va
+$x=0$ nuqtada joylashgan (energiyani shu minimumdan hisoblaymiz). Har bir $U>0$ qiymatda
+chuqurlik devorlari ikki nuqtada: chap $x_1(U)<0$ va o'ng $x_2(U)>0$. Bu ikkita funksiya
+$U$ ning teskari funksiyalari.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  \begin{axis}[width=9cm,height=5.5cm,axis lines=middle,xlabel={$x$},ylabel={$U$},
+     xmin=-2.6,xmax=3.4,ymin=0,ymax=3.2,xtick=\empty,ytick=\empty]
+    \addplot[very thick,bobrang,domain=-2.2:3.2,samples=150] {x<0 ? 0.6*x^2 : 0.25*x^2+0.06*x^3};
+    \addplot[thick,ochrang,dashed,domain=-2.6:3.4] {1.8};
+    \node[ochrang] at (axis cs:3.1,2.0) {$U$};
+    \draw[diqrang,thick,{Stealth}-{Stealth}] (axis cs:-1.732,1.8) -- (axis cs:2.175,1.8);
+    \node[diqrang,font=\small] at (axis cs:0.15,2.12) {$x_2(U)-x_1(U)$};
+    \fill (axis cs:-1.732,1.8) circle (1.5pt) node[below left] {$x_1$};
+    \fill (axis cs:2.175,1.8) circle (1.5pt) node[below right] {$x_2$};
+  \end{axis}
+\end{tikzpicture}
+\captionof{figure}{Potensial chuqurlik. Davr faqat «kenglik» $x_2-x_1$ ga bog'liq.}
+\end{center}
+
+\subsection{Davrni $U$ bo'yicha integral sifatida yozish}
+
+\eqref{eq:11-T} da integrallash o'zgaruvchisini $x$ dan $U$ ga almashtiramiz. Integralni
+ikki qismga ajratamiz: chap devor ($x_1\to0$) va o'ng devor ($0\to x_2$).
+\begin{itemize}
+  \item O'ng qismda $x=x_2(U)$, $\dd x=\dfrac{\dd x_2}{\dd U}\dd U$, $U:0\to E$.
+  \item Chap qismda $x=x_1(U)$; $x:x_1\to0$ ga $U:E\to0$ mos keladi, ya'ni
+        $\int_{x_1}^0\dots\dd x=\int_E^0\dots\frac{\dd x_1}{\dd U}\dd U=-\int_0^E\dots\frac{\dd x_1}{\dd U}\dd U$.
+\end{itemize}
+Natija:
+\begin{equation}
+  T(E)=\sqrt{2m}\int_0^E\left[\dv{x_2}{U}-\dv{x_1}{U}\right]\frac{\dd U}{\sqrt{E-U}} .
+  \label{eq:12-TU}
+\end{equation}
+E'tibor bering: $x_1(U)$ kamayuvchi, shuning uchun $-\dd x_1/\dd U>0$, ikkala had musbat.
+
+\subsection{Abel tenglamasini yechish}
+
+\eqref{eq:12-TU} --- noma'lum funksiya $\dd(x_2-x_1)/\dd U$ integral ostida turgan tenglama
+(\textbf{Abel integral tenglamasi}). Landau uni chiroyli hiyla bilan yechadi.
+
+\begin{ochib}[Abel hiylasi: qadamma-qadam]
+\textbf{1.} \eqref{eq:12-TU} ning ikkala tomonini $\sqrt{\alpha-E}$ ga bo'lamiz ($\alpha$ ---
+parametr) va $E$ bo'yicha $0$ dan $\alpha$ gacha integrallaymiz:
+\[
+  \int_0^\alpha\frac{T(E)\,\dd E}{\sqrt{\alpha-E}}
+  =\sqrt{2m}\int_0^\alpha\!\!\int_0^E\left[\dv{x_2}{U}-\dv{x_1}{U}\right]\frac{\dd U\,\dd E}{\sqrt{(\alpha-E)(E-U)}} .
+\]
+\textbf{2.} Integrallash tartibini almashtiramiz. Integrallash sohasi $(U,E)$ tekisligida
+uchburchak: $0\le U\le E\le\alpha$. Avval $E$ bo'yicha integrallash uchun:
+$U$ $0$ dan $\alpha$ gacha, va har bir $U$ da $E$ $U$ dan $\alpha$ gacha:
+\[
+  =\sqrt{2m}\int_0^\alpha\left[\dv{x_2}{U}-\dv{x_1}{U}\right]\dd U\int_U^\alpha\frac{\dd E}{\sqrt{(\alpha-E)(E-U)}} .
+\]
+\textbf{3.} Ichki integral $U$ va $\alpha$ ga bog'liq emas! Haqiqatan, $E=U+(\alpha-U)\sin^2\psi$
+almashtirish bilan: $\dd E=2(\alpha-U)\sin\psi\cos\psi\,\dd\psi$, $E-U=(\alpha-U)\sin^2\psi$,
+$\alpha-E=(\alpha-U)\cos^2\psi$:
+\[
+  \int_U^\alpha\frac{\dd E}{\sqrt{(\alpha-E)(E-U)}}=\int_0^{\pi/2}\frac{2(\alpha-U)\sin\psi\cos\psi\,\dd\psi}{(\alpha-U)\sin\psi\cos\psi}=\pi .
+\]
+\textbf{4.} Qolgan integral oddiy: $\int_0^\alpha\frac{\dd(x_2-x_1)}{\dd U}\dd U=x_2(\alpha)-x_1(\alpha)$
+(chunki $x_1(0)=x_2(0)=0$). Demak,
+\[
+  \int_0^\alpha\frac{T(E)\,\dd E}{\sqrt{\alpha-E}}=\pi\sqrt{2m}\,\bigl[x_2(\alpha)-x_1(\alpha)\bigr].
+\]
+\end{ochib}
+
+$\alpha$ ni $U$ deb qayta nomlab, yakuniy formulani olamiz:
+\begin{equation}
+  \boxed{\ x_2(U)-x_1(U)=\frac{1}{\pi\sqrt{2m}}\int_0^U\frac{T(E)\,\dd E}{\sqrt{U-E}}\ }
+  \label{eq:12-natija}
+\end{equation}
+
+\begin{manosi}
+Shunday qilib, $T(E)$ potensial chuqurlikning faqat \emph{kengligini} aniqlaydi.
+Chuqurlikni «qiyshaytirish» --- har bir $U$ sathida chap va o'ng devorlarni bir xil masofaga
+siljitish --- davrni o'zgartirmaydi. Demak, berilgan $T(E)$ ga cheksiz ko'p potensial
+mos keladi. Faqat qo'shimcha shart qo'yilsa (masalan, $U$ simmetrik: $x_1=-x_2$),
+potensial bir qiymatli topiladi.
+\end{manosi}
+
+\begin{misol}[izoxron potensiallar]
+Davr energiyaga bog'liq bo'lmasin: $T=2\pi/\omega$. \eqref{eq:12-natija}:
+\[
+  x_2-x_1=\frac{2\pi/\omega}{\pi\sqrt{2m}}\int_0^U\frac{\dd E}{\sqrt{U-E}}
+  =\frac{2}{\omega\sqrt{2m}}\cdot2\sqrt U=\frac2\omega\sqrt{\frac{2U}{m}} .
+\]
+Simmetrik holda $x_2=-x_1=\frac1\omega\sqrt{2U/m}$, ya'ni $U=\frac12m\omega^2x^2$ ---
+garmonik potensial. Lekin, masalan,
+\[
+  U(x)=\begin{cases}\frac12m\omega_1^2x^2, & x<0,\\[2pt] \frac12m\omega_2^2x^2, & x>0\end{cases}
+\]
+ham izoxron (davri $\pi/\omega_1+\pi/\omega_2$ --- har bir yarim parabolada yarim davr), garchi u
+parabola bo'lmasa ham. Bu \eqref{eq:12-natija} bilan mos: kenglik
+$\sqrt{2U/m}\,(1/\omega_1+1/\omega_2)\propto\sqrt U$.
+\end{misol}
+
+\begin{tarix}
+Abel integral tenglamasini N.~Abel 1823 yilda aynan shunga o'xshash mexanik masala uchun
+yechgan: og'irlik maydonida ishqalanishsiz sirpanayotgan jismning tushish vaqti
+balandlikka berilgan qonun bo'yicha bog'liq bo'lishi uchun egri chiziq shakli qanday
+bo'lishi kerak («taxoxron masalasi»ning umumlashmasi). Zamonaviy fizikada xuddi shu g'oya
+molekulalarning potensial egri chiziqlarini spektrdan tiklashda ishlatiladi
+(Rydberg--Klein--Rees usuli).
+\end{tarix}
+
+\begin{masala}
+$T(E)=\dfrac{\pi}{\alpha}\sqrt{\dfrac{2m}{U_0-E}}$ ($0<E<U_0$; energiya chuqurlik tubidan
+hisoblanadi) bo'lsin. Simmetrik potensialni tiklang.
+\end{masala}
+\begin{yechim}
+\eqref{eq:12-natija}:
+$x_2-x_1=\dfrac{1}{\pi\sqrt{2m}}\cdot\dfrac\pi\alpha\sqrt{2m}\displaystyle\int_0^U\frac{\dd E}{\sqrt{(U_0-E)(U-E)}}$.
+Integral: $\int_0^U\frac{\dd E}{\sqrt{(U_0-E)(U-E)}}$; $w=U-E$ almashtirish bilan
+$\int_0^U\frac{\dd w}{\sqrt{w(w+U_0-U)}}=2\,\mathrm{arsinh}\sqrt{\frac{U}{U_0-U}}$.
+Demak, $x_2=\frac1\alpha\mathrm{arsinh}\sqrt{\frac{U}{U_0-U}}$, ya'ni
+$\sinh^2\alpha x=\frac{U}{U_0-U}$, $U=U_0\frac{\sinh^2\alpha x}{\cosh^2\alpha x}=U_0\tanh^2\alpha x$.
+Tubidan hisoblangan $U_0\tanh^2\alpha x=U_0-U_0/\cosh^2\alpha x$ --- bu aynan §11 dagi 3-masaladagi
+potensial ($-U_0/\cosh^2\alpha x$, $U_0$ ga siljitilgan). Natija mos keladi:
+u yerda $T=\frac\pi\alpha\sqrt{2m/|E|}$, $|E|$ esa bu yerdagi $U_0-E$.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $x_2(U)-x_1(U)=\dfrac{1}{\pi\sqrt{2m}}\displaystyle\int_0^U\frac{T(E)\,\dd E}{\sqrt{U-E}}$.
+  \item $T(E)$ faqat chuqurlik kengligini aniqlaydi; potensial yagona emas.
+\end{itemize}
+\end{xulosa}

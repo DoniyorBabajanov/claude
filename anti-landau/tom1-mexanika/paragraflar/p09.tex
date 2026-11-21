@@ -1,0 +1,261 @@
+% =====================================================================
+\section{Impuls momenti}
+\asl{§9. Момент импульса}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Fazoning izotropligidan \emph{impuls momenti} $\vb M=\sum\vb r_a\times\vb p_a$ saqlanishi.
+  \item $\vb M$ ning koordinata boshi va sanoq sistemasiga bog'liqligi.
+  \item Tashqi maydonda $\vb M$ ning qaysi komponentalari saqlanadi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Cheksiz kichik burilish}
+
+Fazoning izotropligi: yopiq sistemani butunligicha istalgan burchakka burganda uning
+mexanik xossalari o'zgarmaydi. Cheksiz kichik burilishni qaraymiz va $L$ o'zgarmasligini
+talab qilamiz.
+
+Cheksiz kichik burilishni vektor $\delta\boldsymbol\varphi$ bilan tavsiflaymiz: uning
+kattaligi --- burilish burchagi $\delta\varphi$, yo'nalishi --- burilish o'qi bo'ylab
+(o'ng vint qoidasi bo'yicha).
+
+\begin{ochib}[nega $\delta\vb r=\delta\boldsymbol\varphi\times\vb r$]
+Koordinata boshidan $\vb r$ radius-vektor bilan berilgan nuqtani olaylik. U o'q atrofida
+radiusi $r\sin\theta$ bo'lgan aylana bo'ylab buriladi, bunda $\theta$ --- $\vb r$ va
+$\delta\boldsymbol\varphi$ orasidagi burchak.
+\begin{itemize}
+  \item Siljish kattaligi: aylana yoyi $|\delta\vb r|=r\sin\theta\,\delta\varphi$.
+  \item Siljish yo'nalishi: aylanaga urinma, ya'ni o'qqa ham, $\vb r$ ga ham perpendikulyar;
+        ishorasi o'ng vint qoidasi bilan.
+\end{itemize}
+Vektor ko'paytma $\delta\boldsymbol\varphi\times\vb r$ ning kattaligi
+$\delta\varphi\,r\sin\theta$, yo'nalishi ikkala vektorga perpendikulyar va o'ng vint qoidasiga
+mos --- aynan shu. Demak,
+\begin{equation}
+  \delta\vb r=\delta\boldsymbol\varphi\times\vb r .
+  \label{eq:9-dr}
+\end{equation}
+Burilishda nafaqat radius-vektorlar, balki \emph{barcha} vektorlar, jumladan, tezliklar ham
+xuddi shunday buriladi:
+\begin{equation}
+  \delta\vb v=\delta\boldsymbol\varphi\times\vb v .
+  \label{eq:9-dv}
+\end{equation}
+\end{ochib}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.1]
+  \draw[-{Stealth},thick,diqrang] (0,0) -- (0,2.6) node[left] {$\delta\boldsymbol\varphi$};
+  \draw[dashed] (0,1.8) ellipse (1.3 and 0.35);
+  \coordinate (P) at (1.3,1.8);
+  \draw[-{Stealth},thick,bobrang] (0,0) -- (P) node[midway,below right] {$\vb r$};
+  \draw[-{Stealth},very thick,ochrang] (P) -- (1.15,2.15) node[above right] {$\delta\vb r$};
+  \draw[dotted] (0,1.8) -- (P) node[midway,above] {\small $r\sin\theta$};
+  \draw (0,0.5) arc[start angle=90,end angle=55,radius=0.5]; \node at (0.2,0.68) {\small$\theta$};
+\end{tikzpicture}
+\captionof{figure}{Cheksiz kichik burilishda nuqtaning siljishi.}
+\end{center}
+
+\subsection{Impuls momentining saqlanishi}
+
+\begin{ochib}[saqlanish qonunini keltirib chiqarish]
+\textbf{1.} Burilishda $L$ ning o'zgarishi:
+\[
+  \delta L=\sum_a\left(\pdv{L}{\vb r_a}\cdot\delta\vb r_a+\pdv{L}{\vb v_a}\cdot\delta\vb v_a\right)=0 .
+\]
+\textbf{2.} Belgilashlar: $\partial L/\partial\vb v_a=\vb p_a$ (impuls), va Lagranj
+tenglamalari bo'yicha $\partial L/\partial\vb r_a=\frac{\dd}{\dd t}\vb p_a=\dot{\vb p}_a$.
+\eqref{eq:9-dr}, \eqref{eq:9-dv} ni qo'yamiz:
+\[
+  \sum_a\Bigl(\dot{\vb p}_a\cdot(\delta\boldsymbol\varphi\times\vb r_a)
+             +\vb p_a\cdot(\delta\boldsymbol\varphi\times\vb v_a)\Bigr)=0 .
+\]
+\textbf{3.} Aralash ko'paytmada ko'paytuvchilarni siklik o'rin almashtirish mumkin:
+$\vb a\cdot(\vb b\times\vb c)=\vb b\cdot(\vb c\times\vb a)$. Shu bilan $\delta\boldsymbol\varphi$
+ni oldinga chiqaramiz:
+\[
+  \dot{\vb p}_a\cdot(\delta\boldsymbol\varphi\times\vb r_a)=\delta\boldsymbol\varphi\cdot(\vb r_a\times\dot{\vb p}_a),\qquad
+  \vb p_a\cdot(\delta\boldsymbol\varphi\times\vb v_a)=\delta\boldsymbol\varphi\cdot(\vb v_a\times\vb p_a).
+\]
+\textbf{4.} Yig'indi:
+\[
+  \delta\boldsymbol\varphi\cdot\sum_a\bigl(\vb r_a\times\dot{\vb p}_a+\dot{\vb r}_a\times\vb p_a\bigr)
+  =\delta\boldsymbol\varphi\cdot\dv{}{t}\sum_a\vb r_a\times\vb p_a=0 .
+\]
+\textbf{5.} $\delta\boldsymbol\varphi$ ixtiyoriy $\Rightarrow$ $\dfrac{\dd}{\dd t}\sum\vb r_a\times\vb p_a=0$.
+\end{ochib}
+
+Demak, yopiq sistemada
+\begin{equation}
+  \boxed{\ \vb M=\sum_a\vb r_a\times\vb p_a=\const\ }
+  \label{eq:9-M}
+\end{equation}
+$\vb M$ --- sistemaning \textbf{impuls momenti} (yoki burchak momenti; eski adabiyotda
+«harakat miqdori momenti»). U ham additiv va o'zaro ta'sirga bog'liq emas.
+Shunday qilib, yopiq sistemada \emph{yettita} additiv harakat integrali bor:
+energiya, impulsning uch komponentasi va impuls momentining uch komponentasi.
+
+\subsection{Koordinata boshiga va sanoq sistemasiga bog'liqlik}
+
+$\vb M$ ta'rifida radius-vektorlar qatnashgani uchun u koordinata boshi tanloviga bog'liq.
+Koordinata boshlari $\vb a$ vektorga farq qiladigan ikki sistemada
+$\vb r_a=\vb r_a'+\vb a$:
+\begin{equation}
+  \vb M=\sum_a\vb r_a\times\vb p_a=\sum_a\vb r_a'\times\vb p_a+\vb a\times\sum_a\vb p_a
+  =\vb M'+\vb a\times\vb P .
+  \label{eq:9-Ma}
+\end{equation}
+Bundan muhim xulosa: agar sistema butunligicha tinch tursa ($\vb P=0$), uning impuls momenti
+koordinata boshiga bog'liq emas. Bu holda $\vb M$ sistemaning \emph{xususiy} (ichki)
+impuls momenti.
+
+\begin{ochib}[harakatlanuvchi sistema uchun: $\vb M=\vb M'+\vb R\times\vb P$]
+Endi $K$ va $K'$ sistemalar bir-biriga nisbatan $\vb V$ tezlik bilan harakatlansin va
+berilgan paytda koordinata boshlari ustma-ust tushsin. $\vb v_a=\vb v_a'+\vb V$,
+$\vb r_a=\vb r_a'$:
+\begin{equation}
+  \vb M=\sum_am_a\vb r_a\times\vb v_a'+\sum_am_a\vb r_a\times\vb V=\vb M'+\mu\vb R\times\vb V .
+  \label{eq:9-MV}
+\end{equation}
+Agar $K'$ --- inersiya markazi bilan birga harakatlanuvchi sistema (unda sistema tinch)
+bo'lsa, $\vb V$ --- inersiya markazi tezligi, $\mu\vb V=\vb P$, va
+\begin{equation}
+  \vb M=\vb M_{\text{xususiy}}+\vb R\times\vb P .
+  \label{eq:9-Mxususiy}
+\end{equation}
+To'liq impuls momenti = xususiy moment (sistema ichidagi harakat) + inersiya markaziga
+to'plangan $\mu$ massali nuqtaning momenti. Bu --- \eqref{eq:8-Eichki} ning moment uchun
+analogi. (Aylanayotgan va uchib ketayotgan to'p: o'z o'qi atrofidagi aylanish momenti +
+markazining traektoriya bo'yicha harakat momenti.)
+\end{ochib}
+
+\subsection{Tashqi maydonda}
+
+Tashqi maydonda $\vb M$ umuman saqlanmaydi. Lekin maydon qandaydir o'q atrofida
+simmetrik bo'lsa, shu o'q atrofidagi burilishlarda $L$ o'zgarmaydi, va yuqoridagi
+mulohazani faqat shu o'q atrofidagi burilishlar uchun takrorlab, $\vb M$ ning shu o'qqa
+proyeksiyasi saqlanishini olamiz. Muhim holatlar:
+\begin{itemize}
+  \item \textbf{Markaziy maydon} (potensial energiya faqat biror nuqtagacha masofaga bog'liq):
+        shu nuqtadan o'tuvchi \emph{har qanday} o'q atrofida simmetriya bor $\Rightarrow$
+        markazga nisbatan $\vb M$ ning \emph{barcha} komponentalari saqlanadi.
+        (Koordinata boshi markazda bo'lishi shart!)
+  \item \textbf{O'qqa nisbatan simmetrik maydon} (masalan, $z$ o'qi atrofida):
+        faqat $M_z$ saqlanadi.
+\end{itemize}
+
+\begin{ochib}[$M_z$ --- burilish burchagiga mos umumlashgan impuls]
+Silindrik koordinatalarda ($z$ --- simmetriya o'qi) $z$ atrofida $\delta\varphi$ burchakka
+burish barcha $\varphi_a$ ni $\delta\varphi$ ga oshiradi. Bunda
+$\delta L=\delta\varphi\sum_a\partial L/\partial\varphi_a=0$, va Lagranj tenglamalaridan
+$\frac{\dd}{\dd t}\sum_a\partial L/\partial\dot\varphi_a=0$. Lekin
+\[
+  \sum_a\pdv{L}{\dot\varphi_a}=\sum_am_ar_a^2\dot\varphi_a=M_z
+\]
+(bu yerda $r_a$ --- $z$ o'qdan masofa). Haqiqatan, $M_z=m(xv_y-yv_x)$, va $x=r\cos\varphi$,
+$y=r\sin\varphi$ ni qo'yib, $M_z=mr^2\dot\varphi$ ni olamiz (quyidagi 1-masala).
+Demak, $M_z$ --- aylanish burchagiga qo'shma umumlashgan impuls, va agar $\varphi$ siklik bo'lsa,
+u saqlanadi. Bu §7 dagi siklik koordinatalar qoidasining yaqqol misoli.
+\end{ochib}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Zarra impuls momentining Dekart komponentalarini va kvadratini silindrik koordinatalar
+$r,\varphi,z$ orqali ifodalang.
+\end{masala}
+\begin{yechim}
+$x=r\cos\varphi$, $y=r\sin\varphi$; tezlik komponentalari
+$\dot x=\dot r\cos\varphi-r\dot\varphi\sin\varphi$,
+$\dot y=\dot r\sin\varphi+r\dot\varphi\cos\varphi$, $\dot z$.
+$\vb M=m\,\vb r\times\vb v$:
+\begin{align*}
+  M_x&=m(y\dot z-z\dot y)=m\sin\varphi\,(r\dot z-z\dot r)-mzr\dot\varphi\cos\varphi,\\
+  M_y&=m(z\dot x-x\dot z)=m\cos\varphi\,(z\dot r-r\dot z)-mzr\dot\varphi\sin\varphi,\\
+  M_z&=m(x\dot y-y\dot x)=mr^2\dot\varphi .
+\end{align*}
+($M_z$ uchun: $r\cos\varphi(\dot r\sin\varphi+r\dot\varphi\cos\varphi)-r\sin\varphi(\dot r\cos\varphi-r\dot\varphi\sin\varphi)=r^2\dot\varphi$.)
+Kvadrat uchun $A=r\dot z-z\dot r$, $B=zr\dot\varphi$ belgilaymiz: $M_x=m(A\sin\varphi-B\cos\varphi)$,
+$M_y=-m(A\cos\varphi+B\sin\varphi)$, va $M_x^2+M_y^2=m^2(A^2+B^2)$. Natija:
+\[
+  M^2=m^2r^2\dot\varphi^2(r^2+z^2)+m^2(r\dot z-z\dot r)^2 .
+\]
+\end{yechim}
+
+\begin{masala}
+Xuddi shuni sferik koordinatalar $r,\theta,\varphi$ uchun bajaring.
+\end{masala}
+\begin{yechim}
+Eng qisqa yo'l --- sferik ortlar orqali. $\vb v=\dot r\,\vb e_r+r\dot\theta\,\vb e_\theta+r\sin\theta\,\dot\varphi\,\vb e_\varphi$,
+va $\vb e_r\times\vb e_\theta=\vb e_\varphi$, $\vb e_r\times\vb e_\varphi=-\vb e_\theta$:
+\[
+  \vb M=mr\,\vb e_r\times\vb v=mr^2\dot\theta\,\vb e_\varphi-mr^2\sin\theta\,\dot\varphi\,\vb e_\theta .
+\]
+Ortlarning Dekart komponentalari:
+$\vb e_\theta=(\cos\theta\cos\varphi,\ \cos\theta\sin\varphi,\ -\sin\theta)$,
+$\vb e_\varphi=(-\sin\varphi,\ \cos\varphi,\ 0)$. Bularni qo'yib:
+\begin{align*}
+  M_x&=-mr^2\bigl(\dot\theta\sin\varphi+\dot\varphi\sin\theta\cos\theta\cos\varphi\bigr),\\
+  M_y&=mr^2\bigl(\dot\theta\cos\varphi-\dot\varphi\sin\theta\cos\theta\sin\varphi\bigr),\\
+  M_z&=mr^2\sin^2\theta\,\dot\varphi,\\
+  M^2&=m^2r^4\bigl(\dot\theta^2+\sin^2\theta\,\dot\varphi^2\bigr).
+\end{align*}
+($M^2$ ortlar ortogonalligidan bevosita ko'rinadi.)
+\end{yechim}
+
+\begin{masala}
+Quyidagi maydonlarda harakatlanayotgan zarra uchun impuls $\vb P$ va impuls momenti $\vb M$ ning
+qaysi komponentalari saqlanadi?
+(a) cheksiz bir jinsli tekislik maydoni;
+(b) cheksiz bir jinsli silindr maydoni;
+(c) cheksiz bir jinsli prizma maydoni;
+(d) ikki nuqta maydoni;
+(e) cheksiz bir jinsli yarim tekislik maydoni;
+(f) bir jinsli konus maydoni;
+(g) bir jinsli doiraviy tor maydoni;
+(h) cheksiz bir jinsli silindrik vint chiziq maydoni.
+\end{masala}
+\begin{yechim}
+Har bir holda maydonni hosil qilgan jism qaysi siljish va burilishlarda o'z-o'ziga o'tishini
+aniqlaymiz. Siljish simmetriyasi $\to$ $\vb P$ ning shu yo'nalishdagi komponentasi;
+burilish simmetriyasi $\to$ $\vb M$ ning shu o'qqa proyeksiyasi (koordinata boshi o'qda).
+\begin{enumerate}[label=(\alph*)]
+  \item Tekislik ($xy$ tekisligi): $x$, $y$ bo'ylab siljish va $z$ atrofida burilish $\Rightarrow$ $P_x,P_y,M_z$.
+  \item Silindr (o'qi $z$): $z$ bo'ylab siljish va $z$ atrofida burilish $\Rightarrow$ $M_z,P_z$.
+  \item Prizma (qirralari $z$ ga parallel): faqat $z$ bo'ylab siljish $\Rightarrow$ $P_z$.
+  \item Ikki nuqta ($z$ o'qida): faqat $z$ atrofida burilish $\Rightarrow$ $M_z$.
+  \item Yarim tekislik ($xy$ tekislikda, cheti $y$ o'qi): faqat $y$ bo'ylab siljish $\Rightarrow$ $P_y$.
+  \item Konus (o'qi $z$): $z$ atrofida burilish $\Rightarrow$ $M_z$ (koordinata boshi konusning istalgan nuqtasida, o'qda).
+  \item Tor (simmetriya o'qi $z$): $\Rightarrow$ $M_z$.
+  \item Vint chiziq (o'qi $z$, qadami $h$): oddiy siljish ham, oddiy burilish ham simmetriya
+        emas. Lekin \emph{birgalikda}: $z$ atrofida $\delta\varphi$ ga burib, shu bilan birga
+        $z$ bo'ylab $h\,\delta\varphi/2\pi$ ga siljitish vint chiziqni o'ziga o'tkazadi.
+        Bunda $\delta L=0$ hisobi (yuqoridagi ikki hisobning yig'indisi)
+        $\delta\varphi\,\frac{\dd}{\dd t}\bigl(M_z+\frac{h}{2\pi}P_z\bigr)=0$ ni beradi:
+        \[
+          M_z+\frac{h}{2\pi}P_z=\const .
+        \]
+\end{enumerate}
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Izotropiya $\Rightarrow$ $\vb M=\sum\vb r_a\times\vb p_a=\const$.
+  \item $\vb M=\vb M'+\vb a\times\vb P$ (boshni siljitish);
+        $\vb M=\vb M_{\text{xususiy}}+\vb R\times\vb P$.
+  \item Markaziy maydon: $\vb M$ saqlanadi; o'qiy simmetriya: faqat $M_z$; $M_z=\partial L/\partial\dot\varphi$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Bir jinsli og'irlik maydonida $\vb M$ ning qaysi komponentasi saqlanadi? Koordinata
+      boshi tanloviga bog'liqmi? (Javob: $M_z$, $z$ vertikal; boshi ixtiyoriy.)
+\item Kepler masalasida Yer impuls momentining saqlanishidan orbitaning tekis ekanini
+      keltirib chiqaring (§14 ga qarang).
+\end{enumerate}
+\end{mashq}

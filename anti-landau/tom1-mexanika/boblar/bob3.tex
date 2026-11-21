@@ -1,0 +1,35 @@
+% =====================================================================
+%  III BOB. HARAKAT TENGLAMALARINI INTEGRALLASH  (§11--§15)
+% =====================================================================
+\chapter{Harakat tenglamalarini integrallash}
+\asl{Глава III. Интегрирование уравнений движения}
+
+Oldingi bobda biz saqlanish qonunlarini topdik. Endi ulardan amaliy foyda olamiz:
+saqlanish qonunlari yordamida harakat tenglamalarini \emph{to'liq integrallash} --- ya'ni
+yechimni kvadraturalarga (oddiy integrallarga) keltirish mumkin bo'lgan holatlarni ko'ramiz.
+
+Bobning bosh g'oyasi: \emph{har bir saqlanish qonuni tenglamalar tartibini kamaytiradi}.
+Bir o'lchovli harakatda energiya integrali bitta ikkinchi tartibli tenglamani birinchi
+tartibli tenglamaga keltiradi, u esa o'zgaruvchilarni ajratish bilan yechiladi (§11).
+Ikki jism masalasi impulsning saqlanishi bilan bitta jism masalasiga keltiriladi (§13);
+markaziy maydonda impuls momentining saqlanishi masalani yana bir o'lchovli masalaga
+keltiradi (§14). Natijada Kepler masalasi (§15) to'liq, elementar funksiyalarda yechiladi.
+
+\begin{center}
+\begin{tikzpicture}[node distance=5mm and 3mm, every node/.style={font=\small},
+  q/.style={draw=bobrang, fill=bobrang!6, rounded corners, align=center, minimum height=9mm, text width=2.6cm}]
+  \node[q] (a) {Ikki jism, 6 erkinlik darajasi};
+  \node[q, right=of a] (b) {Bitta jism markaziy maydonda (3)};
+  \node[q, right=of b] (c) {Tekis harakat (2)};
+  \node[q, right=of c] (d) {Bir o'lchovli radial harakat (1)};
+  \draw[-{Stealth},thick] (a) -- node[above,font=\scriptsize]{$\vb P$} (b);
+  \draw[-{Stealth},thick] (b) -- node[above,font=\scriptsize]{$\vb M$ yo'n.} (c);
+  \draw[-{Stealth},thick] (c) -- node[above,font=\scriptsize]{$|\vb M|$} (d);
+\end{tikzpicture}
+\end{center}
+
+\input{paragraflar/p11}
+\input{paragraflar/p12}
+\input{paragraflar/p13}
+\input{paragraflar/p14}
+\input{paragraflar/p15}

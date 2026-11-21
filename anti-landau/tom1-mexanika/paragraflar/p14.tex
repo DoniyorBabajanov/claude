@@ -1,0 +1,364 @@
+% =====================================================================
+\section{Markaziy maydondagi harakat}
+\asl{§14. Движение в центральном поле}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Markaziy maydonda harakat tekis bo'ladi; \emph{sektorial tezlik} o'zgarmas
+        (Keplerning ikkinchi qonuni --- har qanday markaziy maydon uchun).
+  \item Masala to'liq kvadraturaga keltiriladi: $t(r)$ va $\varphi(r)$ integrallar.
+  \item \emph{Effektiv potensial} $U_\eff=U+M^2/2mr^2$ va markazdan qochma energiya.
+  \item Chekli orbitalar umuman yopiq emas; \emph{markazga qulash} sharti.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Harakat tekisligi va saqlanish qonunlari}
+
+Zarra (yoki §13 dan keyin --- keltirilgan massali «zarra») markaziy maydonda harakatlansin:
+$U=U(r)$, $r=|\vb r|$. Markazga nisbatan impuls momenti $\vb M=\vb r\times\vb p$ saqlanadi (§9).
+
+\begin{ochib}[nega harakat tekis]
+$\vb M=\vb r\times\vb p$ ta'rifiga ko'ra $\vb M\perp\vb r$ har doim. $\vb M$ o'zgarmas vektor
+bo'lgani uchun, $\vb r$ har doim bitta qo'zg'almas vektorga perpendikulyar, ya'ni har doim
+$\vb M$ ga perpendikulyar va markazdan o'tuvchi tekislikda yotadi. Demak, butun
+traektoriya shu tekislikda. (Maxsus hol $\vb M=0$: $\vb r\parallel\vb p$, zarra markazdan o'tuvchi
+to'g'ri chiziq bo'ylab harakatlanadi.)
+\end{ochib}
+
+Shu tekislikda qutb koordinatalari $r,\varphi$ ni kiritamiz (§4):
+\begin{equation}
+  L=\frac m2\bigl(\dot r^2+r^2\dot\varphi^2\bigr)-U(r).
+  \label{eq:14-L}
+\end{equation}
+$\varphi$ --- siklik koordinata (§7). Unga mos umumlashgan impuls --- impuls momenti (§9):
+\begin{equation}
+  M=p_\varphi=\pdv{L}{\dot\varphi}=mr^2\dot\varphi=\const .
+  \label{eq:14-M}
+\end{equation}
+
+\subsection{Sektorial tezlik: Keplerning ikkinchi qonuni}
+
+\begin{ochib}[$M=\const$ ning geometrik ma'nosi]
+$\dd t$ vaqtda radius-vektor $\dd\varphi$ burchakka buriladi va ingichka uchburchak (sektor)
+chizadi: ikki tomoni $r$, ular orasidagi burchak $\dd\varphi$. Uning yuzi (birinchi tartibgacha)
+\[
+  \dd f=\frac12\,r\cdot r\,\dd\varphi=\frac12r^2\dd\varphi .
+\]
+Vaqt birligida chizilgan yuz --- \textbf{sektorial tezlik}:
+\begin{equation}
+  \dot f=\frac12r^2\dot\varphi=\frac{M}{2m}=\const .
+  \label{eq:14-sektor}
+\end{equation}
+\end{ochib}
+
+Teng vaqtlar ichida radius-vektor teng yuzalarni chizadi --- \textbf{Keplerning ikkinchi qonuni}.
+E'tibor bering: bu \emph{har qanday} markaziy maydon uchun to'g'ri, faqat $1/r$ potensial uchun emas.
+
+\subsection{Kvadraturalarga keltirish}
+
+Energiya:
+\begin{equation}
+  E=\frac m2\bigl(\dot r^2+r^2\dot\varphi^2\bigr)+U(r)=\frac{m\dot r^2}{2}+\frac{M^2}{2mr^2}+U(r).
+  \label{eq:14-E}
+\end{equation}
+Ikkinchi tenglikda \eqref{eq:14-M} dan $\dot\varphi=M/mr^2$ ni qo'ydik. Endi \eqref{eq:14-E}
+faqat $r$ va $\dot r$ ni o'z ichiga oladi --- bir o'lchovli masala!
+
+\begin{ochib}[$t(r)$ va $\varphi(r)$]
+\textbf{Vaqt.} \eqref{eq:14-E} dan
+\[
+  \dot r=\dv rt=\sqrt{\frac2m\bigl(E-U(r)\bigr)-\frac{M^2}{m^2r^2}},
+\]
+o'zgaruvchilarni ajratib:
+\begin{equation}
+  t=\int\frac{\dd r}{\sqrt{\frac2m\bigl(E-U(r)\bigr)-\frac{M^2}{m^2r^2}}}+\const .
+  \label{eq:14-t}
+\end{equation}
+\textbf{Burchak.} \eqref{eq:14-M}: $\dd\varphi=\dfrac{M}{mr^2}\dd t$. $\dd t$ ni yuqoridagi ifodadan qo'yamiz:
+\[
+  \dd\varphi=\frac{M}{mr^2}\cdot\frac{\dd r}{\sqrt{\frac2m(E-U)-\frac{M^2}{m^2r^2}}}
+  =\frac{M\,\dd r}{r^2\sqrt{2m(E-U)-\frac{M^2}{r^2}}}
+\]
+(surat va maxrajni $m$ ga ko'paytirdik). Demak,
+\begin{equation}
+  \varphi=\int\frac{M\,\dd r/r^2}{\sqrt{2m\bigl(E-U(r)\bigr)-M^2/r^2}}+\const .
+  \label{eq:14-phi}
+\end{equation}
+\end{ochib}
+
+\eqref{eq:14-phi} --- \textbf{traektoriya tenglamasi} $r(\varphi)$ ni (teskari ko'rinishda) beradi,
+\eqref{eq:14-t} esa $r(t)$ ni. To'rtta ixtiyoriy o'zgarmas: $E$, $M$ va ikkita integrallash
+o'zgarmasi. (Tekis harakat --- 2 erkinlik darajasi, $2\cdot2=4$ o'zgarmas; harakat tekisligining
+yo'nalishi yana ikkita o'zgarmasni beradi --- jami 6, uch o'lchovli masala uchun to'g'ri.)
+
+\begin{diqqat}[$\varphi$ monoton o'zgaradi]
+$\dot\varphi=M/mr^2$ ishorasini hech qachon o'zgartirmaydi: zarra markaz atrofida doim
+bir tomonga aylanadi. $r$ esa o'sishi ham, kamayishi ham mumkin.
+\end{diqqat}
+
+\subsection{Effektiv potensial}
+
+\eqref{eq:14-E} ni bir o'lchovli harakat energiyasi sifatida yozamiz:
+\begin{equation}
+  E=\frac{m\dot r^2}{2}+U_\eff(r),\qquad
+  \boxed{\ U_\eff(r)=U(r)+\frac{M^2}{2mr^2}\ }
+  \label{eq:14-Ueff}
+\end{equation}
+$M^2/2mr^2$ had \textbf{markazdan qochma energiya} deyiladi. Radial harakat xuddi $U_\eff$
+potensialdagi bir o'lchovli harakat kabi; §11 dagi barcha natijalar qo'llaniladi.
+
+\begin{manosi}
+Markazdan qochma energiya --- burchak harakatining kinetik energiyasi
+$\frac12mr^2\dot\varphi^2=\frac{M^2}{2mr^2}$. $M$ o'zgarmas bo'lgani uchun, zarra markazga
+yaqinlashganda u keskin o'sadi --- zarra tez aylanishga majbur bo'ladi va bu energiya radial
+harakatdan «olinadi». Natijada $M\neq0$ bo'lganda markaz atrofida «markazdan qochma to'siq» paydo
+bo'ladi. Muz ustida aylanayotgan figurachi qo'llarini yig'ganda tezroq aylanishi --- xuddi shu effekt.
+\end{manosi}
+
+\paragraph{Burilish nuqtalari.} Harakat sohasi $U_\eff(r)\le E$ shart bilan aniqlanadi.
+Chegaralarda
+\begin{equation}
+  U(r)+\frac{M^2}{2mr^2}=E .
+  \label{eq:14-burilish}
+\end{equation}
+Bu nuqtalarda $\dot r=0$, lekin $\dot\varphi\ne0$: zarra to'xtamaydi, faqat radial harakat
+yo'nalishini o'zgartiradi. Orbita $r=r_{\min}$ yoki $r=r_{\max}$ aylanaga urinadi. Bunday nuqtalar
+\textbf{apsidlar} (eng yaqin --- \emph{perisentr}, eng uzoq --- \emph{aposentr}) deyiladi.
+
+\begin{center}
+\begin{tikzpicture}
+  \begin{axis}[width=10cm,height=6cm,axis lines=middle,xlabel={$r$},ylabel={$U_\eff$},
+     xmin=0,xmax=6,ymin=-0.75,ymax=1.0,xtick=\empty,ytick=\empty,
+     every axis x label/.style={at={(current axis.right of origin)},anchor=west}]
+    \addplot[very thick,bobrang,domain=0.38:6,samples=200] {-1/x+0.5/(x*x)};
+    \addplot[thick,dashed,tarrang,domain=0.5:6,samples=100] {-1/x};
+    \addplot[thick,dashed,tarrang,domain=0.72:6,samples=100] {0.5/(x*x)};
+    \addplot[ochrang,thick,domain=0.5:6] {-0.3};
+    \addplot[diqrang,thick,domain=0.3:6] {0.4};
+    \node[ochrang,font=\small] at (axis cs:5.5,-0.22) {$E<0$};
+    \node[diqrang,font=\small] at (axis cs:5.5,0.48) {$E>0$};
+    \node[tarrang,font=\scriptsize] at (axis cs:1.2,0.6) {$\frac{M^2}{2mr^2}$};
+    \node[tarrang,font=\scriptsize] at (axis cs:1.1,-0.68) {$U=-\frac\alpha r$};
+    \fill[ochrang] (axis cs:0.613,-0.3) circle (1.5pt);
+    \fill[ochrang] (axis cs:2.72,-0.3) circle (1.5pt);
+    \node[ochrang,font=\scriptsize,below] at (axis cs:0.65,-0.33) {$r_{\min}$};
+    \node[ochrang,font=\scriptsize,below] at (axis cs:2.72,-0.33) {$r_{\max}$};
+  \end{axis}
+\end{tikzpicture}
+\captionof{figure}{Tortishish maydonidagi effektiv potensial. $E<0$: chekli harakat
+$r_{\min}\le r\le r_{\max}$; $E>0$: zarra cheksizlikdan kelib, cheksizlikka ketadi.}
+\end{center}
+
+\subsection{Chekli harakat: orbitalar yopiqmi?}
+
+Agar $r_{\min}\le r\le r_{\max}$ bo'lsa, orbita markazi umumiy ikki aylana orasidagi halqada yotadi.
+$r$ $r_{\max}$ dan $r_{\min}$ ga va orqaga o'zgarguncha (radial «davr») radius-vektor
+\begin{equation}
+  \Delta\varphi=2\int_{r_{\min}}^{r_{\max}}\frac{M\,\dd r/r^2}{\sqrt{2m(E-U)-M^2/r^2}}
+  \label{eq:14-Dphi}
+\end{equation}
+burchakka buriladi. Orbita \textbf{yopiq} bo'lishi uchun bir necha radial tebranishdan keyin
+zarra aynan boshlang'ich nuqtaga qaytishi kerak: $n\Delta\varphi=2\pi k$, ya'ni
+$\Delta\varphi/2\pi$ \emph{ratsional son} bo'lishi kerak. Umumiy holda bunday emas, va orbita
+halqani zich to'ldiruvchi «rozetka»dir.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.25]
+  \draw[thin,tarrang,dashed] (0,0) circle (0.6667);
+  \draw[thin,tarrang,dashed] (0,0) circle (2.0);
+  \draw[bobrang,thin,domain=0:44,samples=1200,variable=\t,smooth]
+    plot ({(1/(1+0.5*cos(0.82*\t r)))*1.0*cos(\t r)}, {(1/(1+0.5*cos(0.82*\t r)))*1.0*sin(\t r)});
+  \fill[ochrang] (0,0) circle (2pt);
+  \node[font=\scriptsize,tarrang] at (0.35,-0.15) {$r_{\min}$};
+  \node[font=\scriptsize,tarrang] at (1.75,-1.3) {$r_{\max}$};
+\end{tikzpicture}
+\captionof{figure}{Yopiq bo'lmagan orbita («rozetka»). Har bir radial davrda perisentr
+$\Delta\varphi-2\pi$ burchakka siljiydi.}
+\end{center}
+
+\begin{tarix}[Bertran teoremasi]
+1873 yilda J.~Bertran isbotladi: \emph{barcha} chekli orbitalari yopiq bo'lgan markaziy maydonlar
+faqat ikkita: $U=-\alpha/r$ (Nyuton, Kulon) va $U=kr^2$ (fazoviy ossillyator). Landau buni
+izohda aytadi. Bu ikki maydonning «yashirin» simmetriyasi bor: ularda qo'shimcha saqlanuvchi
+kattaliklar mavjud (Kepler masalasida --- Laplas--Runge--Lens vektori, §15).
+\end{tarix}
+
+\begin{ochib}[orbita apsid chizig'iga nisbatan simmetrik]
+Landau: orbita markazdan istalgan apsidga o'tkazilgan chiziqqa nisbatan simmetrik.
+Sababi: apsidda $\dot r=0$. Shu paytdan boshlab vaqtni oldinga va orqaga hisoblasak,
+$r(t)$ juft funksiya bo'ladi: $r(t_0+\tau)=r(t_0-\tau)$ (chunki $\ddot r$ tenglamasi
+$m\ddot r=-U_\eff'(r)$ vaqt qaytarilishiga simmetrik va boshlang'ich shartlar bir xil:
+$r(t_0)$, $\dot r(t_0)=0$). Burchak esa toq: $\varphi(t_0+\tau)-\varphi_0=-(\varphi(t_0-\tau)-\varphi_0)$,
+chunki $\dot\varphi=M/mr^2$ juft funksiya. Demak, $(r,\varphi_0+\delta)$ va $(r,\varphi_0-\delta)$
+nuqtalar ikkalasi ham orbitada --- ko'zgu simmetriya.
+\end{ochib}
+
+\subsection{Markazga qulash}
+
+$M\neq0$ bo'lganda markazdan qochma energiya, odatda, zarrani markazdan uzoqlashtiradi.
+Lekin agar $U(r)$ markaz yaqinida yetarlicha tez $-\infty$ ga intilsa, zarra markazga
+«qulashi» mumkin.
+
+\begin{ochib}[qulash sharti]
+Zarra $r\to0$ ga yetishi uchun shu sohada $\dot r^2>0$ bo'lishi kerak:
+\[
+  \frac{m\dot r^2}{2}=E-U(r)-\frac{M^2}{2mr^2}>0\quad\Longleftrightarrow\quad
+  r^2E-r^2U(r)-\frac{M^2}{2m}>0 .
+\]
+$r\to0$ da $r^2E\to0$, demak shart
+\begin{equation}
+  \bigl[r^2U(r)\bigr]_{r\to0}<-\frac{M^2}{2m}
+  \label{eq:14-qulash}
+\end{equation}
+ga keladi. Bu degani: $U$ yoki $-\alpha/r^2$ ko'rinishda bo'lib $\alpha>M^2/2m$ bo'lishi kerak,
+yoki $1/r^2$ dan tezroq $-\infty$ ga intilishi kerak ($U\sim-\alpha/r^n$, $n>2$).
+Nyuton maydonida ($n=1$) qulash faqat $M=0$ da mumkin (to'g'ri chiziq bo'ylab markazga).
+\end{ochib}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}[sferik mayatnik]
+Uzunligi $l$ bo'lgan ipga osilgan $m$ massali zarra og'irlik maydonida sfera bo'ylab
+harakatlanadi. Harakat tenglamalarini kvadraturalarga keltiring.
+\end{masala}
+\begin{yechim}
+\emph{Koordinatalar}: sferik burchaklar; $\theta$ --- pastga yo'nalgan vertikaldan hisoblangan
+burchak, $\varphi$ --- azimut. Zarraning balandligi $-l\cos\theta$. §4 formulasidan ($r=l$):
+\[
+  L=\frac{ml^2}{2}\bigl(\dot\theta^2+\sin^2\theta\,\dot\varphi^2\bigr)+mgl\cos\theta .
+\]
+\emph{Integrallar.} $\varphi$ siklik:
+$M_z=\partial L/\partial\dot\varphi=ml^2\sin^2\theta\,\dot\varphi=\const$.
+Energiya:
+\[
+  E=\frac{ml^2}{2}\dot\theta^2+\underbrace{\frac{M_z^2}{2ml^2\sin^2\theta}-mgl\cos\theta}_{U_\eff(\theta)} .
+\]
+\emph{Kvadraturalar.} Xuddi §11 dagidek:
+\[
+  t=\int\frac{\dd\theta}{\sqrt{\frac{2}{ml^2}\bigl[E-U_\eff(\theta)\bigr]}},\qquad
+  \varphi=\int\frac{M_z}{ml^2\sin^2\theta}\dd t=\frac{M_z}{l\sqrt{2m}}\int\frac{\dd\theta}{\sin^2\theta\sqrt{E-U_\eff(\theta)}} .
+\]
+\emph{Tahlil.} $U_\eff\to+\infty$ $\theta\to0$ va $\theta\to\pi$ da (agar $M_z\neq0$), demak
+$\theta$ ikki qiymat $\theta_1<\theta<\theta_2$ orasida tebranadi, $\varphi$ esa monoton o'sadi:
+zarra ikki gorizontal aylana orasidagi sferik halqada harakatlanadi. $u=\cos\theta$ almashtirish
+bilan $\dot u^2$ $u$ ning kubik ko'phadiga teng bo'ladi:
+$\dot u^2=\frac{2}{ml^2}(E+mglu)(1-u^2)-\frac{M_z^2}{m^2l^4}$, va integrallar elliptik.
+Xususiy hol $\theta_1=\theta_2$ --- \emph{konussimon mayatnik}: $\theta=\const$, $\varphi=\Omega t$,
+$\Omega^2=g/(l\cos\theta)$ (tekshiring: $U_\eff'(\theta)=0$ shartidan).
+\end{yechim}
+
+\begin{masala}[konus sirtidagi zarra]
+Zarra uchi pastga qaragan, o'qi vertikal, yarim burchagi $\alpha$ bo'lgan doiraviy konusning ichki
+sirti bo'ylab og'irlik maydonida harakatlanadi. Kvadraturalarga keltiring.
+\end{masala}
+\begin{yechim}
+Koordinata boshi konus uchida; $r$ --- uchdan masofa, $\varphi$ --- o'q atrofidagi azimut.
+Sferik koordinatalarda $\theta=\alpha$ o'zgarmas (vertikaldan hisoblanganda), shuning uchun
+$v^2=\dot r^2+r^2\sin^2\alpha\,\dot\varphi^2$, balandlik $z=r\cos\alpha$:
+\[
+  L=\frac m2\bigl(\dot r^2+r^2\sin^2\alpha\,\dot\varphi^2\bigr)-mgr\cos\alpha .
+\]
+$M_z=mr^2\sin^2\alpha\,\dot\varphi=\const$,
+\[
+  E=\frac{m\dot r^2}{2}+\frac{M_z^2}{2mr^2\sin^2\alpha}+mgr\cos\alpha .
+\]
+\[
+  t=\int\frac{\dd r}{\sqrt{\frac2m\bigl[E-U_\eff(r)\bigr]}},\qquad
+  \varphi=\frac{M_z}{\sin^2\alpha\sqrt{2m}}\int\frac{\dd r}{r^2\sqrt{E-U_\eff(r)}},
+\]
+$U_\eff=\dfrac{M_z^2}{2mr^2\sin^2\alpha}+mgr\cos\alpha$. $U_\eff$ ning bitta minimumi bor,
+shuning uchun $r$ ikki qiymat orasida tebranadi: zarra konusning ikki gorizontal kesimi orasida
+«spiral» bo'ylab harakatlanadi. $E-U_\eff=0$ tenglama $r$ ga nisbatan kubik, integrallar elliptik.
+\end{yechim}
+
+\begin{masala}[osilish nuqtasi harakatlanuvchi mayatnik --- integrallash]
+§5 dagi 2-masala sistemasi (osilish nuqtasi $m_1$ gorizontal harakatlana oladi) uchun harakat
+tenglamalarini integrallang.
+\end{masala}
+\begin{yechim}
+\emph{1. Impuls.} $L$ da $x$ yo'q (§7):
+$P_x=(m_1+m_2)\dot x+m_2l\dot\varphi\cos\varphi=\const$. Inersiya markazi gorizontal
+bo'ylab tinch turgan sistemani tanlaymiz ($P_x=0$). Unda
+\[
+  \dot x=-\frac{m_2l\cos\varphi}{m_1+m_2}\dot\varphi,\qquad\text{integrallab:}\qquad
+  (m_1+m_2)x+m_2l\sin\varphi=\const .
+\]
+\emph{2. Energiya.} $E=\frac{m_1+m_2}{2}\dot x^2+\frac{m_2}{2}(l^2\dot\varphi^2+2l\dot x\dot\varphi\cos\varphi)-m_2gl\cos\varphi$.
+$\dot x$ ni qo'yamiz:
+\[
+  \frac{m_1+m_2}{2}\dot x^2=\frac{m_2^2l^2\cos^2\varphi}{2(m_1+m_2)}\dot\varphi^2,\qquad
+  m_2l\dot x\dot\varphi\cos\varphi=-\frac{m_2^2l^2\cos^2\varphi}{m_1+m_2}\dot\varphi^2 .
+\]
+Yig'ib:
+\[
+  E=\frac{m_2l^2\dot\varphi^2}{2}\Bigl(1-\frac{m_2\cos^2\varphi}{m_1+m_2}\Bigr)-m_2gl\cos\varphi
+   =\frac{m_2l^2\dot\varphi^2}{2(m_1+m_2)}\bigl(m_1+m_2\sin^2\varphi\bigr)-m_2gl\cos\varphi .
+\]
+\emph{3. Kvadratura.}
+\[
+  t=l\sqrt{\frac{m_2}{2(m_1+m_2)}}\int\sqrt{\frac{m_1+m_2\sin^2\varphi}{E+m_2gl\cos\varphi}}\;\dd\varphi .
+\]
+\emph{4. $m_2$ ning traektoriyasi.} Inersiya markazini $x$ bo'yicha boshga joylasak,
+$(m_1+m_2)x+m_2l\sin\varphi=0$, ya'ni $x=-\frac{m_2l\sin\varphi}{m_1+m_2}$. Yukning koordinatalari:
+\[
+  x_2=x+l\sin\varphi=\frac{m_1}{m_1+m_2}l\sin\varphi,\qquad y_2=l\cos\varphi
+  \ \Rightarrow\ \Bigl(\frac{x_2(m_1+m_2)}{lm_1}\Bigr)^2+\Bigl(\frac{y_2}{l}\Bigr)^2=1 .
+\]
+Yuk ellips yoyi bo'ylab harakatlanadi: gorizontal yarim o'qi $lm_1/(m_1+m_2)$, vertikal --- $l$.
+$m_1\to\infty$ da oddiy mayatnikning aylanasi. Kichik tebranishlarda
+$E\approx\frac{m_1m_2l^2}{2(m_1+m_2)}\dot\varphi^2+\frac12m_2gl\varphi^2$ (o'zgarmas aniqligida), demak
+$\omega^2=\dfrac{g(m_1+m_2)}{lm_1}$ (§21 bilan solishtiring).
+\end{yechim}
+
+\begin{masala}[$U=-\alpha/r^2$ maydon]
+$U=-\alpha/r^2$ ($\alpha>0$) maydonda $E>0$ energiyali zarra traektoriyasini toping.
+Qachon zarra markazga qulaydi?
+\end{masala}
+\begin{yechim}
+$U_\eff=\dfrac{M^2-2m\alpha}{2mr^2}$. \eqref{eq:14-phi} da $u=1/r$ almashtirish
+($\dd u=-\dd r/r^2$):
+\[
+  \varphi=-\int\frac{M\,\dd u}{\sqrt{2mE-(M^2-2m\alpha)u^2}} .
+\]
+\textbf{(a) $M^2>2m\alpha$.} $\gamma^2=M^2-2m\alpha$:
+$\varphi=\frac M\gamma\arccos\frac{\gamma u}{\sqrt{2mE}}$, ya'ni
+\[
+  \frac1r=\frac{\sqrt{2mE}}{\gamma}\cos\frac{\gamma\varphi}{M} .
+\]
+Zarra cheksizlikdan $\varphi=-\pi M/2\gamma$ yo'nalishda kelib, $\varphi=+\pi M/2\gamma$ yo'nalishda
+ketadi; jami $\pi M/\gamma>\pi$ burchakka buriladi (tortishish traektoriyani markaz atrofida
+«o'raydi»).
+
+\textbf{(b) $M^2<2m\alpha$.} $\kappa^2=2m\alpha-M^2$:
+$\varphi=-\frac M\kappa\,\mathrm{arsinh}\frac{\kappa u}{\sqrt{2mE}}$, ya'ni
+\[
+  \frac1r=\frac{\sqrt{2mE}}{\kappa}\sinh\frac{\kappa|\varphi|}{M} .
+\]
+$|\varphi|\to\infty$ da $r\to0$: zarra markaz atrofida cheksiz ko'p marta aylanib, spiral bo'ylab
+unga quladi --- \eqref{eq:14-qulash} sharti ($r^2U=-\alpha<-M^2/2m$) bajarildi. Qulash vaqti
+chekli: $\dot r^2=\frac2mE+\frac{\kappa^2}{m^2r^2}$ cheklangan pastdan, va $r\to0$ ga chekli vaqtda yetadi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Harakat tekis; $M=mr^2\dot\varphi=\const$; $\dot f=M/2m$ (Kepler II).
+  \item $t=\displaystyle\int\frac{\dd r}{\sqrt{\frac2m(E-U)-\frac{M^2}{m^2r^2}}}$,\quad
+        $\varphi=\displaystyle\int\frac{M\,\dd r/r^2}{\sqrt{2m(E-U)-M^2/r^2}}$.
+  \item $U_\eff=U+M^2/2mr^2$; chekli orbita yopiq $\Leftrightarrow$ $\Delta\varphi/2\pi$ ratsional.
+  \item Qulash sharti: $[r^2U]_{r\to0}<-M^2/2m$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Fazoviy ossillyator $U=\frac12kr^2$ uchun $\Delta\varphi=\pi$ ekanini \eqref{eq:14-Dphi}
+      dan hisoblang (orbita --- markazi koordinata boshida bo'lgan ellips).
+\item Aylana orbitaning barqarorligi: $U=-\alpha/r^n$ uchun aylana orbita $n<2$ da barqaror ekanini
+      $U_\eff$ minimumi orqali ko'rsating.
+\item Aylana orbita yaqinidagi kichik radial tebranishlar chastotasini $\omega_r^2=U_\eff''(r_0)/m$
+      orqali toping va $U=-\alpha/r^n$ uchun $\Delta\varphi=2\pi/\sqrt{2-n}$ ekanini ko'rsating.
+\end{enumerate}
+\end{mashq}

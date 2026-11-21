@@ -1,0 +1,407 @@
+% =====================================================================
+\section{Kepler masalasi}
+\asl{§15. Кеплерова задача}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $U=-\alpha/r$ maydonda (Nyuton tortishishi, Kulon tortishishi) orbita ---
+        konus kesimi: $p/r=1+e\cos\varphi$.
+  \item Ellips, parabola, giperbola: energiya ishorasiga qarab.
+  \item Ellipsning yarim o'qlari, davr (Keplerning uchinchi qonuni --- to'liq koeffitsiyenti bilan).
+  \item Vaqtga bog'liqlik: \emph{Kepler tenglamasi} $\omega t=\xi-e\sin\xi$.
+  \item Kepler masalasining «yashirin» integrali --- Laplas--Runge--Lens vektori.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Effektiv potensial}
+
+Potensial energiya $r$ ga teskari proporsional bo'lgan maydonlar eng muhim markaziy maydonlardir:
+Nyuton gravitatsiyasi ($\alpha=Gm_1m_2$) va Kulon maydoni ($\alpha=-e_1e_2$, qarama-qarshi
+zaryadlar uchun $\alpha>0$). Avval tortishish holini ($\alpha>0$) qaraymiz:
+\begin{equation}
+  U=-\frac\alpha r,\qquad U_\eff=-\frac\alpha r+\frac{M^2}{2mr^2}.
+  \label{eq:15-Ueff}
+\end{equation}
+
+\begin{ochib}[$U_\eff$ ning minimumi]
+$U_\eff'(r)=\dfrac{\alpha}{r^2}-\dfrac{M^2}{mr^3}=0$ $\Rightarrow$ $r_0=\dfrac{M^2}{m\alpha}$.
+Minimum qiymati:
+\[
+  U_{\eff,\min}=-\frac{\alpha m\alpha}{M^2}+\frac{M^2}{2m}\frac{m^2\alpha^2}{M^4}
+  =-\frac{m\alpha^2}{M^2}+\frac{m\alpha^2}{2M^2}=-\frac{m\alpha^2}{2M^2}.
+\]
+$r\to0$ da $U_\eff\to+\infty$ (markazdan qochma had ustun), $r\to\infty$ da $U_\eff\to0^-$.
+\end{ochib}
+
+Demak (§14 dagi rasmga qarang): $E<0$ da harakat chekli, $E\ge0$ da --- cheksiz.
+Eng kichik mumkin bo'lgan energiya $E=-m\alpha^2/2M^2$ --- aylana orbita $r=r_0$.
+
+\subsection{Orbita tenglamasi}
+
+\eqref{eq:14-phi} ga $U=-\alpha/r$ ni qo'yamiz.
+
+\begin{ochib}[integralni hisoblash: to'liq kvadrat ajratish]
+\textbf{1.} $u=1/r$ almashtirish: $\dd u=-\dd r/r^2$, va
+\[
+  \varphi=-\int\frac{M\,\dd u}{\sqrt{2mE+2m\alpha u-M^2u^2}} .
+\]
+\textbf{2.} Ildiz ostidagi kvadrat uchhaddan to'liq kvadrat ajratamiz:
+\[
+  2mE+2m\alpha u-M^2u^2=\underbrace{\Bigl(2mE+\frac{m^2\alpha^2}{M^2}\Bigr)}_{D^2}
+  -\Bigl(Mu-\frac{m\alpha}{M}\Bigr)^2 .
+\]
+(Tekshirish: $(Mu-\frac{m\alpha}{M})^2=M^2u^2-2m\alpha u+\frac{m^2\alpha^2}{M^2}$.)
+
+\textbf{3.} $w=Mu-\frac{m\alpha}{M}$, $\dd w=M\,\dd u$:
+\[
+  \varphi=-\int\frac{\dd w}{\sqrt{D^2-w^2}}=\arccos\frac wD+\const .
+\]
+\textbf{4.} O'zgarmasni nol deb olamiz (bu $\varphi$ ni perisentrdan hisoblashni bildiradi):
+\[
+  \cos\varphi=\frac{M/r-m\alpha/M}{D}\quad\Longrightarrow\quad
+  \frac Mr=\frac{m\alpha}{M}+D\cos\varphi .
+\]
+\textbf{5.} Ikkala tomonni $M/m\alpha$ ga ko'paytiramiz:
+\[
+  \frac{M^2/m\alpha}{r}=1+\frac{MD}{m\alpha}\cos\varphi .
+\]
+\end{ochib}
+
+Belgilaymiz:
+\begin{equation}
+  p=\frac{M^2}{m\alpha},\qquad e=\frac{MD}{m\alpha}=\sqrt{1+\frac{2EM^2}{m\alpha^2}} .
+  \label{eq:15-pe}
+\end{equation}
+Orbita tenglamasi:
+\begin{equation}
+  \boxed{\ \frac pr=1+e\cos\varphi\ }
+  \label{eq:15-orbita}
+\end{equation}
+Bu --- fokusi koordinata boshida (tortuvchi markazda) bo'lgan \textbf{konus kesimi}
+(analitik geometriyadan ma'lum). $p$ --- orbita \emph{parametri} (fokal parametr),
+$e$ --- \emph{ekssentrisitet}. $\varphi=0$ --- perisentr yo'nalishi.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{llll}
+\toprule
+Energiya & Ekssentrisitet & Orbita & Harakat\\
+\midrule
+$E=-m\alpha^2/2M^2$ & $e=0$ & aylana & chekli\\
+$E<0$ & $0<e<1$ & ellips & chekli\\
+$E=0$ & $e=1$ & parabola & cheksiz (cheksizlikda tinch)\\
+$E>0$ & $e>1$ & giperbola & cheksiz\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Elliptik orbita}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.15]
+  \def\a{3} \def\b{1.8} \def\c{2.4}
+  \draw[very thick,bobrang] (0,0) ellipse (\a cm and \b cm);
+  \draw[thin] (-\a-0.3,0) -- (\a+0.3,0);
+  \draw[thin] (0,-\b-0.3) -- (0,\b+0.3);
+  \fill[ochrang] (-\c,0) circle (3pt) node[below left] {$F$};
+  \fill (\c,0) circle (1.5pt);
+  \draw[{Stealth}-{Stealth},diqrang] (0,-0.15) -- (\a,-0.15) node[midway,below] {$a$};
+  \draw[{Stealth}-{Stealth},manorang] (0.15,0) -- (0.15,\b) node[midway,right] {$b$};
+  \draw[{Stealth}-{Stealth},masrang] (-\c,0) -- (-\c,1.08) node[midway,left] {$p$};
+  \draw[{Stealth}-{Stealth},ochrang] (-\c,0.12) -- (-\a,0.12);
+  \node[ochrang,font=\scriptsize] at (-2.75,0.3) {$r_{\min}$};
+  \draw[{Stealth}-{Stealth},tarrang] (-\c,-0.45) -- (\a,-0.45) node[midway,below,font=\scriptsize] {$r_{\max}$};
+  \node[font=\scriptsize] at (-\a-0.4,-0.25) {perisentr};
+  \node[font=\scriptsize] at (\a+0.45,0.25) {aposentr};
+  \draw[{Stealth}-{Stealth},tarrang] (-\c,-1.95) -- (0,-1.95) node[midway,below,font=\scriptsize] {$ae$};
+\end{tikzpicture}
+\captionof{figure}{Elliptik orbita. Tortuvchi markaz $F$ fokusda.}
+\end{center}
+
+\begin{ochib}[yarim o'qlar $a$ va $b$]
+\textbf{Katta yarim o'q.} Perisentr ($\varphi=0$) va aposentr ($\varphi=\pi$) masofalari:
+\[
+  r_{\min}=\frac{p}{1+e},\qquad r_{\max}=\frac{p}{1-e}.
+\]
+Katta o'q --- ularning yig'indisi:
+\[
+  2a=r_{\min}+r_{\max}=\frac{p(1-e)+p(1+e)}{1-e^2}=\frac{2p}{1-e^2}
+  \ \Rightarrow\ a=\frac{p}{1-e^2}.
+\]
+\eqref{eq:15-pe} dan $1-e^2=-\frac{2EM^2}{m\alpha^2}=\frac{2|E|M^2}{m\alpha^2}$. Demak,
+\begin{equation}
+  a=\frac{M^2}{m\alpha}\cdot\frac{m\alpha^2}{2|E|M^2}=\frac{\alpha}{2|E|}.
+  \label{eq:15-a}
+\end{equation}
+\textbf{Kichik yarim o'q.} Ellips geometriyasidan: fokusdan markazgacha masofa $c=ae$,
+va $b^2=a^2-c^2=a^2(1-e^2)=ap$. Demak,
+\begin{equation}
+  b=\frac{p}{\sqrt{1-e^2}}=\sqrt{ap}=\frac{M}{\sqrt{2m|E|}}.
+  \label{eq:15-b}
+\end{equation}
+($b^2=ap=\frac{\alpha}{2|E|}\cdot\frac{M^2}{m\alpha}=\frac{M^2}{2m|E|}$.)
+Shuningdek, $r_{\min}=a(1-e)$, $r_{\max}=a(1+e)$.
+\end{ochib}
+
+\begin{manosi}
+Katta yarim o'q $a=\alpha/2|E|$ \emph{faqat energiyaga} bog'liq, impuls momentiga emas.
+Bir xil energiyali, lekin turli $M$ li orbitalar --- bir xil katta o'qli ellipslar, faqat
+ekssentrisitetlari farqli. $M=0$ chegaraviy holda ellips uzunligi $2a$ bo'lgan kesmaga
+aylanadi (markazga to'g'ri chiziq bo'ylab tushish).
+\end{manosi}
+
+\paragraph{Aylanish davri.} Keplerning ikkinchi qonuni \eqref{eq:14-sektor} bo'yicha
+bir davr $T$ ichida chizilgan yuz $\dot f\,T=\frac{M}{2m}T$. U ellips yuziga teng: $\pi ab$.
+
+\begin{ochib}[davrni hisoblash]
+\[
+  T=\frac{2m\pi ab}{M}=\frac{2\pi m}{M}\cdot a\cdot\sqrt{ap}=2\pi m\,a^{3/2}\frac{\sqrt{M^2/m\alpha}}{M}
+  =2\pi a^{3/2}\sqrt{\frac m\alpha}.
+\]
+$a=\alpha/2|E|$ orqali:
+$T=2\pi\sqrt{\frac m\alpha}\Bigl(\frac{\alpha}{2|E|}\Bigr)^{3/2}=\pi\alpha\sqrt{\frac{m}{2|E|^3}}$.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ T=2\pi a^{3/2}\sqrt{\frac m\alpha}=\pi\alpha\sqrt{\frac{m}{2|E|^3}}\ }
+  \label{eq:15-T}
+\end{equation}
+$T^2\propto a^3$ --- \textbf{Keplerning uchinchi qonuni}, endi to'liq koeffitsiyenti bilan
+(§10 dagi o'xshashlik mulohazasi faqat proporsionallikni bergan edi). Sayyoralar uchun
+$\alpha=Gm_\odot m$ va (keltirilgan massa $\approx m$) $T^2=\frac{4\pi^2}{Gm_\odot}a^3$ ---
+barcha sayyoralar uchun bir xil koeffitsiyent.
+
+\subsection{Cheksiz harakat}
+
+$E>0$ da $e>1$, va \eqref{eq:15-orbita} giperbola. Uning tortuvchi markazga eng yaqin nuqtasi
+\[
+  r_{\min}=\frac{p}{1+e}=a(e-1),\qquad a=\frac{p}{e^2-1}=\frac{\alpha}{2E}.
+\]
+$r\to\infty$ bo'ladigan yo'nalishlar $1+e\cos\varphi=0$ dan: $\cos\varphi_\infty=-1/e$.
+Zarra fokus atrofida giperbolaning bir tarmog'i bo'ylab aylanib o'tadi.
+
+$E=0$ da $e=1$: parabola, $r_{\min}=p/2$. Zarra cheksizlikda nol tezlik bilan
+(«cheksizlikdan tinch holatdan tushib») harakatlanadi.
+
+\paragraph{Itarish maydoni} $U=+\alpha/r$, $\alpha>0$ (bir xil ishorali zaryadlar).
+$U_\eff=\frac\alpha r+\frac{M^2}{2mr^2}$ monoton kamayadi, harakat har doim cheksiz,
+$E>0$. Xuddi shu hisob (faqat $\alpha\to-\alpha$)
+\begin{equation}
+  \frac pr=-1+e\cos\varphi
+  \label{eq:15-itarish}
+\end{equation}
+ni beradi ($p$ va $e$ avvalgidek). Bu --- giperbolaning boshqa tarmog'i: zarra markazni
+tashqi tomondan aylanib o'tadi; $r_{\min}=p/(e-1)=a(e+1)$. Bu §19 dagi Rezerford sochilishining asosi.
+
+\subsection{Harakatning vaqtga bog'liqligi: Kepler tenglamasi}
+
+Orbita shaklini topdik. Endi zarra orbita bo'ylab qanday tezlikda harakatlanishini --- $r(t)$ ni
+topamiz. \eqref{eq:14-t} ga $U=-\alpha/r$ ni qo'yamiz.
+
+\begin{ochib}[ellips uchun parametrik yechim]
+\textbf{1.} Integralni $r$ ga ko'paytirib-bo'lib soddalashtiramiz ($E=-|E|$):
+\[
+  t=\int\frac{\dd r}{\sqrt{-\frac{2|E|}m+\frac{2\alpha}{mr}-\frac{M^2}{m^2r^2}}}
+   =\sqrt{\frac{m}{2|E|}}\int\frac{r\,\dd r}{\sqrt{-r^2+\frac{\alpha}{|E|}r-\frac{M^2}{2m|E|}}} .
+\]
+\textbf{2.} \eqref{eq:15-a}, \eqref{eq:15-b} dan $\frac{\alpha}{|E|}=2a$, $\frac{M^2}{2m|E|}=b^2=a^2(1-e^2)$:
+\[
+  -r^2+2ar-a^2(1-e^2)=a^2e^2-(r-a)^2 .
+\]
+\textbf{3.} Tabiiy almashtirish: $r-a=-ae\cos\xi$, ya'ni
+\begin{equation}
+  r=a(1-e\cos\xi).
+  \label{eq:15-rxi}
+\end{equation}
+Unda $a^2e^2-(r-a)^2=a^2e^2\sin^2\xi$, $\dd r=ae\sin\xi\,\dd\xi$, va
+\[
+  t=\sqrt{\frac{m}{2|E|}}\int\frac{a(1-e\cos\xi)\cdot ae\sin\xi\,\dd\xi}{ae\sin\xi}
+   =\sqrt{\frac{m}{2|E|}}\;a\,(\xi-e\sin\xi)+\const .
+\]
+\textbf{4.} Koeffitsiyent: $\sqrt{\frac{m}{2|E|}}\,a=\sqrt{\frac{ma^2}{2|E|}}=\sqrt{\frac{ma^3}{\alpha}}$
+(chunki $2|E|=\alpha/a$). Vaqtni perisentrdan ($\xi=0$, $r=a(1-e)$) hisoblaymiz:
+\begin{equation}
+  t=\sqrt{\frac{ma^3}{\alpha}}\,(\xi-e\sin\xi).
+  \label{eq:15-kepler}
+\end{equation}
+\textbf{5.} Dekart koordinatalari ($x$ --- perisentr tomon, boshi fokusda). \eqref{eq:15-orbita} dan
+$r+ex=p$ ($r\cos\varphi=x$), demak
+$x=\frac{p-r}{e}=\frac{a(1-e^2)-a(1-e\cos\xi)}{e}=a(\cos\xi-e)$, va
+$y^2=r^2-x^2=a^2(1-e^2)\sin^2\xi$:
+\begin{equation}
+  x=a(\cos\xi-e),\qquad y=a\sqrt{1-e^2}\,\sin\xi .
+  \label{eq:15-xy}
+\end{equation}
+\end{ochib}
+
+$\xi$ \emph{eksentrik anomaliya} deyiladi. $\xi$ $2\pi$ ga o'zgarganda $t$ \eqref{eq:15-T} davrga
+o'zgaradi (tekshiring!). $\omega=2\pi/T=\sqrt{\alpha/ma^3}$ bilan \eqref{eq:15-kepler}:
+\begin{equation}
+  \omega t=\xi-e\sin\xi
+  \label{eq:15-kepler2}
+\end{equation}
+--- mashhur \textbf{Kepler tenglamasi}. U $\xi$ ga nisbatan transsendent, elementar funksiyalarda
+yechilmaydi; amalda iteratsiya bilan yechiladi: $\xi_{n+1}=\omega t+e\sin\xi_n$ ($e<1$ da yaqinlashadi).
+
+\paragraph{Giperbolik orbita} ($E>0$). Xuddi shunday hisob (trigonometrik funksiyalar o'rniga
+giperbolik):
+\begin{equation}
+  r=a(e\cosh\xi-1),\quad t=\sqrt{\frac{ma^3}{\alpha}}(e\sinh\xi-\xi),\quad
+  x=a(e-\cosh\xi),\quad y=a\sqrt{e^2-1}\,\sinh\xi .
+  \label{eq:15-giperbola}
+\end{equation}
+($\xi$ $-\infty$ dan $+\infty$ gacha o'zgaradi.)
+
+\subsection{Laplas--Runge--Lens vektori}
+
+Kepler masalasida orbitalar yopiq --- perisentr siljimaydi. Bu tasodif emas: $U=-\alpha/r$ maydonga
+xos qo'shimcha harakat integrali bor.
+
+\begin{ochib}[yangi saqlanuvchi vektor]
+$\vb A=\vb v\times\vb M-\alpha\frac{\vb r}{r}$ ning hosilasini hisoblaymiz. $\vb M$ o'zgarmas;
+Nyuton tenglamasi $m\dot{\vb v}=-\alpha\vb r/r^3$:
+\[
+  \dv{}{t}(\vb v\times\vb M)=\dot{\vb v}\times\vb M=-\frac{\alpha}{mr^3}\,\vb r\times(m\,\vb r\times\vb v)
+  =-\frac{\alpha}{r^3}\bigl[\vb r(\vb r\cdot\vb v)-\vb vr^2\bigr]
+\]
+($\vb a\times(\vb b\times\vb c)=\vb b(\vb a\cdot\vb c)-\vb c(\vb a\cdot\vb b)$ formulasi bo'yicha). Ikkinchi tomondan,
+\[
+  \dv{}{t}\frac{\vb r}{r}=\frac{\vb v}{r}-\frac{\vb r\,\dot r}{r^2}=\frac{\vb v}{r}-\frac{\vb r(\vb r\cdot\vb v)}{r^3}
+\]
+($r\dot r=\vb r\cdot\vb v$). Ikkala ifoda bir xil (ikkinchisini $\alpha$ ga ko'paytirsak), demak
+\begin{equation}
+  \vb A=\vb v\times\vb M-\alpha\frac{\vb r}{r}=\const .
+  \label{eq:15-A}
+\end{equation}
+\end{ochib}
+
+\textbf{$\vb A$ ning yo'nalishi va kattaligi.} Perisentrda $\vb r=r_{\min}\vb e_x$, $\vb v\perp\vb r$,
+$\vb v=v\vb e_y$, $\vb M=mr_{\min}v\,\vb e_z$. $\vb v\times\vb M=mr_{\min}v^2\vb e_x$.
+$mr_{\min}v^2=\frac{M^2}{mr_{\min}}=\frac{\alpha p}{r_{\min}}=\alpha(1+e)$. Demak,
+$\vb A=\alpha e\,\vb e_x$: vektor perisentrga yo'nalgan va uning kattaligi $\alpha e$.
+$\vb A$ ning saqlanishi --- perisentr qo'zg'almasligining (orbita yopiqligining) ifodasi.
+Kichik qo'shimcha $\delta U$ potensial qo'shilsa, $\vb A$ sekin buriladi --- orbita pretsessiyasi
+(2-masala).
+
+\begin{diqqat}[integrallar soni]
+Endi bizda $E$, $\vb M$ (3), $\vb A$ (3) --- jami 7 ta integral bor. Lekin uch o'lchovli harakatda
+mustaqil integrallar $2s-1=5$ ta. Haqiqatan, ular orasida ikkita bog'lanish bor:
+$\vb A\cdot\vb M=0$ ($\vb A$ orbita tekisligida) va $A^2=\alpha^2e^2=\alpha^2+\frac{2EM^2}{m}$.
+\end{diqqat}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+$U=-\alpha/r$ maydonda $E=0$ energiyali zarra parabola bo'ylab harakatlanadi. Koordinatalarning
+vaqtga bog'liqligini toping.
+\end{masala}
+\begin{yechim}
+$E=0$, $e=1$: $p/r=1+\cos\varphi$. \eqref{eq:14-t}:
+\[
+  t=\int\frac{\dd r}{\sqrt{\frac{2\alpha}{mr}-\frac{M^2}{m^2r^2}}}=\int\frac{mr\,\dd r}{\sqrt{2m\alpha r-M^2}}
+  =\sqrt{\frac{m}{\alpha}}\int\frac{r\,\dd r}{\sqrt{2r-p}}
+\]
+($M^2=m\alpha p$). Almashtirish $r=\frac p2(1+\eta^2)$: $2r-p=p\eta^2$, $\dd r=p\eta\,\dd\eta$:
+\[
+  t=\sqrt{\frac m\alpha}\int\frac{\frac p2(1+\eta^2)p\eta\,\dd\eta}{\sqrt p\,\eta}
+  =\sqrt{\frac{mp^3}{\alpha}}\;\frac12\int(1+\eta^2)\dd\eta
+  =\sqrt{\frac{mp^3}{\alpha}}\;\frac\eta2\Bigl(1+\frac{\eta^2}{3}\Bigr).
+\]
+Koordinatalar: $x=r\cos\varphi=p-r=\frac p2(1-\eta^2)$; $y^2=r^2-x^2=p^2\eta^2$, $y=p\eta$.
+\[
+  r=\frac p2(1+\eta^2),\quad t=\sqrt{\frac{mp^3}{\alpha}}\,\frac\eta2\Bigl(1+\frac{\eta^2}3\Bigr),\quad
+  x=\frac p2(1-\eta^2),\quad y=p\eta ,
+\]
+$\eta$ $-\infty$ dan $+\infty$ gacha. Katta vaqtlarda $r\propto t^{2/3}$.
+\end{yechim}
+
+\begin{masala}[perisentr siljishi]
+$U=-\alpha/r$ potensialga kichik qo'shimcha $\delta U(r)$ qo'shilganda orbita endi yopiq bo'lmaydi:
+har bir aylanishda perisentr kichik $\delta\varphi$ burchakka buriladi. $\delta\varphi$ ni toping.
+$\delta U=\beta/r^2$ va $\delta U=\gamma/r^3$ hollarini qarang.
+\end{masala}
+\begin{yechim}
+\emph{1. Hiyla.} \eqref{eq:14-Dphi} ni $M$ bo'yicha hosila ko'rinishida yozamiz:
+\[
+  \frac{M}{r^2\sqrt{2m(E-U)-M^2/r^2}}=-\pdv{}{M}\sqrt{2m(E-U)-\frac{M^2}{r^2}},
+\]
+shuning uchun
+\[
+  \Delta\varphi=-2\pdv{}{M}\int_{r_{\min}}^{r_{\max}}\sqrt{2m(E-U)-\frac{M^2}{r^2}}\,\dd r .
+\]
+(Chegaralarda ildiz nolga teng, shuning uchun chegaralarning $M$ ga bog'liqligi hosilaga hissa
+qo'shmaydi.)
+
+\emph{2. Yoyish.} $U=-\alpha/r+\delta U$; ildizni $\delta U$ bo'yicha yoyamiz:
+\[
+  \sqrt{2m(E+\tfrac\alpha r-\delta U)-\tfrac{M^2}{r^2}}\approx
+  \sqrt{2m(E+\tfrac\alpha r)-\tfrac{M^2}{r^2}}-\frac{m\,\delta U}{\sqrt{2m(E+\frac\alpha r)-\frac{M^2}{r^2}}} .
+\]
+Nolinchi had $\Delta\varphi=2\pi$ beradi (orbita yopiq). Birinchi tartibli tuzatish:
+\[
+  \delta\varphi=\pdv{}{M}\left(2m\int_{r_{\min}}^{r_{\max}}\frac{\delta U\,\dd r}{\sqrt{2m(E+\alpha/r)-M^2/r^2}}\right).
+\]
+\emph{3. $\varphi$ ga o'tish.} Buzilmagan orbita bo'ylab \eqref{eq:14-phi}:
+$\dfrac{\dd r}{\sqrt{\dots}}=\dfrac{r^2}{M}\dd\varphi$; $r_{\min}\to r_{\max}$ ga $\varphi:0\to\pi$ mos:
+\[
+  \boxed{\ \delta\varphi=\pdv{}{M}\left(\frac{2m}{M}\int_0^\pi r^2\,\delta U\,\dd\varphi\right)\ }
+\]
+bunda $r=r(\varphi)$ --- buzilmagan Kepler orbitasi $p/r=1+e\cos\varphi$.
+
+\emph{4. $\delta U=\beta/r^2$.} $r^2\delta U=\beta$, integral $\pi\beta$:
+\[
+  \delta\varphi=\pdv{}{M}\frac{2\pi m\beta}{M}=-\frac{2\pi\beta m}{M^2}.
+\]
+(Bu natija aniq ham olinadi: $\beta/r^2$ markazdan qochma hadga qo'shiladi.)
+
+\emph{5. $\delta U=\gamma/r^3$.} $r^2\delta U=\gamma/r=\frac{\gamma}{p}(1+e\cos\varphi)$,
+$\int_0^\pi=\frac{\pi\gamma}{p}=\frac{\pi\gamma m\alpha}{M^2}$:
+\[
+  \delta\varphi=\pdv{}{M}\frac{2\pi\gamma m^2\alpha}{M^3}=-\frac{6\pi\alpha\gamma m^2}{M^4}.
+\]
+\end{yechim}
+
+\begin{manosi}
+Umumiy nisbiylik nazariyasida Quyosh maydonidagi sayyora uchun samarali potensialga
+$-\dfrac{GM_\odot M^2}{mc^2r^3}$ ko'rinishidagi tuzatish qo'shiladi (ya'ni $\gamma<0$),
+va 5-banddagi formula perisentrning \emph{oldinga} siljishini beradi:
+$\delta\varphi=6\pi\dfrac{G^2M_\odot^2m^2}{c^2M^2}=\dfrac{6\pi GM_\odot}{c^2a(1-e^2)}$.
+Merkuriy uchun bu asrda $\approx43''$ --- Eynshteyn nazariyasining birinchi tasdig'i (1915).
+\end{manosi}
+
+\begin{masala}
+Massasi $m$ bo'lgan zarra $R$ masofadan boshlang'ich tezliksiz $U=-\alpha/r$ markazga tushadi.
+Tushish vaqtini toping.
+\end{masala}
+\begin{yechim}
+$M=0$ --- «ellips» kesmaga aylangan, $e=1$, $2a=R$ (aposentr $R$, perisentr $0$).
+Tushish --- aposentrdan perisentrga, ya'ni yarim davr. \eqref{eq:15-T} bo'yicha:
+\[
+  t=\frac T2=\pi\Bigl(\frac R2\Bigr)^{3/2}\sqrt{\frac m\alpha}=\pi\sqrt{\frac{mR^3}{8\alpha}} .
+\]
+(Bevosita tekshirish: \eqref{eq:15-kepler} da $e=1$, $\xi:\pi\to2\pi$ va $r=a(1-\cos\xi)$.)
+Masalan, Yer orbitada to'xtatilsa, Quyoshga $T_\oplus/(4\sqrt2)\approx65$ kunda tushardi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $p/r=1+e\cos\varphi$; $p=\dfrac{M^2}{m\alpha}$, $e=\sqrt{1+\dfrac{2EM^2}{m\alpha^2}}$.
+  \item Ellips: $a=\dfrac{\alpha}{2|E|}$, $b=\dfrac{M}{\sqrt{2m|E|}}$, $T=2\pi a^{3/2}\sqrt{m/\alpha}$.
+  \item $r=a(1-e\cos\xi)$, $t=\sqrt{ma^3/\alpha}\,(\xi-e\sin\xi)$.
+  \item $\vb A=\vb v\times\vb M-\alpha\vb r/r=\const$, $|\vb A|=\alpha e$.
+  \item Perisentr siljishi: $\delta\varphi=\dfrac{\partial}{\partial M}\Bigl(\dfrac{2m}{M}\displaystyle\int_0^\pi r^2\delta U\,\dd\varphi\Bigr)$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Orbitaning istalgan nuqtasidagi tezlik uchun $v^2=\alpha\Bigl(\dfrac2r-\dfrac1a\Bigr)/m$
+      formulasini (\emph{vis-viva} tenglamasi) keltirib chiqaring.
+\item Yerdan uchirilgan jism Quyosh sistemasini tark etishi uchun Yer orbitasiga nisbatan qanday
+      minimal tezlik kerak? ($E=0$ sharti; javob: $\sqrt2\,v_\oplus\approx42$~km/s geliotsentrik.)
+\item \eqref{eq:15-giperbola} ni bevosita keltirib chiqaring.
+\end{enumerate}
+\end{mashq}

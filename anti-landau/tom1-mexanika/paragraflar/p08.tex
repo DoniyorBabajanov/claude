@@ -1,0 +1,161 @@
+% =====================================================================
+\section{Inersiya markazi}
+\asl{§8. Центр инерции}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Impulsning bir inersial sistemadan boshqasiga o'tishdagi o'zgarishi.
+  \item Sistema «tinch turgan» sanoq sistemasi va \emph{inersiya markazi}
+        (massalar markazi) $\vb R=\sum m_a\vb r_a/\sum m_a$.
+  \item Inersiya markazi to'g'ri chiziqli tekis harakatlanadi.
+  \item Energiya va Lagranj funksiyasining almashtirish qonunlari;
+        \emph{ichki energiya}.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Impulsning almashtirilishi va tinch sistema}
+
+$K'$ sistema $K$ ga nisbatan $\vb V$ tezlik bilan harakatlansin. Zarralar tezliklari
+$\vb v_a=\vb v_a'+\vb V$ (§3). Impulslar orasidagi bog'lanish:
+\begin{equation}
+  \vb P=\sum_am_a\vb v_a=\sum_am_a\vb v_a'+\vb V\sum_am_a=\vb P'+\mu\vb V,
+  \qquad \mu\equiv\sum_am_a .
+  \label{eq:8-PP}
+\end{equation}
+(Landau sistemaning to'liq massasini $\mu$ harfi bilan belgilaydi.)
+
+Xususan, har doim shunday $K'$ sistema mavjudki, unda $\vb P'=0$: buning uchun
+\begin{equation}
+  \vb V=\frac{\vb P}{\mu}=\frac{\sum m_a\vb v_a}{\sum m_a}
+  \label{eq:8-V}
+\end{equation}
+bo'lishi kerak. Bu sistemada mexanik sistema «butunligicha» tinch turibdi deyiladi.
+$\vb V$ esa sistemaning butunligicha harakat tezligi.
+
+\subsection{Inersiya markazi}
+
+\eqref{eq:8-V} ni vaqt bo'yicha to'liq hosila ko'rinishida yozish mumkin:
+\[
+  \vb V=\frac{\sum m_a\dot{\vb r}_a}{\sum m_a}=\dv{}{t}\left(\frac{\sum m_a\vb r_a}{\sum m_a}\right).
+\]
+Shuning uchun quyidagi nuqtani kiritish tabiiy:
+\begin{equation}
+  \boxed{\ \vb R=\frac{\sum_am_a\vb r_a}{\sum_am_a}\ }
+  \label{eq:8-R}
+\end{equation}
+U sistemaning \textbf{inersiya markazi} (massalar markazi) deyiladi. $\vb V=\dot{\vb R}$, va
+$\vb P=\mu\dot{\vb R}$ --- sistemaning impulsi, go'yo butun massa $\mu$ inersiya markaziga
+to'plangandek. Impuls saqlanishi (§7) quyidagini bildiradi:
+
+\begin{tcolorbox}[antibox, colback=bobrang!5, colframe=bobrang, title={Inersiya markazi haqidagi teorema}, coltitle=white, boxed title style={colback=bobrang}]
+Yopiq sistemaning inersiya markazi to'g'ri chiziqli va tekis harakatlanadi.
+\end{tcolorbox}
+
+Bu --- §3 dagi erkin zarra uchun inersiya qonunining umumlashmasi: sistema
+butunligicha xuddi bitta erkin zarra kabi harakat qiladi, ichida nima sodir bo'layotganidan
+qat'i nazar.
+
+\begin{ochib}[massaning additivligi]
+Landau bir izohda aytadi: \eqref{eq:8-PP} formula shuni ko'rsatadiki, butun sistema
+impulsi va tezligi orasidagi bog'lanish massasi $\mu=\sum m_a$ bo'lgan bitta zarradagi
+kabi. Bu --- \emph{massaning additivligi}: murakkab jismning massasi uning qismlari
+massalari yig'indisiga teng. Nyuton mexanikasida bu o'z-o'zidan tushunarli ko'rinadi,
+ammo nisbiylik nazariyasida bu qonun buziladi (bog'lanish energiyasi massaga hissa qo'shadi,
+yadro fizikasidagi «massa defekti»). Klassik mexanikada additivlik --- Galiley prinsipining
+natijasi.
+\end{ochib}
+
+\subsection{Energiyaning almashtirilishi va ichki energiya}
+
+Tinch sistemada ($\vb P'=0$) o'lchangan energiya sistemaning \textbf{ichki energiyasi}
+$E_{\text{ichki}}$ deyiladi. U zarralarning nisbiy harakatlarining kinetik energiyasi
+va ularning o'zaro ta'sir potensial energiyasidan iborat.
+
+\begin{ochib}[energiyaning almashtirish formulasi]
+$E=\sum\frac{m_a v_a^2}{2}+U$; $U$ faqat masofalarga bog'liq va Galiley almashtirishida
+o'zgarmaydi. Kinetik energiya:
+\[
+  \sum_a\frac{m_a(\vb v_a'+\vb V)^2}{2}
+  =\sum_a\frac{m_av_a'^2}{2}+\vb V\cdot\sum_am_a\vb v_a'+\frac{V^2}{2}\sum_am_a .
+\]
+Demak, umumiy holda
+\begin{equation}
+  E=E'+\vb V\cdot\vb P'+\frac{\mu V^2}{2}.
+  \label{eq:8-EE}
+\end{equation}
+Agar $K'$ --- tinch sistema ($\vb P'=0$), o'rta had yo'qoladi:
+\begin{equation}
+  E=E_{\text{ichki}}+\frac{\mu V^2}{2}.
+  \label{eq:8-Eichki}
+\end{equation}
+\end{ochib}
+
+\eqref{eq:8-Eichki}: sistemaning energiyasi uning butunligicha harakatining kinetik energiyasi
+$\mu V^2/2$ va ichki energiyaning yig'indisi. Kinetik energiya uchun bu
+\textbf{Kyonig teoremasi} deb ham ataladi.
+
+\paragraph{Lagranj funksiyasi.} Xuddi shunday,
+$L=\sum\frac{m_av_a^2}{2}-U$ uchun
+\begin{equation}
+  L=L'+\vb V\cdot\vb P'+\frac{\mu V^2}{2}.
+  \label{eq:8-LL}
+\end{equation}
+$\vb P'=\mu\dot{\vb R}'$ bo'lgani uchun
+$\vb V\cdot\vb P'+\frac{\mu V^2}{2}=\dfrac{\dd}{\dd t}\left(\mu\vb V\cdot\vb R'+\dfrac{\mu V^2}{2}t\right)$
+--- to'liq hosila, xuddi §4 dagidek.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Ta'sir $S$ ning bir inersial sistemadan boshqasiga o'tishdagi almashtirish qonunini toping.
+\end{masala}
+\begin{yechim}
+\eqref{eq:8-LL} va undan keyingi izohga ko'ra
+$L=L'+\dfrac{\dd}{\dd t}\Bigl(\mu\vb V\cdot\vb R'+\dfrac{\mu V^2}{2}t\Bigr)$. Integrallaymiz:
+\[
+  S=S'+\mu\vb V\cdot\vb R'+\frac{\mu V^2}{2}t ,
+\]
+bunda oxirgi ikki had $t_1$ va $t_2$ chegaralardagi qiymatlar farqi sifatida tushuniladi
+(Landau javobni aynan shu qisqa ko'rinishda yozadi). $\vb R'$ --- $K'$ sistemadagi
+inersiya markazining radius-vektori. Ta'sir invariant emas, lekin farq faqat chegaraviy
+qiymatlarga bog'liq --- harakat tenglamalari bir xil.
+\end{yechim}
+
+\begin{masala}
+Massalari $m_1$ va $m_2$ bo'lgan ikki zarra mos ravishda $\vb v_1$ va $\vb v_2$ tezliklar
+bilan harakatlanadi. Ularning kinetik energiyasini inersiya markazi harakati va nisbiy
+harakat energiyalari yig'indisi ko'rinishida yozing.
+\end{masala}
+\begin{yechim}
+$\vb V=\dfrac{m_1\vb v_1+m_2\vb v_2}{m_1+m_2}$, nisbiy tezlik $\vb v=\vb v_1-\vb v_2$.
+Inersiya markazi sistemasida $\vb v_1'=\vb v_1-\vb V=\dfrac{m_2\vb v}{m_1+m_2}$,
+$\vb v_2'=-\dfrac{m_1\vb v}{m_1+m_2}$. Ichki kinetik energiya:
+\[
+  \frac{m_1v_1'^2}{2}+\frac{m_2v_2'^2}{2}=\frac{m_1m_2^2+m_2m_1^2}{2(m_1+m_2)^2}v^2
+  =\frac12\,\frac{m_1m_2}{m_1+m_2}\,v^2 .
+\]
+Demak, $T=\dfrac{(m_1+m_2)V^2}{2}+\dfrac{mv^2}{2}$, $m=\dfrac{m_1m_2}{m_1+m_2}$.
+Bu $m$ --- \emph{keltirilgan massa}, u §13 da asosiy rol o'ynaydi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\vb P=\vb P'+\mu\vb V$; tinch sistema: $\vb V=\vb P/\mu$.
+  \item Inersiya markazi: $\vb R=\sum m_a\vb r_a/\mu$, $\vb P=\mu\dot{\vb R}$;
+        yopiq sistemada u tekis harakatlanadi.
+  \item $E=E_{\text{ichki}}+\mu V^2/2$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Inersiya markazining o'rni koordinata boshi tanloviga bog'liq emasligini ko'rsating:
+      $\vb r_a\to\vb r_a+\vb a$ da $\vb R\to\vb R+\vb a$.
+\item Uzunligi $l$, massasi $M$ bo'lgan qayiqning bir uchida $m$ massali odam turibdi.
+      Odam ikkinchi uchga o'tsa, qayiq qancha siljiydi? (Suvning qarshiligi yo'q.)
+      Javob: $ml/(M+m)$.
+\end{enumerate}
+\end{mashq}

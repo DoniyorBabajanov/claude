@@ -1,0 +1,209 @@
+% =====================================================================
+\section{Mexanik o'xshashlik}
+\asl{§10. Механическое подобие}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Potensial energiya bir jinsli funksiya bo'lsa, masshtab almashtirishi yordamida
+        harakat tenglamalarini \emph{yechmasdan} turib harakat vaqtlari, tezliklar va
+        energiyalar orasidagi munosabatlarni topish.
+  \item Misollar: kichik tebranishlar davri, erkin tushish vaqti, Keplerning uchinchi qonuni.
+  \item \emph{Virial teoremasi}: $2\avg T=k\,\avg U$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Masshtab almashtirishi}
+
+§2 ga ko'ra, $L$ ni o'zgarmas songa ko'paytirish harakat tenglamalarini o'zgartirmaydi.
+Bu oddiy faktdan ba'zan juda kuchli xulosalar chiqarish mumkin.
+
+Potensial energiya koordinatalarning $k$-darajali \textbf{bir jinsli funksiyasi} bo'lsin:
+\begin{equation}
+  U(\alpha\vb r_1,\alpha\vb r_2,\dots,\alpha\vb r_n)=\alpha^kU(\vb r_1,\vb r_2,\dots,\vb r_n)
+  \label{eq:10-birjinsli}
+\end{equation}
+har qanday $\alpha$ uchun. Masalan: $U=\frac12kx^2$ ($k=2$), $U=mgz$ ($k=1$),
+$U=-\alpha/r$ ($k=-1$).
+
+Endi barcha koordinatalarni $\alpha$ marta, vaqtni esa $\beta$ marta o'zgartiramiz:
+\[
+  \vb r_a\to\alpha\vb r_a,\qquad t\to\beta t .
+\]
+
+\begin{ochib}[$L$ qanday o'zgaradi]
+Tezliklar $\vb v=\dd\vb r/\dd t\to\dfrac{\alpha}{\beta}\vb v$, demak kinetik energiya
+$T\propto v^2\to\dfrac{\alpha^2}{\beta^2}T$. Potensial energiya
+\eqref{eq:10-birjinsli} bo'yicha $U\to\alpha^kU$. Agar
+\[
+  \frac{\alpha^2}{\beta^2}=\alpha^k,\qquad\text{ya'ni}\qquad \beta=\alpha^{1-k/2},
+\]
+bo'lsa, $L=T-U$ butunligicha $\alpha^k$ ga ko'payadi, va harakat tenglamalari o'zgarmaydi.
+Bu shuni bildiradi: agar $\vb r_a(t)$ harakat tenglamalarining yechimi bo'lsa,
+$\alpha\,\vb r_a(t/\beta)$ ham yechim.
+\end{ochib}
+
+Natija: koordinatalarni $\alpha$ marta o'zgartirish \emph{geometrik o'xshash} traektoriyalar
+beradi, va bu traektoriyalar bo'ylab mos nuqtalar orasidagi harakat vaqtlari
+\begin{equation}
+  \boxed{\ \frac{t'}{t}=\left(\frac{l'}{l}\right)^{1-k/2}\ }
+  \label{eq:10-vaqt}
+\end{equation}
+nisbatda bo'ladi; bunda $l'/l=\alpha$ --- chiziqli o'lchamlar nisbati. Xuddi shunday,
+o'lchamliklarni hisoblab,
+\begin{equation}
+  \frac{v'}{v}=\left(\frac{l'}{l}\right)^{k/2},\qquad
+  \frac{E'}{E}=\left(\frac{l'}{l}\right)^{k},\qquad
+  \frac{M'}{M}=\left(\frac{l'}{l}\right)^{1+k/2}.
+  \label{eq:10-boshqa}
+\end{equation}
+($v\propto l/t$; $E\propto U\propto l^k$; $M\propto l\cdot v\propto l^{1+k/2}$.)
+
+\begin{misol}[uchta klassik natija --- birorta ham tenglama yechmasdan]\leavevmode
+\begin{enumerate}
+  \item \textbf{Kichik tebranishlar} ($k=2$): $t'/t=(l'/l)^0=1$. Tebranish davri amplitudaga
+        bog'liq emas --- garmonik tebranishlarning izoxronligi (§21).
+  \item \textbf{Bir jinsli maydon} ($k=1$): $t'/t=\sqrt{l'/l}$. Masalan, og'irlik maydonida
+        tushish vaqti balandlikning kvadrat ildiziga proporsional: $t=\sqrt{2h/g}$.
+  \item \textbf{Nyuton tortishishi yoki Kulon maydoni} ($k=-1$): $t'/t=(l'/l)^{3/2}$, ya'ni
+        \[
+          T^2\propto a^3 .
+        \]
+        Bu --- \textbf{Keplerning uchinchi qonuni}: sayyoralar aylanish davrlarining kvadratlari
+        orbitalar o'lchamlarining kublari kabi nisbatda. Kepler buni o'n yillik kuzatishlar
+        tahlilidan topgan; biz esa bir qatorda keltirib chiqardik (to'liq hisob §15 da).
+\end{enumerate}
+\end{misol}
+
+\subsection{Virial teoremasi}
+
+Agar potensial energiya bir jinsli funksiya bo'lsa va harakat fazoning chekli sohasida
+sodir bo'lsa, kinetik va potensial energiyalarning \emph{o'rtacha} qiymatlari orasida
+oddiy bog'lanish bor.
+
+\paragraph{O'rtacha qiymat ta'rifi.} Vaqtning istalgan $f(t)$ funksiyasi uchun
+\begin{equation}
+  \avg f=\lim_{\tau\to\infty}\frac1\tau\int_0^\tau f(t)\,\dd t .
+  \label{eq:10-avg}
+\end{equation}
+
+\begin{lemma}\label{lem:10-chegaralangan}
+Agar $F(t)$ chegaralangan funksiya bo'lsa, uning hosilasining o'rtacha qiymati nolga teng:
+$\avg{\dd F/\dd t}=0$.
+\end{lemma}
+\begin{proof}
+$\avg{\dot F}=\lim\dfrac1\tau\int_0^\tau\dot F\,\dd t=\lim\dfrac{F(\tau)-F(0)}{\tau}$.
+$|F|\le C$ bo'lsa, surat $2C$ dan oshmaydi, maxraj esa cheksizlikka intiladi, demak limit nol.
+\end{proof}
+
+\begin{ochib}[virial teoremasini keltirib chiqarish]
+\textbf{1.} Kinetik energiya tezliklarning kvadratik funksiyasi. Eyler teoremasi (§6):
+\[
+  \sum_a\vb v_a\cdot\pdv{T}{\vb v_a}=2T,\qquad\text{ya'ni}\qquad 2T=\sum_a\vb p_a\cdot\vb v_a .
+\]
+\textbf{2.} Buni to'liq hosila va qoldiq ko'rinishida yozamiz:
+\[
+  2T=\sum_a\vb p_a\cdot\dot{\vb r}_a=\dv{}{t}\Bigl(\sum_a\vb p_a\cdot\vb r_a\Bigr)-\sum_a\vb r_a\cdot\dot{\vb p}_a .
+\]
+\textbf{3.} Nyuton tenglamalari: $\dot{\vb p}_a=-\partial U/\partial\vb r_a$. Eyler teoremasi
+$U$ uchun ($k$-darajali):
+\[
+  \sum_a\vb r_a\cdot\pdv{U}{\vb r_a}=kU .
+\]
+Shunday qilib,
+\[
+  2T=\dv{}{t}\Bigl(\sum_a\vb p_a\cdot\vb r_a\Bigr)+kU .
+\]
+\textbf{4.} O'rtachalaymiz. Harakat chekli sohada va tezliklar chekli bo'lsa,
+$\sum\vb p_a\cdot\vb r_a$ chegaralangan, va lemma bo'yicha uning hosilasining o'rtachasi nol:
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ 2\avg T=k\,\avg U\ }
+  \label{eq:10-virial}
+\end{equation}
+Bu --- \textbf{virial teoremasi} ($\sum\vb r_a\cdot\vb F_a$ ifoda Klauzius tomonidan
+«virial» deb atalgan). $\avg T+\avg U=\avg E=E$ (energiya o'zgarmas) bilan birga:
+\begin{equation}
+  \avg U=\frac{2}{k+2}E,\qquad \avg T=\frac{k}{k+2}E .
+  \label{eq:10-TU}
+\end{equation}
+
+\begin{misol}\leavevmode
+\begin{itemize}
+  \item \textbf{Garmonik ossillyator} ($k=2$): $\avg T=\avg U=E/2$. Energiya o'rtacha teng
+        bo'linadi.
+  \item \textbf{Kulon yoki gravitatsion maydon} ($k=-1$): $2\avg T=-\avg U$, $E=-\avg T$.
+        Bog'langan holatlarda energiya manfiy ($\avg T>0$), va $\avg U=2E$. Masalan, aylanma
+        orbitada $T=-E$, $U=2E$. Vodorod atomi (Bor modeli) va yulduzlar fizikasida
+        bu munosabat doimo ishlatiladi.
+\end{itemize}
+\end{misol}
+
+\begin{manosi}
+Virial teoremasining amaliy kuchi --- u faqat o'rtachalar haqida gapiradi va
+traektoriyani bilishni talab qilmaydi. Astrofizikada galaktikalar to'dalaridagi
+galaktikalar tezliklarini o'lchab, virial teoremasi orqali to'daning massasini baholash
+mumkin. 1933 yilda F.~Svikki shu usul bilan Koma to'dasining massasi ko'rinadigan
+massadan ancha katta ekanini topgan --- bu «qorong'i materiya» haqidagi birinchi dalil edi.
+\end{manosi}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Massalari turlicha, lekin potensial energiyalari bir xil bo'lgan zarralar bir xil
+traektoriya bo'ylab harakatlansa, ularning harakat vaqtlari qanday nisbatda bo'ladi?
+\end{masala}
+\begin{yechim}
+Koordinatalarni o'zgartirmaymiz ($\alpha=1$), vaqtni $\beta$ marta o'zgartiramiz.
+Massasi $m'$ bo'lgan zarra uchun $L'=\frac{m'v'^2}{2}-U$, $v'=v/\beta$:
+$L'=\frac{m'}{\beta^2}\frac{v^2}{2}-U$. Bu $L=\frac{mv^2}{2}-U$ bilan bir xil bo'lishi uchun
+$m'/\beta^2=m$, ya'ni
+\[
+  \frac{t'}{t}=\beta=\sqrt{\frac{m'}{m}} .
+\]
+\end{yechim}
+
+\begin{masala}
+Massalari bir xil, potensial energiyalari esa o'zgarmas ko'paytuvchiga farq qiladigan
+zarralar bir xil traektoriya bo'ylab harakatlansa, harakat vaqtlari qanday nisbatda?
+\end{masala}
+\begin{yechim}
+$U'=cU$. $t\to\beta t$ da $T\to T/\beta^2$. $L'=T/\beta^2-cU$ ni $L$ ga proporsional qilish
+uchun $1/\beta^2=c$:
+\[
+  \frac{t'}{t}=\sqrt{\frac{U}{U'}} .
+\]
+Masalan, Oyda ($g$ Yernikidan $\approx6$ marta kichik) mayatnik $\sqrt6\approx2{,}45$ marta
+sekin tebranadi.
+\end{yechim}
+
+\begin{masala}
+Massasi $M$ bo'lgan yulduz atrofida aylana orbitada aylanayotgan sayyora uchun
+virial teoremasini bevosita tekshiring.
+\end{masala}
+\begin{yechim}
+Aylana orbita: $\dfrac{mv^2}{r}=\dfrac{GMm}{r^2}$, demak $mv^2=\dfrac{GMm}{r}$, ya'ni
+$2T=-U$ ($U=-GMm/r$). Bu \eqref{eq:10-virial} ning $k=-1$ dagi ko'rinishi
+(aylanma orbitada $T$ va $U$ doimiy, o'rtachalash shart emas). $E=T+U=-T=\tfrac12U<0$.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $U(\alpha\vb r)=\alpha^kU(\vb r)$ $\Rightarrow$ $t'/t=(l'/l)^{1-k/2}$.
+  \item $k=2$: davr amplitudaga bog'liq emas; $k=-1$: $T^2\propto a^3$.
+  \item Virial teoremasi: $2\avg T=k\avg U$; $\avg U=\frac{2E}{k+2}$, $\avg T=\frac{kE}{k+2}$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item $U=\alpha|x|^n$ potensialda tebranish davri energiyaga qanday bog'liq?
+      Javob: $T\propto E^{1/n-1/2}$ (§11, 2-masala bilan solishtiring).
+\item $k=-2$ ($U=-\alpha/r^2$) bo'lsa, virial teoremasi $E$ haqida nima deydi?
+      (Javob: $\avg T+\avg U=0$, ya'ni chekli harakat faqat $E=0$ da bo'lishi mumkin;
+      §14 dagi «markazga qulash»ga qarang.)
+\end{enumerate}
+\end{mashq}

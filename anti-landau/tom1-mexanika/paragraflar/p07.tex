@@ -1,0 +1,180 @@
+% =====================================================================
+\section{Impuls}
+\asl{§7. Импульс}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Fazoning bir jinsliligidan \emph{impuls} $\vb P=\sum_a\partial L/\partial\vb v_a=\sum_am_a\vb v_a$
+        saqlanishi.
+  \item Nyutonning uchinchi qonuni $\sum\vb F_a=0$ ham shundan kelib chiqadi.
+  \item \emph{Umumlashgan impulslar} $p_i=\partial L/\partial\dot q_i$ va
+        \emph{umumlashgan kuchlar} $F_i=\partial L/\partial q_i$; siklik koordinatalar.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Fazoviy siljish va impulsning saqlanishi}
+
+Fazoning bir jinsliligi shuni anglatadiki, yopiq sistemani \emph{butunligicha} istalgan
+masofaga siljitsak, uning mexanik xossalari o'zgarmaydi. Cheksiz kichik siljishni olaylik:
+barcha zarralar bir xil $\boldsymbol\varepsilon$ vektorga siljiydi,
+$\vb r_a\to\vb r_a+\boldsymbol\varepsilon$, tezliklar esa o'zgarmaydi.
+
+\begin{ochib}[impuls saqlanishi: qadamma-qadam]
+\textbf{1.} Siljishda $L$ ning o'zgarishi (birinchi tartibgacha; tezliklar o'zgarmagani
+uchun faqat koordinatalar bo'yicha hosilalar):
+\[
+  \delta L=\sum_a\pdv{L}{\vb r_a}\cdot\delta\vb r_a=\boldsymbol\varepsilon\cdot\sum_a\pdv{L}{\vb r_a}.
+\]
+\textbf{2.} Fazo bir jinsli $\Rightarrow$ $\delta L=0$ \emph{ixtiyoriy} $\boldsymbol\varepsilon$ uchun.
+$\boldsymbol\varepsilon$ ning uchta komponentasi mustaqil, shuning uchun
+\begin{equation}
+  \sum_a\pdv{L}{\vb r_a}=0 .
+  \label{eq:7-sumdL}
+\end{equation}
+\textbf{3.} Lagranj tenglamalaridan $\dfrac{\partial L}{\partial\vb r_a}=\dfrac{\dd}{\dd t}\dfrac{\partial L}{\partial\vb v_a}$:
+\[
+  \sum_a\dv{}{t}\pdv{L}{\vb v_a}=\dv{}{t}\sum_a\pdv{L}{\vb v_a}=0 .
+\]
+\end{ochib}
+
+Demak, yopiq sistemada
+\begin{equation}
+  \boxed{\ \vb P=\sum_a\pdv{L}{\vb v_a}=\sum_am_a\vb v_a=\const\ }
+  \label{eq:7-P}
+\end{equation}
+$\vb P$ --- sistemaning \textbf{impulsi}. Ikkinchi tenglik $L=\sum m_av_a^2/2-U$ uchun
+($\partial L/\partial\vb v_a=m_a\vb v_a$). Impuls additiv: sistemaning impulsi zarralar
+impulslarining yig'indisi $\vb p_a=m_a\vb v_a$, va bu o'zaro ta'sir bor-yo'qligiga
+bog'liq emas (chunki $U$ tezliklarga bog'liq emas).
+
+\subsection{Nyutonning uchinchi qonuni}
+
+$L=T-U$ uchun $\partial L/\partial\vb r_a=-\partial U/\partial\vb r_a=\vb F_a$, va
+\eqref{eq:7-sumdL} quyidagini beradi:
+\begin{equation}
+  \sum_a\vb F_a=0 .
+  \label{eq:7-sumF}
+\end{equation}
+Yopiq sistemadagi barcha zarralarga ta'sir qiluvchi kuchlar yig'indisi nolga teng.
+Ikki zarra uchun $\vb F_1+\vb F_2=0$: birinchi zarra ikkinchisiga ta'sir qiladigan kuch
+ikkinchisi birinchisiga ta'sir qiladigan kuchga teng va qarama-qarshi. Bu ---
+\textbf{ta'sir va aks ta'sir qonuni} (Nyutonning uchinchi qonuni). Yana bir bor: bu yerda
+u postulat emas, fazoning bir jinsliligi natijasi.
+
+\begin{ochib}[ikki zarra uchun aniq tekshiruv]
+Fazoning bir jinsliligi $U$ faqat farq $\vb r_1-\vb r_2$ ga bog'liq bo'lishini talab qiladi:
+$U=U(\vb r_1-\vb r_2)$. Belgilaylik $\vb r=\vb r_1-\vb r_2$. Zanjir qoidasi:
+\[
+  \vb F_1=-\pdv{U}{\vb r_1}=-\pdv{U}{\vb r}\cdot\pdv{\vb r}{\vb r_1}=-\pdv{U}{\vb r},\qquad
+  \vb F_2=-\pdv{U}{\vb r_2}=+\pdv{U}{\vb r}.
+\]
+Haqiqatan $\vb F_1=-\vb F_2$.
+\end{ochib}
+
+\subsection{Impulsning alohida komponentalari}
+
+Agar sistema tashqi maydonda bo'lsa, impuls umuman saqlanmaydi. Lekin maydon
+qandaydir yo'nalish bo'yicha bir jinsli bo'lsa, ya'ni $U$ masalan $x$ koordinatalarga
+bog'liq bo'lmasa, faqat shu yo'nalishdagi siljishlarni qarab, xuddi shu mulohaza bilan
+$P_x=\const$ ni olamiz.
+
+\begin{misol}
+Bir jinsli og'irlik maydonida ($U=\sum m_agz_a$) $U$ gorizontal koordinatalarga bog'liq emas,
+shuning uchun impulsning gorizontal komponentalari $P_x$, $P_y$ saqlanadi. Masalan, havoda
+portlagan snaryad parchalarining umumiy gorizontal impulsi portlashdan oldingi impulsga teng.
+\end{misol}
+
+\subsection{Umumlashgan impulslar va kuchlar}
+
+Lagranj tenglamalarida uchraydigan kattaliklarga nom beramiz:
+\begin{equation}
+  p_i=\pdv{L}{\dot q_i}\quad\text{--- umumlashgan impulslar},\qquad
+  F_i=\pdv{L}{q_i}\quad\text{--- umumlashgan kuchlar}.
+  \label{eq:7-pF}
+\end{equation}
+Bu belgilarda Lagranj tenglamalari Nyuton tenglamalariga o'xshaydi:
+\begin{equation}
+  \dot p_i=F_i .
+  \label{eq:7-pdot}
+\end{equation}
+Dekart koordinatalarida umumlashgan impuls oddiy impuls $\vb p_a=m_a\vb v_a$, umumlashgan
+kuch esa oddiy kuch $\vb F_a$ bilan ustma-ust tushadi. Umumlashgan koordinatalarda
+$L=\frac12\sum a_{ik}\dot q_i\dot q_k-U$ uchun
+\[
+  p_i=\sum_ka_{ik}(q)\dot q_k ,
+\]
+ya'ni $p_i$ umumlashgan tezliklarning chiziqli bir jinsli funksiyasi, lekin
+umuman olganda $p_i\ne a\,\dot q_i$.
+
+\begin{misol}
+Qutb koordinatalarida $L=\frac m2(\dot r^2+r^2\dot\varphi^2)-U(r,\varphi)$:
+\[
+  p_r=m\dot r,\qquad p_\varphi=mr^2\dot\varphi .
+\]
+$p_\varphi$ ning o'lchamligi impulsnikidan farq qiladi --- bu impuls momentining $z$ komponentasi
+(§9). Umumlashgan impuls va kuchning o'lchamliklari koordinata o'lchamligiga bog'liq, lekin
+ularning ko'paytmalari $p_i\dot q_i$ va $F_iq_i$ doim energiya o'lchamligiga ega.
+\end{misol}
+
+\begin{tcolorbox}[antibox, colback=bobrang!5, colframe=bobrang, title={Siklik koordinatalar (Landauda --- §41 da)}, coltitle=white, boxed title style={colback=bobrang}]
+Agar $L$ biror koordinata $q_j$ ga bog'liq bo'lmasa (faqat $\dot q_j$ qatnashsa),
+bunday koordinata \textbf{siklik} deyiladi. U holda $F_j=\partial L/\partial q_j=0$ va
+\eqref{eq:7-pdot} dan
+\[
+  p_j=\pdv{L}{\dot q_j}=\const .
+\]
+Siklik koordinataga mos umumlashgan impuls saqlanadi. Impulsning saqlanishi
+\eqref{eq:7-P} ham shuning xususiy holi: inersiya markazining koordinatalari (§8)
+yopiq sistema uchun siklik. Bu kuzatish ko'p masalalarni yechishning eng tez yo'li:
+\emph{simmetriyaga moslashtirilgan koordinatalarni tanlang, siklik koordinatalarni toping,
+ularning impulslari --- tayyor harakat integrallari}.
+\end{tcolorbox}
+
+\begin{misol}
+§5 dagi 2-masala (osilish nuqtasi harakatlanuvchi mayatnik): $L$ da $x$ yo'q, demak
+\[
+  p_x=\pdv{L}{\dot x}=(m_1+m_2)\dot x+m_2l\dot\varphi\cos\varphi=\const .
+\]
+Bu --- sistemaning gorizontal impulsi (tekshiring: $m_1\dot x+m_2\dot x_2$, bunda
+$\dot x_2=\dot x+l\dot\varphi\cos\varphi$).
+\end{misol}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Zarra potensial energiyasi $U=U(x-vt,\ y,\ z)$, $v=\const$ bo'lgan maydonda
+harakatlanadi («yuguruvchi» maydon). Impuls ham, energiya ham saqlanmaydi, lekin ularning
+qandaydir kombinatsiyasi saqlanishini ko'rsating.
+\end{masala}
+\begin{yechim}
+$L=\frac m2\dot{\vb r}^2-U(x-vt,y,z)$. \eqref{eq:6-dEdt}:
+$\dot E=-\partial L/\partial t=\partial U/\partial t=-v\,\partial U/\partial\xi$,
+bunda $\xi=x-vt$ birinchi argument. Impuls: $\dot P_x=-\partial U/\partial x=-\partial U/\partial\xi$.
+Demak, $\dot E=v\dot P_x$, ya'ni
+\[
+  E-vP_x=\const .
+\]
+Fizik ma'no: maydon bilan birga harakatlanuvchi sistemada ($x'=x-vt$) $L$ vaqtga
+bog'liq emas va u yerdagi energiya saqlanadi; $E-vP_x$ aynan shu energiya (o'zgarmas had
+aniqligida; tekshirish §8 dagi Galiley almashtirish formulalari bilan).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Fazo bir jinsli $\Rightarrow$ $\vb P=\sum m_a\vb v_a=\const$; $\sum\vb F_a=0$.
+  \item $p_i=\partial L/\partial\dot q_i$, $F_i=\partial L/\partial q_i$, $\dot p_i=F_i$.
+  \item Siklik koordinata ($\partial L/\partial q_j=0$) $\Rightarrow$ $p_j=\const$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Sferik koordinatalarda erkin zarra uchun $p_r,p_\theta,p_\varphi$ ni yozing.
+      Qaysi koordinata siklik?
+\item Bir jinsli magnit maydonda impuls saqlanadimi? (Javob: kanonik impuls saqlanadi,
+      lekin u $m\vb v$ ga teng emas --- II tomga qarang.)
+\end{enumerate}
+\end{mashq}
