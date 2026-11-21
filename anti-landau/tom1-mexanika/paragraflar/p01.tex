@@ -1,0 +1,229 @@
+% =====================================================================
+\section{Umumlashgan koordinatalar}
+\asl{§1. Обобщенные координаты}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item \emph{Moddiy nuqta} nima va qachon jismni nuqta deb hisoblash mumkin.
+  \item \emph{Erkinlik darajalari soni} $s$ va \emph{umumlashgan koordinatalar} $q_1,\dots,q_s$.
+  \item Eng muhim tajriba fakti: koordinatalar va tezliklar bir paytda berilsa,
+        sistemaning kelajagi to'liq aniqlanadi. Shundan harakat tenglamalari
+        \emph{ikkinchi tartibli} differensial tenglamalar ekani kelib chiqadi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Moddiy nuqta}
+
+Mexanikaning asosiy obyekti --- \textbf{moddiy nuqta} (zarra). Bu --- o'lchamlarini
+hisobga olmasa ham bo'ladigan jism. «Hisobga olmasa ham bo'ladi» degani, albatta,
+nisbiy tushuncha: jismning o'lchami masalada uchraydigan xarakterli masofalardan
+ancha kichik bo'lishi kerak.
+
+\begin{misol}
+Yer Quyosh atrofida aylanganda uni moddiy nuqta deb hisoblash mumkin: Yer radiusi
+$R_\oplus\approx 6{,}4\cdot10^{3}$~km, orbita radiusi esa $\approx 1{,}5\cdot10^{8}$~km,
+nisbat $\sim 4\cdot 10^{-5}$. Lekin Yerning o'z o'qi atrofida aylanishini o'rganganda
+uni nuqta deb bo'lmaydi --- bu masalada aynan Yerning o'lchami va shakli muhim.
+\end{misol}
+
+Moddiy nuqtaning fazodagi o'rni \textbf{radius-vektor} $\vb r$ bilan beriladi; uning
+Dekart komponentalari $x,y,z$. Radius-vektorning vaqt bo'yicha hosilalari:
+\begin{equation}
+  \vb v = \dv{\vb r}{t}\equiv\dot{\vb r} \quad\text{(tezlik)},\qquad
+  \vb w = \frac{\dd^2\vb r}{\dd t^2}\equiv\ddot{\vb r} \quad\text{(tezlanish)}.
+\end{equation}
+Landau tezlanishni $\vb w$ harfi bilan belgilaydi (ruscha \rus{ускорение} emas,
+balki an'anaviy belgi); biz ham shunday qilamiz. Vaqt bo'yicha hosilani ustiga
+nuqta qo'yib belgilash (Nyuton belgisi) butun kitob davomida ishlatiladi.
+
+\subsection{Erkinlik darajalari}
+
+$N$ ta moddiy nuqtadan iborat sistemaning holatini berish uchun $N$ ta radius-vektor,
+ya'ni $3N$ ta koordinata kerak. Ammo nuqtalar o'zaro bog'langan bo'lishi mumkin
+(masalan, qattiq sterjen bilan). Shunda koordinatalar orasida munosabatlar --- \textbf{bog'lanishlar}
+(\rus{связи}) --- paydo bo'ladi va mustaqil koordinatalar soni kamayadi.
+
+\begin{tarif}
+Sistemaning fazodagi holatini bir qiymatli aniqlash uchun zarur bo'lgan mustaqil
+kattaliklar soni $s$ ga sistemaning \textbf{erkinlik darajalari soni} deyiladi.
+\end{tarif}
+
+Agar sistemada $k$ ta bir-biridan mustaqil bog'lanish tenglamasi
+\begin{equation}
+  f_j(\vb r_1,\dots,\vb r_N)=0,\qquad j=1,\dots,k
+  \label{eq:1-golonom}
+\end{equation}
+bo'lsa, erkinlik darajalari soni
+\begin{equation}
+  s = 3N - k .
+  \label{eq:1-s}
+\end{equation}
+\eqref{eq:1-golonom} ko'rinishidagi (faqat koordinatalarni, tezliklarni emas, bog'laydigan)
+bog'lanishlar \textbf{golonom} bog'lanishlar deyiladi. Landau kitobining deyarli hamma
+joyida bog'lanishlar golonom; golonom bo'lmagan bog'lanishlar (masalan, sirpanmasdan
+dumalash) faqat §38 da uchraydi.
+
+\begin{misol}[Erkinlik darajalarini sanash]\leavevmode
+\begin{enumerate}
+\item Fazoda erkin harakatlanayotgan bitta zarra: $s=3$.
+\item Tekislikdagi matematik mayatnik (ip uzunligi $l$, harakat bir tekislikda):
+      $N=1$, bog'lanishlar: $z=0$ va $x^2+y^2=l^2$. $s=3-2=1$. Mustaqil koordinata
+      sifatida og'ish burchagi $\varphi$ ni olish qulay.
+\item Sferik mayatnik (ip uzunligi $l$, harakat istalgan yo'nalishda):
+      bitta bog'lanish $x^2+y^2+z^2=l^2$, $s=2$. Koordinatalar: sferik burchaklar $\theta,\varphi$.
+\item «Gantel» --- qattiq sterjen bilan bog'langan ikki zarra: $N=2$, bitta bog'lanish
+      $|\vb r_1-\vb r_2|=l$, $s=6-1=5$ (massalar markazining 3 koordinatasi va sterjen
+      yo'nalishini beruvchi 2 burchak).
+\item Mutlaq qattiq jism. Bir to'g'ri chiziqda yotmagan uchta nuqtasi berilsa, butun jism
+      holati aniqlanadi. Uchta nuqta --- 9 koordinata, ular orasidagi uchta masofa ---
+      3 bog'lanish: $s=9-3=6$ (3 ta ilgarilanma va 3 ta aylanma erkinlik darajasi).
+      Bu natija VI bobda muhim bo'ladi.
+\item Tekislikdagi qo'sh mayatnik (§5, 1-masala): $s=2$, koordinatalar --- ikki burchak.
+\end{enumerate}
+\end{misol}
+
+\subsection{Umumlashgan koordinatalar}
+
+Erkinlik darajalari $s$ ta bo'lgan sistemaning holatini aniqlaydigan istalgan
+$s$ ta mustaqil kattalik $q_1,q_2,\dots,q_s$ ga \textbf{umumlashgan koordinatalar},
+ularning vaqt bo'yicha hosilalari $\dot q_1,\dots,\dot q_s$ ga esa
+\textbf{umumlashgan tezliklar} deyiladi.
+
+Bu ta'rifning kuchi --- uning erkinligida. Umumlashgan koordinatalar Dekart koordinatalari
+bo'lishi shart emas: ular burchaklar, masofalar, ularning kombinatsiyalari, hatto
+o'lchamsiz kattaliklar bo'lishi mumkin. Asosiy talab --- ular sistema holatini
+\emph{to'liq} va \emph{bir qiymatli} (hech bo'lmaganda lokal) aniqlasin. Matematik
+tilda: barcha zarralarning Dekart koordinatalari $q$ larning funksiyasi bo'ladi,
+\begin{equation}
+  \vb r_a = \vb r_a(q_1,\dots,q_s),\qquad a=1,\dots,N,
+  \label{eq:1-ra-q}
+\end{equation}
+va bu funksiyalar bog'lanish tenglamalarini \emph{aynan} qanoatlantiradi.
+Masalan, mayatnik uchun $x=l\sin\varphi$, $y=-l\cos\varphi$ va
+$x^2+y^2=l^2$ har qanday $\varphi$ da avtomatik bajariladi.
+
+\begin{manosi}[Konfiguratsiya fazosi]
+Sistema holatini $s$ o'lchamli fazodagi bitta nuqta $(q_1,\dots,q_s)$ deb tasavvur qilish
+foydali. Bu fazo \emph{konfiguratsiya fazosi} deyiladi. Sistemaning harakati --- shu
+fazoda nuqtaning chizgan egri chizig'i $q(t)$. Landau bu atamani ishlatmaydi, ammo §2 dagi
+«yo'l» (traektoriya), §44 dagi Mopertyui prinsipi va boshqa joylarda aynan shu
+manzara nazarda tutiladi. Masalan, sferik mayatnik uchun konfiguratsiya fazosi --- sfera,
+qo'sh mayatnik uchun --- tor (ikki burchak, har biri $2\pi$ davriy).
+\end{manosi}
+
+\subsection{Holat nima bilan aniqlanadi? Asosiy tajriba fakti}
+
+Endi Landau bitta qisqa, ammo butun kitob uchun hal qiluvchi gapni aytadi. Uni to'liq
+ochib chiqamiz.
+
+\textbf{Savol:} sistemaning kelajakdagi harakatini oldindan aytish uchun hozirgi paytda
+nimani bilish kerak?
+
+Faqat koordinatalarni bilish yetarli emas. Bir xil nuqtadan, bir xil paytda tosh otsak,
+u qanday tezlik bilan otilganiga qarab mutlaqo turli yo'llar bo'ylab harakat qiladi.
+Demak, \emph{tezliklarni} ham bilish kerak. Tajriba shuni ko'rsatadiki, shuning o'zi
+yetarli:
+
+\begin{tcolorbox}[antibox, colback=bobrang!5, colframe=bobrang, title={Determinizm prinsipi (tajriba fakti)}, coltitle=white, boxed title style={colback=bobrang}]
+Agar biror $t_0$ paytda barcha umumlashgan koordinatalar $q_i(t_0)$ va barcha umumlashgan
+tezliklar $\dot q_i(t_0)$ berilgan bo'lsa, sistemaning holati to'liq aniqlangan bo'ladi va
+uning keyingi harakatini, prinsipda, oldindan aytib berish mumkin.
+\end{tcolorbox}
+
+Bu \emph{mantiqiy} zarurat emas, balki tabiat haqidagi fakt. Mantiqan tezlanish ham
+oldindan berilishi kerak bo'lgan dunyoni tasavvur qilish mumkin edi. Ammo bizning
+dunyomizda (klassik yaqinlashishda) bunday emas.
+
+\begin{ochib}[determinizmdan ikkinchi tartibli tenglamalargacha]
+Landau: «Demak, tezlanishlar $\ddot q$ ham $q$ va $\dot q$ orqali aniqlanadi; bu
+munosabatlar harakat tenglamalaridir.» Nega shunday?
+
+\textbf{1-qadam.} Agar $t_0$ dagi $q$ va $\dot q$ holatni to'liq aniqlasa, u holda
+shu paytdagi \emph{hamma} narsa, jumladan, tezlanishlar ham aniqlangan. Boshqacha aytganda,
+$\ddot q(t_0)$ --- bu $q(t_0)$, $\dot q(t_0)$ (va, umuman olganda, $t_0$ ning) funksiyasi:
+\begin{equation}
+  \ddot q_i = f_i(q_1,\dots,q_s,\ \dot q_1,\dots,\dot q_s,\ t),\qquad i=1,\dots,s.
+  \label{eq:1-harakat}
+\end{equation}
+
+\textbf{2-qadam.} \eqref{eq:1-harakat} --- $s$ ta noma'lum funksiya uchun $s$ ta ikkinchi
+tartibli oddiy differensial tenglamalar sistemasi. Differensial tenglamalar nazariyasidan
+(Koshi teoremasi) ma'lumki, $f_i$ yetarlicha silliq bo'lsa, bunday sistema
+boshlang'ich shartlar
+\[
+  q_i(t_0)=q_i^{(0)},\qquad \dot q_i(t_0)=\dot q_i^{(0)}
+\]
+berilganda \emph{yagona} yechimga ega. Ya'ni, $2s$ ta boshlang'ich son butun kelajakni
+aniqlaydi --- bu tajriba faktiga to'la mos.
+
+\textbf{3-qadam (teskari tomondan).} Nega birinchi tartibli emas? Agar tenglamalar
+$\dot q = g(q,t)$ ko'rinishida bo'lsa, faqat koordinatalar kelajakni aniqlar edi,
+tezliklarni ixtiyoriy berib bo'lmas edi. Bu toshni turli tezlik bilan otish mumkinligiga zid.
+Nega uchinchi tartibli emas? Unda $q$, $\dot q$ dan tashqari $\ddot q$ ham berilishi kerak
+bo'lar edi --- bu esa determinizm prinsipiga zid. Demak, \emph{aynan ikkinchi tartib}.
+\end{ochib}
+
+\begin{manosi}
+Nyutonning ikkinchi qonuni $m\ddot{\vb r}=\vb F(\vb r,\dot{\vb r},t)$ aynan
+\eqref{eq:1-harakat} ko'rinishida. Lekin Landau hali «kuch» haqida hech narsa demadi!
+U faqat tenglamalarning \emph{tuzilishini} aniqladi. Tenglamalarning aniq ko'rinishi
+§2--§5 da eng kichik ta'sir prinsipi va simmetriyalardan kelib chiqadi.
+\end{manosi}
+
+\begin{diqqat}[Determinizm chegaralari]
+Bu prinsip klassik mexanikaning prinsipi. Kvant mexanikasida $q$ va $\dot q$ ni
+bir vaqtda aniq berish mumkin emas (noaniqlik munosabati), va holat butunlay boshqa
+obyekt --- to'lqin funksiyasi bilan tavsiflanadi. Bundan tashqari, klassik mexanikada ham
+yechimning boshlang'ich shartlarga \emph{o'ta sezgir} bo'lishi (xaos) mumkin: prinsipda
+aniqlangan kelajak amalda oldindan aytib bo'lmaydigan bo'ladi. Bu Landau kursi doirasidan
+tashqarida, lekin §52 oxirida biz bunga qisqacha to'xtalamiz.
+\end{diqqat}
+
+\begin{masala}
+Quyidagi sistemalarning erkinlik darajalari sonini toping va qulay umumlashgan
+koordinatalarni tanlang:
+(a) qo'zg'almas aylana bo'ylab harakatlanadigan munchoq;
+(b) ipga osilgan mayatnik, ipning osilish nuqtasi gorizontal to'g'ri chiziq bo'ylab
+erkin harakatlana oladi (harakat bir tekislikda);
+(c) bir tekislikda yotuvchi, qattiq sterjenlar bilan zanjir hosil qilib bog'langan
+$n$ ta zarra, birinchi zarra qo'zg'almas sharnirga mahkamlangan;
+(d) qattiq jism, uning bitta nuqtasi qo'zg'almas (pirildoq).
+\end{masala}
+\begin{yechim}
+(a) Munchoq aylana bo'ylab harakatlanadi: 3 koordinata, 2 bog'lanish (aylana tekisligi va
+radiusi), $s=1$; koordinata --- aylanadagi burchak $\varphi$.
+(b) Ikki jism: osilish nuqtasi (massali bo'lsa) va mayatnik yuki. Tekislikda har biri 2
+koordinata, jami 4; bog'lanishlar: osilish nuqtasining $y$ koordinatasi o'zgarmas,
+ip uzunligi o'zgarmas --- 2 ta. $s=2$: osilish nuqtasining $x$ koordinatasi va og'ish
+burchagi $\varphi$ (§5, 2-masala).
+(c) Tekislikda $n$ ta zarra --- $2n$ koordinata; birinchi zarra qo'zg'almas --- 2 bog'lanish;
+qolgan har bir sterjen bitta bog'lanish beradi, sterjenlar soni $n-1$. $s=2n-2-(n-1)=n-1$.
+Koordinatalar --- har bir sterjenning vertikal bilan hosil qilgan burchagi.
+(d) Erkin qattiq jism 6 erkinlik darajasiga ega; bitta nuqtani mahkamlash 3 bog'lanish
+beradi: $s=3$. Koordinatalar --- Eyler burchaklari (§35).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $s$ --- sistema holatini aniqlaydigan mustaqil kattaliklar soni; $s=3N-k$.
+  \item Umumlashgan koordinatalar $q_i$ ixtiyoriy, faqat holatni to'liq aniqlasin.
+  \item $q(t_0)$ va $\dot q(t_0)$ kelajakni to'liq aniqlaydi $\Rightarrow$
+        harakat tenglamalari $\ddot q=f(q,\dot q,t)$ --- ikkinchi tartibli.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Uchburchak shaklidagi molekula (uchta atom, masofalar o'zgarishi mumkin)
+      nechta erkinlik darajasiga ega? Javob: 9. Agar atomlar orasidagi masofalar
+      qat'iy bo'lsa-chi? Javob: 6.
+\item Nima uchun determinizm prinsipidan $\ddot q$ ning \emph{faqat} $q,\dot q,t$ ga
+      bog'liqligi kelib chiqadi, lekin, masalan, o'tmishdagi $q(t')$, $t'<t$, qiymatlarga
+      bog'liq emasligi kelib chiqadi? (Ishora: holat $t_0$ dagi $q,\dot q$ bilan
+      \emph{to'liq} aniqlanadi.)
+\item Ipga osilgan mayatnik uchun ip bo'shashishi mumkin bo'lsa, $x^2+y^2\le l^2$
+      bog'lanish golonommi? (Bu \emph{bir tomonlama} bog'lanish; Landau bunday holatlarni
+      ko'rmaydi.)
+\end{enumerate}
+\end{mashq}

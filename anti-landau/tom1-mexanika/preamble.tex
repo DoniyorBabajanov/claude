@@ -1,0 +1,188 @@
+% =====================================================================
+%  ANTI-LANDAU  --  preamble.tex
+%  Overleaf: kompilyator = pdfLaTeX (standart). Boshqa sozlash shart emas.
+% =====================================================================
+
+% ---------- Shrift va kodirovka ----------
+\usepackage{fix-cm}
+\usepackage[T2A,T1]{fontenc}        % T1 -- lotin, T2A -- kirill (rus atamalari uchun)
+\usepackage[utf8]{inputenc}
+\usepackage[russian,english]{babel} % asosiy til -- english (defis qoidalari), rus -- atamalar uchun
+\usepackage{microtype}
+
+% ---------- Sahifa ----------
+\usepackage[a4paper,top=2.4cm,bottom=2.6cm,inner=2.6cm,outer=2.2cm,headheight=14pt]{geometry}
+\usepackage{setspace}
+\setstretch{1.08}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0.25em}
+
+% ---------- Matematika ----------
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+\usepackage{cancel}
+\allowdisplaybreaks[2]
+
+% ---------- Grafika ----------
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,decorations.markings,patterns,angles,quotes,positioning}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{float}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,labelsep=period,hypcap=false}
+
+% ---------- Ro'yxatlar, jadvallar ----------
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=4pt}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multicol}
+
+% ---------- Ranglar ----------
+\definecolor{bobrang}{RGB}{20,60,120}
+\definecolor{qisqarang}{RGB}{30,90,170}
+\definecolor{ochrang}{RGB}{200,110,0}
+\definecolor{manorang}{RGB}{20,120,60}
+\definecolor{diqrang}{RGB}{180,30,30}
+\definecolor{masrang}{RGB}{90,40,140}
+\definecolor{xulrang}{RGB}{110,70,20}
+\definecolor{tarrang}{RGB}{100,100,100}
+
+% ---------- Sarlavhalar ----------
+\usepackage{titlesec}
+\renewcommand{\thechapter}{\Roman{chapter}}
+\counterwithout{section}{chapter}          % paragraflar Landaudagidek uzluksiz: 1,...,52
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\numberwithin{equation}{section}           % formulalar: (paragraf.raqam), Landaudagidek
+
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\color{bobrang}}
+  {\LARGE\thechapter\ \MakeUppercase{\chaptertitlename}}
+  {10pt}
+  {\Huge}
+  [\vspace{2pt}{\color{bobrang}\titlerule[1.2pt]}]
+\titlespacing*{\chapter}{0pt}{-10pt}{24pt}
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{bobrang}}
+  {\S\,\thesection.}{0.6em}{}
+\titleformat{\subsection}
+  {\normalfont\large\bfseries\color{bobrang!85!black}}
+  {\thesubsection.}{0.6em}{}
+\titleformat{\subsubsection}
+  {\normalfont\normalsize\bfseries}
+  {}{0em}{}
+
+% ---------- Sahifa kolontitullari ----------
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\chaptermark}[1]{\markboth{\thechapter\ bob. #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\S\,\thesection.\ #1}}
+\fancyhead[LE]{\small\itshape\leftmark}
+\fancyhead[RO]{\small\itshape\rightmark}
+\fancyhead[LO,RE]{\small\scshape Anti-Landau}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% ---------- O'zbekcha nomlar ----------
+\addto\captionsenglish{%
+  \renewcommand{\contentsname}{Mundarija}%
+  \renewcommand{\chaptername}{bob}%
+  \renewcommand{\appendixname}{ilova}%
+  \renewcommand{\figurename}{Rasm}%
+  \renewcommand{\tablename}{Jadval}%
+  \renewcommand{\indexname}{Ko'rsatkich}%
+  \renewcommand{\bibname}{Adabiyotlar}%
+  \renewcommand{\proofname}{Isbot}%
+}
+
+% ---------- Teorema turidagi muhitlar ----------
+\theoremstyle{definition}
+\newtheorem{tarif}{Ta'rif}[section]
+\newtheorem{teorema}[tarif]{Teorema}
+\newtheorem{lemma}[tarif]{Lemma}
+\newtheorem{misol}[tarif]{Misol}
+\theoremstyle{remark}
+\newtheorem*{eslatma}{Eslatma}
+
+% ---------- Rangli qutilar (tcolorbox) ----------
+\usepackage[most]{tcolorbox}
+\tcbset{
+  antibox/.style={enhanced, breakable, arc=1.5mm, boxrule=0.6pt,
+    left=2.5mm, right=2.5mm, top=1.5mm, bottom=1.5mm,
+    fonttitle=\bfseries\small, before skip=9pt, after skip=9pt,
+    attach boxed title to top left={xshift=3mm,yshift=-2mm},
+    boxed title style={arc=1mm, boxrule=0pt}}
+}
+
+% 1) Paragraf boshidagi qisqacha mazmun
+\newtcolorbox{qisqacha}{antibox, colback=qisqarang!4, colframe=qisqarang,
+  coltitle=white, boxed title style={colback=qisqarang},
+  title={Bu paragrafda nima bor?}}
+
+% 2) Landau qisqa aytib o'tgan, biz ochib beradigan joy
+\newtcolorbox{ochib}[1][]{antibox, colback=ochrang!5, colframe=ochrang,
+  coltitle=white, boxed title style={colback=ochrang},
+  title={Landau tashlab ketgan qadam\ifx&#1&\else: #1\fi}}
+
+% 3) Fizik ma'no
+\newtcolorbox{manosi}[1][]{antibox, colback=manorang!5, colframe=manorang,
+  coltitle=white, boxed title style={colback=manorang},
+  title={Fizik ma'nosi\ifx&#1&\else: #1\fi}}
+
+% 4) Diqqat: tipik xato yoki nozik joy
+\newtcolorbox{diqqat}[1][]{antibox, colback=diqrang!4, colframe=diqrang,
+  coltitle=white, boxed title style={colback=diqrang},
+  title={Diqqat!\ifx&#1&\else\ #1\fi}}
+
+% 5) Tarixiy lavha
+\newtcolorbox{tarix}[1][]{antibox, colback=tarrang!6, colframe=tarrang,
+  coltitle=white, boxed title style={colback=tarrang},
+  title={Tarixiy lavha\ifx&#1&\else: #1\fi}}
+
+% 6) Paragraf oxiridagi asosiy formulalar
+\newtcolorbox{xulosa}{antibox, colback=xulrang!5, colframe=xulrang,
+  coltitle=white, boxed title style={colback=xulrang},
+  title={Eslab qoling: asosiy natijalar}}
+
+% 7) Masalalar (har paragrafda qaytadan raqamlanadi)
+\newtcolorbox[auto counter, number within=section]{masala}[1][]{antibox,
+  colback=masrang!4, colframe=masrang,
+  coltitle=white, boxed title style={colback=masrang},
+  title={Masala~\thetcbcounter\ifx&#1&\else\ (#1)\fi}}
+\newenvironment{yechim}
+  {\par\noindent{\bfseries\color{masrang}Yechim.}\ }
+  {\hfill{\color{masrang}$\blacktriangleleft$}\par\medskip}
+
+% 8) Mustaqil mashqlar
+\newtcolorbox{mashq}{antibox, colback=white, colframe=bobrang!60,
+  coltitle=white, boxed title style={colback=bobrang!70},
+  title={O'zingizni sinang}}
+
+% ---------- Qulay makroslar ----------
+\newcommand{\vb}[1]{\bm{#1}}                          % vektor
+\newcommand{\dd}{\mathrm{d}}                          % differensial
+\newcommand{\dv}[2]{\frac{\dd #1}{\dd #2}}            % to'liq hosila
+\newcommand{\pdv}[2]{\frac{\partial #1}{\partial #2}} % xususiy hosila
+\newcommand{\ppdv}[3]{\frac{\partial^2 #1}{\partial #2\,\partial #3}}
+\newcommand{\e}{\mathrm{e}}
+\newcommand{\iu}{\mathrm{i}}
+\newcommand{\const}{\mathrm{const}}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\avg}[1]{\overline{#1}}
+\newcommand{\eff}{\text{eff}}
+\newcommand{\rus}[1]{\foreignlanguage{russian}{#1}}
+% Paragraf sarlavhasidan keyin asl ruscha nomni ko'rsatish:
+\newcommand{\asl}[1]{\vspace*{-0.6em}\noindent{\small\color{tarrang}\itshape Asl nusxada: «\rus{#1}»}\par\medskip}
+\newcommand{\ie}{ya'ni}
+
+% ---------- Giperhavolalar (oxirida yuklanadi) ----------
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Anti-Landau. I tom: Mexanika},
+            pdfsubject={Landau-Lifshits nazariy fizika kursiga batafsil sharh}}

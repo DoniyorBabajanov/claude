@@ -1,0 +1,496 @@
+% =====================================================================
+\section{Eng kichik ta'sir prinsipi}
+\asl{§2. Принцип наименьшего действия}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Har bir mexanik sistema \emph{Lagranj funksiyasi} $L(q,\dot q,t)$ bilan tavsiflanadi.
+  \item \emph{Ta'sir} $S=\int_{t_1}^{t_2}L\,\dd t$ haqiqiy harakatda ekstremal (aniqrog'i,
+        statsionar) qiymatga ega --- bu \emph{eng kichik ta'sir prinsipi} (Gamilton prinsipi).
+  \item Shu prinsipdan \emph{Lagranj tenglamalari}
+        $\dfrac{\dd}{\dd t}\dfrac{\partial L}{\partial\dot q_i}-\dfrac{\partial L}{\partial q_i}=0$
+        keltirib chiqariladi --- bu paragrafning asosiy natijasi.
+  \item Lagranj funksiyasining ikkita muhim xossasi: \emph{additivlik} va
+        \emph{to'liq hosilagacha aniqlik}.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Prinsipning bayoni}
+
+Landau mexanikani bitta postulat ustiga quradi. Uni o'z so'zlarimiz bilan aytamiz.
+
+\begin{tcolorbox}[antibox, colback=bobrang!5, colframe=bobrang, title={Eng kichik ta'sir prinsipi (Gamilton prinsipi)}, coltitle=white, boxed title style={colback=bobrang}]
+Har bir mexanik sistemaga ma'lum bir funksiya
+\[
+  L(q_1,\dots,q_s,\ \dot q_1,\dots,\dot q_s,\ t)\equiv L(q,\dot q,t)
+\]
+mos keladi (\textbf{Lagranj funksiyasi}). Faraz qilaylik, $t_1$ va $t_2$ paytlarda
+sistema mos ravishda $q^{(1)}$ va $q^{(2)}$ holatlarda bo'lsin. U holda sistema bu ikki
+holat orasida shunday harakat qiladiki, ushbu integral
+\begin{equation}
+  S=\int_{t_1}^{t_2} L(q,\dot q,t)\,\dd t
+  \label{eq:2-S}
+\end{equation}
+(\textbf{ta'sir}) mumkin bo'lgan eng kichik qiymatni qabul qiladi.
+\end{tcolorbox}
+
+Bu bayonda uchta narsa diqqatga sazovor.
+
+\textbf{1. Taqqoslanayotgan obyektlar --- butun yo'llar.} Biz bir yo'lni boshqa yo'l bilan
+taqqoslaymiz. Ya'ni, $t_1$ dan $t_2$ gacha $q^{(1)}$ dan $q^{(2)}$ ga olib boradigan
+\emph{barcha} mumkin bo'lgan $q(t)$ funksiyalarni olamiz, har biri uchun $S$ sonini
+hisoblaymiz va eng kichigini tanlaymiz. Har bir funksiyaga son mos qo'yadigan $S[q]$
+kabi obyektlar \emph{funksionallar} deyiladi (\ref{ilova:variatsion}-ilovaga qarang).
+
+\textbf{2. Chegaralar qo'zg'almas.} Barcha taqqoslanayotgan yo'llar bir xil nuqtadan
+chiqib, bir xil nuqtaga, bir xil vaqtda keladi:
+\begin{equation}
+  q(t_1)=q^{(1)},\qquad q(t_2)=q^{(2)}.
+  \label{eq:2-chegara}
+\end{equation}
+
+\textbf{3. $L$ faqat $q$, $\dot q$ va $t$ ga bog'liq.} Nega $\ddot q$ yoki yuqori hosilalarga
+bog'liq emas?
+
+\begin{ochib}[nega $L$ ga $\ddot q$ kirmaydi]
+Landau buni bir jumla bilan izohlaydi: §1 ga ko'ra holat $q$ va $\dot q$ bilan to'liq
+aniqlanadi. Bog'liqlikni aniqroq ko'rsatamiz. Keyinroq ko'ramizki, $L(q,\dot q)$ dan
+kelib chiqadigan tenglamalar \emph{ikkinchi} tartibli. Agar $L$ ga $\ddot q$ kirsa
+(va u to'liq hosila ko'rinishida bo'lmasa), variatsiya tenglamalari
+\emph{to'rtinchi} tartibli bo'lib chiqadi (bu Ostrogradskiy natijasi):
+\[
+  \pdv{L}{q}-\dv{}{t}\pdv{L}{\dot q}+\frac{\dd^2}{\dd t^2}\pdv{L}{\ddot q}=0 .
+\]
+To'rtinchi tartibli tenglamani yechish uchun $q,\dot q,\ddot q,\dddot q$ berilishi kerak ---
+bu §1 dagi tajriba faktiga zid. Demak, determinizm prinsipi Lagranj funksiyasining
+argumentlarini cheklaydi.
+\end{ochib}
+
+\begin{diqqat}[«eng kichik» so'zi haqida]
+Prinsipning nomi biroz noaniq. Aslida haqiqiy yo'lda $S$ har doim ham \emph{minimum}
+bo'lavermaydi. To'g'ri bayon: haqiqiy yo'lda ta'sirning \emph{birinchi variatsiyasi nolga
+teng}, ya'ni $S$ \emph{statsionar}. Landau buni izohda aytadi: yo'lning yetarlicha kichik
+bo'laklari uchun bu haqiqatan minimum, butun yo'l uchun esa umuman olganda faqat ekstremum
+(aniqrog'i, statsionar nuqta). Harakat tenglamalarini keltirib chiqarish uchun faqat
+statsionarlik kerak, shuning uchun bu nozik joy natijaga ta'sir qilmaydi.
+Quyida, \ref{ss:2-minimum}-bandda biz minimum buziladigan aniq misolni ko'rsatamiz.
+\end{diqqat}
+
+\subsection{Variatsiya va Lagranj tenglamalarini keltirib chiqarish}
+
+Soddalik uchun avval bitta erkinlik darajasi ($s=1$) bo'lgan holni qaraymiz.
+
+Faraz qilaylik, $q=q(t)$ --- aynan $S$ ni minimal qiladigan funksiya (haqiqiy harakat).
+Uning yonidagi boshqa yo'lni
+\begin{equation}
+  \tilde q(t)=q(t)+\delta q(t)
+  \label{eq:2-qtilde}
+\end{equation}
+ko'rinishida yozamiz, bunda $\delta q(t)$ --- butun $[t_1,t_2]$ oraliqda kichik bo'lgan
+funksiya. U $q(t)$ ning \textbf{variatsiyasi} deyiladi. Barcha yo'llar bir xil chegaraviy
+qiymatlarga ega bo'lgani uchun \eqref{eq:2-chegara}:
+\begin{equation}
+  \delta q(t_1)=\delta q(t_2)=0 .
+  \label{eq:2-dq-chegara}
+\end{equation}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  \draw[-{Stealth}] (0,0) -- (8,0) node[below] {$t$};
+  \draw[-{Stealth}] (0,0) -- (0,4) node[left] {$q$};
+  \coordinate (A) at (1,1);
+  \coordinate (B) at (7,2.6);
+  \draw[very thick, bobrang] (A) .. controls (3,3.2) and (5,0.9) .. (B)
+    node[pos=0.55, below right, bobrang] {$q(t)$ --- haqiqiy yo'l};
+  \draw[thick, ochrang, dashed] (A) .. controls (2.6,4.1) and (5.4,1.6) .. (B)
+    node[pos=0.35, above left, ochrang] {$q(t)+\delta q(t)$};
+  \fill (A) circle (2pt) node[left] {$q^{(1)}$};
+  \fill (B) circle (2pt) node[right] {$q^{(2)}$};
+  \draw[dotted] (A) -- (1,0) node[below] {$t_1$};
+  \draw[dotted] (B) -- (7,0) node[below] {$t_2$};
+  \draw[{Stealth}-{Stealth}, diqrang] (4,1.93) -- (4,2.73) node[midway, right] {\small $\delta q$};
+\end{tikzpicture}
+\captionof{figure}{Haqiqiy yo'l va unga yaqin «solishtirma» yo'l. Chetki nuqtalarda $\delta q=0$.}
+\end{center}
+
+\textbf{1-qadam: ta'sirning o'zgarishi.} $q$ ni $q+\delta q$ ga almashtirganda $S$ ning
+o'zgarishi
+\begin{equation}
+  \Delta S=\int_{t_1}^{t_2} L(q+\delta q,\ \dot q+\delta\dot q,\ t)\,\dd t
+          -\int_{t_1}^{t_2} L(q,\dot q,t)\,\dd t .
+  \label{eq:2-DeltaS}
+\end{equation}
+
+\begin{ochib}[$\delta\dot q=\dv{}{t}\delta q$ --- variatsiya va hosila o'rin almashadi]
+\eqref{eq:2-DeltaS} da tezlikning variatsiyasi $\delta\dot q$ paydo bo'ldi. U nima?
+Solishtirma yo'l $\tilde q(t)=q(t)+\delta q(t)$; uning tezligi
+\[
+  \dot{\tilde q}(t)=\dv{}{t}\bigl[q(t)+\delta q(t)\bigr]=\dot q(t)+\dv{}{t}\delta q(t).
+\]
+Tezlikning variatsiyasi --- ikki yo'l tezliklarining farqi:
+\[
+  \delta\dot q\equiv\dot{\tilde q}-\dot q=\dv{}{t}\delta q .
+\]
+Demak, $\delta\dot q$ mustaqil kattalik emas: u $\delta q$ orqali to'liq aniqlanadi.
+Bu juda muhim --- aynan shu tufayli keyingi qadamda bo'laklab integrallash mumkin bo'ladi.
+\end{ochib}
+
+\textbf{2-qadam: Teylor qatori.} $\delta q$ va $\delta\dot q$ kichik bo'lgani uchun
+integral ostidagi ifodani ular bo'yicha qatorga yoyamiz:
+\[
+  L(q+\delta q,\dot q+\delta\dot q,t)=L(q,\dot q,t)+\pdv{L}{q}\delta q+\pdv{L}{\dot q}\delta\dot q
+   +O\bigl(\delta q^2,\ \delta q\,\delta\dot q,\ \delta\dot q^2\bigr).
+\]
+\textbf{Birinchi tartibli} hadlar to'plami \textbf{ta'sirning variatsiyasi} $\delta S$ deyiladi:
+\begin{equation}
+  \delta S=\int_{t_1}^{t_2}\left(\pdv{L}{q}\,\delta q+\pdv{L}{\dot q}\,\delta\dot q\right)\dd t .
+  \label{eq:2-dS1}
+\end{equation}
+$S$ minimum (yoki umuman statsionar) bo'lishining zaruriy sharti --- $\delta S=0$.
+Bu xuddi oddiy funksiya ekstremumida $f'(x)=0$ bo'lishiga o'xshaydi: agar $\delta S\ne0$
+bo'lsa, $\delta q$ ning ishorasini almashtirib ($\delta q\to-\delta q$, bunda $\delta S$
+ham ishorasini o'zgartiradi) $S$ ni kamaytirish mumkin bo'lar edi.
+
+\textbf{3-qadam: bo'laklab integrallash.} $\delta\dot q=\dd(\delta q)/\dd t$ ni qo'yamiz va
+ikkinchi hadni bo'laklab integrallaymiz ($\int u\,\dd v=uv-\int v\,\dd u$,
+$u=\partial L/\partial\dot q$, $v=\delta q$):
+\[
+  \int_{t_1}^{t_2}\pdv{L}{\dot q}\,\dv{\delta q}{t}\,\dd t
+  =\left[\pdv{L}{\dot q}\,\delta q\right]_{t_1}^{t_2}
+   -\int_{t_1}^{t_2}\delta q\,\dv{}{t}\pdv{L}{\dot q}\,\dd t .
+\]
+Demak,
+\begin{equation}
+  \delta S=\left[\pdv{L}{\dot q}\,\delta q\right]_{t_1}^{t_2}
+  +\int_{t_1}^{t_2}\left(\pdv{L}{q}-\dv{}{t}\pdv{L}{\dot q}\right)\delta q\,\dd t=0 .
+  \label{eq:2-dS2}
+\end{equation}
+
+\textbf{4-qadam: chegaraviy had yo'qoladi.} \eqref{eq:2-dq-chegara} ga ko'ra
+$\delta q(t_1)=\delta q(t_2)=0$, shuning uchun kvadrat qavsdagi had nolga teng. Qoladi:
+\begin{equation}
+  \int_{t_1}^{t_2}\left(\pdv{L}{q}-\dv{}{t}\pdv{L}{\dot q}\right)\delta q(t)\,\dd t=0 .
+  \label{eq:2-dS3}
+\end{equation}
+
+\textbf{5-qadam: asosiy lemma.} \eqref{eq:2-dS3} \emph{istalgan} $\delta q(t)$ uchun
+bajarilishi kerak. Bundan qavs ichidagi ifoda aynan nolga teng ekani kelib chiqadi.
+Landau buni «bu faqat qavs aynan nolga teng bo'lgandagina mumkin» deydi. Isbotlaymiz.
+
+\begin{lemma}[Variatsion hisobning asosiy lemmasi]\label{lem:asosiy}
+Agar $g(t)$ funksiya $[t_1,t_2]$ da uzluksiz bo'lsa va chetlarda nolga teng bo'lgan
+har qanday silliq $\eta(t)$ uchun $\int_{t_1}^{t_2}g(t)\eta(t)\,\dd t=0$ bo'lsa,
+u holda $[t_1,t_2]$ da $g(t)\equiv0$.
+\end{lemma}
+\begin{proof}
+Teskarisini faraz qilaylik: biror $\tau\in(t_1,t_2)$ nuqtada $g(\tau)\ne0$, aniqlik uchun
+$g(\tau)>0$. Uzluksizlik tufayli $\tau$ ning biror $(\tau-\varepsilon,\tau+\varepsilon)$
+atrofida ham $g(t)>0$. Endi $\eta(t)$ ni shunday tanlaymiz: shu atrofda
+$\eta(t)=(t-\tau+\varepsilon)^2(\tau+\varepsilon-t)^2>0$, tashqarida $\eta=0$
+(bu funksiya uzluksiz va uzluksiz hosilaga ega). U holda
+$\int g\eta\,\dd t=\int_{\tau-\varepsilon}^{\tau+\varepsilon}g\eta\,\dd t>0$,
+chunki integral ostidagi funksiya musbat. Bu shartga zid. Demak, $g\equiv0$.
+\end{proof}
+
+Lemmani $g=\partial L/\partial q-\frac{\dd}{\dd t}\partial L/\partial\dot q$ ga qo'llab,
+quyidagini olamiz:
+\begin{equation}
+  \boxed{\ \dv{}{t}\pdv{L}{\dot q}-\pdv{L}{q}=0\ }
+  \label{eq:2-lagranj1}
+\end{equation}
+
+\textbf{6-qadam: ko'p erkinlik darajalari.} $s>1$ bo'lsa, $s$ ta funksiya $q_i(t)$ ni
+mustaqil ravishda variatsiyalash mumkin. Xuddi shu hisob
+\[
+  \delta S=\int_{t_1}^{t_2}\sum_{i=1}^{s}\left(\pdv{L}{q_i}-\dv{}{t}\pdv{L}{\dot q_i}\right)\delta q_i\,\dd t=0
+\]
+ni beradi. Variatsiyalar \emph{mustaqil} bo'lgani uchun, masalan, $\delta q_2=\dots=\delta q_s=0$,
+$\delta q_1$ --- ixtiyoriy deb olish mumkin; unda yig'indidan faqat $i=1$ had qoladi va
+lemma $i=1$ uchun tenglamani beradi. Har bir $i$ uchun xuddi shunday qilib:
+\begin{equation}
+  \boxed{\ \dv{}{t}\pdv{L}{\dot q_i}-\pdv{L}{q_i}=0,\qquad i=1,2,\dots,s\ }
+  \label{eq:2-lagranj}
+\end{equation}
+
+Bular \textbf{Lagranj tenglamalari} (variatsion hisobda --- \emph{Eyler--Lagranj
+tenglamalari}) deyiladi. Landau kitobida bu (2.6) formula --- butun kitobdagi eng ko'p
+ishlatiladigan formula.
+
+\begin{diqqat}[mustaqil variatsiyalar]
+6-qadamdagi mulohaza faqat $q_i$ lar haqiqatan \emph{mustaqil} bo'lganda to'g'ri.
+Shuning uchun umumlashgan koordinatalar soni aynan erkinlik darajalari soniga teng bo'lishi
+kerak (§1). Agar biz ortiqcha koordinatalar olib, ular orasidagi bog'lanishni unutsak,
+noto'g'ri tenglamalar olamiz. (Bog'lanishli koordinatalar bilan ishlashning to'g'ri usuli ---
+Lagranj ko'paytuvchilari --- \ref{ilova:variatsion}-ilovada.)
+\end{diqqat}
+
+\subsection{Lagranj tenglamalari haqiqatan ikkinchi tartibli}
+
+Endi \eqref{eq:2-lagranj} §1 dagi \eqref{eq:1-harakat} ko'rinishiga ega ekanini tekshiramiz.
+$\partial L/\partial\dot q_i$ --- bu $q,\dot q,t$ ning funksiyasi. Uning to'liq vaqt bo'yicha
+hosilasini zanjir qoidasi bilan hisoblaymiz:
+\[
+  \dv{}{t}\pdv{L}{\dot q_i}
+  =\sum_{k=1}^{s}\ppdv{L}{\dot q_i}{\dot q_k}\,\ddot q_k
+  +\sum_{k=1}^{s}\ppdv{L}{\dot q_i}{q_k}\,\dot q_k
+  +\ppdv{L}{\dot q_i}{t}.
+\]
+Lagranj tenglamalari quyidagi ko'rinishni oladi:
+\begin{equation}
+  \sum_{k=1}^{s}W_{ik}\,\ddot q_k=\pdv{L}{q_i}-\sum_{k}\ppdv{L}{\dot q_i}{q_k}\dot q_k-\ppdv{L}{\dot q_i}{t},
+  \qquad W_{ik}\equiv\ppdv{L}{\dot q_i}{\dot q_k}.
+  \label{eq:2-W}
+\end{equation}
+Bu --- $\ddot q_k$ larga nisbatan chiziqli algebraik tenglamalar sistemasi. Agar
+$\det W_{ik}\ne0$ bo'lsa, undan $\ddot q_k$ ni $q,\dot q,t$ orqali bir qiymatli ifodalash
+mumkin --- aynan \eqref{eq:1-harakat} ko'rinish. Mexanikada $L$ odatda $\dot q$ bo'yicha
+kvadratik bo'ladi (§5), va $W_{ik}$ --- musbat aniqlangan «massa matritsasi», shuning uchun
+bu shart doim bajariladi.
+
+\begin{misol}
+$L=\dfrac{m\dot q^2}{2}-\dfrac{kq^2}{2}$ (garmonik ossillyator, §21). Hisoblaymiz:
+$\partial L/\partial\dot q=m\dot q$, $\dfrac{\dd}{\dd t}(m\dot q)=m\ddot q$,
+$\partial L/\partial q=-kq$. Lagranj tenglamasi: $m\ddot q+kq=0$.
+\end{misol}
+
+\subsection{Haqiqatan ham minimummi? Ikkita aniq misol}\label{ss:2-minimum}
+
+Bu band Landauda yo'q, lekin prinsipni «his qilish» uchun juda foydali.
+
+\paragraph{1. Og'irlik maydonida vertikal harakat.}
+Massasi $m$ bo'lgan zarra og'irlik maydonida vertikal harakatlanadi:
+$L=\tfrac12 m\dot z^2-mgz$. Chegaraviy shartlar: $z(0)=0$, $z(T)=0$ (zarra
+yuqoriga otilib, $T$ vaqtdan keyin qaytib tushadi). Lagranj tenglamasi
+$\ddot z=-g$, yechimi (chegaraviy shartlarni hisobga olib)
+\[
+  z_0(t)=\tfrac{g}{2}\,t\,(T-t).
+\]
+Endi solishtirma yo'llar oilasini olamiz: $z(t)=z_0(t)+\varepsilon\,\eta(t)$,
+$\eta(t)=\sin(\pi t/T)$ (chetlarda nol). Ta'sirni $\varepsilon$ ning funksiyasi sifatida
+hisoblaymiz:
+\[
+  S(\varepsilon)=\int_0^T\Bigl[\tfrac{m}{2}(\dot z_0+\varepsilon\dot\eta)^2-mg(z_0+\varepsilon\eta)\Bigr]\dd t
+  =S(0)+\varepsilon\underbrace{\int_0^T\bigl(m\dot z_0\dot\eta-mg\eta\bigr)\dd t}_{=\,\delta S/\varepsilon}
+   +\varepsilon^2\int_0^T\tfrac{m}{2}\dot\eta^2\,\dd t .
+\]
+$\varepsilon$ ga chiziqli had bo'laklab integrallashdan keyin
+$\int_0^T(-m\ddot z_0-mg)\eta\,\dd t=0$ bo'ladi --- chunki $z_0$ harakat tenglamasini
+qanoatlantiradi. Kvadratik had:
+$\int_0^T\frac m2\frac{\pi^2}{T^2}\cos^2\frac{\pi t}{T}\dd t=\frac{m\pi^2}{4T}$. Demak,
+\[
+  S(\varepsilon)=S(0)+\frac{m\pi^2}{4T}\,\varepsilon^2\ \ge\ S(0).
+\]
+Haqiqiy yo'l haqiqatan \emph{minimum} beradi. ($S(0)$ ni hisoblash qiyin emas:
+$S(0)=-mg^2T^3/24$.)
+
+\paragraph{2. Garmonik ossillyator: minimum buziladi.}
+Endi $L=\tfrac12m\dot q^2-\tfrac12kq^2$, $\omega^2=k/m$. Yuqoridagidek, haqiqiy yo'l $q_0$
+atrofida $q=q_0+\varepsilon\eta$ va $\eta(t_1)=\eta(t_2)=0$. $L$ kvadratik bo'lgani uchun
+yoyilma aniq:
+\[
+  S=S_0+\varepsilon^2\,\delta^2S,\qquad \delta^2S=\frac12\int_{t_1}^{t_2}\bigl(m\dot\eta^2-k\eta^2\bigr)\dd t
+\]
+(chiziqli had yana nol). $\tau=t_2-t_1$ va $\eta=\sin\bigl(\pi(t-t_1)/\tau\bigr)$ deb olamiz:
+\[
+  \delta^2S=\frac12\Bigl(m\frac{\pi^2}{\tau^2}\cdot\frac{\tau}{2}-k\frac{\tau}{2}\Bigr)
+  =\frac{m\tau}{4}\Bigl(\frac{\pi^2}{\tau^2}-\omega^2\Bigr).
+\]
+Agar $\tau<\pi/\omega$ (yarim davrdan qisqa vaqt) bo'lsa, $\delta^2S>0$ va bu yo'nalishda
+haqiqiy yo'l minimum. Agar $\tau>\pi/\omega$ bo'lsa, $\delta^2S<0$: shu $\eta$ bo'ylab
+siljisak, ta'sir \emph{kamayadi}! Demak, uzun vaqt oraliqlarida haqiqiy yo'l minimum emas,
+balki «egar nuqta». Ammo $\delta S=0$ baribir bajariladi --- harakat tenglamalari
+o'zgarmaydi.
+
+\begin{manosi}
+$\tau=\pi/\omega$ da nima bo'ladi? Ossillyatorda $q(t_1)=0$ nuqtadan chiqqan \emph{barcha}
+yechimlar $q=A\sin\omega(t-t_1)$, amplitudasidan qat'i nazar, yarim davrdan keyin yana
+$q=0$ ga qaytadi. Ya'ni, $q^{(1)}=q^{(2)}=0$ chegaraviy shartlarni cheksiz ko'p haqiqiy yo'l
+qanoatlantiradi va ularning hammasi bir xil ta'sirga ega. Bunday nuqta
+\emph{qo'shma nuqta} (kinetik fokus) deyiladi. Qo'shma nuqtadan o'tgandan keyin yo'l
+minimumlik xossasini yo'qotadi. Landau izohida aytilgan «yetarlicha kichik bo'laklar»
+aynan qo'shma nuqtagacha bo'lgan bo'laklardir.
+\end{manosi}
+
+\subsection{Lagranj funksiyasining additivligi}
+
+Endi Lagranj funksiyasining umumiy xossalariga o'tamiz.
+
+Faraz qilaylik, sistema ikki qismdan iborat: $A$ va $B$. Agar ular bir-biridan shunchalik
+uzoq bo'lsaki, o'zaro ta'sirni hisobga olmasa ham bo'lsa, har bir qism alohida o'z
+Lagranj funksiyasi $L_A$ va $L_B$ ga ega bo'ladi. Landau tasdiqlaydi: butun sistemaning
+Lagranj funksiyasi
+\begin{equation}
+  \lim L = L_A+L_B .
+  \label{eq:2-additiv}
+\end{equation}
+
+\begin{ochib}[nega aynan yig'indi?]
+Landau: «bu shuni ifodalaydiki, o'zaro ta'sirlashmaydigan qismlarning har biri uchun
+harakat tenglamalari boshqa qismga tegishli kattaliklarni o'z ichiga olmaydi».
+Bu tasdiqni tekshiramiz.
+
+\emph{Yig'indi holi.} $L=L_A(q_A,\dot q_A)+L_B(q_B,\dot q_B)$ bo'lsa,
+$\partial L/\partial q_A=\partial L_A/\partial q_A$,
+$\partial L/\partial\dot q_A=\partial L_A/\partial\dot q_A$ va $q_A$ uchun Lagranj
+tenglamasi faqat $L_A$ ni o'z ichiga oladi. $B$ hech qanday rol o'ynamaydi --- xuddi
+kerak bo'lgandek.
+
+\emph{Boshqa variant, masalan, ko'paytma.} $L=L_AL_B$ bo'lsin. Unda $q_A$ uchun
+\[
+  \dv{}{t}\Bigl(L_B\pdv{L_A}{\dot q_A}\Bigr)-L_B\pdv{L_A}{q_A}
+  =L_B\Bigl(\dv{}{t}\pdv{L_A}{\dot q_A}-\pdv{L_A}{q_A}\Bigr)+\dot L_B\pdv{L_A}{\dot q_A}=0 .
+\]
+Bu tenglamaga $B$ sistemaning holati ($L_B$ va $\dot L_B$ orqali) kirib qoldi:
+$A$ ning harakati uzoqdagi $B$ nima qilayotganiga bog'liq bo'lib chiqdi. Bu fizik
+ma'noga zid. Demak, mustaqil qismlar uchun aynan \emph{yig'indi} to'g'ri tanlov.
+\end{ochib}
+
+\paragraph{O'zgarmas ko'paytuvchi.} $L$ ni ixtiyoriy o'zgarmas $c\neq 0$ ga ko'paytirish
+harakat tenglamalarini o'zgartirmaydi: \eqref{eq:2-lagranj} ning chap tomoni ham $c$ ga
+ko'payadi, tenglama esa avvalgidek nolga teng. Bu --- Lagranj funksiyasidagi qandaydir
+erkinlik. Lekin additivlik bu erkinlikni cheklaydi: agar har bir alohida sistemaning $L$ ini
+\emph{turli} sonlarga ko'paytirsak, yig'indi \eqref{eq:2-additiv} buziladi (aniqrog'i,
+ta'sirlashuvchi sistemalar uchun tenglamalar o'zgaradi). Shuning uchun barcha sistemalarning
+$L$ i faqat \emph{bitta umumiy} o'zgarmasga ko'paytirilishi mumkin --- bu esa shunchaki
+fizik kattaliklarni o'lchash birliklarini tanlash erkinligidir.
+
+\subsection{To'liq hosilagacha aniqlik}
+
+Landau yana bir muhim xossani ko'rsatadi. Ikki Lagranj funksiyasi
+\begin{equation}
+  L'(q,\dot q,t)=L(q,\dot q,t)+\dv{}{t}f(q,t)
+  \label{eq:2-Lprime}
+\end{equation}
+bir xil harakat tenglamalarini beradi; bunda $f(q,t)$ --- koordinatalar va vaqtning
+ixtiyoriy funksiyasi.
+
+\textbf{1-isbot (ta'sir orqali).} $L'$ ga mos ta'sir:
+\[
+  S'=\int_{t_1}^{t_2}L'\,\dd t=\int_{t_1}^{t_2}L\,\dd t+\int_{t_1}^{t_2}\dv{f}{t}\dd t
+    =S+f\bigl(q^{(2)},t_2\bigr)-f\bigl(q^{(1)},t_1\bigr).
+\]
+Qo'shimcha had faqat chegaraviy qiymatlarga bog'liq, ular esa barcha solishtirma yo'llar
+uchun bir xil. Demak, $\delta S'=\delta S$ va $\delta S'=0$ sharti $\delta S=0$ sharti
+bilan bir xil.
+
+\begin{ochib}[2-isbot: bevosita hisob]
+$G\equiv\dfrac{\dd f}{\dd t}=\sum_k\pdv{f}{q_k}\dot q_k+\pdv{f}{t}$ ni Lagranj ifodasiga
+qo'yamiz va u aynan nol berishini ko'rsatamiz. Avval
+$\partial G/\partial\dot q_i=\partial f/\partial q_i$ (chunki $G$ da $\dot q_i$ faqat bitta
+hadda chiziqli qatnashadi). Bu $q,t$ ning funksiyasi; uning to'liq hosilasi
+\[
+  \dv{}{t}\pdv{G}{\dot q_i}=\sum_k\ppdv{f}{q_i}{q_k}\dot q_k+\ppdv{f}{q_i}{t}.
+\]
+Boshqa tomondan,
+\[
+  \pdv{G}{q_i}=\sum_k\ppdv{f}{q_k}{q_i}\dot q_k+\ppdv{f}{t}{q_i}.
+\]
+Aralash hosilalar tartibga bog'liq emas, shuning uchun
+$\dfrac{\dd}{\dd t}\dfrac{\partial G}{\partial\dot q_i}-\dfrac{\partial G}{\partial q_i}\equiv0$
+--- \emph{har qanday} $q(t)$ uchun, faqat haqiqiy harakat uchun emas. Demak, $L$ ga $G$ ni
+qo'shish Lagranj tenglamalariga hech narsa qo'shmaydi.
+\end{ochib}
+
+\begin{diqqat}[$f$ faqat $q$ va $t$ ga bog'liq bo'lishi kerak]
+Agar $f$ ga $\dot q$ ham kirsa, $\dd f/\dd t$ da $\ddot q$ paydo bo'ladi, va bunday
+$L'$ bizning sinfimizga ($L(q,\dot q,t)$) kirmaydi. Ammo, qiziq tomoni, bunday hadlar ham
+tenglamalarni o'zgartirmaydi, agar ular \emph{aniq} to'liq hosila bo'lsa (Masala~\ref{mas:2-qddot} ga qarang).
+\end{diqqat}
+
+\begin{manosi}
+Bu xossa keyingi paragraflarda hal qiluvchi rol o'ynaydi. §4 da erkin zarraning Lagranj
+funksiyasi aynan shu xossa yordamida topiladi: Galiley almashtirishida $L$ o'zgarmasligi
+shart emas, u faqat \emph{to'liq hosilaga} o'zgarishi kerak. Bundan tashqari, Lagranj
+funksiyasi \emph{yagona emasligi} ko'rinib turibdi: bitta fizik sistemaga cheksiz ko'p
+Lagranj funksiyasi mos keladi. Kvant mexanikasida va elektrodinamikada bu erkinlik
+«kalibrlash erkinligi» bilan bog'liq.
+\end{manosi}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Lagranj funksiyasi $L=\e^{\gamma t}\left(\dfrac{m\dot q^2}{2}-\dfrac{kq^2}{2}\right)$,
+$\gamma>0$ o'zgarmas, bo'lgan sistemaning harakat tenglamasini toping. Natijani izohlang.
+\end{masala}
+\begin{yechim}
+$\partial L/\partial\dot q=m\e^{\gamma t}\dot q$, uning to'liq hosilasi
+$\dfrac{\dd}{\dd t}(m\e^{\gamma t}\dot q)=m\e^{\gamma t}(\ddot q+\gamma\dot q)$.
+$\partial L/\partial q=-k\e^{\gamma t}q$. Lagranj tenglamasi, $\e^{\gamma t}\ne0$ ga
+qisqartirgandan keyin:
+\[
+  m\ddot q+m\gamma\dot q+kq=0 .
+\]
+Bu --- \emph{so'nuvchi} ossillyator tenglamasi (§25). Demak, ishqalanishni ham ba'zan
+vaqtga oshkor bog'liq Lagranj funksiyasi orqali yozish mumkin. Lekin bunday $L$ yopiq
+sistemani tavsiflamaydi: unda vaqt bir jinsli emas ($L$ oshkor ravishda $t$ ga bog'liq),
+va §6 da ko'ramizki, energiya saqlanmaydi.
+\end{yechim}
+
+\begin{masala}
+$L_1=\dot q^2+q\dot q$ va $L_2=\dot q^2$ bir xil tenglama berishini ikki usulda ko'rsating.
+\end{masala}
+\begin{yechim}
+\emph{1-usul.} $q\dot q=\dfrac{\dd}{\dd t}\bigl(\tfrac12q^2\bigr)$ --- to'liq hosila,
+$f=q^2/2$. \eqref{eq:2-Lprime} ga ko'ra tenglamalar bir xil.
+\emph{2-usul.} $L_1$ uchun: $\partial L_1/\partial\dot q=2\dot q+q$,
+$\dfrac{\dd}{\dd t}(2\dot q+q)=2\ddot q+\dot q$; $\partial L_1/\partial q=\dot q$.
+Tenglama: $2\ddot q+\dot q-\dot q=2\ddot q=0$. $L_2$ uchun ham $2\ddot q=0$. Bir xil.
+\end{yechim}
+
+\begin{masala}\label{mas:2-qddot}
+$L'=-\dfrac{m}{2}q\ddot q$ va $L=\dfrac{m}{2}\dot q^2$ bir xil fizikani tavsiflashini ko'rsating.
+\end{masala}
+\begin{yechim}
+$\dfrac{\dd}{\dd t}(q\dot q)=\dot q^2+q\ddot q$, demak $-\tfrac m2q\ddot q
+=\tfrac m2\dot q^2-\tfrac m2\dfrac{\dd}{\dd t}(q\dot q)$. Ya'ni $L'=L+\dfrac{\dd}{\dd t}F$,
+$F=-\tfrac m2q\dot q$. Ta'sirlar faqat chegaraviy had
+$F(t_2)-F(t_1)=-\tfrac m2\bigl[q\dot q\bigr]_{t_1}^{t_2}$ ga farq qiladi. Bu had $\dot q$
+ga bog'liq, $\dot q$ esa chetlarda qayd qilinmagan --- shuning uchun bu yerda chegarada
+$\delta\dot q=0$ ni ham talab qilish kerak. Shu talab bilan $L'$ uchun Ostrogradskiy
+tenglamasi $\partial L'/\partial q+\frac{\dd^2}{\dd t^2}\partial L'/\partial\ddot q
+=-\tfrac m2\ddot q-\tfrac m2\ddot q=-m\ddot q=0$ --- erkin zarra tenglamasi.
+Xulosa: $\ddot q$ Lagranj funksiyasiga faqat «niqoblangan to'liq hosila» sifatida kirishi
+mumkin; bunda yangi fizika yo'q.
+\end{yechim}
+
+\begin{masala}
+Tekislikdagi ikki nuqtani tutashtiruvchi eng qisqa chiziq to'g'ri chiziq ekanini
+variatsion prinsip yordamida isbotlang.
+\end{masala}
+\begin{yechim}
+$y(x)$ egri chiziqning uzunligi $\ell[y]=\int_{x_1}^{x_2}\sqrt{1+y'^2}\,\dd x$.
+Bu \eqref{eq:2-S} ko'rinishidagi funksional, faqat «vaqt» rolini $x$, «koordinata» rolini $y$,
+«Lagranj funksiyasi» rolini $\mathcal L(y,y')=\sqrt{1+y'^2}$ o'ynaydi.
+$\partial\mathcal L/\partial y=0$, $\partial\mathcal L/\partial y'=y'/\sqrt{1+y'^2}$.
+Eyler--Lagranj tenglamasi: $\dfrac{\dd}{\dd x}\dfrac{y'}{\sqrt{1+y'^2}}=0$, ya'ni
+$y'/\sqrt{1+y'^2}=\const$, bundan $y'=\const$, $y=ax+b$ --- to'g'ri chiziq.
+Bu misol variatsion prinsip faqat mexanikaga xos emasligini ko'rsatadi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Ta'sir: $S=\displaystyle\int_{t_1}^{t_2}L(q,\dot q,t)\,\dd t$;
+        haqiqiy harakatda $\delta S=0$ (chetlarda $\delta q=0$).
+  \item Lagranj tenglamalari:
+        $\displaystyle\dv{}{t}\pdv{L}{\dot q_i}-\pdv{L}{q_i}=0$, $i=1,\dots,s$.
+  \item Mustaqil qismlar uchun $L=L_A+L_B$.
+  \item $L$ va $L+\dfrac{\dd f(q,t)}{\dd t}$ ekvivalent; $L$ va $cL$ ham ekvivalent.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item $L=\tfrac12\dot q^2-V(q)$ uchun Lagranj tenglamasini yozing. Javob: $\ddot q=-V'(q)$.
+\item $L=\dfrac{\dot q^2}{2q^2}$ uchun harakat tenglamasini toping va yeching.
+      (Ishora: $u=\ln q$ almashtirishi.)
+\item Erkin zarra uchun $L_1=\dot q^2$ va $L_2=\dot q^4$ ikkalasi ham $\ddot q=0$ beradi
+      (tekshiring!), lekin ular to'liq hosilaga farq qilmaydi. Bu §4 dagi
+      $L=mv^2/2$ ni keltirib chiqarishga qanday ta'sir qiladi? (Ishora: §4 da qo'shimcha
+      ravishda Galiley invariantligi va additivlik talab qilinadi.)
+\item Ossillyator uchun $\tau=t_2-t_1$ ni $2\pi/\omega$ ga teng qilib oling va
+      $\delta^2S<0$ bo'ladigan solishtirma yo'l toping.
+\end{enumerate}
+\end{mashq}

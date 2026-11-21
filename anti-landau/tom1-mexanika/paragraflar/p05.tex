@@ -1,0 +1,469 @@
+% =====================================================================
+\section{Moddiy nuqtalar sistemasining Lagranj funksiyasi}
+\asl{§5. Функция Лагранжа системы материальных точек}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item O'zaro ta'sirlashuvchi zarralar sistemasi uchun $L=T-U$: kinetik energiya
+        minus potensial energiya.
+  \item Bundan \emph{Nyuton tenglamalari} $m_a\dot{\vb v}_a=-\partial U/\partial\vb r_a$ kelib chiqadi.
+  \item Umumlashgan koordinatalarda $T=\frac12\sum a_{ik}(q)\dot q_i\dot q_k$.
+  \item Tashqi maydondagi sistema: $L=T-U(q,t)$.
+  \item Masalalar: qo'sh mayatnik, harakatlanuvchi osilish nuqtali mayatniklar,
+        markazdan qochma regulyator.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Yopiq sistema: \texorpdfstring{$L=T-U$}{L=T-U}}
+
+Endi zarralar bir-biri bilan ta'sirlashadigan, lekin boshqa jismlar ta'sir qilmaydigan
+sistemani qaraymiz. Bunday sistema \textbf{yopiq} sistema deyiladi. Landau tasdiqlaydi:
+zarralar orasidagi o'zaro ta'sirni erkin zarralar Lagranj funksiyasiga \eqref{eq:4-Lsum}
+koordinatalarning ma'lum funksiyasini qo'shish orqali tavsiflash mumkin:
+\begin{equation}
+  \boxed{\ L=\sum_a\frac{m_av_a^2}{2}-U(\vb r_1,\vb r_2,\dots)\ }
+  \label{eq:5-L}
+\end{equation}
+Bu yerda $T=\sum m_av_a^2/2$ --- \textbf{kinetik energiya}, $U$ --- \textbf{potensial energiya}.
+
+\begin{ochib}[bu ko'rinish qayerdan kelib chiqadi?]
+Landau \eqref{eq:5-L} ni deyarli postulat sifatida beradi. Uning asoslarini
+qisqacha sanab o'tamiz.
+\begin{enumerate}
+  \item \emph{Additivlik:} zarralar uzoqlashganda o'zaro ta'sir yo'qolishi va $L$
+        erkin zarralar yig'indisiga o'tishi kerak. Demak, o'zaro ta'sir --- qo'shimcha had.
+  \item \emph{Nima uchun faqat koordinatalarga bog'liq?} Bu --- tajriba fakti va klassik
+        (norelyativistik) mexanikaning farazi. Tezlikka bog'liq o'zaro ta'sirlar ham bor
+        (masalan, magnit maydondagi zaryad, II tom), lekin ular yopiq sistemalardagi
+        oddiy kuchlar uchun kerak emas.
+  \item \emph{Nima uchun minus ishora?} Bu shunchaki kelishuv: $U$ ni shunday
+        belgilaymizki, §6 da saqlanuvchi energiya $E=T+U$ ko'rinishida chiqsin.
+  \item \emph{Galiley invariantligi:} $U$ faqat zarralar orasidagi masofalarga
+        (aniqrog'i, $\vb r_a-\vb r_b$ farqlarga) bog'liq bo'lsa, Galiley almashtirishida
+        $U$ o'zgarmaydi, $T$ esa to'liq hosilaga o'zgaradi (§4). Demak, \eqref{eq:5-L}
+        Galiley prinsipini qanoatlantiradi.
+\end{enumerate}
+\end{ochib}
+
+\paragraph{O'zaro ta'sirning bir lahzaliligi.} $U$ ning bir paytdagi koordinatalarga
+bog'liqligi shuni anglatadiki, bitta zarraning siljishi boshqa barcha zarralarga
+\emph{shu ondayoq} ta'sir qiladi. Ya'ni ta'sir cheksiz tezlik bilan tarqaladi.
+Bu --- absolyut vaqt (§3) bilan uzviy bog'liq: agar ta'sir chekli tezlik bilan tarqalsa,
+bu tezlik turli inersial sistemalarda turlicha bo'lar edi (Galiley tezliklarni qo'shish
+qoidasi bo'yicha), bu esa nisbiylik prinsipiga zid. Relyativistik nazariyada bu ziddiyat
+butunlay boshqacha hal qilinadi.
+
+\paragraph{Vaqtning qaytarilishi.} \eqref{eq:5-L} $t\to-t$ almashtirishda o'zgarmaydi:
+$U$ ga vaqt kirmaydi, $T$ esa tezliklarning \emph{kvadratlari}ga bog'liq
+($\vb v\to-\vb v$ da $v^2$ o'zgarmaydi). Demak, agar biror harakat mumkin bo'lsa,
+teskari tomonga «kinoni orqaga aylantirib» olingan harakat ham mumkin. Klassik
+mexanikada barcha harakatlar \textbf{qaytar}.
+
+\subsection{Nyuton tenglamalari}
+
+\eqref{eq:5-L} ni Lagranj tenglamalariga qo'yamiz. Har bir zarra uchun uchta Dekart
+koordinatasi bor; vektor ko'rinishda:
+\[
+  \pdv{L}{\vb v_a}=m_a\vb v_a,\qquad \pdv{L}{\vb r_a}=-\pdv{U}{\vb r_a}.
+\]
+(Eslatma: $\partial T/\partial\vb v_a$ da faqat $a$-zarraning hadi qatnashadi,
+$\partial(m_av_a^2/2)/\partial\vb v_a=m_a\vb v_a$.) Lagranj tenglamasi:
+\begin{equation}
+  \boxed{\ m_a\dv{\vb v_a}{t}=-\pdv{U}{\vb r_a}\ }
+  \label{eq:5-nyuton}
+\end{equation}
+Bular \textbf{Nyuton tenglamalari}. O'ng tomondagi vektor
+\begin{equation}
+  \vb F_a=-\pdv{U}{\vb r_a}
+  \label{eq:5-F}
+\end{equation}
+$a$-zarraga ta'sir qiluvchi \textbf{kuch} deyiladi. Kuch ham, $U$ kabi, faqat koordinatalarga
+bog'liq, tezliklarga emas. Demak, \eqref{eq:5-nyuton} da tezlanishlar faqat koordinatalarning
+funksiyasi.
+
+\begin{manosi}
+Endi Nyutonning ikkinchi qonuni $m\vb a=\vb F$ ham \emph{keltirib chiqarildi}.
+Landau sxemasida u asosiy qonun emas, balki eng kichik ta'sir prinsipi va
+Galiley simmetriyasining natijasi. Bu yondashuvning amaliy afzalligi: $L$ --- bitta
+skalyar funksiya; uni istalgan koordinatalarda yozib, tenglamalarni mexanik ravishda
+olish mumkin. Nyuton usulida esa har bir masalada kuchlarni (jumladan, bog'lanish
+reaksiya kuchlarini) vektor ko'rinishda topish kerak.
+\end{manosi}
+
+\begin{diqqat}
+$U$ \emph{additiv o'zgarmas} aniqligida aniqlangan: $U\to U+C$ tenglamalarni
+o'zgartirmaydi (bu to'liq hosila $\dd(-Ct)/\dd t$ ning xususiy holi). Odatda $U$ ni
+zarralar orasidagi masofa cheksizlikka intilganda nolga intiladigan qilib tanlaymiz.
+\end{diqqat}
+
+\subsection{Umumlashgan koordinatalarda}
+
+Dekart koordinatalari o'rniga ixtiyoriy umumlashgan koordinatalar ishlatmoqchimiz.
+Zarralarning Dekart koordinatalari ularning funksiyasi:
+\[
+  x_a=f_a(q_1,\dots,q_s)
+\]
+(bu yerda $x_a$ deganda barcha zarralarning barcha Dekart koordinatalari tushuniladi;
+indeks $a$ $1$ dan $3N$ gacha). Tezliklar:
+\[
+  \dot x_a=\sum_k\pdv{f_a}{q_k}\dot q_k .
+\]
+
+\begin{ochib}[kinetik energiyaning umumlashgan koordinatalardagi ko'rinishi]
+$T=\frac12\sum_am_a\dot x_a^2$ ga qo'yamiz. Kvadrat --- yig'indini o'zi bilan ko'paytirish:
+\[
+  \dot x_a^2=\Bigl(\sum_i\pdv{f_a}{q_i}\dot q_i\Bigr)\Bigl(\sum_k\pdv{f_a}{q_k}\dot q_k\Bigr)
+  =\sum_{i,k}\pdv{f_a}{q_i}\pdv{f_a}{q_k}\dot q_i\dot q_k .
+\]
+Demak,
+\begin{equation}
+  T=\frac12\sum_{i,k}a_{ik}(q)\,\dot q_i\dot q_k,\qquad
+  a_{ik}(q)=\sum_am_a\pdv{f_a}{q_i}\pdv{f_a}{q_k}.
+  \label{eq:5-aik}
+\end{equation}
+Xossalar:
+\begin{itemize}
+  \item $a_{ik}=a_{ki}$ --- simmetrik (ta'rifdan ko'rinib turibdi);
+  \item $a_{ik}$ faqat koordinatalarga bog'liq (tezliklarga emas);
+  \item $T>0$ har qanday $\dot q\ne0$ da, ya'ni $a_{ik}$ \emph{musbat aniqlangan}
+        kvadratik forma (chunki $T$ --- musbat hadlar yig'indisi).
+\end{itemize}
+\end{ochib}
+
+Yopiq sistemaning Lagranj funksiyasi umumlashgan koordinatalarda:
+\begin{equation}
+  L=\frac12\sum_{i,k}a_{ik}(q)\,\dot q_i\dot q_k-U(q).
+  \label{eq:5-Lq}
+\end{equation}
+
+\begin{diqqat}[umumlashgan koordinatalarda tenglamalar «Nyutoncha» emas]
+\eqref{eq:5-Lq} uchun Lagranj tenglamasi
+\[
+  \sum_ka_{ik}\ddot q_k+\sum_{k,l}\Bigl(\pdv{a_{ik}}{q_l}-\frac12\pdv{a_{kl}}{q_i}\Bigr)\dot q_k\dot q_l
+  =-\pdv{U}{q_i}
+\]
+(tekshirib ko'ring!). Chap tomonda tezliklarga kvadratik bog'liq qo'shimcha hadlar bor ---
+masalan, qutb koordinatalaridagi «markazdan qochma» $-mr\dot\varphi^2$ (§4 dagi masala).
+Bu hadlar kuch emas, koordinatalarning egriligidan kelib chiqadi.
+\end{diqqat}
+
+\subsection{Tashqi maydondagi sistema}
+
+Endi \emph{yopiq bo'lmagan} sistema $A$ ni qaraylik: u boshqa sistema $B$ bilan
+ta'sirlashadi, va $B$ ning harakati \emph{oldindan berilgan} (masalan, $B$ juda katta va
+$A$ ning ta'siri uni deyarli siljitmaydi). Bu holda «$A$ sistema $B$ hosil qilgan tashqi
+maydonda harakatlanadi» deymiz.
+
+\begin{ochib}[tashqi maydondagi Lagranj funksiyasi]
+$A+B$ birgalikda yopiq sistema, uning Lagranj funksiyasi
+\[
+  L=T_A(q_A,\dot q_A)-U(q_A,q_B)+T_B(q_B,\dot q_B).
+\]
+$B$ ning harakati ma'lum: $q_B=q_B(t)$. Uni qo'yamiz:
+\begin{itemize}
+  \item $T_B(q_B(t),\dot q_B(t))$ --- vaqtning \emph{ma'lum} funksiyasi. Har qanday
+        $\phi(t)$ funksiya biror $F(t)=\int\phi\,\dd t$ ning to'liq hosilasi, shuning uchun
+        bu hadni tashlab yuborish mumkin (§2).
+  \item $U(q_A,q_B(t))$ --- $q_A$ va $t$ ning funksiyasiga aylanadi.
+\end{itemize}
+Natija:
+\begin{equation}
+  L_A=T_A(q_A,\dot q_A)-U(q_A,t).
+  \label{eq:5-LA}
+\end{equation}
+\end{ochib}
+
+Demak, tashqi maydondagi sistemaning Lagranj funksiyasi odatdagi ko'rinishga ega, faqat
+potensial energiya vaqtga oshkor ravishda bog'liq bo'lishi mumkin. Xususan, tashqi
+maydondagi bitta zarra uchun
+\begin{equation}
+  L=\frac{mv^2}{2}-U(\vb r,t),\qquad m\dot{\vb v}=-\pdv{U}{\vb r}.
+  \label{eq:5-tashqi}
+\end{equation}
+Agar maydon \textbf{bir jinsli} bo'lsa, ya'ni kuch barcha nuqtalarda bir xil $\vb F$ bo'lsa,
+\begin{equation}
+  U=-\vb F\cdot\vb r .
+  \label{eq:5-birjinsli}
+\end{equation}
+(Tekshirish: $-\partial U/\partial\vb r=\vb F$.) Masalan, og'irlik maydoni:
+$\vb F=m\vb g$, $U=-m\vb g\cdot\vb r=mgz$ ($z$ o'qi yuqoriga).
+
+\paragraph{Bog'lanishlar va reaksiya kuchlari.} Agar sistemada bog'lanishlar bo'lsa
+(qattiq sterjenlar, iplar, sirtlar), Nyuton usulida noma'lum reaksiya kuchlarini kiritish
+kerak bo'ladi. Lagranj usulida esa biz shunchaki bog'lanishlarni avtomatik qanoatlantiruvchi
+umumlashgan koordinatalarni tanlaymiz, va reaksiya kuchlari tenglamalarda umuman paydo
+bo'lmaydi (ideal bog'lanishlar ish bajarmaydi). Bu --- Lagranj usulining eng katta amaliy
+afzalligi. Quyidagi masalalar buni yaqqol ko'rsatadi.
+
+\paragraph{Lagranj funksiyasini tuzish retsepti.}
+\begin{enumerate}[label=\textbf{\arabic*.}]
+  \item Erkinlik darajalari sonini aniqlang va umumlashgan koordinatalarni tanlang.
+  \item Har bir zarraning Dekart koordinatalarini $q$ (va kerak bo'lsa $t$) orqali yozing.
+  \item Ularni vaqt bo'yicha differensiallab, $v_a^2$ ni hisoblang; $T=\sum m_av_a^2/2$.
+  \item Potensial energiyani $q$ orqali yozing.
+  \item $L=T-U$; faqat vaqtga bog'liq hadlarni va to'liq hosilalarni tashlab, soddalashtiring.
+\end{enumerate}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+Quyidagi masalalarda bir jinsli og'irlik maydonidagi sistemalarning Lagranj funksiyasini
+topamiz ($g$ --- erkin tushish tezlanishi). Hamma joyda $y$ o'qi \emph{pastga} yo'nalgan,
+shuning uchun $U=-mgy$.
+
+\begin{masala}[tekis qo'sh mayatnik]
+Uzunligi $l_1$ bo'lgan ipga $m_1$ massali yuk osilgan, unga esa uzunligi $l_2$ bo'lgan
+ipda $m_2$ yuk osilgan. Harakat bir vertikal tekislikda. Lagranj funksiyasini toping.
+\end{masala}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  \fill[pattern=north east lines] (-1.2,0) rectangle (1.2,0.2);
+  \draw[thick] (-1.2,0) -- (1.2,0);
+  \coordinate (O) at (0,0);
+  \coordinate (A) at ({1.8*sin(30)},{-1.8*cos(30)});
+  \coordinate (B) at ($(A)+({1.6*sin(55)},{-1.6*cos(55)})$);
+  \draw[dashed] (O) -- (0,-1.9);
+  \draw[dashed] (A) -- ($(A)+(0,-1.4)$);
+  \draw[thick] (O) -- (A) node[midway,left] {$l_1$};
+  \draw[thick] (A) -- (B) node[midway,below left] {$l_2$};
+  \fill[bobrang] (A) circle (4pt) node[right=3pt] {$m_1$};
+  \fill[ochrang] (B) circle (4pt) node[right=3pt] {$m_2$};
+  \draw (0,-0.7) arc[start angle=-90,end angle=-60,radius=0.7]; \node at (0.18,-0.95) {\small $\varphi_1$};
+  \draw ($(A)+(0,-0.6)$) arc[start angle=-90,end angle=-35,radius=0.6]; \node at ($(A)+(0.3,-0.85)$) {\small $\varphi_2$};
+  \draw[-{Stealth}] (1.7,0) -- (2.5,0) node[right] {$x$};
+  \draw[-{Stealth}] (1.7,0) -- (1.7,-0.8) node[below] {$y$};
+\end{tikzpicture}
+\captionof{figure}{Tekis qo'sh mayatnik.}
+\end{center}
+
+\begin{yechim}
+\emph{1. Koordinatalar.} $s=2$; umumlashgan koordinatalar --- iplarning vertikal bilan
+hosil qilgan burchaklari $\varphi_1,\varphi_2$.
+
+\emph{2. Birinchi yuk.} $x_1=l_1\sin\varphi_1$, $y_1=l_1\cos\varphi_1$. Tezligi
+$v_1^2=l_1^2\dot\varphi_1^2$ (aylana bo'ylab harakat), shuning uchun
+\[
+  T_1=\tfrac12m_1l_1^2\dot\varphi_1^2,\qquad U_1=-m_1gl_1\cos\varphi_1 .
+\]
+
+\emph{3. Ikkinchi yuk.} $x_2=l_1\sin\varphi_1+l_2\sin\varphi_2$,
+$y_2=l_1\cos\varphi_1+l_2\cos\varphi_2$. Differensiallaymiz:
+\[
+  \dot x_2=l_1\cos\varphi_1\,\dot\varphi_1+l_2\cos\varphi_2\,\dot\varphi_2,\qquad
+  \dot y_2=-l_1\sin\varphi_1\,\dot\varphi_1-l_2\sin\varphi_2\,\dot\varphi_2 .
+\]
+Kvadratlar yig'indisi:
+\begin{align*}
+  v_2^2&=l_1^2\dot\varphi_1^2(\cos^2\varphi_1+\sin^2\varphi_1)+l_2^2\dot\varphi_2^2(\cos^2\varphi_2+\sin^2\varphi_2)\\
+       &\quad+2l_1l_2\dot\varphi_1\dot\varphi_2(\cos\varphi_1\cos\varphi_2+\sin\varphi_1\sin\varphi_2)\\
+       &=l_1^2\dot\varphi_1^2+l_2^2\dot\varphi_2^2+2l_1l_2\cos(\varphi_1-\varphi_2)\,\dot\varphi_1\dot\varphi_2 .
+\end{align*}
+$U_2=-m_2g(l_1\cos\varphi_1+l_2\cos\varphi_2)$.
+
+\emph{4. Natija.} $L=T_1+T_2-U_1-U_2$:
+\[
+  \boxed{L=\frac{m_1+m_2}{2}l_1^2\dot\varphi_1^2+\frac{m_2}{2}l_2^2\dot\varphi_2^2
+  +m_2l_1l_2\cos(\varphi_1-\varphi_2)\,\dot\varphi_1\dot\varphi_2
+  +(m_1+m_2)gl_1\cos\varphi_1+m_2gl_2\cos\varphi_2}
+\]
+
+\emph{5. Qo'shimcha (Landauda yo'q): harakat tenglamalari.}
+$\varphi_1$ uchun:
+$\partial L/\partial\dot\varphi_1=(m_1+m_2)l_1^2\dot\varphi_1+m_2l_1l_2\cos(\varphi_1-\varphi_2)\dot\varphi_2$,
+\[
+  (m_1+m_2)l_1^2\ddot\varphi_1+m_2l_1l_2\cos(\varphi_1-\varphi_2)\ddot\varphi_2
+  +m_2l_1l_2\sin(\varphi_1-\varphi_2)\dot\varphi_2^2+(m_1+m_2)gl_1\sin\varphi_1=0 .
+\]
+(Bu yerda $\frac{\dd}{\dd t}\cos(\varphi_1-\varphi_2)$ dan chiqqan
+$-m_2l_1l_2\sin(\varphi_1-\varphi_2)(\dot\varphi_1-\dot\varphi_2)\dot\varphi_2$ had
+\[
+  \pdv{L}{\varphi_1}=-m_2l_1l_2\sin(\varphi_1-\varphi_2)\,\dot\varphi_1\dot\varphi_2-(m_1+m_2)gl_1\sin\varphi_1
+\]
+dagi birinchi had bilan qisman qisqaradi.) Xuddi shunday $\varphi_2$ uchun:
+\[
+  m_2l_2^2\ddot\varphi_2+m_2l_1l_2\cos(\varphi_1-\varphi_2)\ddot\varphi_1
+  -m_2l_1l_2\sin(\varphi_1-\varphi_2)\dot\varphi_1^2+m_2gl_2\sin\varphi_2=0 .
+\]
+Bu tenglamalar nochiziqli va umumiy holda analitik yechilmaydi (qo'sh mayatnik ---
+xaotik sistemaning klassik namunasi). Kichik tebranishlar §23 da yechiladi.
+\end{yechim}
+
+\begin{masala}[osilish nuqtasi harakatlana oladigan mayatnik]
+$m_2$ massali tekis mayatnikning osilish nuqtasi $m_1$ massali jism bo'lib, u gorizontal
+to'g'ri chiziq bo'ylab erkin (ishqalanishsiz) harakatlana oladi. Lagranj funksiyasini toping.
+\end{masala}
+\begin{yechim}
+$s=2$: $m_1$ ning koordinatasi $x$ va og'ish burchagi $\varphi$.
+$m_1$: $(x,0)$, $T_1=\tfrac12m_1\dot x^2$, $U_1=0$.
+$m_2$: $(x+l\sin\varphi,\ l\cos\varphi)$, tezligi
+$\bigl(\dot x+l\cos\varphi\,\dot\varphi,\ -l\sin\varphi\,\dot\varphi\bigr)$,
+\[
+  v_2^2=\dot x^2+2l\dot x\dot\varphi\cos\varphi+l^2\dot\varphi^2 .
+\]
+$U_2=-m_2gl\cos\varphi$. Natija:
+\[
+  \boxed{L=\frac{m_1+m_2}{2}\dot x^2+\frac{m_2}{2}\bigl(l^2\dot\varphi^2+2l\dot x\dot\varphi\cos\varphi\bigr)+m_2gl\cos\varphi}
+\]
+$x$ siklik koordinata ($L$ ga faqat $\dot x$ kiradi) --- bu §7 da gorizontal impuls
+saqlanishiga olib keladi; masala §14 da oxirigacha integrallanadi.
+\end{yechim}
+
+\begin{masala}[osilish nuqtasi berilgan qonun bilan harakatlanadigan mayatnik]
+Massasi $m$, uzunligi $l$ bo'lgan tekis mayatnikning osilish nuqtasi:
+(a) radiusi $a$ bo'lgan vertikal aylana bo'ylab o'zgarmas $\gamma$ burchak tezlik bilan
+harakatlanadi;
+(b) gorizontal yo'nalishda $a\cos\gamma t$ qonun bilan tebranadi;
+(c) vertikal yo'nalishda $a\cos\gamma t$ qonun bilan tebranadi.
+Har bir holda Lagranj funksiyasini toping.
+\end{masala}
+\begin{yechim}
+Bu yerda osilish nuqtasining harakati \emph{berilgan}, ya'ni u «tashqi maydon» rolini
+o'ynaydi (\eqref{eq:5-LA} ga qarang). $s=1$, koordinata $\varphi$. Har bir holda
+$L$ da vaqtning ma'lum funksiyalari va to'liq hosilalar paydo bo'ladi --- ularni tashlaymiz.
+Bu masalaning asosiy «hiylasi» --- qaysi hadni qanday qilib to'liq hosilaga aylantirish.
+
+\textbf{(a)} Osilish nuqtasi: $(a\cos\gamma t,\ -a\sin\gamma t)$. Yuk:
+\[
+  x=a\cos\gamma t+l\sin\varphi,\qquad y=-a\sin\gamma t+l\cos\varphi .
+\]
+Tezlik: $\dot x=-a\gamma\sin\gamma t+l\cos\varphi\,\dot\varphi$,
+$\dot y=-a\gamma\cos\gamma t-l\sin\varphi\,\dot\varphi$.
+\[
+  v^2=a^2\gamma^2+l^2\dot\varphi^2+2a\gamma l\dot\varphi\,(\sin\varphi\cos\gamma t-\cos\varphi\sin\gamma t)
+     =a^2\gamma^2+l^2\dot\varphi^2+2a\gamma l\dot\varphi\sin(\varphi-\gamma t).
+\]
+$U=-mgy=-mgl\cos\varphi+mga\sin\gamma t$. Shunday qilib,
+\[
+  L=\frac{ml^2\dot\varphi^2}{2}+mla\gamma\,\dot\varphi\sin(\varphi-\gamma t)+mgl\cos\varphi
+   +\underbrace{\frac{ma^2\gamma^2}{2}-mga\sin\gamma t}_{\text{faqat }t\text{ ga bog'liq --- tashlaymiz}} .
+\]
+Ikkinchi hadni o'zgartiramiz. E'tibor bering:
+\[
+  \dv{}{t}\bigl[\cos(\varphi-\gamma t)\bigr]=-\sin(\varphi-\gamma t)\,(\dot\varphi-\gamma),
+\]
+ya'ni
+$\dot\varphi\sin(\varphi-\gamma t)=-\dfrac{\dd}{\dd t}\cos(\varphi-\gamma t)+\gamma\sin(\varphi-\gamma t)$.
+To'liq hosilani tashlab:
+\[
+  \boxed{L=\frac{ml^2\dot\varphi^2}{2}+mla\gamma^2\sin(\varphi-\gamma t)+mgl\cos\varphi}
+\]
+
+\textbf{(b)} $x=a\cos\gamma t+l\sin\varphi$, $y=l\cos\varphi$.
+$\dot x=-a\gamma\sin\gamma t+l\cos\varphi\,\dot\varphi$, $\dot y=-l\sin\varphi\,\dot\varphi$.
+\[
+  v^2=l^2\dot\varphi^2-2a\gamma l\sin\gamma t\cos\varphi\,\dot\varphi+a^2\gamma^2\sin^2\gamma t .
+\]
+O'rta hadni o'zgartiramiz:
+$\dfrac{\dd}{\dd t}(\sin\gamma t\sin\varphi)=\gamma\cos\gamma t\sin\varphi+\sin\gamma t\cos\varphi\,\dot\varphi$,
+demak
+$-\sin\gamma t\cos\varphi\,\dot\varphi=-\dfrac{\dd}{\dd t}(\sin\gamma t\sin\varphi)+\gamma\cos\gamma t\sin\varphi$.
+Natija:
+\[
+  \boxed{L=\frac{ml^2\dot\varphi^2}{2}+mla\gamma^2\cos\gamma t\,\sin\varphi+mgl\cos\varphi}
+\]
+
+\textbf{(c)} $x=l\sin\varphi$, $y=a\cos\gamma t+l\cos\varphi$.
+$\dot y=-a\gamma\sin\gamma t-l\sin\varphi\,\dot\varphi$,
+\[
+  v^2=l^2\dot\varphi^2+2a\gamma l\sin\gamma t\sin\varphi\,\dot\varphi+a^2\gamma^2\sin^2\gamma t .
+\]
+$\dfrac{\dd}{\dd t}(\sin\gamma t\cos\varphi)=\gamma\cos\gamma t\cos\varphi-\sin\gamma t\sin\varphi\,\dot\varphi$
+dan foydalanamiz. $U=-mgl\cos\varphi-mga\cos\gamma t$. Natija:
+\[
+  \boxed{L=\frac{ml^2\dot\varphi^2}{2}+mla\gamma^2\cos\gamma t\,\cos\varphi+mgl\cos\varphi}
+\]
+\end{yechim}
+
+\begin{manosi}
+(b) va (c) natijalarni quyidagicha tushunish mumkin. Tebranuvchi osilish nuqtasi bilan
+bog'langan sanoq sistemasi noinersial; unda yukka qo'shimcha «inersiya kuchi»
+$-m\ddot{\vb r}_0$ ta'sir qiladi, bunda $\vb r_0$ --- osilish nuqtasi. Masalan, (c) da
+$\ddot y_0=-a\gamma^2\cos\gamma t$, ya'ni effektiv og'irlik kuchi $m(g+a\gamma^2\cos\gamma t)$.
+Haqiqatan, (c) dagi $L$ ni $\frac{ml^2\dot\varphi^2}{2}+ml\,(g+a\gamma^2\cos\gamma t)\cos\varphi$
+ko'rinishida yozish mumkin --- «tebranuvchi og'irlik»dagi mayatnik. Bu sistema §27 da
+(parametrik rezonans) va §30 da (Kapitsa mayatnigi) muhim rol o'ynaydi.
+\end{manosi}
+
+\begin{masala}[markazdan qochma regulyator]
+Sistema quyidagicha tuzilgan: vertikal o'qdagi qo'zg'almas $A$ nuqtaga uzunligi $a$
+bo'lgan ikkita sterjen sharnir bilan biriktirilgan, ularning uchlarida $m_1$ massali
+yuklar bor. Yuklarga yana uzunligi $a$ bo'lgan ikki sterjen biriktirilgan, ularning
+pastki uchlari $m_2$ massali muftaga ulangan; mufta vertikal o'q bo'ylab sirpana oladi.
+Butun sistema vertikal o'q atrofida o'zgarmas $\Omega$ burchak tezlik bilan aylantiriladi.
+Sterjenlar massasiz. Lagranj funksiyasini toping.
+\end{masala}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  \draw[dashed] (0,0.6) -- (0,-3.6);
+  \coordinate (A) at (0,0);
+  \coordinate (L) at ({-1.6*sin(40)},{-1.6*cos(40)});
+  \coordinate (R) at ({1.6*sin(40)},{-1.6*cos(40)});
+  \coordinate (M) at (0,{-3.2*cos(40)});
+  \draw[thick] (A) -- (L) -- (M) -- (R) -- (A);
+  \fill[black] (A) circle (2pt) node[above right] {$A$};
+  \fill[bobrang] (L) circle (4pt) node[left=3pt] {$m_1$};
+  \fill[bobrang] (R) circle (4pt) node[right=3pt] {$m_1$};
+  \fill[ochrang] ($(M)+(-0.18,-0.12)$) rectangle ($(M)+(0.18,0.12)$);
+  \node[right=5pt] at (M) {$m_2$};
+  \node at (0.55,-0.45) {$a$};
+  \draw (0,-0.7) arc[start angle=-90,end angle=-50,radius=0.7]; \node at (0.2,-0.95) {\small $\theta$};
+  \draw[-{Stealth},thick,diqrang] (0.5,0.45) arc[start angle=-30,end angle=210,x radius=0.55,y radius=0.18];
+  \node[diqrang] at (0.95,0.55) {$\Omega$};
+\end{tikzpicture}
+\captionof{figure}{Markazdan qochma regulyator.}
+\end{center}
+
+\begin{yechim}
+$s=1$; koordinata --- sterjen va vertikal orasidagi burchak $\theta$.
+
+\emph{Yuklar $m_1$.} Har bir yuk o'qdan $a\sin\theta$ masofada, $A$ dan $a\cos\theta$
+pastda. Uning tezligi ikki qismdan iborat: (i) $\theta$ o'zgarishi tufayli sterjen
+tekisligida, aylana bo'ylab, kattaligi $a\dot\theta$; (ii) o'q atrofidagi aylanish tufayli,
+aylanish tekisligiga perpendikulyar, kattaligi $\Omega\cdot a\sin\theta$. Ular o'zaro
+perpendikulyar, shuning uchun $v_1^2=a^2\dot\theta^2+a^2\Omega^2\sin^2\theta$.
+(Buni sferik koordinatalardagi $v^2=\dot r^2+r^2\dot\theta^2+r^2\sin^2\theta\,\dot\varphi^2$
+formulasidan $r=a$, $\dot\varphi=\Omega$ deb ham olish mumkin.)
+
+\emph{Mufta $m_2$.} O'qda yotadi, $A$ dan $2a\cos\theta$ pastda. U aylanmaydi
+(aniqrog'i, o'qda yotgani uchun aylanish uning tezligiga hissa qo'shmaydi), tezligi
+$|\frac{\dd}{\dd t}(2a\cos\theta)|=2a\sin\theta\,|\dot\theta|$.
+
+\emph{Kinetik energiya:}
+\[
+  T=2\cdot\frac{m_1}{2}a^2(\dot\theta^2+\Omega^2\sin^2\theta)+\frac{m_2}{2}\,4a^2\sin^2\theta\,\dot\theta^2 .
+\]
+\emph{Potensial energiya:} $U=-2m_1ga\cos\theta-m_2g\cdot2a\cos\theta$.
+\[
+  \boxed{L=m_1a^2\bigl(\dot\theta^2+\Omega^2\sin^2\theta\bigr)+2m_2a^2\dot\theta^2\sin^2\theta+2ga(m_1+m_2)\cos\theta}
+\]
+E'tibor bering: $m_1a^2\Omega^2\sin^2\theta$ had tezlikka bog'liq emas va «potensial
+energiya» rolini o'ynaydi (ishorasi teskari). U markazdan qochma kuchni tavsiflaydi: aylanish
+yuklarni o'qdan uzoqlashtirishga intiladi. Muvozanat burchagi va kichik tebranishlar
+§21 masalalarida topiladi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Yopiq sistema: $L=\sum\frac{m_av_a^2}{2}-U(\vb r_1,\vb r_2,\dots)$.
+  \item Nyuton tenglamalari: $m_a\dot{\vb v}_a=\vb F_a=-\partial U/\partial\vb r_a$.
+  \item Umumlashgan koordinatalar: $L=\frac12\sum a_{ik}(q)\dot q_i\dot q_k-U(q)$.
+  \item Tashqi maydon: $L=T-U(q,t)$; bir jinsli maydon $U=-\vb F\cdot\vb r$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Qiya tekislik bo'ylab sirpanuvchi brusok, qiya tekislikning o'zi esa gorizontal
+      stol ustida ishqalanishsiz harakatlana oladi. Lagranj funksiyasini tuzing.
+\item Radiusi $R$ bo'lgan, vertikal o'q atrofida $\Omega$ burchak tezlik bilan
+      aylanayotgan halqa bo'ylab munchoq sirpanadi. Lagranj funksiyasi:
+      $L=\frac m2R^2(\dot\theta^2+\Omega^2\sin^2\theta)+mgR\cos\theta$. Buni keltirib
+      chiqaring.
+\item Masala~5.1 dagi tenglamalarni $m_2\to0$ limitda tekshiring. Nima uchun
+      birinchi mayatnik oddiy mayatnikka aylanadi?
+\end{enumerate}
+\end{mashq}

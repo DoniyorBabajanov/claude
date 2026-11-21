@@ -1,0 +1,297 @@
+% =====================================================================
+\section{Erkin moddiy nuqtaning Lagranj funksiyasi}
+\asl{§4. Функция Лагранжа свободной материальной точки}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Galiley nisbiylik prinsipidan erkin zarra uchun $L=\dfrac{mv^2}{2}$ ekanini keltirib
+        chiqaramiz. Bu paragraf --- Landau uslubining eng chiroyli namunasi.
+  \item \emph{Massa} tushunchasi paydo bo'ladi va u nima uchun musbat ekani ko'rsatiladi.
+  \item $v^2$ ning Dekart, silindrik va sferik koordinatalardagi ifodalari.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Galiley invariantligidan $L=\mathrm{const}\cdot v^2$ gacha}
+
+§3 da erkin zarra uchun $L=L(v^2)$ ekanini topdik. Endi Galiley nisbiylik prinsipini
+qo'llaymiz: $L$ ning \emph{aniq} ko'rinishi barcha inersial sistemalarda bir xil bo'lishi
+kerak, aks holda harakat tenglamalari turlicha bo'lar edi.
+
+\begin{diqqat}[Nozik joy: «bir xil» degani «to'liq hosilagacha bir xil»]
+Galiley prinsipi Lagranj funksiyasining o'zi o'zgarmasligini talab qilmaydi. U faqat
+\emph{harakat tenglamalari} o'zgarmasligini talab qiladi. §2 ga ko'ra, Lagranj funksiyalari
+to'liq hosilaga farq qilsa, tenglamalar bir xil. Demak, Galiley almashtirishida
+$L$ ko'pi bilan koordinata va vaqt funksiyasining to'liq hosilasiga o'zgarishi mumkin.
+\end{diqqat}
+
+\textbf{1-qadam: cheksiz kichik almashtirish.} $K$ sistema boshqa inersial sistema $K'$ ga
+nisbatan cheksiz kichik $\boldsymbol\varepsilon$ tezlik bilan harakatlansin. U holda
+$\vb v'=\vb v+\boldsymbol\varepsilon$. $K'$ dagi Lagranj funksiyasi:
+\[
+  L'=L(v'^2)=L\bigl(v^2+2\vb v\cdot\boldsymbol\varepsilon+\varepsilon^2\bigr).
+\]
+$\varepsilon$ cheksiz kichik bo'lgani uchun $\varepsilon^2$ ni tashlaymiz va
+Teylor qatoriga yoyamiz (birinchi tartibgacha):
+\begin{equation}
+  L(v'^2)=L(v^2)+\pdv{L}{(v^2)}\,2\vb v\cdot\boldsymbol\varepsilon .
+  \label{eq:4-infinitezimal}
+\end{equation}
+
+\textbf{2-qadam: qo'shimcha had to'liq hosila bo'lishi kerak.}
+Landau aytadi: ikkinchi had vaqt bo'yicha to'liq hosila bo'lishi uchun u $\vb v$ ga
+\emph{chiziqli} bog'liq bo'lishi kerak; demak, $\partial L/\partial v^2$ tezlikka
+bog'liq emas. Bu yerda juda ko'p narsa bitta jumlaga siqilgan. Ochamiz.
+
+\begin{ochib}[nega $\partial L/\partial v^2$ o'zgarmas bo'lishi kerak]
+Koordinata va vaqtning ixtiyoriy funksiyasi $f(\vb r,t)$ ning to'liq hosilasi
+\[
+  \dv{f}{t}=\pdv{f}{\vb r}\cdot\vb v+\pdv{f}{t}
+\]
+--- bu \emph{tezlikka chiziqli} funksiya (ozod had va $\vb v$ ga proporsional had).
+\eqref{eq:4-infinitezimal} dagi qo'shimcha had
+\[
+  \delta L=2\,g(v^2)\,\vb v\cdot\boldsymbol\varepsilon,\qquad g\equiv\pdv{L}{(v^2)},
+\]
+shu ko'rinishga ega bo'lishi kerak. Agar $g$ tezlikka bog'liq bo'lsa (masalan, $g=v^2$),
+$\delta L=2v^2(\vb v\cdot\boldsymbol\varepsilon)$ tezlikning kubik funksiyasi bo'ladi va
+uni $\dd f/\dd t$ ko'rinishida yozib bo'lmaydi. $g$ koordinatalarga va vaqtga ham bog'liq
+emas (chunki $L=L(v^2)$). Demak, yagona imkoniyat --- $g=\const$. U holda
+\[
+  \delta L=2g\,\vb v\cdot\boldsymbol\varepsilon=\dv{}{t}\bigl(2g\,\vb r\cdot\boldsymbol\varepsilon\bigr),
+\]
+--- haqiqatan to'liq hosila, $f=2g\,\vb r\cdot\boldsymbol\varepsilon$.
+\end{ochib}
+
+$\partial L/\partial(v^2)=\const$ dan $L=a\,v^2$ ($+$ o'zgarmas, uni tashlab yuborish mumkin,
+chunki u ham to'liq hosila: $c=\dd(ct)/\dd t$). O'zgarmas $a$ ni $m/2$ ko'rinishida yozish
+qabul qilingan:
+\begin{equation}
+  \boxed{\ L=\frac{mv^2}{2}\ }
+  \label{eq:4-L}
+\end{equation}
+$m$ --- moddiy nuqtaning \textbf{massasi}.
+
+\textbf{3-qadam: chekli almashtirish uchun tekshirish.} Biz faqat cheksiz kichik
+almashtirishdan foydalandik. Natija chekli $\vb V$ uchun ham to'g'ri ekanini ko'rsatamiz.
+$\vb v'=\vb v+\vb V$:
+\begin{equation}
+  L'=\frac{mv'^2}{2}=\frac{m(\vb v+\vb V)^2}{2}=\frac{mv^2}{2}+m\vb v\cdot\vb V+\frac{mV^2}{2}
+  =L+\dv{}{t}\Bigl(m\vb r\cdot\vb V+\frac{mV^2}{2}t\Bigr).
+  \label{eq:4-chekli}
+\end{equation}
+Oxirgi tenglikda $\vb V$ o'zgarmas va $\dot{\vb r}=\vb v$ ekanidan foydalandik.
+Qo'shimcha had to'liq hosila --- Galiley prinsipi bajariladi.
+
+\begin{manosi}
+Fizikada kam uchraydigan holat: biz $L$ ning ko'rinishini \emph{tajribasiz}, faqat
+simmetriyadan topdik. Erkin zarraning kinetik energiyasi aynan $mv^2/2$ ekanligi
+Galiley prinsipining matematik natijasi. Agar biz boshqa simmetriyadan (Lorents
+invariantlik) boshlasak, $L=-mc^2\sqrt{1-v^2/c^2}$ chiqadi (II tom, §8);
+$v\ll c$ da u $-mc^2+mv^2/2$ ga yaqinlashadi, ya'ni o'zgarmas had aniqligida
+\eqref{eq:4-L} bilan ustma-ust tushadi.
+\end{manosi}
+
+\begin{diqqat}
+§2 oxiridagi mashqlarda ko'rganimizdek, $L=\dot q^4$ ham erkin harakat tenglamasini beradi.
+Nega uni rad etamiz? Chunki u Galiley invariant emas: $(\vb v+\boldsymbol\varepsilon)^4
+\approx v^4+4v^2\,\vb v\cdot\boldsymbol\varepsilon$, qo'shimcha had esa to'liq hosila emas
+(kubik). Bitta zarra uchun bu hech narsani buzmaydi, lekin ta'sirlashuvchi zarralar
+sistemasida (§5) Galiley invariantligi buziladi.
+\end{diqqat}
+
+\subsection{Massaning additivligi va musbatligi}
+
+\textbf{Sistemaga o'tish.} O'zaro ta'sirlashmaydigan zarralar sistemasi uchun, additivlik
+(§2) bo'yicha,
+\begin{equation}
+  L=\sum_a\frac{m_av_a^2}{2}.
+  \label{eq:4-Lsum}
+\end{equation}
+Landau ta'kidlaydi: massa tushunchasi faqat additivlik bilan birga real ma'noga ega bo'ladi.
+Bitta zarra uchun $L$ ni o'zgarmasga ko'paytirish mumkin, ya'ni $m$ ixtiyoriy.
+Ammo sistemada barcha $L$ larni \emph{bir xil} songa ko'paytirish mumkin, shuning uchun
+faqat massalar \emph{nisbati} fizik ma'noga ega; massalarning o'zi esa birliklar tanlashga
+bog'liq (masalan, kilogramm etaloni).
+
+\textbf{Massa manfiy bo'lishi mumkin emas.} Landau: haqiqiy harakatda $S$ minimal; $m<0$
+bo'lsa, ta'sir istalgancha katta manfiy qiymatlar qabul qila olar edi, ya'ni minimumga ega
+bo'lmas edi.
+
+\begin{ochib}[$m<0$ da ta'sirning quyidan chegaralanmaganligi]
+Erkin zarra $t=0$ da $x=0$ da, $t=\tau$ da $x=0$ da bo'lsin. Solishtirma yo'l sifatida
+«$D$ masofagacha borib qaytish»ni olamiz: $[0,\tau/2]$ da tezlik $2D/\tau$, $[\tau/2,\tau]$
+da $-2D/\tau$. Ta'sir:
+\[
+  S=\int_0^\tau\frac{m\dot x^2}{2}\dd t=\frac m2\left(\frac{2D}{\tau}\right)^2\tau=\frac{2mD^2}{\tau}.
+\]
+$m>0$ da $S\ge0$ va minimum $S=0$ yo'lda ($D=0$, ya'ni joyida turish) erishiladi --- bu
+haqiqatan erkin zarraning haqiqiy harakati. $m<0$ da esa $D\to\infty$ da $S\to-\infty$:
+minimum yo'q, ya'ni prinsip ma'nosini yo'qotadi. Demak, $m>0$.
+\end{ochib}
+
+\subsection{\texorpdfstring{$v^2$}{v2} turli koordinatalarda}
+
+Ko'p masalalarda Dekart koordinatalari noqulay. $v^2$ ni ixtiyoriy koordinatalarda yozish
+uchun yoy elementi $\dd l$ dan foydalanamiz:
+\begin{equation}
+  v^2=\left(\frac{\dd l}{\dd t}\right)^2=\frac{\dd l^2}{\dd t^2},
+  \label{eq:4-v2dl}
+\end{equation}
+ya'ni $\dd l^2$ ni topib, uni $\dd t^2$ ga bo'lish kifoya.
+
+\paragraph{Dekart koordinatalari.} $\dd l^2=\dd x^2+\dd y^2+\dd z^2$,
+\begin{equation}
+  L=\frac m2\bigl(\dot x^2+\dot y^2+\dot z^2\bigr).
+  \label{eq:4-dekart}
+\end{equation}
+
+\paragraph{Silindrik koordinatalar $(r,\varphi,z)$.} $x=r\cos\varphi$, $y=r\sin\varphi$, $z=z$.
+
+\begin{ochib}[silindrik koordinatalarda $\dd l^2$]
+Differensiallaymiz:
+\[
+  \dd x=\cos\varphi\,\dd r-r\sin\varphi\,\dd\varphi,\qquad
+  \dd y=\sin\varphi\,\dd r+r\cos\varphi\,\dd\varphi .
+\]
+Kvadratga oshirib qo'shamiz:
+\begin{align*}
+  \dd x^2+\dd y^2&=(\cos^2\varphi+\sin^2\varphi)\dd r^2
+   +r^2(\sin^2\varphi+\cos^2\varphi)\dd\varphi^2\\
+  &\quad+2r\,\dd r\,\dd\varphi\,(-\cos\varphi\sin\varphi+\sin\varphi\cos\varphi)
+  =\dd r^2+r^2\dd\varphi^2 .
+\end{align*}
+Aralash had qisqardi --- bu silindrik koordinatalar \emph{ortogonal} ekanligining natijasi.
+\end{ochib}
+
+Demak, $\dd l^2=\dd r^2+r^2\dd\varphi^2+\dd z^2$ va
+\begin{equation}
+  L=\frac m2\bigl(\dot r^2+r^2\dot\varphi^2+\dot z^2\bigr).
+  \label{eq:4-silindrik}
+\end{equation}
+
+\paragraph{Sferik koordinatalar $(r,\theta,\varphi)$.}
+$x=r\sin\theta\cos\varphi$, $y=r\sin\theta\sin\varphi$, $z=r\cos\theta$.
+
+\begin{ochib}[sferik koordinatalarda $\dd l^2$: geometrik usul]
+Koordinatalardan bittasini o'zgartirib, qolganlarini qayd qilsak, nuqta uchta o'zaro
+perpendikulyar yo'nalishda siljiydi:
+\begin{itemize}
+  \item $r\to r+\dd r$: radius bo'ylab, siljish $\dd r$;
+  \item $\theta\to\theta+\dd\theta$: radiusi $r$ bo'lgan meridian bo'ylab, siljish $r\,\dd\theta$;
+  \item $\varphi\to\varphi+\dd\varphi$: radiusi $r\sin\theta$ bo'lgan parallel (kenglik
+        aylanasi) bo'ylab, siljish $r\sin\theta\,\dd\varphi$.
+\end{itemize}
+Uchala yo'nalish o'zaro perpendikulyar bo'lgani uchun Pifagor teoremasi bo'yicha
+$\dd l^2=\dd r^2+r^2\dd\theta^2+r^2\sin^2\theta\,\dd\varphi^2$.
+
+\emph{Algebraik tekshirish.} Silindrik koordinatalarga o'xshash: avval $\rho=r\sin\theta$,
+$z=r\cos\theta$ deb, $(\rho,z)$ tekislikda qutb koordinatalari ekanini ko'ramiz:
+$\dd\rho^2+\dd z^2=\dd r^2+r^2\dd\theta^2$. So'ng silindrik formula
+$\dd l^2=\dd\rho^2+\rho^2\dd\varphi^2+\dd z^2$ ga qo'yamiz:
+$\dd l^2=\dd r^2+r^2\dd\theta^2+r^2\sin^2\theta\,\dd\varphi^2$.
+\end{ochib}
+
+\begin{equation}
+  L=\frac m2\bigl(\dot r^2+r^2\dot\theta^2+r^2\sin^2\theta\,\dot\varphi^2\bigr).
+  \label{eq:4-sferik}
+\end{equation}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.25]
+  \draw[-{Stealth}] (0,0) -- (0,2.6) node[left] {$z$};
+  \draw[-{Stealth}] (0,0) -- (2.6,-0.2) node[right] {$y$};
+  \draw[-{Stealth}] (0,0) -- (-1.3,-1.2) node[below left] {$x$};
+  \coordinate (P) at (1.5,1.6);
+  \coordinate (Q) at (1.5,-0.55);
+  \draw[thick, bobrang] (0,0) -- (P) node[midway, above left] {$r$};
+  \fill[ochrang] (P) circle (1.6pt);
+  \draw[dashed] (P) -- (Q);
+  \draw[dashed] (0,0) -- (Q);
+  \draw (0,0.55) arc[start angle=90, end angle=47, radius=0.55];
+  \node at (0.22,0.72) {$\theta$};
+  \draw (-0.42,-0.39) arc[start angle=223, end angle=340, radius=0.57];
+  \node at (0.1,-0.75) {$\varphi$};
+  \draw[-{Stealth},diqrang,thick] (P) -- ($(P)!0.45!($(P)+(1.5,1.6)$)$) node[right] {\small $\dd r$};
+  \draw[-{Stealth},manorang,thick] (P) -- ++(0.55,-0.5) node[right] {\small $r\,\dd\theta$};
+  \draw[-{Stealth},masrang,thick] (P) -- ++(-0.6,0.18) node[left] {\small $r\sin\theta\,\dd\varphi$};
+\end{tikzpicture}
+\captionof{figure}{Sferik koordinatalar va uchta o'zaro perpendikulyar elementar siljish.}
+\end{center}
+
+\paragraph{Umumiy holat.} Agar $\vb r=\vb r(q_1,q_2,q_3)$ bo'lsa,
+$\dd\vb r=\sum_i\frac{\partial\vb r}{\partial q_i}\dd q_i$ va
+\begin{equation}
+  \dd l^2=\sum_{i,k}g_{ik}\,\dd q_i\,\dd q_k,\qquad
+  g_{ik}=\pdv{\vb r}{q_i}\cdot\pdv{\vb r}{q_k}.
+  \label{eq:4-metrika}
+\end{equation}
+$g_{ik}$ --- \emph{metrik tenzor}. Ortogonal koordinatalarda u diagonal:
+silindrikda $g=\mathrm{diag}(1,r^2,1)$, sferikda $g=\mathrm{diag}(1,r^2,r^2\sin^2\theta)$.
+Bu formula §5 dagi kinetik energiyaning umumiy ko'rinishiga to'g'ridan-to'g'ri olib keladi.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Erkin zarraning silindrik koordinatalardagi Lagranj tenglamalarini yozing va ular
+to'g'ri chiziqli harakatni tavsiflashini tekshiring.
+\end{masala}
+\begin{yechim}
+\eqref{eq:4-silindrik} dan:
+\begin{align*}
+  r:&\quad \dv{}{t}(m\dot r)-mr\dot\varphi^2=0\ \Rightarrow\ \ddot r=r\dot\varphi^2,\\
+  \varphi:&\quad \dv{}{t}(mr^2\dot\varphi)=0\ \Rightarrow\ r^2\dot\varphi=\const\equiv h,\\
+  z:&\quad \ddot z=0 .
+\end{align*}
+Erkin zarra tekislikda, masalan $y=b$ to'g'ri chiziq bo'ylab $x=vt$ bilan harakatlansin.
+Unda $r^2=v^2t^2+b^2$, $\varphi=\arctan(b/vt)$,
+$\dot\varphi=-\dfrac{bv}{v^2t^2+b^2}$, $r^2\dot\varphi=-bv=\const$ --- ikkinchi tenglama
+bajariladi. Birinchisi: $r=\sqrt{v^2t^2+b^2}$, $\ddot r=\dfrac{b^2v^2}{(v^2t^2+b^2)^{3/2}}$,
+$r\dot\varphi^2=\dfrac{b^2v^2}{(v^2t^2+b^2)^{3/2}}$ --- teng. Demak, to'g'ri chiziq
+qutb koordinatalarida murakkab ko'rinadi, ammo $\ddot r=r\dot\varphi^2$ «markazdan qochma
+tezlanish» --- faqat koordinatalarning egriligidan kelib chiqqan effekt, kuch emas.
+\end{yechim}
+
+\begin{masala}
+Parabolik koordinatalar $\xi,\eta,\varphi$ quyidagicha kiritiladi:
+$x=\sqrt{\xi\eta}\cos\varphi$, $y=\sqrt{\xi\eta}\sin\varphi$, $z=\tfrac12(\xi-\eta)$.
+Erkin zarraning Lagranj funksiyasini shu koordinatalarda yozing (bu natija §48 da kerak bo'ladi).
+\end{masala}
+\begin{yechim}
+$\rho=\sqrt{x^2+y^2}=\sqrt{\xi\eta}$, va silindrik formula bo'yicha
+$\dd l^2=\dd\rho^2+\rho^2\dd\varphi^2+\dd z^2$.
+$\dd\rho=\dfrac{\eta\,\dd\xi+\xi\,\dd\eta}{2\sqrt{\xi\eta}}$,
+$\dd z=\tfrac12(\dd\xi-\dd\eta)$. Hisoblaymiz:
+\[
+  \dd\rho^2+\dd z^2=\frac{\eta^2\dd\xi^2+2\xi\eta\,\dd\xi\,\dd\eta+\xi^2\dd\eta^2}{4\xi\eta}
+   +\frac{\dd\xi^2-2\dd\xi\,\dd\eta+\dd\eta^2}{4}
+   =\frac{(\xi+\eta)}{4}\left(\frac{\dd\xi^2}{\xi}+\frac{\dd\eta^2}{\eta}\right).
+\]
+(Tekshiring: $\dd\xi^2$ oldidagi koeffitsiyent $\frac{\eta}{4\xi}+\frac14=\frac{\xi+\eta}{4\xi}$;
+aralash had $\frac{2\xi\eta}{4\xi\eta}-\frac24=0$.) Demak,
+\[
+  L=\frac m8(\xi+\eta)\left(\frac{\dot\xi^2}{\xi}+\frac{\dot\eta^2}{\eta}\right)+\frac m2\xi\eta\,\dot\varphi^2 .
+\]
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Erkin zarra: $L=mv^2/2$, $m>0$; sistemasi uchun $L=\sum m_av_a^2/2$.
+  \item Galiley almashtirishida $L'=L+\dfrac{\dd}{\dd t}\bigl(m\vb r\cdot\vb V+\tfrac12mV^2t\bigr)$.
+  \item Silindrik: $v^2=\dot r^2+r^2\dot\varphi^2+\dot z^2$;
+        sferik: $v^2=\dot r^2+r^2\dot\theta^2+r^2\sin^2\theta\,\dot\varphi^2$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Sferik koordinatalarda erkin zarra uchun Lagranj tenglamalarini yozing.
+\item Elliptik koordinatalarda (§48) $v^2$ ni hisoblang:
+      $x=\sigma\sqrt{(\xi^2-1)(1-\eta^2)}\cos\varphi$,
+      $y=\sigma\sqrt{(\xi^2-1)(1-\eta^2)}\sin\varphi$, $z=\sigma\xi\eta$.
+      Javob: $v^2=\sigma^2(\xi^2-\eta^2)\Bigl(\dfrac{\dot\xi^2}{\xi^2-1}+\dfrac{\dot\eta^2}{1-\eta^2}\Bigr)
+      +\sigma^2(\xi^2-1)(1-\eta^2)\dot\varphi^2$.
+\end{enumerate}
+\end{mashq}

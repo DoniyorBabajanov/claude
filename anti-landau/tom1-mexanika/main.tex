@@ -1,0 +1,34 @@
+% =====================================================================
+%  ANTI-LANDAU
+%  L. D. Landau, E. M. Lifshits «Nazariy fizika» kursiga batafsil sharh
+%  I tom. MEXANIKA
+%
+%  Overleaf'da ochish: New Project -> Upload Project -> (shu papkaning zip arxivi)
+%  Kompilyator: pdfLaTeX (Overleaf'da standart). Asosiy fayl: main.tex
+% =====================================================================
+\documentclass[11pt,a4paper,openany]{book}
+\input{preamble}
+
+\begin{document}
+
+\frontmatter
+\input{boblar/titul}
+\tableofcontents
+\input{boblar/muqaddima}
+
+\mainmatter
+\input{boblar/bob1}   % I bob.   Harakat tenglamalari         (§1--§5)
+\input{boblar/bob2}   % II bob.  Saqlanish qonunlari          (§6--§10)
+\input{boblar/bob3}   % III bob. Harakat tenglamalarini integrallash (§11--§15)
+\input{boblar/bob4}   % IV bob.  Zarralarning to'qnashuvi     (§16--§20)
+\input{boblar/bob5}   % V bob.   Kichik tebranishlar          (§21--§30)
+\input{boblar/bob6}   % VI bob.  Qattiq jism harakati         (§31--§39)
+\input{boblar/bob7}   % VII bob. Kanonik tenglamalar          (§40--§52)
+
+\appendix
+\input{ilovalar/ilovalar}
+
+\backmatter
+\input{ilovalar/lugat}
+
+\end{document}

@@ -1,0 +1,245 @@
+% =====================================================================
+\section{Galileyning nisbiylik prinsipi}
+\asl{§3. Принцип относительности Галилея}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item \emph{Sanoq sistemasi} va \emph{inersial sanoq sistemasi}: fazo bir jinsli va
+        izotrop, vaqt bir jinsli bo'lgan sistema.
+  \item Erkin zarraning Lagranj funksiyasi inersial sistemada faqat $v^2$ ga bog'liq:
+        $L=L(v^2)$. Bundan \emph{inersiya qonuni} kelib chiqadi.
+  \item \emph{Galiley almashtirishlari} $\vb r=\vb r'+\vb Vt$, $t=t'$ va
+        \emph{Galileyning nisbiylik prinsipi}.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Sanoq sistemasi}
+
+Mexanik hodisalarni o'rganish uchun avval \textbf{sanoq sistemasi}ni tanlash kerak:
+koordinatalarni o'lchaydigan jism (koordinata o'qlari) va vaqtni o'lchaydigan soat.
+Muammo shundaki, turli sanoq sistemalarida mexanika qonunlari, umuman olganda,
+turlicha ko'rinadi.
+
+\begin{misol}
+Aylanayotgan karusel ustida turgan kuzatuvchi uchun hech qanday kuch ta'sir qilmayotgan
+jism (masalan, muz ustida sirpanayotgan shayba) to'g'ri chiziq bo'ylab emas, egri chiziq
+bo'ylab harakatlanadi. Kuzatuvchi bundan «fazoning turli nuqtalari teng huquqli emas»
+degan xulosaga keladi: markazdan uzoqlashgan sari jismlar «o'z-o'zidan» tashqariga
+intiladi (markazdan qochma kuch), harakat yo'nalishi esa «o'z-o'zidan» buriladi
+(Koriolis kuchi). Bunday sanoq sistemasida fazo \emph{bir jinsli emas} va \emph{izotrop emas}.
+§39 da biz bunday sistemalardagi mexanikani to'liq quramiz.
+\end{misol}
+
+Ixtiyoriy sanoq sistemasida fazo bir jinsli emas, izotrop emas, vaqt ham bir jinsli
+bo'lmasligi mumkin. Shu sababli, eng sodda, «hech qanday sun'iy murakkabliksiz»
+sistemani qidirish tabiiy.
+
+\begin{tarif}
+\textbf{Inersial sanoq sistemasi} --- shunday sanoq sistemasiki, unda
+\begin{itemize}
+  \item fazo \textbf{bir jinsli}: fazoning barcha nuqtalari teng huquqli
+        (sistemani butunlay boshqa joyga ko'chirsak, uning xossalari o'zgarmaydi);
+  \item fazo \textbf{izotrop}: barcha yo'nalishlar teng huquqli
+        (sistemani butunlay burilsak, xossalari o'zgarmaydi);
+  \item vaqt \textbf{bir jinsli}: barcha vaqt momentlari teng huquqli
+        (tajribani bugun yoki ertaga o'tkazish natijaga ta'sir qilmaydi).
+\end{itemize}
+\end{tarif}
+
+Bunday sistemalar mavjudligi --- yana bir tajriba fakti. Amalda «qo'zg'almas yulduzlar»ga
+nisbatan sanoq sistemasi juda yaxshi yaqinlashishda inersialdir; Yer bilan bog'langan
+sistema esa Yerning aylanishi tufayli faqat taqriban inersial (§39 dagi masalalarga qarang).
+
+\subsection{Erkin zarraning Lagranj funksiyasi qanday ko'rinishda bo'lishi mumkin}
+
+Endi inersial sistemadagi \emph{erkin} moddiy nuqtani, ya'ni hech qanday tashqi ta'sir
+ostida bo'lmagan nuqtani qaraymiz. Uning Lagranj funksiyasi umumiy holda
+$L(\vb r,\vb v,t)$. Inersial sistemaning har bir xossasi bu funksiyaga cheklov qo'yadi:
+
+\begin{enumerate}
+  \item \textbf{Vaqtning bir jinsliligi} $\Rightarrow$ $L$ oshkor ravishda $t$ ga bog'liq emas.
+        (Agar bog'liq bo'lsa, turli paytlarda bir xil boshlang'ich shartlar bilan boshlangan
+        harakatlar turlicha bo'lar edi.)
+  \item \textbf{Fazoning bir jinsliligi} $\Rightarrow$ $L$ oshkor ravishda $\vb r$ ga bog'liq emas.
+  \item \textbf{Fazoning izotropligi} $\Rightarrow$ $L$ vektor $\vb v$ ning yo'nalishiga bog'liq
+        emas, faqat uning kattaligiga, ya'ni $v^2=\vb v^2$ ga bog'liq.
+\end{enumerate}
+Natijada
+\begin{equation}
+  L=L(v^2).
+  \label{eq:3-Lv2}
+\end{equation}
+
+\begin{ochib}[nega izotropiya $L=L(v^2)$ ni beradi]
+Izotropiya: koordinata o'qlarini ixtiyoriy burganda $L$ o'zgarmaydi.
+Bunda $\vb v$ vektor boshqa vektor $\vb v'=\hat R\vb v$ ga o'tadi ($\hat R$ --- burish
+matritsasi), shuning uchun $L(\hat R\vb v)=L(\vb v)$ barcha $\hat R$ uchun.
+Endi bir xil uzunlikdagi ikki ixtiyoriy vektor $\vb v_1$ va $\vb v_2$ ni olaylik
+($|\vb v_1|=|\vb v_2|$). Har doim $\vb v_1$ ni $\vb v_2$ ga o'tkazadigan burish mavjud
+(masalan, ikkalasiga perpendikulyar o'q atrofida). Demak, $L(\vb v_1)=L(\vb v_2)$:
+$L$ ning qiymati faqat vektor uzunligiga bog'liq. Uzunlik o'rniga uning kvadrati
+$v^2$ ni ishlatish qulay, chunki u $v_x,v_y,v_z$ ning silliq (ko'phad) funksiyasi.
+\end{ochib}
+
+\subsection{Inersiya qonuni}
+
+$L$ ga $\vb r$ kirmagani uchun $\partial L/\partial\vb r=0$, va Lagranj tenglamasi
+\[
+  \dv{}{t}\pdv{L}{\vb v}=0
+\]
+ga keladi. Bu yerda $\partial L/\partial\vb v$ --- komponentalari
+$\partial L/\partial v_x$, $\partial L/\partial v_y$, $\partial L/\partial v_z$ bo'lgan vektor.
+Demak,
+\begin{equation}
+  \pdv{L}{\vb v}=\const .
+  \label{eq:3-dLdv}
+\end{equation}
+
+\begin{ochib}[\eqref{eq:3-dLdv} dan $\vb v=\const$ ga]
+Landau: «$\partial L/\partial\vb v$ faqat tezlikning funksiyasi bo'lgani uchun, bundan
+$\vb v=\const$ kelib chiqadi». Hisoblaymiz:
+\[
+  \pdv{L}{v_x}=\dv{L}{(v^2)}\pdv{(v_x^2+v_y^2+v_z^2)}{v_x}=2L'(v^2)\,v_x,
+\]
+ya'ni $\partial L/\partial\vb v=2L'(v^2)\,\vb v$, bunda $L'$ --- $L$ ning o'z argumenti
+bo'yicha hosilasi. \eqref{eq:3-dLdv}: $2L'(v^2)\vb v=\vb C$ ($\vb C$ --- o'zgarmas vektor).
+\begin{itemize}
+  \item Yo'nalish: $\vb v$ har doim $\vb C$ ga parallel, demak tezlik yo'nalishi o'zgarmas.
+  \item Kattalik: $2L'(v^2)\,v=|\vb C|$. Agar $\phi(v)=2L'(v^2)v$ monoton funksiya bo'lsa,
+        bu tenglama $v$ ni bir qiymatli aniqlaydi, demak $v=\const$.
+\end{itemize}
+Monotonlik sharti bu yerda «yashirin» faraz. Lekin §4 da topiladigan $L=mv^2/2$ uchun
+$\phi(v)=mv$ --- haqiqatan monoton, ya'ni hamma narsa izchil.
+\end{ochib}
+
+Shunday qilib, inersial sanoq sistemasida erkin harakat o'zgarmas tezlik bilan,
+kattaligi va yo'nalishi bo'yicha o'zgarmas tezlik bilan sodir bo'ladi. Bu ---
+\textbf{inersiya qonuni} (Nyutonning birinchi qonuni). E'tibor bering: Landau uni
+postulat sifatida emas, balki fazo va vaqtning simmetriyasidan \emph{keltirib chiqardi}.
+
+\subsection{Galiley almashtirishlari}
+
+Endi birinchi inersial sistema $K$ ga nisbatan o'zgarmas $\vb V$ tezlik bilan ilgarilanma
+harakatlanayotgan ikkinchi sistema $K'$ ni olaylik. Erkin zarra $K$ da $\vb v=\const$ bilan
+harakatlanadi. $K'$ da uning tezligi $\vb v'=\vb v-\vb V$ --- yana o'zgarmas. Demak,
+$K'$ da ham erkin harakat to'g'ri chiziqli tekis harakat, ya'ni $K'$ ham inersial
+sistema. Inersial sistemalar cheksiz ko'p va ular bir-biriga nisbatan to'g'ri chiziqli
+tekis harakatlanadi.
+
+Tajriba shuni ko'rsatadiki, ular nafaqat erkin harakat nuqtai nazaridan, balki barcha
+mexanik hodisalar nuqtai nazaridan teng huquqli:
+
+\begin{tcolorbox}[antibox, colback=bobrang!5, colframe=bobrang, title={Galileyning nisbiylik prinsipi}, coltitle=white, boxed title style={colback=bobrang}]
+Barcha inersial sanoq sistemalarida mexanika qonunlari bir xil. Hech qanday mexanik tajriba
+yordamida bir inersial sistemani boshqasidan ajratib bo'lmaydi.
+\end{tcolorbox}
+
+Bitta zarraning ikki sistemadagi koordinatalari $\vb r$ va $\vb r'$ quyidagicha bog'langan
+(vaqt boshida koordinata boshlari ustma-ust tushgan deb):
+\begin{equation}
+  \vb r=\vb r'+\vb Vt,\qquad t=t'.
+  \label{eq:3-galiley}
+\end{equation}
+Bular \textbf{Galiley almashtirishlari}.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[-{Stealth},thick] (0,0) -- (3.2,0) node[below] {$x$};
+  \draw[-{Stealth},thick] (0,0) -- (0,2.6) node[left] {$y$};
+  \node[below left] at (0,0) {$K$};
+  \begin{scope}[shift={(3.6,0.6)}]
+    \draw[-{Stealth},thick,bobrang] (0,0) -- (3.0,0) node[below] {$x'$};
+    \draw[-{Stealth},thick,bobrang] (0,0) -- (0,2.2) node[left] {$y'$};
+    \node[below left,bobrang] at (0,0) {$K'$};
+  \end{scope}
+  \fill[ochrang] (5.6,2.4) circle (2.5pt) node[above right] {zarra};
+  \draw[-{Stealth},ochrang] (0,0) -- (5.55,2.37) node[midway,above left] {$\vb r$};
+  \draw[-{Stealth},bobrang] (3.6,0.6) -- (5.55,2.36) node[midway,right] {$\vb r'$};
+  \draw[-{Stealth},diqrang,thick] (0,0) -- (3.55,0.6) node[midway,below right] {$\vb Vt$};
+  \draw[-{Stealth},very thick,diqrang] (7.3,0.6) -- (8.3,0.6) node[right] {$\vb V$};
+\end{tikzpicture}
+\captionof{figure}{Galiley almashtirishi: $\vb r=\vb r'+\vb Vt$.}
+\end{center}
+
+\begin{ochib}[almashtirishdan kelib chiqadigan oqibatlar]
+\eqref{eq:3-galiley} ni vaqt bo'yicha differensiallaymiz ($\vb V$ o'zgarmas, $t=t'$ bo'lgani
+uchun $\dd/\dd t=\dd/\dd t'$):
+\[
+  \vb v=\vb v'+\vb V\quad\text{(tezliklarni qo'shish qoidasi)},\qquad
+  \dot{\vb v}=\dot{\vb v}'\quad\text{(tezlanish invariant)}.
+\]
+Ikki zarra orasidagi masofa ham invariant:
+$\vb r_1-\vb r_2=\vb r_1'-\vb r_2'$ ($\vb Vt$ qisqaradi).
+Shuning uchun, agar kuchlar faqat zarralar orasidagi masofalarga bog'liq bo'lsa (§5),
+Nyuton tenglamalari $m\dot{\vb v}=\vb F$ ikkala sistemada bir xil ko'rinishga ega.
+\end{ochib}
+
+\begin{diqqat}[absolyut vaqt]
+\eqref{eq:3-galiley} dagi $t=t'$ --- klassik mexanikaning chuqur farazi: vaqt barcha
+sanoq sistemalarida bir xil o'tadi (\emph{absolyut vaqt}). Bu faraz yorug'lik tezligiga
+yaqin tezliklarda buziladi; u holda Galiley almashtirishlari o'rniga Lorents
+almashtirishlari ishlatiladi (kursning II tomi «Maydon nazariyasi»). Klassik mexanika ---
+$v\ll c$ limiti.
+\end{diqqat}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Inersial sistema $K$ ga nisbatan o'zgarmas tezlanish $\vb a$ bilan harakatlanayotgan
+sistema $K'$ inersial emasligini ko'rsating.
+\end{masala}
+\begin{yechim}
+Bu holda $\vb r=\vb r'+\tfrac12\vb at^2$, demak $\vb v=\vb v'+\vb at$ va
+$\dot{\vb v}=\dot{\vb v}'+\vb a$. $K$ da erkin zarra uchun $\dot{\vb v}=0$, demak $K'$ da
+$\dot{\vb v}'=-\vb a\neq0$: erkin zarra $K'$ da tezlanish bilan harakatlanadi. Inersiya
+qonuni bajarilmaydi. $K'$ dagi kuzatuvchi uchun hamma jismlarga $-m\vb a$ «inersiya kuchi»
+ta'sir qilayotgandek tuyuladi. Bu kuch bir jinsli og'irlik maydonidan farq qilmaydi ---
+bu Eynshteynning ekvivalentlik prinsipining eng sodda ko'rinishi (§39).
+\end{yechim}
+
+\begin{masala}
+Galiley almashtirishlari \emph{guruh} hosil qilishini ko'rsating: ikki ketma-ket
+almashtirish yana Galiley almashtirishi, teskari almashtirish ham Galiley almashtirishi.
+\end{masala}
+\begin{yechim}
+$K\to K'$: $\vb r=\vb r'+\vb V_1t$; $K'\to K''$: $\vb r'=\vb r''+\vb V_2t$.
+Qo'yib chiqsak: $\vb r=\vb r''+(\vb V_1+\vb V_2)t$ --- tezligi $\vb V_1+\vb V_2$ bo'lgan
+Galiley almashtirishi. Teskari almashtirish: $\vb r'=\vb r-\vb V_1t$, ya'ni tezligi
+$-\vb V_1$. Birlik element --- $\vb V=0$. Guruh aksiomalari bajariladi.
+(Burilishlar, fazoviy va vaqt siljishlari bilan birga bular to'liq \emph{Galiley guruhi}ni
+hosil qiladi, uning 10 parametri bor: 3 siljish, 3 burilish, 3 tezlik, 1 vaqt siljishi.
+§6--§9 da ko'ramizki, bu simmetriyalarga 10 ta saqlanuvchi kattalik mos keladi.)
+\end{yechim}
+
+\begin{masala}
+Inersial sistemada erkin zarra $\vb r=\vb v_0t$, $\vb v_0=(v_0,0,0)$ qonun bilan
+harakatlanadi. Shu harakatni $z$ o'qi atrofida $\Omega$ burchak tezlik bilan aylanayotgan
+sistemada yozing.
+\end{masala}
+\begin{yechim}
+Aylanuvchi sistemadagi koordinatalar $x'=x\cos\Omega t+y\sin\Omega t$,
+$y'=-x\sin\Omega t+y\cos\Omega t$. $x=v_0t$, $y=0$ ni qo'ysak:
+$x'=v_0t\cos\Omega t$, $y'=-v_0t\sin\Omega t$ --- Arximed spirali. Aylanuvchi
+sistemada erkin harakat to'g'ri chiziqli emas: bu sistema inersial emas.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Inersial sistema: fazo bir jinsli, izotrop; vaqt bir jinsli.
+  \item Erkin zarra: $L=L(v^2)$ $\Rightarrow$ $\vb v=\const$ (inersiya qonuni).
+  \item Galiley almashtirishlari: $\vb r=\vb r'+\vb Vt$, $t=t'$;
+        $\vb v=\vb v'+\vb V$; tezlanish invariant.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Nima uchun «fazoning bir jinsliligi» va «izotropligi» alohida-alohida talab qilinadi?
+      Bir jinsli, lekin izotrop bo'lmagan fazoga misol keltiring. (Ishora: bir jinsli
+      magnit maydon to'ldirgan fazo.)
+\item $L(v^2)$ uchun $\phi(v)=2L'(v^2)v$ monoton bo'lmasa, nima bo'lar edi?
+\end{enumerate}
+\end{mashq}
