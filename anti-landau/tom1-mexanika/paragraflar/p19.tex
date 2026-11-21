@@ -1,0 +1,181 @@
+% =====================================================================
+\section{Rezerford formulasi}
+\asl{§19. Формула Резерфорда}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Kulon maydonida ($U=\alpha/r$) sochilish uchun $\rho(\chi)$ ni aniq topamiz.
+  \item \emph{Rezerford formulasi}: $\dd\sigma=\Bigl(\dfrac{\alpha}{2mv_\infty^2}\Bigr)^2\dfrac{\dd o}{\sin^4(\chi/2)}$.
+  \item $L$-sistemadagi formulalar va yo'qotilgan energiya bo'yicha taqsimot.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Og'ish burchagi}
+
+Zaryadlangan zarralarning sochilishi --- eng muhim amaliy hol. $U=\alpha/r$ (itarishda $\alpha>0$, tortishishda
+$\alpha<0$). Og'ish burchagini §15 dagi orbita tenglamasidan ham olish mumkin, lekin \eqref{eq:18-phi0rho}
+integralni to'g'ridan-to'g'ri hisoblash ham oson.
+
+\begin{ochib}[$\varphi_0$ ni hisoblash]
+\textbf{1.} $u=1/r$, $\dd u=-\dd r/r^2$. \eqref{eq:18-phi0rho}:
+\[
+  \varphi_0=\int_0^{u_{\max}}\frac{\rho\,\dd u}{\sqrt{1-\rho^2u^2-\frac{2\alpha}{mv_\infty^2}u}} .
+\]
+\textbf{2.} Belgilash $\kappa=\dfrac{\alpha}{mv_\infty^2\rho}$ (o'lchamsiz). Ildiz ostida to'liq kvadrat:
+\[
+  1-\rho^2u^2-2\kappa\rho u=(1+\kappa^2)-(\rho u+\kappa)^2 .
+\]
+\textbf{3.} $w=\rho u+\kappa$, $\dd w=\rho\,\dd u$; $u=0$ da $w=\kappa$, $u=u_{\max}$ (ildiz nolga teng) da $w=\sqrt{1+\kappa^2}$:
+\[
+  \varphi_0=\int_\kappa^{\sqrt{1+\kappa^2}}\frac{\dd w}{\sqrt{1+\kappa^2-w^2}}
+  =\frac\pi2-\arcsin\frac{\kappa}{\sqrt{1+\kappa^2}}=\arccos\frac{\kappa}{\sqrt{1+\kappa^2}} .
+\]
+\textbf{4.} Demak, $\cos\varphi_0=\kappa/\sqrt{1+\kappa^2}$, ya'ni $\cot\varphi_0=\kappa$, yoki
+\[
+  \rho=\frac{\alpha}{mv_\infty^2}\tan\varphi_0 .
+\]
+\textbf{5.} $\varphi_0=\frac{\pi-\chi}{2}$ (itarishda), $\tan\varphi_0=\cot\frac\chi2$:
+\end{ochib}
+
+\begin{equation}
+  \rho^2=\left(\frac{\alpha}{mv_\infty^2}\right)^2\cot^2\frac\chi2 .
+  \label{eq:19-rho}
+\end{equation}
+
+\subsection{Rezerford formulasi}
+
+\begin{ochib}[kesimni hisoblash]
+\eqref{eq:18-dsigma-chi} ni $\dd\sigma=\pi\,|\dd(\rho^2)|$ ko'rinishida yozish qulay:
+\[
+  \left|\dv{}{\chi}\cot^2\frac\chi2\right|=2\cot\frac\chi2\cdot\frac{1}{\sin^2\frac\chi2}\cdot\frac12
+  =\frac{\cos\frac\chi2}{\sin^3\frac\chi2} .
+\]
+\[
+  \dd\sigma=\pi\left(\frac{\alpha}{mv_\infty^2}\right)^2\frac{\cos\frac\chi2}{\sin^3\frac\chi2}\dd\chi .
+\]
+Fazoviy burchak: $\dd o=2\pi\sin\chi\,\dd\chi=4\pi\sin\frac\chi2\cos\frac\chi2\,\dd\chi$, ya'ni
+$\dd\chi=\dfrac{\dd o}{4\pi\sin\frac\chi2\cos\frac\chi2}$. Qo'ysak:
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \dd\sigma=\left(\frac{\alpha}{2mv_\infty^2}\right)^2\frac{\dd o}{\sin^4\frac\chi2}\ }
+  \label{eq:19-rezerford}
+\end{equation}
+Bu --- \textbf{Rezerford formulasi}. Muhim xossalar:
+\begin{enumerate}
+  \item Kesim $\alpha^2$ ga bog'liq, ya'ni $\alpha$ ning \emph{ishorasiga bog'liq emas}: itarish va tortishish
+        bir xil burchak taqsimotini beradi.
+  \item Kichik burchaklarda $\dd\sigma\propto\chi^{-4}$ --- juda tez o'sadi; to'liq kesim cheksiz
+        (Kulon maydoni uzoq ta'sirli).
+  \item Kesim tezlikka $v_\infty^{-4}$ (energiyaga $E^{-2}$) kabi bog'liq: sekin zarralar ancha kuchli sochiladi.
+\end{enumerate}
+
+\begin{tarix}[yadroning kashf etilishi]
+1909 yilda H.~Geyger va E.~Marsden yupqa oltin plyonkaga $\alpha$-zarralar dastasini yo'naltirib,
+ularning taxminan $1/8000$ qismi $90^\circ$ dan katta burchakka qaytishini aniqladilar. O'sha paytda
+hukmron bo'lgan Tomson modeli (musbat zaryad atom hajmi bo'ylab tekis taqsimlangan) bunday katta og'ishlarni
+mutlaqo tushuntira olmas edi. 1911 yilda E.~Rezerford musbat zaryad va deyarli butun massa juda kichik
+\emph{yadroda} to'plangan deb faraz qildi va aynan \eqref{eq:19-rezerford} formulani keltirib chiqardi.
+Tajriba formulani ajoyib tasdiqladi. Rezerford keyinchalik: «Bu xuddi 15 dyuymli snaryadni papiros qog'ozga
+otganingizda, u qaytib kelib sizga tekkandek aql bovar qilmas edi», deb eslagan.
+
+Yana bir hayratlanarli fakt: kvant mexanikasida Kulon sochilishi uchun aynan \emph{shu} formula chiqadi
+(III tom) --- bu Kulon maydoniga xos «tasodif». Agar shunday bo'lmaganida, Rezerford klassik hisob
+bilan to'g'ri xulosaga kela olmas edi.
+\end{tarix}
+
+\subsection{$L$-sistemada}
+
+Nishon tinch turgan bo'lsin ($m_2$, tezlik $v=v_\infty$).
+
+\paragraph{Og'ir nishon} ($m_2\gg m_1$). $\chi\approx\theta_1$, $m\approx m_1$; $E_1=\frac{m_1v^2}{2}$:
+\begin{equation}
+  \dd\sigma_1=\left(\frac{\alpha}{4E_1}\right)^2\frac{\dd o_1}{\sin^4\frac{\theta_1}{2}} .
+  \label{eq:19-L1}
+\end{equation}
+
+\paragraph{Tepki zarralar.} $\chi=\pi-2\theta_2$, $\sin\frac\chi2=\cos\theta_2$,
+$\dd o=4\cos\theta_2\,\dd o_2$ (§18):
+\begin{equation}
+  \dd\sigma_2=\left(\frac{\alpha}{2mv^2}\right)^2\frac{4\cos\theta_2\,\dd o_2}{\cos^4\theta_2}
+  =\left(\frac{\alpha}{mv^2}\right)^2\frac{\dd o_2}{\cos^3\theta_2} .
+  \label{eq:19-L2}
+\end{equation}
+
+\paragraph{Teng massalar.} $m_1=m_2$, $\chi=2\theta_1$; zarralar ayniy bo'lsa, detektor ikkalasini ham
+sanaydi, va $\dd\sigma_1$ hamda $\dd\sigma_2$ ni (bir xil $\theta$ uchun) qo'shish kerak:
+\begin{equation}
+  \dd\sigma=\left(\frac{\alpha}{E_1}\right)^2\left(\frac{1}{\sin^4\theta}+\frac{1}{\cos^4\theta}\right)\cos\theta\,\dd o .
+  \label{eq:19-teng}
+\end{equation}
+
+\begin{ochib}[\eqref{eq:19-teng} ni tekshirish]
+$m=m_1/2$, $mv^2=E_1$. Sochilgan zarra: $\chi=2\theta$, $\sin\frac\chi2=\sin\theta$, $\dd o=4\cos\theta\,\dd o_1$:
+$\dd\sigma_1=\bigl(\frac{\alpha}{2E_1}\bigr)^2\frac{4\cos\theta}{\sin^4\theta}\dd o_1=\bigl(\frac{\alpha}{E_1}\bigr)^2\frac{\cos\theta}{\sin^4\theta}\dd o_1$.
+Tepki zarra \eqref{eq:19-L2}: $\bigl(\frac{\alpha}{E_1}\bigr)^2\frac{\dd o_2}{\cos^3\theta}$.
+Yig'indi --- \eqref{eq:19-teng}. (Kvant mexanikasida ayniy zarralar uchun bunga qo'shimcha interferension
+had qo'shiladi --- Mott formulasi.)
+\end{ochib}
+
+\subsection{Energiya yo'qotish bo'yicha taqsimot}
+
+Sochilayotgan zarra yo'qotgan energiya --- tepki zarra olgan energiya:
+\[
+  \varepsilon=\frac{m_2v_2'^2}{2}=\frac{2m^2v^2}{m_2}\sin^2\frac\chi2
+\]
+(\eqref{eq:17-vv} dan: $v_2'=\frac{2m_1v}{m_1+m_2}\sin\frac\chi2=\frac{2mv}{m_2}\sin\frac\chi2$).
+
+\begin{ochib}[$\dd\sigma$ ni $\varepsilon$ orqali]
+$\cot^2\frac\chi2=\frac{1}{\sin^2\frac\chi2}-1=\frac{2m^2v^2}{m_2\varepsilon}-1$,
+$\bigl|\dd\cot^2\frac\chi2\bigr|=\frac{2m^2v^2}{m_2\varepsilon^2}\dd\varepsilon$. $\dd\sigma=\pi|\dd\rho^2|$ va \eqref{eq:19-rho}:
+\[
+  \dd\sigma=\pi\frac{\alpha^2}{m^2v^4}\cdot\frac{2m^2v^2}{m_2\varepsilon^2}\dd\varepsilon .
+\]
+\end{ochib}
+
+\begin{equation}
+  \dd\sigma=\frac{2\pi\alpha^2}{m_2v^2}\,\frac{\dd\varepsilon}{\varepsilon^2},\qquad
+  0\le\varepsilon\le\varepsilon_{\max}=\frac{2m^2v^2}{m_2}.
+  \label{eq:19-eps}
+\end{equation}
+Bu formula zaryadlangan zarraning moddada sekinlashishini (elektronlar bilan to'qnashuvlarda energiya
+yo'qotishini) hisoblashning asosi: $\varepsilon^{-2}$ tufayli asosiy hissani ko'p sonli \emph{kichik}
+energiya uzatishlar beradi. Kesim nishon massasiga $1/m_2$ kabi bog'liq --- shuning uchun moddada energiya
+asosan yengil elektronlarga uzatiladi, yadrolarga emas.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Rezerford formulasini §15 dagi giperbolik orbita tenglamasidan keltirib chiqaring.
+\end{masala}
+\begin{yechim}
+Itarish: $p/r=-1+e\cos\varphi$ \eqref{eq:15-itarish}. Asimptotalar $r\to\infty$, ya'ni $\cos\varphi_0=1/e$
+(apsid yo'nalishi $\varphi=0$). $e^2=1+\frac{2EM^2}{m\alpha^2}=1+\bigl(\frac{mv_\infty^2\rho}{\alpha}\bigr)^2$
+(chunki $\frac{2EM^2}{m\alpha^2}=\frac{mv_\infty^2m^2\rho^2v_\infty^2}{m\alpha^2}$). Demak,
+$\tan^2\varphi_0=e^2-1=\bigl(\frac{mv_\infty^2\rho}{\alpha}\bigr)^2$, $\rho=\frac{\alpha}{mv_\infty^2}\tan\varphi_0$ ---
+yuqoridagi natija bilan bir xil.
+\end{yechim}
+
+\begin{masala}
+Oltin yadrosida ($Z=79$) energiyasi $5$~MeV bo'lgan $\alpha$-zarra uchun eng yaqin yaqinlashish masofasini
+markaziy to'qnashuvda ($\rho=0$) baholang.
+\end{masala}
+\begin{yechim}
+$\rho=0$ da zarra to'xtaguncha yaqinlashadi: $E=\alpha/r_{\min}$, $\alpha=Z_1Z_2e^2$.
+$e^2\approx1{,}44$~MeV$\cdot$fm. $\alpha=2\cdot79\cdot1{,}44\approx228$~MeV$\cdot$fm.
+$r_{\min}=228/5\approx46$~fm $=4{,}6\cdot10^{-12}$~sm. Bu atom o'lchamidan ($\sim10^{-8}$~sm)
+o'n ming marta kichik --- yadro shundan ham kichik bo'lishi kerak. (Oltin yadrosining radiusi $\approx7$~fm;
+yadro kuchlari ta'siri sezilarli bo'lishi uchun ancha katta energiya kerak.)
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\rho=\dfrac{\alpha}{mv_\infty^2}\cot\dfrac\chi2$.
+  \item $\dd\sigma=\Bigl(\dfrac{\alpha}{2mv_\infty^2}\Bigr)^2\dfrac{\dd o}{\sin^4(\chi/2)}$ (ishoraga bog'liq emas).
+  \item Tepki: $\dd\sigma_2=\bigl(\frac{\alpha}{mv^2}\bigr)^2\frac{\dd o_2}{\cos^3\theta_2}$;
+        energiya bo'yicha $\dd\sigma=\frac{2\pi\alpha^2}{m_2v^2}\frac{\dd\varepsilon}{\varepsilon^2}$.
+\end{itemize}
+\end{xulosa}

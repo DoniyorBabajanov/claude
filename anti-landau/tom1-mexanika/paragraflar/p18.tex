@@ -1,0 +1,275 @@
+% =====================================================================
+\section{Zarralarning sochilishi}
+\asl{§18. Рассеяние частиц}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Markaziy maydonda zarraning og'ish burchagi $\chi$ ni \emph{nishon masofasi} $\rho$ orqali topish.
+  \item \emph{Effektiv sochilish kesimi} $\dd\sigma$: ta'rifi, $\rho(\chi)$ orqali ifodasi.
+  \item $C$-sistemadan $L$-sistemaga o'tish.
+  \item Masalalar: qattiq shar, markazga qulash kesimi, gravitatsion fokuslash, $\alpha/r^2$ maydon.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Og'ish burchagi}
+
+§17 da ko'rdik: elastik to'qnashuv natijasi $C$-sistemadagi sochilish burchagi $\chi$ bilan aniqlanadi.
+Endi uni o'zaro ta'sir qonuni $U(r)$ orqali hisoblaymiz. §13 ga ko'ra ikki zarra masalasi keltirilgan
+massali $m$ zarraning qo'zg'almas markaz maydonidagi harakatiga keladi, va bu harakatda
+$\vb r=\vb r_1-\vb r_2$ vektorning burilish burchagi aynan $\chi$.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.1]
+  \coordinate (O) at (0,0);
+  \fill[ochrang] (O) circle (2.5pt) node[below left] {$O$};
+  \draw[very thick,bobrang,-{Stealth}] (-4.5,1.0) -- (-2.0,1.0) .. controls (-0.6,1.0) and (0.4,1.15) .. (1.2,1.9) -- (2.6,3.7);
+  \draw[thin,dashed] (-2.0,1.0) -- (2.2,1.0);
+  \draw[thin,dashed] (-0.85,-0.2) -- (2.95,4.5);
+  \draw[{Stealth}-{Stealth},diqrang] (-3.8,0) -- (-3.8,1.0) node[midway,left] {$\rho$};
+  \draw[thin] (-4.5,0) -- (1.5,0);
+  \draw[thin,manorang] (O) -- (-0.15,1.07) node[midway,left,font=\small] {$r_{\min}$};
+  \draw[manorang,dashed] (O) -- (-0.45,3.2);
+  \draw ($(0.45,1.0)$) arc[start angle=0,end angle=51,radius=0.5];
+  \node at (0.9,1.25) {\small$\chi$};
+  \draw (O) ++(0.6,0) arc[start angle=0,end angle=98,radius=0.6];
+  \node at (0.55,0.55) {\small$\varphi_0$};
+  \draw[-{Stealth},thick] (-4.5,1.55) -- (-3.7,1.55) node[right,font=\small] {$v_\infty$};
+\end{tikzpicture}
+\captionof{figure}{Itarish maydonida sochilish (sxematik). Traektoriya markazdan eng yaqin nuqtaga
+o'tkazilgan chiziqqa nisbatan simmetrik.}
+\end{center}
+
+\begin{ochib}[$\chi=|\pi-2\varphi_0|$ qayerdan]
+§14 da ko'rdik: traektoriya markazdan apsidga (eng yaqin nuqtaga) o'tkazilgan chiziqqa nisbatan simmetrik.
+Kiruvchi asimptota bu chiziq bilan $\varphi_0$ burchak hosil qilsa, chiquvchi asimptota ham $\varphi_0$
+burchak hosil qiladi (boshqa tomondan). Radius-vektor $r=\infty$ dan $r_{\min}$ gacha va yana $\infty$
+gacha jami $2\varphi_0$ burchakka buriladi. Kiruvchi zarra $\varphi=\pi$ yo'nalishdan keladi deb tasavvur
+qilsak, chiquvchi zarra $\pi-2\varphi_0$ yo'nalishda ketadi. Tezlik yo'nalishi esa $\pi-2\varphi_0$
+burchakka burilgan:
+\begin{equation}
+  \chi=|\pi-2\varphi_0| .
+  \label{eq:18-chi}
+\end{equation}
+(Itarishda $\varphi_0<\pi/2$, tortishishda $\varphi_0$ $\pi/2$ dan katta bo'lishi mumkin; modul shu uchun.)
+\end{ochib}
+
+$\varphi_0$ ni \eqref{eq:14-phi} dan $r_{\min}$ dan $\infty$ gacha integral sifatida olamiz:
+\begin{equation}
+  \varphi_0=\int_{r_{\min}}^{\infty}\frac{M\,\dd r/r^2}{\sqrt{2m\bigl(E-U\bigr)-M^2/r^2}} .
+  \label{eq:18-phi0}
+\end{equation}
+Sochilish masalasida $E$ va $M$ ni boshqa kattaliklar orqali yozish qulay: cheksizlikdagi tezlik
+$v_\infty$ va \textbf{nishon masofasi} $\rho$ --- markazdan kiruvchi asimptotagacha masofa
+(\rus{прицельное расстояние}; agar maydon bo'lmasa, zarra markazdan shu masofada o'tib ketar edi):
+\begin{equation}
+  E=\frac{mv_\infty^2}{2},\qquad M=m\rho v_\infty .
+  \label{eq:18-EM}
+\end{equation}
+($M=|\vb r\times\vb p|$ ni asimptotada hisoblaymiz: impuls $mv_\infty$, «yelka» $\rho$.) Qo'yamiz:
+\begin{equation}
+  \varphi_0=\int_{r_{\min}}^\infty\frac{\rho\,\dd r/r^2}{\sqrt{1-\frac{\rho^2}{r^2}-\frac{2U}{mv_\infty^2}}} .
+  \label{eq:18-phi0rho}
+\end{equation}
+$r_{\min}$ --- ildiz ostidagi ifodaning nolga aylanadigan nuqtasi. Shunday qilib, $\chi$ ---
+$\rho$ va $v_\infty$ ning funksiyasi.
+
+\subsection{Effektiv kesim}
+
+Real tajribada bitta zarra emas, balki bir xil tezlikli zarralar \emph{dastasi} sochiladi.
+Dastadagi zarralar turli nishon masofalariga ega va shuning uchun turli burchaklarga og'adi.
+
+\begin{tarif}
+Dasta zichligi $n$ --- dastaga perpendikulyar birlik yuza orqali vaqt birligida o'tadigan zarralar soni.
+Vaqt birligida $\chi$ va $\chi+\dd\chi$ burchaklar orasiga sochilgan zarralar soni $\dd N$ bo'lsin.
+\textbf{Effektiv sochilish kesimi}:
+\begin{equation}
+  \dd\sigma=\frac{\dd N}{n}.
+  \label{eq:18-dsigma-tarif}
+\end{equation}
+\end{tarif}
+
+$\dd\sigma$ yuza o'lchamliligiga ega va dasta zichligiga bog'liq emas --- u faqat sochuvchi maydonning
+xossasi. Yuzaga ega bo'lgani uchun uni oddiy geometrik ma'noda tushunish mumkin.
+
+\begin{ochib}[$\dd\sigma$ ni $\rho(\chi)$ orqali ifodalash]
+Faraz qilaylik, $\chi(\rho)$ monoton kamayuvchi (eng ko'p uchraydigan hol: yaqinroq o'tgan zarra
+ko'proq og'adi). U holda $\chi$ va $\chi+\dd\chi$ orasiga aynan $\rho(\chi)$ va $\rho(\chi)+\dd\rho$
+nishon masofalari orasidan kelgan zarralar sochiladi. Dastada bunday zarralar radiuslari $\rho$ va
+$\rho+\dd\rho$ bo'lgan halqadan o'tadi; halqa yuzi $2\pi\rho\,\dd\rho$, va vaqt birligida undan
+$\dd N=n\cdot2\pi\rho\,\dd\rho$ zarra o'tadi. Demak,
+\begin{equation}
+  \dd\sigma=2\pi\rho\,\dd\rho=2\pi\rho(\chi)\left|\dv{\rho(\chi)}{\chi}\right|\dd\chi .
+  \label{eq:18-dsigma-chi}
+\end{equation}
+(Modul, chunki $\dd\rho/\dd\chi<0$, kesim esa musbat.)
+
+\emph{Fazoviy burchakka o'tish.} $\chi$ va $\chi+\dd\chi$ orasidagi konussimon qatlamning fazoviy
+burchagi $\dd o=2\pi\sin\chi\,\dd\chi$. Shunday qilib,
+\begin{equation}
+  \boxed{\ \dd\sigma=\frac{\rho(\chi)}{\sin\chi}\left|\dv{\rho}{\chi}\right|\dd o\ }
+  \label{eq:18-dsigma}
+\end{equation}
+\end{ochib}
+
+\begin{diqqat}[$\chi(\rho)$ monoton bo'lmasa]
+Agar $\chi(\rho)$ monoton bo'lmasa, bitta $\chi$ ga bir necha $\rho$ mos keladi; u holda
+\eqref{eq:18-dsigma} ni har bir shoxcha uchun yozib, \emph{qo'shish} kerak. Bu tortishuvchi maydonlarda
+uchraydi va «kamalak sochilishi» kabi effektlarga olib keladi (optikadagi o'xshashi: kamalak aynan
+yomg'ir tomchisida yorug'lik nurlari og'ish burchagining ekstremumi bilan bog'liq).
+\end{diqqat}
+
+\subsection{$L$-sistemaga o'tish}
+
+Yuqoridagi $\chi$ --- $C$-sistemadagi burchak. Laboratoriyada nishon (ikkinchi zarra) odatda tinch turadi
+va $\theta_1$ burchak o'lchanadi. Kesim --- zarralar \emph{soni}ning nisbati, u sanoq sistemasiga bog'liq emas;
+faqat burchak o'zgaruvchisi almashtiriladi. §17 dagi formulalardan
+\eqref{eq:17-theta1}--\eqref{eq:17-theta2} $\chi$ ni $\theta_1$ (yoki $\theta_2$) orqali ifodalab,
+\eqref{eq:18-dsigma-chi} ga qo'yish kerak.
+\begin{itemize}
+  \item \textbf{Tepki zarra} (nishon) uchun hammasi oddiy: $\chi=\pi-2\theta_2$.
+  \item $m_2\gg m_1$ da $\chi\approx\theta_1$ va $m\approx m_1$: $L$- va $C$-sistemalar ustma-ust tushadi.
+  \item $m_1=m_2$ da $\chi=2\theta_1$; $\dd o=2\pi\sin\chi\,\dd\chi=4\cos\theta_1\cdot2\pi\sin\theta_1\dd\theta_1$,
+        ya'ni $\dd o=4\cos\theta_1\,\dd o_1$.
+\end{itemize}
+
+\paragraph{To'liq kesim.} $\sigma=\int\dd\sigma$ --- dastaga perpendikulyar tekislikdagi shunday yuzki, unga
+tushgan zarralar «sezilarli» og'adi. Agar maydon cheksizgacha cho'zilsa (har qanday $\rho$ da hech bo'lmaganda
+kichik og'ish bo'lsa), to'liq kesim cheksiz. Faqat chekli radiusli maydonlarda (qattiq shar) u chekli.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}[mutlaq qattiq shar]
+Zarralar radiusi $a$ bo'lgan mutlaq qattiq sharda (ya'ni $U=\infty$, $r<a$; $U=0$, $r>a$) sochiladi.
+$C$-sistemadagi va $L$-sistemadagi kesimlarni toping.
+\end{masala}
+\begin{yechim}
+\emph{1. $\chi(\rho)$.} Sharning tashqarisida zarra to'g'ri chiziq bo'ylab harakatlanadi va sirtdan ko'zgudagi
+kabi qaytadi (tushish burchagi = qaytish burchagi). $r_{\min}=a$. Geometriyadan $\rho=a\sin\varphi_0$
+($\varphi_0$ --- asimptota va urilish nuqtasiga o'tkazilgan radius orasidagi burchak), va $\chi=\pi-2\varphi_0$.
+Demak,
+\[
+  \rho=a\sin\Bigl(\frac\pi2-\frac\chi2\Bigr)=a\cos\frac\chi2 .
+\]
+\emph{2. Kesim.} $\left|\dv\rho\chi\right|=\frac a2\sin\frac\chi2$;
+\[
+  \dd\sigma=2\pi a\cos\frac\chi2\cdot\frac a2\sin\frac\chi2\,\dd\chi=\frac{\pi a^2}{2}\sin\chi\,\dd\chi=\frac{a^2}{4}\dd o .
+\]
+$C$-sistemada sochilish \emph{izotrop}. To'liq kesim
+$\sigma=\int\frac{a^2}{4}\dd o=\pi a^2$ --- sharning geometrik ko'ndalang kesimi (kutilganidek: sharga
+tekkan har qanday zarra sochiladi).
+
+\emph{3. $L$-sistema, tepki zarralar.} $\chi=\pi-2\theta_2$, $\dd o=2\pi\sin\chi\,\dd\chi=4\cos\theta_2\,\dd o_2$:
+\[
+  \dd\sigma_2=a^2\cos\theta_2\,\dd o_2,\qquad 0\le\theta_2\le\pi/2 .
+\]
+\emph{4. $L$-sistema, sochilgan zarralar.} §16 ning 2-masalasi bilan bir xil hisob
+($V/v_0\to m_1/m_2$, chunki diagramma bir xil): $m_1<m_2$ uchun
+\[
+  \dd\sigma_1=\frac{a^2}{4}\left[2\frac{m_1}{m_2}\cos\theta_1+\frac{1+\frac{m_1^2}{m_2^2}\cos2\theta_1}{\sqrt{1-\frac{m_1^2}{m_2^2}\sin^2\theta_1}}\right]\dd o_1 .
+\]
+$m_1=m_2$ da $\dd\sigma_1=a^2\cos\theta_1\,\dd o_1$ ($\theta_1\le\pi/2$).
+\end{yechim}
+
+\begin{masala}
+Qattiq sharda sochilishda kesimni sochilgan zarra yo'qotgan energiya $\varepsilon$ ning funksiyasi sifatida ifodalang.
+\end{masala}
+\begin{yechim}
+Yo'qotilgan energiya = tepki zarra energiyasi. \eqref{eq:17-vv}:
+$\varepsilon=\frac{m_2v_2'^2}{2}=\varepsilon_{\max}\sin^2\frac\chi2$, $\varepsilon_{\max}=\frac{4m_1m_2}{(m_1+m_2)^2}E_1$.
+$\varepsilon=\frac{\varepsilon_{\max}}{2}(1-\cos\chi)$, $\dd\varepsilon=\frac{\varepsilon_{\max}}{2}\sin\chi\,\dd\chi$.
+1-masaladan $\dd\sigma=\frac{\pi a^2}{2}\sin\chi\,\dd\chi$:
+\[
+  \dd\sigma=\pi a^2\frac{\dd\varepsilon}{\varepsilon_{\max}} .
+\]
+Yo'qotilgan energiya $0$ dan $\varepsilon_{\max}$ gacha \emph{tekis} taqsimlangan.
+\end{yechim}
+
+\begin{masala}[markazga qulash kesimi]
+$U=-\alpha/r^2$ maydonda markazga «quladigan» zarralar uchun effektiv kesimni toping.
+\end{masala}
+\begin{yechim}
+§14 dagi \eqref{eq:14-qulash}: $2m\alpha>M^2=m^2\rho^2v_\infty^2$, ya'ni $\rho^2<\frac{2\alpha}{mv_\infty^2}$.
+Qulash kesimi --- shu doira yuzi:
+\[
+  \sigma=\pi\rho_{\max}^2=\frac{2\pi\alpha}{mv_\infty^2}=\frac{\pi\alpha}{E}.
+\]
+\end{yechim}
+
+\begin{masala}
+Xuddi shuni $U=-\alpha/r^n$, $n>2$, maydon uchun bajaring.
+\end{masala}
+\begin{yechim}
+Endi $U_\eff=-\frac\alpha{r^n}+\frac{M^2}{2mr^2}$ ning maksimumi bor (markazdan qochma to'siq).
+Zarra qulashi uchun $E>U_{\eff,\max}$ bo'lishi kerak.
+
+\emph{Maksimum.} $U_\eff'=\frac{n\alpha}{r^{n+1}}-\frac{M^2}{mr^3}=0$ $\Rightarrow$ $r_0^{n-2}=\frac{nm\alpha}{M^2}$.
+Bu nuqtada $\frac{\alpha}{r_0^n}=\frac{M^2}{nmr_0^2}$, va
+$U_{\eff,\max}=\frac{M^2}{2mr_0^2}\bigl(1-\frac2n\bigr)$.
+
+\emph{Shart.} $\frac{M^2}{2m}=E\rho^2$ (chunki $M=m\rho v_\infty$). Shart $E>E\rho^2\frac{n-2}{nr_0^2}$, ya'ni
+$r_0^2>\rho^2\frac{n-2}{n}$. $r_0=\bigl(\frac{n\alpha}{2E\rho^2}\bigr)^{1/(n-2)}$ ni qo'yib:
+\[
+  \Bigl(\frac{n\alpha}{2E}\Bigr)^{\frac{2}{n-2}}\frac{n}{n-2}>\rho^{\,2+\frac{4}{n-2}}=\rho^{\frac{2n}{n-2}} .
+\]
+\emph{Javob.} $\rho_{\max}^2=\bigl(\frac{n}{n-2}\bigr)^{\frac{n-2}{n}}\bigl(\frac{n\alpha}{2E}\bigr)^{2/n}$, ya'ni
+\[
+  \sigma=\pi n\,(n-2)^{\frac{2-n}{n}}\Bigl(\frac{\alpha}{2E}\Bigr)^{2/n} .
+\]
+\end{yechim}
+
+\begin{masala}[gravitatsion fokuslash]
+Radiusi $R$ bo'lgan sharga $U=-\alpha/r$ tortishish maydonida zarralar tushadi. Sharga tushish kesimini toping.
+\end{masala}
+\begin{yechim}
+Zarra sharga tegishi uchun $r_{\min}\le R$, ya'ni $r=R$ da $\dot r^2\ge0$:
+$E+\frac\alpha R-\frac{M^2}{2mR^2}\ge0$. $\frac{M^2}{2m}=E\rho^2$:
+$\rho^2\le R^2\bigl(1+\frac{\alpha}{RE}\bigr)$. ($U_\eff$ ning $r>R$ da to'sig'i yo'q, shuning uchun bu shart yetarli.)
+\[
+  \sigma=\pi R^2\Bigl(1+\frac{\alpha}{RE}\Bigr).
+\]
+Tortishish kesimni geometrik $\pi R^2$ dan kattalashtiradi --- sekin zarralar uchun juda kuchli.
+Astrofizikada bu \emph{gravitatsion fokuslash} deyiladi (masalan, yulduzlar to'qnashuvi yoki
+sayyoralarning mayda jismlarni yig'ishida).
+\end{yechim}
+
+\begin{masala}[$U=\alpha/r^2$ maydonda aniq kesim]
+$U=\alpha/r^2$, $\alpha>0$, maydonda sochilish kesimini toping.
+\end{masala}
+\begin{yechim}
+\eqref{eq:18-phi0rho}: $\frac{2U}{mv_\infty^2}=\frac{A}{r^2}$, $A=\frac{2\alpha}{mv_\infty^2}$. $u=1/r$:
+\[
+  \varphi_0=\int_0^{u_{\max}}\frac{\rho\,\dd u}{\sqrt{1-(\rho^2+A)u^2}}=\frac{\rho}{\sqrt{\rho^2+A}}\cdot\frac\pi2 .
+\]
+$\chi=\pi-2\varphi_0=\pi\Bigl(1-\frac{\rho}{\sqrt{\rho^2+A}}\Bigr)$. Teskarilaymiz:
+$\bigl(1-\frac\chi\pi\bigr)^{-2}=1+\frac{A}{\rho^2}$, ya'ni
+\[
+  \rho^2=A\frac{(\pi-\chi)^2}{\pi^2-(\pi-\chi)^2}=A\frac{(\pi-\chi)^2}{\chi(2\pi-\chi)}.
+\]
+Hosila: $f=(\pi-\chi)^2$, $g=\chi(2\pi-\chi)=\pi^2-f$; $(f/g)'=\frac{f'g-fg'}{g^2}=\frac{f'(g+f)}{g^2}=-\frac{2(\pi-\chi)\pi^2}{g^2}$.
+$\dd\sigma=\pi|\dd\rho^2|$:
+\[
+  \dd\sigma=\frac{2\pi^3A(\pi-\chi)\,\dd\chi}{\chi^2(2\pi-\chi)^2}
+  =\frac{2\pi^2\alpha}{mv_\infty^2}\,\frac{(\pi-\chi)\,\dd o}{\chi^2(2\pi-\chi)^2\sin\chi}.
+\]
+Kichik burchaklarda $\dd\sigma\approx\frac{\pi\alpha}{2mv_\infty^2}\frac{\dd o}{\chi^3}$ --- §20 dagi umumiy
+formula bilan mos ($n=2$).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\chi=|\pi-2\varphi_0|$, $\varphi_0=\displaystyle\int_{r_{\min}}^\infty\frac{\rho\,\dd r/r^2}{\sqrt{1-\rho^2/r^2-2U/mv_\infty^2}}$.
+  \item $\dd\sigma=\dd N/n=2\pi\rho\,|\dd\rho|=\dfrac{\rho}{\sin\chi}\Bigl|\dfrac{\dd\rho}{\dd\chi}\Bigr|\dd o$.
+  \item Qattiq shar: $\dd\sigma=\frac{a^2}{4}\dd o$ (izotrop), $\sigma=\pi a^2$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Nima uchun effektiv kesim sanoq sistemasiga bog'liq emas, differensial kesimning burchakka
+      bog'liqligi esa bog'liq?
+\item Qattiq shar uchun teng massalarda $\int\dd\sigma_1=\pi a^2$ ekanini tekshiring.
+\end{enumerate}
+\end{mashq}

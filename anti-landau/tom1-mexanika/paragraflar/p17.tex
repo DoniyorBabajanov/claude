@@ -1,0 +1,225 @@
+% =====================================================================
+\section{Zarralarning elastik to'qnashuvi}
+\asl{§17. Упругие столкновения частиц}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Elastik to'qnashuvda $C$-sistemada tezliklar faqat \emph{buriladi}, kattaligi o'zgarmaydi.
+  \item To'qnashuvning to'liq natijasi bitta birlik vektor $\vb n_0$ (yoki $C$-sistemadagi sochilish
+        burchagi $\chi$) bilan aniqlanadi; uni topish uchun o'zaro ta'sir qonuni kerak (§18).
+  \item Impulslar diagrammasi; $L$-sistemadagi burchaklar $\theta_1,\theta_2$ va $\chi$ orasidagi bog'lanish.
+  \item Teng massalar; markaziy to'qnashuv; maksimal energiya uzatish.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Elastik to'qnashuv nima}
+
+To'qnashuv \textbf{elastik} deyiladi, agar u zarralarning ichki holatini o'zgartirmasa. Shunda ichki
+energiyalar to'qnashuvdan oldin va keyin bir xil, va energiya saqlanish qonunida ularni hisobga olmaslik
+mumkin: faqat kinetik energiya saqlanadi.
+
+\subsection{Inersiya markazi sistemasida}
+
+$C$-sistemada to'liq impuls nol. To'qnashuvdan oldin zarralar impulslari $\vb p_{10}=-\vb p_{20}$,
+keyin ham $\vb p_{10}'=-\vb p_{20}'$. Energiya saqlanishi:
+\[
+  \frac{p_{10}^2}{2m_1}+\frac{p_{10}^2}{2m_2}=\frac{p_{10}'^2}{2m_1}+\frac{p_{10}'^2}{2m_2}
+  \ \Longrightarrow\ p_{10}'=p_{10}.
+\]
+Demak, $C$-sistemada har bir zarra impulsining (va tezligining) \emph{kattaligi} o'zgarmaydi;
+faqat yo'nalishi buriladi, ikkala zarraniki bir xil burchakka, chunki ular doim qarama-qarshi.
+
+\begin{ochib}[$C$-sistemadagi tezliklar]
+$\vb v=\vb v_1-\vb v_2$ --- nisbiy tezlik (u $C$- va $L$-sistemada bir xil). §13 dagi \eqref{eq:13-r12}
+ni vaqt bo'yicha differensiallab, $C$-sistemadagi tezliklar:
+$\vb v_{10}=\frac{m_2}{m_1+m_2}\vb v$, $\vb v_{20}=-\frac{m_1}{m_1+m_2}\vb v$. To'qnashuvdan keyin
+nisbiy tezlik kattaligi o'zgarmaydi, yo'nalishi esa yangi birlik vektor $\vb n_0$ bo'ylab:
+\begin{equation}
+  \vb v_{10}'=\frac{m_2v}{m_1+m_2}\vb n_0,\qquad \vb v_{20}'=-\frac{m_1v}{m_1+m_2}\vb n_0 .
+  \label{eq:17-C}
+\end{equation}
+\end{ochib}
+
+\subsection{Laboratoriya sistemasiga qaytish}
+
+$L$-sistemaga o'tish uchun inersiya markazi tezligi $\vb V=\frac{m_1\vb v_1+m_2\vb v_2}{m_1+m_2}$ ni qo'shamiz:
+\begin{equation}
+  \vb v_1'=\frac{m_2v\,\vb n_0}{m_1+m_2}+\frac{m_1\vb v_1+m_2\vb v_2}{m_1+m_2},\qquad
+  \vb v_2'=-\frac{m_1v\,\vb n_0}{m_1+m_2}+\frac{m_1\vb v_1+m_2\vb v_2}{m_1+m_2}.
+  \label{eq:17-L}
+\end{equation}
+Impulslar uchun ($m=m_1m_2/(m_1+m_2)$):
+\begin{equation}
+  \vb p_1'=mv\,\vb n_0+\frac{m_1}{m_1+m_2}(\vb p_1+\vb p_2),\qquad
+  \vb p_2'=-mv\,\vb n_0+\frac{m_2}{m_1+m_2}(\vb p_1+\vb p_2).
+  \label{eq:17-p}
+\end{equation}
+
+\begin{manosi}
+Saqlanish qonunlari to'qnashuv natijasini \emph{deyarli} to'liq aniqlaydi: yagona noma'lum ---
+$\vb n_0$ yo'nalishi. U zarralarning o'zaro ta'sir qonuniga va ularning o'zaro joylashuviga
+(nishon masofasiga, §18) bog'liq. Saqlanish qonunlari --- «nima mumkin», dinamika --- «aynan nima».
+\end{manosi}
+
+\subsection{Impulslar diagrammasi}
+
+Eng muhim xususiy hol: ikkinchi zarra to'qnashuvdan oldin tinch turgan ($\vb v_2=0$, $\vb p_2=0$,
+$\vb v=\vb v_1$). \eqref{eq:17-p}:
+\[
+  \vb p_1'=mv\,\vb n_0+\frac{m_1}{m_1+m_2}\vb p_1,\qquad \vb p_2'=-mv\,\vb n_0+\frac{m_2}{m_1+m_2}\vb p_1 .
+\]
+
+\begin{center}
+\begin{tikzpicture}[scale=1.25]
+  \coordinate (A) at (0,0); \coordinate (O) at (1,0); \coordinate (B) at (3,0);
+  \coordinate (C) at ($(O)+(110:2)$);
+  \draw[thick,dashed,tarrang] (O) circle (2);
+  \draw[-{Stealth},very thick,tarrang] (A) -- (B) node[midway,below=8pt] {$\vb p_1$};
+  \draw[-{Stealth},very thick,bobrang] (A) -- (C) node[midway,left] {$\vb p_1'$};
+  \draw[-{Stealth},very thick,ochrang] (C) -- (B) node[midway,above right] {$\vb p_2'$};
+  \draw[thin] (O) -- (C) node[midway,right=1pt,font=\small] {$mv$};
+  \fill (A) circle (1.5pt) node[below left] {$A$};
+  \fill (O) circle (1.5pt) node[below] {$O$};
+  \fill (B) circle (1.5pt) node[below right] {$B$};
+  \fill (C) circle (1.5pt) node[above left] {$C$};
+  \draw ($(O)+(0.35,0)$) arc[start angle=0,end angle=110,radius=0.35]; \node at ($(O)+(0.32,0.42)$) {\small$\chi$};
+  \draw ($(A)+(0.4,0)$) arc[start angle=0,end angle=80.5,radius=0.4]; \node at ($(A)+(0.48,0.38)$) {\small$\theta_1$};
+  \draw ($(B)+(-0.6,0)$) arc[start angle=180,end angle=145,radius=0.6]; \node at ($(B)+(-0.82,0.2)$) {\small$\theta_2$};
+\end{tikzpicture}
+\captionof{figure}{Tinch zarra bilan elastik to'qnashuv impulslari diagrammasi ($m_1<m_2$ holi).
+$AO:OB=m_1:m_2$, aylana radiusi $mv$. $\chi$ --- $C$-sistemadagi sochilish burchagi.}
+\end{center}
+
+\begin{ochib}[diagrammani qurish]
+$\vb p_1=\overrightarrow{AB}$ vektorni chizamiz. $AB$ kesmada $O$ nuqtani shunday belgilaymizki,
+$\overrightarrow{AO}=\frac{m_1}{m_1+m_2}\vb p_1$ va $\overrightarrow{OB}=\frac{m_2}{m_1+m_2}\vb p_1$.
+E'tibor bering: $|OB|=\frac{m_2}{m_1+m_2}m_1v=mv$ --- aylana radiusiga teng! Endi markazi $O$,
+radiusi $mv$ bo'lgan aylana chizamiz; $\overrightarrow{OC}=mv\,\vb n_0$ --- aylananing radiusi.
+U holda
+\[
+  \vb p_1'=\overrightarrow{AO}+\overrightarrow{OC}=\overrightarrow{AC},\qquad
+  \vb p_2'=-\overrightarrow{OC}+\overrightarrow{OB}=\overrightarrow{CB}.
+\]
+$B$ nuqta aylanada yotadi. $m_1<m_2$ bo'lsa $A$ aylana ichida, $m_1>m_2$ bo'lsa --- tashqarida.
+\end{ochib}
+
+\paragraph{Burchaklar.} $\theta_1$, $\theta_2$ --- $L$-sistemada zarralarning $\vb p_1$ ga nisbatan
+uchish burchaklari; $\chi$ --- $\vb n_0$ ning $\vb p_1$ ga nisbatan burchagi ($C$-sistemadagi sochilish burchagi).
+\begin{itemize}
+  \item $OCB$ uchburchak teng yonli ($OC=OB=mv$), uchidagi burchak $\pi-\chi$, demak asosidagi burchaklar
+        teng:
+        \begin{equation}
+          \theta_2=\frac{\pi-\chi}{2}.
+          \label{eq:17-theta2}
+        \end{equation}
+  \item $\overrightarrow{AC}$ ning komponentalari ($\vb p_1$ bo'ylab va perpendikulyar):
+        $\bigl(\frac{m_1^2v}{m_1+m_2}+mv\cos\chi,\ mv\sin\chi\bigr)\propto(m_1+m_2\cos\chi,\ m_2\sin\chi)$:
+        \begin{equation}
+          \tan\theta_1=\frac{m_2\sin\chi}{m_1+m_2\cos\chi}.
+          \label{eq:17-theta1}
+        \end{equation}
+\end{itemize}
+
+\paragraph{Tezliklar kattaliklari.} Kosinuslar teoremasi bilan:
+\begin{equation}
+  v_1'=\frac{\sqrt{m_1^2+m_2^2+2m_1m_2\cos\chi}}{m_1+m_2}\,v,\qquad
+  v_2'=\frac{2m_1v}{m_1+m_2}\sin\frac\chi2 .
+  \label{eq:17-vv}
+\end{equation}
+($|AC|^2=\frac{m_1^2v^2}{(m_1+m_2)^2}(m_1^2+m_2^2+2m_1m_2\cos\chi)$; $|CB|=2mv\sin\frac\chi2$ --- teng yonli
+uchburchak asosi.)
+
+\paragraph{$m_1>m_2$ holi.} $A$ aylanadan tashqarida, va birinchi zarra $L$-sistemada maksimal burchakdan
+katta burchakka og'a olmaydi:
+\begin{equation}
+  \sin\theta_{1\max}=\frac{m_2}{m_1}
+  \label{eq:17-maxtheta}
+\end{equation}
+(urinma; to'g'ri burchakli uchburchakda gipotenuza $AO=\frac{m_1^2v}{m_1+m_2}$, katet $mv$).
+Masalan, og'ir $\alpha$-zarra elektronlar bilan to'qnashib, $\sin\theta_{\max}=m_e/m_\alpha\approx1{,}4\cdot10^{-4}$
+dan katta burchakka og'a olmaydi. Rezerford tajribasida katta burchakli sochilish aynan shuning uchun
+\emph{og'ir} markaz --- yadro mavjudligini ko'rsatdi.
+
+\subsection{Xususiy hollar}
+
+\paragraph{Teng massalar} ($m_1=m_2$). $O$ nuqta $AB$ ning o'rtasi, $A$ aylanada yotadi. \eqref{eq:17-theta1}:
+$\tan\theta_1=\frac{\sin\chi}{1+\cos\chi}=\tan\frac\chi2$, ya'ni
+\begin{equation}
+  \theta_1=\frac\chi2,\qquad\theta_2=\frac{\pi-\chi}{2},\qquad \theta_1+\theta_2=\frac\pi2 .
+  \label{eq:17-teng}
+\end{equation}
+Teng massali zarralar elastik to'qnashuvdan keyin \textbf{o'zaro perpendikulyar} uchib ketadi
+($AC\perp CB$ --- diametrga tiralgan burchak). Bilyard o'ynaganlar buni yaxshi biladi. Tezliklar:
+$v_1'=v\cos\frac\chi2$, $v_2'=v\sin\frac\chi2$.
+
+\paragraph{Markaziy (to'g'ri) to'qnashuv} ($\chi=\pi$). $C$ nuqta $B$ ga diametral qarama-qarshi:
+\begin{equation}
+  \vb v_1'=\frac{m_1-m_2}{m_1+m_2}\vb v,\qquad \vb v_2'=\frac{2m_1}{m_1+m_2}\vb v .
+  \label{eq:17-markaziy}
+\end{equation}
+Bu holda ikkinchi zarra eng katta tezlik va energiya oladi:
+\begin{equation}
+  E_{2\max}'=\frac{m_2v_2'^2}{2}=\frac{4m_1m_2}{(m_1+m_2)^2}E_1 ,\qquad E_1=\frac{m_1v^2}{2}.
+  \label{eq:17-Emax}
+\end{equation}
+Teng massalarda $E_{2\max}'=E_1$: birinchi zarra to'xtaydi, ikkinchisi uning butun energiyasini oladi.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Tinch zarra bilan to'qnashuvdan keyingi tezliklarni $L$-sistemadagi og'ish burchaklari $\theta_1$,
+$\theta_2$ orqali ifodalang.
+\end{masala}
+\begin{yechim}
+\emph{Ikkinchi zarra.} Teng yonli $OCB$ uchburchakda asos $CB=2\,mv\cos\theta_2$ (asosdagi burchak
+$\theta_2$). Demak, $p_2'=2mv\cos\theta_2$,
+\[
+  v_2'=\frac{2m_1v}{m_1+m_2}\cos\theta_2 .
+\]
+\emph{Birinchi zarra.} $AOC$ uchburchakda: $AO=\frac{m_1^2v}{m_1+m_2}$, $OC=mv$, $AC=p_1'$, $A$ dagi burchak
+$\theta_1$. Kosinuslar teoremasi: $OC^2=AC^2+AO^2-2\,AC\cdot AO\cos\theta_1$ --- $AC$ ga nisbatan kvadrat
+tenglama. Yechimi:
+\[
+  p_1'=AO\cos\theta_1\pm\sqrt{OC^2-AO^2\sin^2\theta_1},\qquad
+  v_1'=\frac{v}{m_1+m_2}\Bigl[m_1\cos\theta_1\pm\sqrt{m_2^2-m_1^2\sin^2\theta_1}\Bigr].
+\]
+$m_1<m_2$ da faqat «$+$» (ildiz $m_1\cos\theta_1$ dan katta, «$-$» manfiy natija beradi);
+$m_1>m_2$ da ikkala ishora mumkin, $0\le\theta_1\le\theta_{1\max}$: har bir burchakka ikki tezlik.
+\end{yechim}
+
+\begin{masala}[neytronlarni sekinlashtirish]
+Neytron (massasi $1$) massasi $A$ bo'lgan tinch yadro bilan elastik to'qnashadi. $C$-sistemada sochilish
+izotrop deb hisoblab, to'qnashuvdan keyingi o'rtacha energiya ulushini toping. Vodorod ($A=1$) va
+uglerod ($A=12$) uchun hisoblang.
+\end{masala}
+\begin{yechim}
+\eqref{eq:17-vv}: $\dfrac{E_1'}{E_1}=\dfrac{v_1'^2}{v^2}=\dfrac{1+A^2+2A\cos\chi}{(1+A)^2}$.
+Izotrop taqsimotda $\avg{\cos\chi}=\frac12\int_0^\pi\cos\chi\sin\chi\,\dd\chi=0$. Demak,
+\[
+  \avg{\frac{E_1'}{E_1}}=\frac{1+A^2}{(1+A)^2}.
+\]
+Vodorod: $1/2$ --- har bir to'qnashuvda o'rtacha energiyaning yarmi yo'qoladi. Uglerod: $145/169\approx0{,}86$.
+Shuning uchun yadro reaktorlarida neytronlarni sekinlashtirish uchun yengil yadrolar (suv, og'ir suv, grafit)
+ishlatiladi. (Aniqroq hisoblarda $\ln(E/E')$ ning o'rtachasi ishlatiladi, lekin xulosa o'zgarmaydi.)
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $C$-sistemada: tezliklar faqat buriladi; $\vb v_{10}'=\frac{m_2v}{m_1+m_2}\vb n_0$.
+  \item Tinch nishon: $\tan\theta_1=\dfrac{m_2\sin\chi}{m_1+m_2\cos\chi}$, $\theta_2=\dfrac{\pi-\chi}{2}$.
+  \item $v_2'=\dfrac{2m_1v}{m_1+m_2}\sin\dfrac\chi2$; $E_{2\max}'=\dfrac{4m_1m_2}{(m_1+m_2)^2}E_1$.
+  \item $m_1=m_2$: $\theta_1+\theta_2=\pi/2$; $m_1>m_2$: $\sin\theta_{1\max}=m_2/m_1$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Ikkala zarra ham harakatlanayotgan holda impulslar diagrammasini quring.
+\item Proton tinch turgan $\alpha$-zarra bilan elastik to'qnashsa, proton qanday maksimal burchakka
+      og'ishi mumkin? (Javob: $m_p<m_\alpha$, istalgan burchakka.) Teskari holda-chi?
+      (Javob: $\sin\theta_{\max}=1/4$, $\theta_{\max}\approx14{,}5^\circ$.)
+\end{enumerate}
+\end{mashq}

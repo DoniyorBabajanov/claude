@@ -1,0 +1,151 @@
+% =====================================================================
+\section{Kichik burchaklarga sochilish}
+\asl{§20. Рассеяние под малыми углами}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Og'ish kichik bo'lsa, $\chi$ ni traektoriyani to'g'ri chiziq deb hisoblab, ko'ndalang impuls orqali
+        topish mumkin: $\chi\approx-\dfrac{2\rho}{mv_\infty^2}\displaystyle\int_\rho^\infty\dv{U}{r}\frac{\dd r}{\sqrt{r^2-\rho^2}}$.
+  \item $U=\alpha/r^n$ uchun kichik burchakli kesim: $\dd\sigma\propto\chi^{-2-2/n}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Impuls yaqinlashishi}
+
+Ko'p hollarda (katta nishon masofalari yoki kuchsiz maydonlar) zarra deyarli to'g'ri chiziq bo'ylab o'tadi
+va kichik burchakka og'adi. Shunda \eqref{eq:18-phi0rho} integralni hisoblamasdan, oddiyroq yo'l tutish mumkin.
+
+Masalani $L$-sistemada, og'ir nishon uchun qaraymiz va keyin umumlashtiramiz. Kiruvchi zarra $x$ o'qi bo'ylab
+$\vb p_1=m_1v_\infty\vb e_x$ impuls bilan harakatlanadi, $y$ o'qi --- sochilish tekisligida, unga perpendikulyar.
+Og'ish burchagi kichik bo'lsa,
+\begin{equation}
+  \sin\theta_1\approx\theta_1\approx\frac{p_{1y}'}{p_1'}\approx\frac{p_{1y}'}{m_1v_\infty},
+  \label{eq:20-theta}
+\end{equation}
+bunda $p_{1y}'$ --- zarra olgan ko'ndalang impuls (elastik to'qnashuvda $p_1'\approx p_1$).
+
+\begin{ochib}[ko'ndalang impulsni hisoblash]
+\textbf{1.} Nyuton tenglamasi: $\dot p_y=F_y=-\pdv{U}{y}=-\dv{U}{r}\pdv ry=-\dv Ur\frac yr$.
+
+\textbf{2.} Asosiy yaqinlashish: kuchni \emph{buzilmagan} to'g'ri chiziq bo'ylab hisoblaymiz:
+$y=\rho$, $x=v_\infty t$, $r=\sqrt{x^2+\rho^2}$. U holda
+\[
+  p_{1y}'=\int_{-\infty}^{\infty}F_y\,\dd t=-\frac{\rho}{v_\infty}\int_{-\infty}^{\infty}\dv Ur\,\frac{\dd x}{r}.
+\]
+\textbf{3.} Integral ostidagi funksiya $x$ ga nisbatan juft; $x>0$ qismda $r$ ga o'tamiz:
+$x=\sqrt{r^2-\rho^2}$, $\dd x=\frac{r\,\dd r}{\sqrt{r^2-\rho^2}}$:
+\[
+  \int_{-\infty}^{\infty}\dv Ur\frac{\dd x}{r}=2\int_\rho^\infty\dv Ur\frac{\dd r}{\sqrt{r^2-\rho^2}} .
+\]
+\textbf{4.} Natija:
+\[
+  p_{1y}'=-\frac{2\rho}{v_\infty}\int_\rho^\infty\dv Ur\frac{\dd r}{\sqrt{r^2-\rho^2}},\qquad
+  \theta_1=-\frac{2\rho}{m_1v_\infty^2}\int_\rho^\infty\dv Ur\frac{\dd r}{\sqrt{r^2-\rho^2}} .
+\]
+\end{ochib}
+
+$C$-sistemada (yoki ixtiyoriy massalar nisbatida) xuddi shu mulohaza keltirilgan massali zarra uchun:
+\begin{equation}
+  \boxed{\ \chi=-\frac{2\rho}{mv_\infty^2}\int_\rho^\infty\dv Ur\frac{\dd r}{\sqrt{r^2-\rho^2}}\ }
+  \label{eq:20-chi}
+\end{equation}
+Kichik burchaklarda $\theta_1=\frac{m_2}{m_1+m_2}\chi$ (\eqref{eq:17-theta1} dan, $\sin\chi\approx\chi$,
+$\cos\chi\approx1$) --- bu ham \eqref{eq:20-chi} ga mos.
+
+\begin{diqqat}[yaqinlashish qachon to'g'ri?]
+Traektoriyani to'g'ri chiziq deb olish faqat og'ish kichik bo'lgandagina mumkin. Bu, odatda,
+$|U(\rho)|\ll E$ talabiga keladi: nishon masofasidagi potensial energiya kinetik energiyadan ancha kichik.
+Kulon maydonida bu katta $\rho$ larni bildiradi; tez zarralar uchun --- deyarli barcha $\rho$ larni.
+\end{diqqat}
+
+\subsection{Kichik burchaklardagi kesim}
+
+Kichik burchaklarda $\sin\chi\approx\chi$, $\dd o\approx2\pi\chi\,\dd\chi$, va \eqref{eq:18-dsigma}:
+\begin{equation}
+  \dd\sigma=\frac{\rho}{\chi}\left|\dv\rho\chi\right|\dd o .
+  \label{eq:20-dsigma}
+\end{equation}
+
+\subsection{Darajali potensial: $U=\alpha/r^n$}
+
+\begin{ochib}[integralni hisoblash]
+$\dv Ur=-\dfrac{n\alpha}{r^{n+1}}$. Kerakli integral:
+\[
+  J_n=\int_\rho^\infty\frac{\dd r}{r^{n+1}\sqrt{r^2-\rho^2}} .
+\]
+Almashtirish $r=\rho/s$, $s\in(0,1)$: $\dd r=-\rho\,\dd s/s^2$, $\sqrt{r^2-\rho^2}=\rho\sqrt{1-s^2}/s$:
+\[
+  J_n=\frac{1}{\rho^{n+1}}\int_0^1\frac{s^n\,\dd s}{\sqrt{1-s^2}}
+  =\frac{1}{\rho^{n+1}}\cdot\frac{\sqrt\pi}{2}\,\frac{\Gamma\bigl(\frac{n+1}{2}\bigr)}{\Gamma\bigl(\frac n2+1\bigr)}.
+\]
+(Oxirgi integral $s^2=t$ almashtirish bilan beta funksiyaga keladi:
+$\frac12\int_0^1t^{\frac{n-1}{2}}(1-t)^{-1/2}\dd t=\frac12\mathrm B\bigl(\frac{n+1}{2},\frac12\bigr)$; \ref{ilova:maxsus}-ilova.)
+\eqref{eq:20-chi} ga qo'yib, $E=\frac{mv_\infty^2}{2}$ va $\Gamma(\frac n2+1)=\frac n2\Gamma(\frac n2)$ dan foydalanamiz:
+\[
+  \chi=\frac{2\rho}{mv_\infty^2}\cdot n\alpha\cdot\frac{1}{\rho^{n+1}}\frac{\sqrt\pi}{2}\frac{\Gamma(\frac{n+1}{2})}{\frac n2\Gamma(\frac n2)}
+  =\frac{\sqrt\pi\,\Gamma\bigl(\frac{n+1}{2}\bigr)}{\Gamma\bigl(\frac n2\bigr)}\,\frac{\alpha}{E\rho^n}.
+\]
+\end{ochib}
+
+\begin{equation}
+  \chi=\frac{\sqrt\pi\,\Gamma\bigl(\frac{n+1}{2}\bigr)}{\Gamma\bigl(\frac n2\bigr)}\,\frac{\alpha}{E\rho^n} .
+  \label{eq:20-chin}
+\end{equation}
+
+\textbf{Kesim.} \eqref{eq:20-chin} dan $\rho=\bigl(\frac{C}{\chi}\bigr)^{1/n}$, $C\equiv\frac{\sqrt\pi\Gamma((n+1)/2)}{\Gamma(n/2)}\frac\alpha E$.
+$\bigl|\frac{\dd\rho}{\dd\chi}\bigr|=\frac1n\frac\rho\chi$, va \eqref{eq:20-dsigma}:
+$\dd\sigma=\frac1n\frac{\rho^2}{\chi^2}\dd o$:
+\begin{equation}
+  \boxed{\ \dd\sigma=\frac1n\left[\frac{\sqrt\pi\,\Gamma\bigl(\frac{n+1}{2}\bigr)}{\Gamma\bigl(\frac n2\bigr)}\,\frac{\alpha}{E}\right]^{2/n}\chi^{-2-2/n}\,\dd o\ }
+  \label{eq:20-dsigman}
+\end{equation}
+
+\begin{ochib}[tekshiruvlar]
+\textbf{Kulon} ($n=1$): $\Gamma(1)/\Gamma(1/2)=1/\sqrt\pi$, $\chi=\frac{\alpha}{E\rho}$ va
+$\dd\sigma=\frac{\alpha^2}{E^2}\frac{\dd o}{\chi^4}$. Rezerford formulasi \eqref{eq:19-rezerford} kichik burchaklarda:
+$\sin^4\frac\chi2\approx\frac{\chi^4}{16}$, $\bigl(\frac{\alpha}{2mv_\infty^2}\bigr)^2\cdot\frac{16}{\chi^4}=\bigl(\frac{\alpha}{4E}\bigr)^2\frac{16}{\chi^4}=\frac{\alpha^2}{E^2\chi^4}$. Mos keladi.
+
+\textbf{$n=2$}: $\sqrt\pi\Gamma(3/2)/\Gamma(1)=\pi/2$, $\chi=\frac{\pi\alpha}{2E\rho^2}$,
+$\dd\sigma=\frac{\pi\alpha}{4E}\frac{\dd o}{\chi^3}$ --- §18 dagi aniq natijaning kichik burchakli limiti bilan mos.
+\end{ochib}
+
+\begin{manosi}
+\eqref{eq:20-dsigman} ning burchakka bog'liqligi $\chi^{-2-2/n}$ potensialning darajasi $n$ ni bevosita
+o'lchashga imkon beradi: kichik burchakli sochilish tajribasi maydonning uzoq masofalardagi qonunini
+«ko'radi». Shuningdek, (§10 ruhida) $\dd\sigma\propto E^{-2/n}$ --- o'lchamlik mulohazasidan ham kelib chiqadi.
+\end{manosi}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+\eqref{eq:20-chi} ni $U=\alpha/r$ uchun bevosita hisoblang.
+\end{masala}
+\begin{yechim}
+$\dv Ur=-\frac{\alpha}{r^2}$, $\int_\rho^\infty\frac{\dd r}{r^2\sqrt{r^2-\rho^2}}$: $r=\rho/\cos\psi$ almashtirish bilan
+$=\frac{1}{\rho^2}\int_0^{\pi/2}\cos\psi\,\dd\psi=\frac1{\rho^2}$. Demak, $\chi=\frac{2\rho}{mv_\infty^2}\frac{\alpha}{\rho^2}=\frac{2\alpha}{mv_\infty^2\rho}$,
+bu esa aniq formula $\rho=\frac{\alpha}{mv_\infty^2}\cot\frac\chi2\approx\frac{2\alpha}{mv_\infty^2\chi}$ bilan mos.
+\end{yechim}
+
+\begin{masala}
+Ekranlangan Kulon maydoni $U=\dfrac{\alpha}{r}\e^{-r/a}$ uchun kichik burchakli og'ishni $\rho\gg a$ va
+$\rho\ll a$ chegaralarda baholang.
+\end{masala}
+\begin{yechim}
+$\rho\ll a$: maydon nishon masofasi atrofida deyarli Kulon, $\chi\approx\frac{2\alpha}{mv_\infty^2\rho}$.
+$\rho\gg a$: integralga asosan $r\approx\rho$ yaqini hissa qo'shadi; $\dv Ur\approx-\frac{\alpha}{a\rho}\e^{-r/a}$,
+va $r=\rho+\xi$, $\sqrt{r^2-\rho^2}\approx\sqrt{2\rho\xi}$:
+$\int_0^\infty\frac{\e^{-\xi/a}\dd\xi}{\sqrt{2\rho\xi}}=\sqrt{\frac{\pi a}{2\rho}}$. Demak,
+$\chi\approx\frac{2\rho}{mv_\infty^2}\frac{\alpha}{a\rho}\e^{-\rho/a}\sqrt{\frac{\pi a}{2\rho}}=\frac{\alpha}{E}\sqrt{\frac{\pi}{2a\rho}}\,\e^{-\rho/a}$:
+og'ish eksponensial kichik. Ekranlash tufayli to'liq kesim chekli bo'ladi ($\sim\pi a^2\cdot$logarifmik ko'paytuvchi).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\chi\approx-\dfrac{2\rho}{mv_\infty^2}\displaystyle\int_\rho^\infty\dv Ur\frac{\dd r}{\sqrt{r^2-\rho^2}}$; $\dd\sigma=\dfrac\rho\chi\Bigl|\dfrac{\dd\rho}{\dd\chi}\Bigr|\dd o$.
+  \item $U=\alpha/r^n$: $\chi=\dfrac{\sqrt\pi\,\Gamma(\frac{n+1}2)}{\Gamma(\frac n2)}\dfrac{\alpha}{E\rho^n}$,
+        $\dd\sigma\propto\chi^{-2-2/n}E^{-2/n}$.
+\end{itemize}
+\end{xulosa}

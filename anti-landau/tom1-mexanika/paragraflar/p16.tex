@@ -1,0 +1,240 @@
+% =====================================================================
+\section{Zarralarning parchalanishi}
+\asl{§16. Распад частиц}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Tinch turgan zarra ikki qismga parchalanadi: inersiya markazi sistemasida ($C$) parchalar
+        impulslari kattaligi bo'yicha bir xil va qarama-qarshi yo'nalgan; kattalik
+        \emph{parchalanish energiyasi} bilan aniqlanadi.
+  \item Laboratoriya sistemasiga ($L$) o'tish: tezliklar diagrammasi, burchaklar orasidagi bog'lanish,
+        maksimal uchish burchagi.
+  \item Parchalarning burchaklar va energiyalar bo'yicha taqsimoti.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Inersiya markazi sistemasida}
+
+Ko'p hollarda impuls va energiya saqlanish qonunlarining o'zi mexanik jarayonning muhim xossalarini
+aniqlaydi, va bu xossalar zarralar orasidagi o'zaro ta'sirning tafsilotlariga bog'liq emas.
+Eng sodda misol --- bitta zarraning ikki qismga «o'z-o'zidan» parchalanishi.
+
+Parchalanishdan oldin zarra tinch tursin (ya'ni biz uning inersiya markazi sistemasida --- $C$-sistemada
+ishlaymiz). Impuls saqlanishi: oldin impuls nol, demak keyin ham
+\[
+  \vb p_{10}+\vb p_{20}=0,\qquad |\vb p_{10}|=|\vb p_{20}|\equiv p_0 .
+\]
+(0 indeksi $C$-sistemadagi kattaliklarni bildiradi.) Parchalar teng va qarama-qarshi impulslar bilan uchadi.
+
+\textbf{Energiya saqlanishi.} Dastlabki zarraning ichki energiyasi $E_i$, parchalarniki $E_{1i}$, $E_{2i}$.
+Parchalar kinetik energiyalari bilan birga:
+\[
+  E_i=E_{1i}+\frac{p_0^2}{2m_1}+E_{2i}+\frac{p_0^2}{2m_2}=E_{1i}+E_{2i}+\frac{p_0^2}{2m},
+\]
+bunda $m$ --- keltirilgan massa (§13). Belgilaymiz:
+\begin{equation}
+  \varepsilon=E_i-E_{1i}-E_{2i}>0
+  \label{eq:16-eps}
+\end{equation}
+--- \textbf{parchalanish energiyasi}. Parchalanish bo'lishi uchun u musbat bo'lishi kerak. Natija:
+\begin{equation}
+  \varepsilon=\frac{p_0^2}{2m}\quad\Longrightarrow\quad p_0=\sqrt{2m\varepsilon},\qquad
+  v_{10}=\frac{p_0}{m_1},\ \ v_{20}=\frac{p_0}{m_2}.
+  \label{eq:16-p0}
+\end{equation}
+$C$-sistemada parchalar tezliklarining \emph{kattaligi} to'liq aniqlangan; yo'nalish esa
+tasodifiy. Agar dastlabki zarra «yo'nalishga ega bo'lmasa» (masalan, spinsiz), barcha
+yo'nalishlar teng ehtimolli: taqsimot \textbf{izotrop}. Bitta parchaning $\dd o_0$ fazoviy burchak
+elementiga uchish ehtimolligi
+\begin{equation}
+  \dd w=\frac{\dd o_0}{4\pi}=\frac12\sin\theta_0\,\dd\theta_0
+  \label{eq:16-izotrop}
+\end{equation}
+($\dd o_0=2\pi\sin\theta_0\,\dd\theta_0$ --- ochilish burchagi $\theta_0$ va $\theta_0+\dd\theta_0$ orasidagi
+konussimon qatlam).
+
+\subsection{Laboratoriya sistemasiga o'tish}
+
+Endi dastlabki zarra laboratoriya sistemasida $\vb V$ tezlik bilan harakatlansin. Biror parchaning
+(indeksni tushirib yozamiz) $L$-sistemadagi tezligi $\vb v$ va $C$-sistemadagi tezligi $\vb v_0$:
+\begin{equation}
+  \vb v=\vb V+\vb v_0 .
+  \label{eq:16-qoshish}
+\end{equation}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.3]
+  % v0 > V hol
+  \coordinate (A) at (0,0);
+  \coordinate (O) at (1.4,0);
+  \draw[thick,dashed,tarrang] (O) circle (1.8);
+  \draw[-{Stealth},very thick,diqrang] (A) -- (O) node[midway,below] {$\vb V$};
+  \coordinate (C) at ($(O)+(50:1.8)$);
+  \draw[-{Stealth},very thick,bobrang] (O) -- (C) node[midway,right] {$\vb v_0$};
+  \draw[-{Stealth},very thick,ochrang] (A) -- (C) node[midway,left] {$\vb v$};
+  \fill (A) circle (1.5pt) node[left] {$A$};
+  \fill (O) circle (1.5pt) node[below right] {$O$};
+  \draw (0.7,0) arc[start angle=0,end angle=28,radius=0.7]; \node at (0.95,0.2) {\small$\theta$};
+  \draw ($(O)+(0.4,0)$) arc[start angle=0,end angle=50,radius=0.4]; \node at ($(O)+(0.58,0.22)$) {\small$\theta_0$};
+  \draw[-{Stealth}] (-0.6,0) -- (3.6,0);
+  \node at (1.4,-2.2) {(a) $v_0>V$};
+  % v0 < V hol
+  \begin{scope}[xshift=5.6cm]
+    \coordinate (A2) at (0,0);
+    \coordinate (O2) at (2.4,0);
+    \draw[thick,dashed,tarrang] (O2) circle (1.2);
+    \draw[-{Stealth},very thick,diqrang] (A2) -- (O2) node[midway,below] {$\vb V$};
+    \coordinate (T) at ($(O2)+({180-60}:1.2)$);
+    \draw[thick,manorang] (A2) -- ($(A2)!1.25!(T)$);
+    \draw[thin,manorang] (O2) -- (T);
+    \draw[manorang] (0.8,0) arc[start angle=0,end angle=30,radius=0.8]; \node[manorang,font=\small] at (1.25,0.28) {$\theta_{\max}$};
+    \fill (A2) circle (1.5pt) node[left] {$A$};
+    \fill (O2) circle (1.5pt) node[below] {$O$};
+    \draw[-{Stealth}] (-0.4,0) -- (3.9,0);
+    \node at (2.0,-2.2) {(b) $v_0<V$};
+  \end{scope}
+\end{tikzpicture}
+\captionof{figure}{Parchalanish tezliklari diagrammasi. $C$-sistemadagi barcha mumkin bo'lgan
+$\vb v_0$ vektorlarining uchlari radiusi $v_0$ bo'lgan sferada yotadi. (b) holda parcha faqat
+$\theta\le\theta_{\max}$ burchaklarga ucha oladi; urinma uchun $\sin\theta_{\max}=v_0/V$.}
+\end{center}
+
+\paragraph{Diagramma.} \eqref{eq:16-qoshish} ni geometrik tasvirlaymiz. $\vb V$ vektorni $A$ nuqtadan
+$O$ nuqtaga o'tkazamiz. $\vb v_0$ ning kattaligi belgilangan, yo'nalishi ixtiyoriy, shuning uchun
+$\vb v_0$ ning uchi markazi $O$ da, radiusi $v_0$ bo'lgan sferada (kesimda --- aylanada) yotadi.
+$L$-sistemadagi $\vb v$ --- $A$ dan aylanadagi nuqtaga yo'nalgan vektor.
+
+\begin{itemize}
+  \item $v_0>V$ bo'lsa (a), $A$ nuqta aylana ichida: parcha $L$-sistemada istalgan yo'nalishda ucha oladi.
+  \item $v_0<V$ bo'lsa (b), $A$ aylanadan tashqarida: parcha faqat $A$ dan aylanaga o'tkazilgan urinmalar
+        hosil qilgan konus ichida uchadi. Urinma radiusga perpendikulyar, shuning uchun to'g'ri burchakli
+        uchburchakdan
+        \begin{equation}
+          \sin\theta_{\max}=\frac{v_0}{V}.
+          \label{eq:16-thetamax}
+        \end{equation}
+        Bundan tashqari, har bir $\theta<\theta_{\max}$ yo'nalishga \emph{ikkita} turli tezlik mos keladi
+        (to'g'ri chiziq aylanani ikki nuqtada kesadi).
+\end{itemize}
+
+\begin{ochib}[$\theta$ va $\theta_0$ orasidagi bog'lanish]
+Diagrammadan (yoki \eqref{eq:16-qoshish} ni $\vb V$ ga parallel va perpendikulyar komponentalarga ajratib):
+\[
+  v\cos\theta=V+v_0\cos\theta_0,\qquad v\sin\theta=v_0\sin\theta_0 .
+\]
+Bo'lsak:
+\begin{equation}
+  \tan\theta=\frac{v_0\sin\theta_0}{V+v_0\cos\theta_0}.
+  \label{eq:16-tan}
+\end{equation}
+Teskari bog'lanish. \eqref{eq:16-tan} ni $V\sin\theta=v_0(\sin\theta_0\cos\theta-\cos\theta_0\sin\theta)=v_0\sin(\theta_0-\theta)$
+ko'rinishida yozamiz. Demak, $\sin(\theta_0-\theta)=\frac{V}{v_0}\sin\theta$. Kosinusni topish uchun
+$\theta_0=\theta+\arcsin\bigl(\frac{V}{v_0}\sin\theta\bigr)$ dan
+\[
+  \cos\theta_0=\cos\theta\cos(\theta_0-\theta)-\sin\theta\sin(\theta_0-\theta)
+  =\pm\cos\theta\sqrt{1-\frac{V^2}{v_0^2}\sin^2\theta}-\frac{V}{v_0}\sin^2\theta .
+\]
+Yakuniy:
+\begin{equation}
+  \cos\theta_0=-\frac{V}{v_0}\sin^2\theta\pm\cos\theta\sqrt{1-\frac{V^2}{v_0^2}\sin^2\theta}.
+  \label{eq:16-cos}
+\end{equation}
+$v_0>V$ da faqat «$+$» ishora (har bir $\theta$ ga bitta $\theta_0$); $v_0<V$ da ikkala ishora.
+\end{ochib}
+
+\subsection{Energiyalar bo'yicha taqsimot}
+
+$L$-sistemadagi kinetik energiya:
+\[
+  T=\frac{m_1v^2}{2}=\frac{m_1}{2}\bigl(V^2+v_0^2+2Vv_0\cos\theta_0\bigr).
+\]
+U $\cos\theta_0$ ga chiziqli bog'liq. Izotrop taqsimotda \eqref{eq:16-izotrop} $\cos\theta_0$ $[-1,1]$ oraliqda
+\emph{tekis} taqsimlangan ($\dd w=\frac12\dd(\cos\theta_0)$ moduli bo'yicha). Demak, $L$-sistemadagi parcha
+energiyasi ham
+\begin{equation}
+  T_{\min}=\frac{m_1}{2}(V-v_0)^2\le T\le T_{\max}=\frac{m_1}{2}(V+v_0)^2
+  \label{eq:16-Tminmax}
+\end{equation}
+oraliqda \textbf{tekis} taqsimlangan: $\dd w=\dfrac{\dd T}{T_{\max}-T_{\min}}=\dfrac{\dd T}{2m_1Vv_0}$.
+Bu natija yadro fizikasida harakatdagi zarralar parchalanishini tahlil qilishda keng ishlatiladi.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Zarra $L$-sistemada uchib ketayotib ikkiga parchalandi. Parchalar uchish burchaklari $\theta_1$ va
+$\theta_2$ (dastlabki zarra yo'nalishiga nisbatan, turli tomonlarga) orasidagi bog'lanishni toping.
+\end{masala}
+\begin{yechim}
+$C$-sistemada parchalar qarama-qarshi uchadi: agar birinchisi $\theta_0$ burchakka uchsa, ikkinchisi
+$\pi-\theta_0$ burchakka. \eqref{eq:16-tan} ni har biriga yozamiz ($\cot$ orqali):
+\[
+  V+v_{10}\cos\theta_0=v_{10}\sin\theta_0\cot\theta_1,\qquad
+  V-v_{20}\cos\theta_0=v_{20}\sin\theta_0\cot\theta_2 .
+\]
+Bu ikki tenglamadan $\cos\theta_0$ va $\sin\theta_0$ ni topib, $\sin^2\theta_0+\cos^2\theta_0=1$ ga qo'yamiz.
+Birinchisini $1/v_{10}$ ga, ikkinchisini $1/v_{20}$ ga bo'lib, qo'shamiz va ayiramiz:
+\[
+  \sin\theta_0(\cot\theta_1+\cot\theta_2)=V\Bigl(\frac1{v_{10}}+\frac1{v_{20}}\Bigr),\qquad
+  2\cos\theta_0=\sin\theta_0(\cot\theta_1-\cot\theta_2)-V\Bigl(\frac1{v_{10}}-\frac1{v_{20}}\Bigr).
+\]
+$1/v_{10}=m_1/p_0$, $1/v_{20}=m_2/p_0$. Belgilaymiz $c_{1,2}=\cot\theta_{1,2}$. U holda
+$\sin\theta_0=\dfrac{V(m_1+m_2)}{p_0(c_1+c_2)}$ va
+\[
+  2\cos\theta_0=\frac{V}{p_0}\Bigl[\frac{(m_1+m_2)(c_1-c_2)}{c_1+c_2}-(m_1-m_2)\Bigr]
+  =\frac{2V}{p_0}\,\frac{m_2c_1-m_1c_2}{c_1+c_2}.
+\]
+$\sin^2\theta_0+\cos^2\theta_0=1$:
+\[
+  \boxed{\ p_0^2\,(\cot\theta_1+\cot\theta_2)^2=V^2\Bigl[(m_1+m_2)^2+(m_2\cot\theta_1-m_1\cot\theta_2)^2\Bigr]\ }
+\]
+bunda $p_0=\sqrt{2m\varepsilon}$. \emph{Tekshirish}: teng massalar ($m_1=m_2=M/2$) va $C$-sistemada
+perpendikulyar uchish ($\theta_0=\pi/2$): $\theta_1=\theta_2=\theta$, $\cot\theta=V/v_0$,
+$p_0=\frac M2v_0$. Chap tomon $4\frac{V^2}{v_0^2}\frac{M^2}{4}v_0^2=M^2V^2$, o'ng tomon $V^2M^2$. To'g'ri.
+\end{yechim}
+
+\begin{masala}
+Parchalarning $L$-sistemadagi burchaklar bo'yicha taqsimotini toping.
+\end{masala}
+\begin{yechim}
+\eqref{eq:16-izotrop}: $\dd w=\frac12|\dd\cos\theta_0|$. \eqref{eq:16-cos} ni $\theta$ bo'yicha differensiallaymiz
+($k\equiv V/v_0$):
+\[
+  \dv{\cos\theta_0}{\theta}=-\sin\theta\Bigl[2k\cos\theta\pm\frac{1+k^2\cos2\theta}{\sqrt{1-k^2\sin^2\theta}}\Bigr]
+\]
+(hisob: $\frac{\dd}{\dd\theta}\bigl(\cos\theta\sqrt{1-k^2\sin^2\theta}\bigr)
+=-\sin\theta\frac{1-k^2\sin^2\theta+k^2\cos^2\theta}{\sqrt{1-k^2\sin^2\theta}}$).
+
+\emph{$v_0>V$ ($k<1$)}: faqat «$+$» ishora, $0\le\theta\le\pi$:
+\[
+  \dd w=\frac12\sin\theta\,\dd\theta\Bigl[2\frac{V}{v_0}\cos\theta+\frac{1+\frac{V^2}{v_0^2}\cos2\theta}{\sqrt{1-\frac{V^2}{v_0^2}\sin^2\theta}}\Bigr].
+\]
+\emph{$v_0<V$ ($k>1$)}: har bir $\theta$ ga ikki shoxcha mos keladi va ehtimolliklar qo'shiladi.
+Birinchi shoxchada qavs $2k\cos\theta+S$, ikkinchisida $S-2k\cos\theta$ musbat
+($S$ --- kasr). Yig'indi $2S$, va $0\le\theta\le\theta_{\max}$ uchun
+\[
+  \dd w=\sin\theta\,\dd\theta\,\frac{1+\frac{V^2}{v_0^2}\cos2\theta}{\sqrt{1-\frac{V^2}{v_0^2}\sin^2\theta}} .
+\]
+$\theta\to\theta_{\max}$ da maxraj nolga intiladi --- taqsimotda integrallanuvchi cho'qqi: parchalar
+eng ko'p maksimal burchak yaqinida uchadi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $C$-sistemada: $p_0=\sqrt{2m\varepsilon}$, yo'nalishlar izotrop: $\dd w=\dd o_0/4\pi$.
+  \item $\vb v=\vb V+\vb v_0$; $\tan\theta=\dfrac{v_0\sin\theta_0}{V+v_0\cos\theta_0}$;
+        $v_0<V$ da $\sin\theta_{\max}=v_0/V$.
+  \item $L$-sistemadagi energiya $[\frac{m_1}{2}(V-v_0)^2,\frac{m_1}{2}(V+v_0)^2]$ da tekis taqsimlangan.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item $\pi^0$-mezon (tinch holdagi energiyasi $\approx135$~MeV) ikkita fotonga parchalanadi.
+      Nima uchun bu jarayonni klassik mexanika bilan tahlil qilib bo'lmaydi?
+\item Bir xil massali parchalar uchun $L$-sistemada ular orasidagi burchak $\Theta=\theta_1+\theta_2$
+      qanday chegaralarda bo'lishi mumkin? ($v_0<V$ va $v_0>V$ hollarni alohida qarang.)
+\end{enumerate}
+\end{mashq}
