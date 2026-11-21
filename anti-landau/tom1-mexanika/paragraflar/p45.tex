@@ -1,0 +1,131 @@
+% =====================================================================
+\section{Kanonik almashtirishlar}
+\asl{§45. Канонические преобразования}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Gamilton tenglamalari ko'rinishini saqlovchi $(q,p)\to(Q,P)$ almashtirishlar --- \emph{kanonik almashtirishlar}.
+  \item \emph{Hosil qiluvchi funksiya}lar: $F(q,Q,t)$: $p=\partial F/\partial q$, $P=-\partial F/\partial Q$, $H'=H+\partial F/\partial t$; va $\Phi(q,P,t)$.
+  \item Koordinatalar va impulslar teng huquqli («kanonik qo'shma»).
+  \item Puasson qavslari kanonik almashtirishlarda invariant; harakatning o'zi --- kanonik almashtirish.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Nuqtaviy almashtirishlardan kengroq}
+
+Lagranj tenglamalari istalgan koordinata almashtirishi $Q_i=Q_i(q,t)$ da o'z ko'rinishini saqlaydi (chunki eng kichik ta'sir prinsipi
+koordinatalarga bog'liq emas). Gamilton formalizmida esa koordinatalar va impulslar mustaqil, shuning uchun kengroq almashtirishlarni
+qarash mumkin:
+\begin{equation}
+  Q_i=Q_i(p,q,t),\qquad P_i=P_i(p,q,t).
+  \label{eq:45-almashtirish}
+\end{equation}
+Har qanday bunday almashtirish ham Gamilton tenglamalarini saqlamaydi. Saqlaydiganlari --- yangi o'zgaruvchilarda ham biror $H'(P,Q,t)$
+uchun $\dot Q=\partial H'/\partial P$, $\dot P=-\partial H'/\partial Q$ bajariladigan almashtirishlar --- \textbf{kanonik} deyiladi.
+
+\subsection{Hosil qiluvchi funksiya}
+
+\begin{ochib}[kanoniklik sharti]
+§43 ga ko'ra Gamilton tenglamalari $\delta\int(\sum p\,\dd q-H\,\dd t)=0$ prinsipidan kelib chiqadi. Yangi o'zgaruvchilarda ham
+$\delta\int(\sum P\,\dd Q-H'\,\dd t)=0$ bo'lishi kerak. Ikkala prinsip ekvivalent bo'lishi uchun integral ostidagi ifodalar
+\emph{to'liq differensial}ga farq qilishi yetarli (§2 dagi kabi --- to'liq differensial integralda faqat chetki qiymatlarni beradi):
+\begin{equation}
+  \sum p_i\,\dd q_i-H\,\dd t=\sum P_i\,\dd Q_i-H'\,\dd t+\dd F .
+  \label{eq:45-shart}
+\end{equation}
+Bundan
+\[
+  \dd F=\sum p_i\,\dd q_i-\sum P_i\,\dd Q_i+(H'-H)\,\dd t .
+\]
+$F$ ning tabiiy o'zgaruvchilari $q,Q,t$; koeffitsiyentlarni taqqoslab:
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ p_i=\pdv F{q_i},\qquad P_i=-\pdv F{Q_i},\qquad H'=H+\pdv Ft\ }
+  \label{eq:45-F}
+\end{equation}
+$F(q,Q,t)$ --- almashtirishning \textbf{hosil qiluvchi funksiyasi}. Ixtiyoriy $F$ ni tanlab, \eqref{eq:45-F} dan $Q,P$ ni $q,p$ orqali topish
+mumkin (birinchi tenglamadan $Q(q,p)$, ikkinchisidan $P$).
+
+\paragraph{Boshqa o'zgaruvchilarda.} Ko'pincha $q$ va $P$ ning funksiyasi qulayroq. Lejandr almashtirishi: $\Phi=F+\sum P_iQ_i$:
+\begin{equation}
+  \dd\Phi=\sum p_i\,\dd q_i+\sum Q_i\,\dd P_i+(H'-H)\dd t,\qquad
+  p_i=\pdv\Phi{q_i},\quad Q_i=\pdv\Phi{P_i},\quad H'=H+\pdv\Phi t .
+  \label{eq:45-Phi}
+\end{equation}
+Xuddi shunday $(p,Q)$ va $(p,P)$ o'zgaruvchilarda ham hosil qiluvchi funksiyalar kiritiladi.
+
+\begin{misol}\leavevmode
+\begin{enumerate}
+  \item \emph{Ayniy almashtirish:} $\Phi=\sum q_iP_i$ $\Rightarrow$ $p_i=P_i$, $Q_i=q_i$.
+  \item \emph{Nuqtaviy almashtirish:} $\Phi=\sum f_i(q,t)P_i$ $\Rightarrow$ $Q_i=f_i(q,t)$ --- har qanday koordinata almashtirishi kanonik.
+  \item \emph{Koordinata va impulsni almashtirish:} $F=\sum q_iQ_i$ $\Rightarrow$ $p_i=Q_i$, $P_i=-q_i$.
+\end{enumerate}
+\end{misol}
+
+\begin{manosi}
+Uchinchi misol juda ibratli: kanonik almashtirish koordinatalarni impulslarga va aksincha aylantira oladi. Demak, Gamilton formalizmida
+«koordinata» va «impuls» nomlari shartli --- ular faqat juft bo'lib, \textbf{kanonik qo'shma} kattaliklar sifatida ma'noga ega. Kvant
+mexanikasida bu koordinata va impuls tasavvurlari orasidagi simmetriyaga mos keladi.
+\end{manosi}
+
+\subsection{Puasson qavslarining invariantligi}
+
+\begin{teorema}
+Vaqtga oshkor bog'liq bo'lmagan kanonik almashtirishda Puasson qavslari o'zgarmaydi: $[f,g]_{p,q}=[f,g]_{P,Q}$.
+\end{teorema}
+\begin{proof}[Landau isboti (g'oya)]
+$g$ ni qandaydir fiktiv sistemaning Gamilton funksiyasi deb faraz qilamiz. U holda \eqref{eq:42-dfdt} bo'yicha
+$[g,f]_{p,q}=\frac{\dd f}{\dd t}$ --- shu fiktiv harakatda $f$ ning o'zgarish tezligi. Bu kattalik o'zgaruvchilar tanloviga bog'liq emas.
+Vaqtga bog'liq bo'lmagan kanonik almashtirishda $H'=H=g$ va yangi o'zgaruvchilarda ham Gamilton tenglamalari bajariladi, demak
+$\frac{\dd f}{\dd t}=[g,f]_{P,Q}$. Ikkalasini tenglashtiramiz.
+\end{proof}
+Xususan, $[P_i,Q_k]_{p,q}=\delta_{ik}$, $[P_i,P_k]=[Q_i,Q_k]=0$ --- bu almashtirish kanonikligining \emph{zaruriy va yetarli} sharti
+(ko'pincha amalda tekshirish uchun eng qulay).
+
+\subsection{Harakat kanonik almashtirish sifatida}
+
+$q_t,p_t$ --- $t$ paytdagi, $q_{t+\tau},p_{t+\tau}$ --- $t+\tau$ paytdagi qiymatlar. Ular orasidagi bog'lanish (Gamilton tenglamalari
+yechimi bilan aniqlanadigan) --- kanonik almashtirish. Haqiqatan, \eqref{eq:43-ikki} dan ($t$ va $\tau$ qayd qilingan):
+$\dd S=\sum p_{t+\tau}\dd q_{t+\tau}-\sum p_t\dd q_t$. \eqref{eq:45-F} bilan solishtirsak: $q_t\to q$, $q_{t+\tau}\to Q$, va
+hosil qiluvchi funksiya $F=-S(q_{t+\tau},q_t)$. Demak, \emph{vaqt bo'yicha evolyutsiya --- uzluksiz kanonik almashtirish}, va uning hosil
+qiluvchi funksiyasi (minus) ta'sir. Bu fakt §46 dagi Liuvill teoremasining asosi.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}[ossillyator uchun ta'sir--burchakka o'xshash o'zgaruvchilar]
+$F(q,Q)=\frac{m\omega q^2}{2}\cot Q$ hosil qiluvchi funksiya qanday almashtirishni beradi? Garmonik ossillyatorning yangi
+o'zgaruvchilardagi Gamilton funksiyasini toping va harakatni yeching.
+\end{masala}
+\begin{yechim}
+\eqref{eq:45-F}: $p=\frac{\partial F}{\partial q}=m\omega q\cot Q$, $P=-\frac{\partial F}{\partial Q}=\frac{m\omega q^2}{2\sin^2Q}$.
+Ikkinchisidan $q=\sqrt{\frac{2P}{m\omega}}\sin Q$; birinchisiga qo'yib: $p=\sqrt{2m\omega P}\cos Q$.
+Gamilton funksiyasi:
+\[
+  H=\frac{p^2}{2m}+\frac{m\omega^2q^2}{2}=\omega P\cos^2Q+\omega P\sin^2Q=\omega P .
+\]
+$Q$ siklik! $\dot P=0$, $\dot Q=\partial H/\partial P=\omega$: $P=E/\omega$, $Q=\omega t+\alpha$. Demak,
+$q=\sqrt{\frac{2E}{m\omega^2}}\sin(\omega t+\alpha)$ --- birorta ham differensial tenglama yechmasdan. Bu $P$ va $Q$ --- §50 dagi
+ta'sir--burchak o'zgaruvchilari ($P=I$, $Q=w$).
+\end{yechim}
+
+\begin{masala}
+$Q=\ln\bigl(\frac{\sin p}{q}\bigr)$, $P=q\cot p$ almashtirish kanonikmi?
+\end{masala}
+\begin{yechim}
+$[P,Q]$ ni hisoblaymiz: $\frac{\partial Q}{\partial q}=-\frac1q$, $\frac{\partial Q}{\partial p}=\cot p$, $\frac{\partial P}{\partial q}=\cot p$,
+$\frac{\partial P}{\partial p}=-\frac{q}{\sin^2p}$.
+$[P,Q]=\frac{\partial P}{\partial p}\frac{\partial Q}{\partial q}-\frac{\partial P}{\partial q}\frac{\partial Q}{\partial p}=\frac{q}{q\sin^2p}-\cot^2p=\frac{1-\cos^2p}{\sin^2p}=1$.
+Kanonik.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $F(q,Q,t)$: $p=\partial_qF$, $P=-\partial_QF$, $H'=H+\partial_tF$; $\Phi(q,P,t)$: $p=\partial_q\Phi$, $Q=\partial_P\Phi$.
+  \item Kanoniklik mezoni: $[P_i,Q_k]=\delta_{ik}$, $[P_i,P_k]=[Q_i,Q_k]=0$.
+  \item Vaqt evolyutsiyasi --- kanonik almashtirish ($F=-S$).
+\end{itemize}
+\end{xulosa}

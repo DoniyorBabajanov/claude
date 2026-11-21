@@ -1,0 +1,121 @@
+% =====================================================================
+\section{Gamilton tenglamalari}
+\asl{§40. Уравнения Гамильтона}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Lejandr almashtirishi: $(q,\dot q)$ o'zgaruvchilardan $(q,p)$ o'zgaruvchilarga o'tish.
+  \item Gamilton funksiyasi $H(p,q,t)=\sum p_i\dot q_i-L$ va \emph{kanonik tenglamalar}
+        $\dot q_i=\partial H/\partial p_i$, $\dot p_i=-\partial H/\partial q_i$.
+  \item $\dd H/\dd t=\partial H/\partial t$; parametr bo'yicha hosilalar $(\partial H/\partial\lambda)_{p,q}=-(\partial L/\partial\lambda)_{q,\dot q}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Nima uchun yangi o'zgaruvchilar}
+
+Lagranj tenglamalari mexanik sistemani $q$ va $\dot q$ orqali tavsiflaydi. Lekin ko'p jihatdan koordinatalar va
+\emph{impulslar} $p_i=\partial L/\partial\dot q_i$ orqali tavsiflash qulayroq: impulslar ko'pincha saqlanadi (siklik koordinatalar),
+ular kvant mexanikasida koordinatalar bilan teng huquqli operatorlar, statistik fizikada esa holatlar $(q,p)$ fazoda sanaladi.
+$\dot q$ dan $p$ ga o'tish matematikada \textbf{Lejandr almashtirishi} deyiladi.
+
+\begin{ochib}[Lejandr almashtirishi: qadamma-qadam]
+\textbf{1.} $L(q,\dot q,t)$ ning to'liq differensiali:
+\[
+  \dd L=\sum_i\pdv{L}{q_i}\dd q_i+\sum_i\pdv{L}{\dot q_i}\dd\dot q_i+\pdv Lt\dd t .
+\]
+\textbf{2.} $\partial L/\partial\dot q_i=p_i$ (ta'rif), $\partial L/\partial q_i=\dot p_i$ (Lagranj tenglamalari):
+\[
+  \dd L=\sum_i\dot p_i\,\dd q_i+\sum_ip_i\,\dd\dot q_i+\pdv Lt\dd t .
+\]
+\textbf{3.} Ikkinchi hadni $\sum p_i\dd\dot q_i=\dd\bigl(\sum p_i\dot q_i\bigr)-\sum\dot q_i\dd p_i$ ko'rinishida yozamiz va to'liq
+differensialni chapga o'tkazamiz:
+\[
+  \dd\Bigl(\sum_ip_i\dot q_i-L\Bigr)=-\sum_i\dot p_i\,\dd q_i+\sum_i\dot q_i\,\dd p_i-\pdv Lt\dd t .
+\]
+\textbf{4.} Chapdagi qavs --- energiya (§6), lekin endi uni $p$ va $q$ ning funksiyasi deb qaraymiz ($\dot q$ larni $p=\partial L/\partial\dot q$
+dan ifodalab). O'ngdagi differensial aynan $\dd p$ va $\dd q$ orqali yozilgan --- demak, bu kattalikning tabiiy o'zgaruvchilari $p,q,t$.
+\end{ochib}
+
+\begin{equation}
+  H(p,q,t)=\sum_ip_i\dot q_i-L ,
+  \label{eq:40-H}
+\end{equation}
+\textbf{Gamilton funksiyasi} (gamiltonian). Uning differensiali
+\begin{equation}
+  \dd H=-\sum_i\dot p_i\,\dd q_i+\sum_i\dot q_i\,\dd p_i-\pdv Lt\dd t .
+  \label{eq:40-dH}
+\end{equation}
+Boshqa tomondan, $\dd H=\sum\frac{\partial H}{\partial q_i}\dd q_i+\sum\frac{\partial H}{\partial p_i}\dd p_i+\frac{\partial H}{\partial t}\dd t$.
+Taqqoslab:
+\begin{equation}
+  \boxed{\ \dot q_i=\pdv{H}{p_i},\qquad \dot p_i=-\pdv{H}{q_i}\ }
+  \label{eq:40-kanonik}
+\end{equation}
+Bular --- \textbf{Gamilton tenglamalari} (kanonik tenglamalar): $2s$ ta noma'lum funksiya $p(t)$, $q(t)$ uchun $2s$ ta birinchi tartibli
+tenglama. Ular simmetrik (ishoradan tashqari) --- shuning uchun «kanonik».
+
+\begin{diqqat}[Lejandr almashtirishi qachon mumkin]
+$\dot q$ ni $p$ orqali ifodalash uchun $p_i=\partial L/\partial\dot q_i$ tenglamalarni $\dot q$ ga nisbatan yechish kerak. Buning sharti
+$\det\bigl(\partial^2L/\partial\dot q_i\partial\dot q_k\bigr)\ne0$ --- §2 dagi shart bilan bir xil. Mexanikada $L$ tezliklarga kvadratik bo'lgani
+uchun bu doim bajariladi: $p_i=\sum a_{ik}\dot q_k$ chiziqli, $\dot q_i=\sum a^{-1}_{ik}p_k$. (Relyativistik zarra yoki kalibrlash
+nazariyalarida bu shart buzilishi mumkin --- «bog'lanishli» Gamilton dinamikasi.)
+\end{diqqat}
+
+\begin{misol}
+$L=\frac{m\dot x^2}{2}-U(x)$: $p=m\dot x$, $\dot x=p/m$, $H=p\cdot\frac pm-\frac m2\frac{p^2}{m^2}+U=\frac{p^2}{2m}+U$.
+Tenglamalar: $\dot x=p/m$, $\dot p=-U'(x)$ --- Nyuton tenglamasining ikki birinchi tartibli tenglamaga ajralgani.
+\end{misol}
+
+\paragraph{Gamilton funksiyasining vaqt bo'yicha hosilasi.}
+\[
+  \dv Ht=\pdv Ht+\sum_i\pdv{H}{q_i}\dot q_i+\sum_i\pdv{H}{p_i}\dot p_i=\pdv Ht+\sum_i\Bigl(\pdv H{q_i}\pdv H{p_i}-\pdv H{p_i}\pdv H{q_i}\Bigr)=\pdv Ht .
+\]
+Agar $H$ vaqtga oshkor bog'liq bo'lmasa, $H=E=\const$ --- energiya saqlanishi (§6). \eqref{eq:40-dH} dan:
+\begin{equation}
+  \left(\pdv Ht\right)_{p,q}=-\left(\pdv Lt\right)_{q,\dot q} .
+  \label{eq:40-dHdt}
+\end{equation}
+
+\paragraph{Parametr bo'yicha hosilalar.} Agar $L$ biror $\lambda$ parametrga bog'liq bo'lsa, xuddi shu mulohaza
+\begin{equation}
+  \left(\pdv H\lambda\right)_{p,q}=-\left(\pdv L\lambda\right)_{q,\dot q}
+  \label{eq:40-lambda}
+\end{equation}
+ni beradi. Xususan, $L$ ga kichik qo'shimcha $L'$ qo'shilsa, $H$ ga $H'=-L'$ qo'shiladi (har biri o'z o'zgaruvchilarida). Bu §49 da kerak.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Bitta zarraning Gamilton funksiyasini Dekart, silindrik va sferik koordinatalarda toping.
+\end{masala}
+\begin{yechim}
+Kvadratik $T=\frac12\sum a_{ii}\dot q_i^2$ (diagonal) uchun $p_i=a_{ii}\dot q_i$ va $H=\sum\frac{p_i^2}{2a_{ii}}+U$. §4 dan:
+\begin{align*}
+  \text{Dekart:}&\quad H=\frac{1}{2m}\bigl(p_x^2+p_y^2+p_z^2\bigr)+U,\\
+  \text{silindrik:}&\quad H=\frac{1}{2m}\Bigl(p_r^2+\frac{p_\varphi^2}{r^2}+p_z^2\Bigr)+U,\\
+  \text{sferik:}&\quad H=\frac{1}{2m}\Bigl(p_r^2+\frac{p_\theta^2}{r^2}+\frac{p_\varphi^2}{r^2\sin^2\theta}\Bigr)+U .
+\end{align*}
+\end{yechim}
+
+\begin{masala}
+Tekis aylanuvchi sanoq sistemasidagi zarraning Gamilton funksiyasini toping.
+\end{masala}
+\begin{yechim}
+§39: $L=\frac{mv^2}2+m\vb v\cdot(\boldsymbol\Omega\times\vb r)+\frac m2(\boldsymbol\Omega\times\vb r)^2-U$; $\vb p=m\vb v+m\boldsymbol\Omega\times\vb r$,
+$\vb v=\frac{\vb p}{m}-\boldsymbol\Omega\times\vb r$. $H=\vb p\cdot\vb v-L$ ni hisoblab (yoki \eqref{eq:39-E} ni $\vb p$ orqali yozib):
+\[
+  H=\frac{(\vb p-m\boldsymbol\Omega\times\vb r)^2}{2m}-\frac m2(\boldsymbol\Omega\times\vb r)^2+U=\frac{p^2}{2m}-\boldsymbol\Omega\cdot(\vb r\times\vb p)+U .
+\]
+Ya'ni $H=H_0-\boldsymbol\Omega\cdot\vb M$ --- \eqref{eq:39-EM} bilan mos.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $H=\sum p\dot q-L$; $\dot q=\partial H/\partial p$, $\dot p=-\partial H/\partial q$.
+  \item $\dd H/\dd t=\partial H/\partial t=-\partial L/\partial t$; $(\partial H/\partial\lambda)_{p,q}=-(\partial L/\partial\lambda)_{q,\dot q}$.
+  \item $H=\frac{p_r^2}{2m}+\frac{p_\theta^2}{2mr^2}+\frac{p_\varphi^2}{2mr^2\sin^2\theta}+U$.
+\end{itemize}
+\end{xulosa}

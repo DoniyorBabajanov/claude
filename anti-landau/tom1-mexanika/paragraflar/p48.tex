@@ -1,0 +1,158 @@
+% =====================================================================
+\section{O'zgaruvchilarni ajratish}
+\asl{§48. Разделение переменных}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Gamilton--Yakobi tenglamasini yechishning asosiy usuli: $S=\sum_kS_k(q_k)-Et$.
+  \item Siklik koordinatalar; sferik, parabolik va elliptik koordinatalarda ajraladigan potensiallar.
+  \item Masalalar: Shtark effekti (Kulon + bir jinsli maydon), ikki qo'zg'almas markaz masalasi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{G'oya}
+
+Faraz qilaylik, biror koordinata $q_1$ va unga mos hosila $\partial S/\partial q_1$ Gamilton--Yakobi tenglamasiga faqat bitta kombinatsiya
+$\varphi(q_1,\partial S/\partial q_1)$ ko'rinishida kiradi:
+\[
+  \Phi\Bigl(q_i,\pdv S{q_i},\pdv St,\ \varphi\Bigl(q_1,\pdv S{q_1}\Bigr)\Bigr)=0,\qquad i\ge2 .
+\]
+U holda yechimni yig'indi ko'rinishida izlaymiz: $S=S'(q_i,t)+S_1(q_1)$. Qo'yganda:
+$\Phi\bigl(q_i,\partial S'/\partial q_i,\partial S'/\partial t,\varphi(q_1,\dd S_1/\dd q_1)\bigr)=0$.
+
+\begin{ochib}[nima uchun $\varphi$ o'zgarmas bo'lishi kerak]
+Tenglama barcha $q_1$ va $q_i$ lar uchun ayniyat. $q_1$ faqat $\varphi$ ichida qatnashadi. Agar $q_1$ ni o'zgartirsak (qolganlarini qayd qilib),
+$\varphi$ o'zgarmasa ham tenglama bajarilishi kerak --- demak, $\varphi$ $q_1$ ga bog'liq emas. Lekin $\varphi$ faqat $q_1$ ga bog'liq. Demak,
+$\varphi=\alpha_1=\const$. Natijada ikki tenglama:
+\begin{align*}
+  &\varphi\Bigl(q_1,\dv{S_1}{q_1}\Bigr)=\alpha_1 &&\text{(oddiy differensial tenglama)},\\
+  &\Phi\Bigl(q_i,\pdv{S'}{q_i},\pdv{S'}{t},\alpha_1\Bigr)=0 &&\text{(bitta o'zgaruvchi kam)}.
+\end{align*}
+\end{ochib}
+
+Agar bu jarayonni barcha koordinatalar uchun takrorlash mumkin bo'lsa, o'zgaruvchilar \textbf{to'liq ajraladi}:
+\begin{equation}
+  S=\sum_kS_k(q_k;\alpha_1,\dots,\alpha_s)-E(\alpha_1,\dots,\alpha_s)\,t ,
+  \label{eq:48-ajralgan}
+\end{equation}
+va har bir $S_k$ kvadratura bilan topiladi.
+
+\paragraph{Siklik koordinatalar.} Agar $q_1$ siklik bo'lsa, $\varphi=\partial S/\partial q_1$ va $\partial S/\partial q_1=\alpha_1$, ya'ni $S_1=\alpha_1q_1$:
+$\alpha_1=p_1$ --- saqlanuvchi impuls. Vaqtni ham siklik koordinata kabi ajratish \eqref{eq:47-konservativ} ning o'zi.
+
+\subsection{Sferik koordinatalar}
+
+$H=\frac{1}{2m}\bigl(p_r^2+\frac{p_\theta^2}{r^2}+\frac{p_\varphi^2}{r^2\sin^2\theta}\bigr)+U$. O'zgaruvchilar quyidagi ko'rinishdagi potensiallar uchun ajraladi:
+\begin{equation}
+  U=a(r)+\frac{b(\theta)}{r^2}+\frac{c(\varphi)}{r^2\sin^2\theta} .
+  \label{eq:48-sferikU}
+\end{equation}
+
+\begin{ochib}[ajratish zanjiri]
+Gamilton--Yakobi tenglamasi ($S_0$ uchun):
+\[
+  \frac{1}{2m}\Bigl(\pdv{S_0}{r}\Bigr)^2+a(r)+\frac{1}{2mr^2}\left[\Bigl(\pdv{S_0}\theta\Bigr)^2+2mb(\theta)+\frac{1}{\sin^2\theta}\left\{\Bigl(\pdv{S_0}\varphi\Bigr)^2+2mc(\varphi)\right\}\right]=E .
+\]
+$\varphi$ faqat figurali qavsda: $\bigl(\frac{\dd S_\varphi}{\dd\varphi}\bigr)^2+2mc(\varphi)=\beta$. So'ng $\theta$ faqat kvadrat qavsda:
+$\bigl(\frac{\dd S_\theta}{\dd\theta}\bigr)^2+2mb(\theta)+\frac{\beta}{\sin^2\theta}=\gamma$. Qoladi:
+$\frac{1}{2m}\bigl(\frac{\dd S_r}{\dd r}\bigr)^2+a(r)+\frac{\gamma}{2mr^2}=E$.
+\end{ochib}
+
+\begin{equation}
+  \begin{aligned}
+  S=-Et&+\int\sqrt{\beta-2mc(\varphi)}\,\dd\varphi+\int\sqrt{\gamma-2mb(\theta)-\frac{\beta}{\sin^2\theta}}\,\dd\theta\\
+   &+\int\sqrt{2m\bigl[E-a(r)\bigr]-\frac{\gamma}{r^2}}\,\dd r .
+  \end{aligned}
+  \label{eq:48-sferikS}
+\end{equation}
+Markaziy maydonda ($b=c=0$) o'zgarmaslar ma'nosi: $\beta=p_\varphi^2=M_z^2$, $\gamma=M^2$ (§9 dagi $M^2$ ifodasi bilan solishtiring).
+
+\subsection{Parabolik koordinatalar}
+
+$x=\sqrt{\xi\eta}\cos\varphi$, $y=\sqrt{\xi\eta}\sin\varphi$, $z=\frac12(\xi-\eta)$; $r=\frac12(\xi+\eta)$. §4 dagi 2-masaladan
+$L=\frac m8(\xi+\eta)\bigl(\frac{\dot\xi^2}{\xi}+\frac{\dot\eta^2}{\eta}\bigr)+\frac m2\xi\eta\dot\varphi^2-U$, va
+\begin{equation}
+  H=\frac2m\,\frac{\xi p_\xi^2+\eta p_\eta^2}{\xi+\eta}+\frac{p_\varphi^2}{2m\xi\eta}+U .
+  \label{eq:48-parabolikH}
+\end{equation}
+(Tekshirish: $p_\xi=\frac m4(\xi+\eta)\frac{\dot\xi}{\xi}$, demak $\frac m8(\xi+\eta)\frac{\dot\xi^2}{\xi}=\frac{2\xi p_\xi^2}{m(\xi+\eta)}$.)
+O'zgaruvchilar quyidagi potensiallar uchun ajraladi:
+\begin{equation}
+  U=\frac{a(\xi)+b(\eta)}{\xi+\eta} .
+  \label{eq:48-parabolikU}
+\end{equation}
+
+\begin{ochib}[ajratish]
+Gamilton--Yakobi tenglamasini $(\xi+\eta)$ ga ko'paytiramiz va $\frac{\xi+\eta}{\xi\eta}=\frac1\xi+\frac1\eta$ dan foydalanamiz:
+\[
+  \Bigl[\frac2m\xi\Bigl(\pdv{S_0}\xi\Bigr)^2+a(\xi)-E\xi+\frac{p_\varphi^2}{2m\xi}\Bigr]
+  +\Bigl[\frac2m\eta\Bigl(\pdv{S_0}\eta\Bigr)^2+b(\eta)-E\eta+\frac{p_\varphi^2}{2m\eta}\Bigr]=0 .
+\]
+Birinchi qavs faqat $\xi$ ga, ikkinchisi faqat $\eta$ ga bog'liq: har biri o'zgarmas, $\beta$ va $-\beta$:
+\end{ochib}
+
+\begin{equation}
+  \begin{aligned}
+  S=-Et+p_\varphi\varphi&+\int\sqrt{\frac{mE}{2}+\frac{m\beta-ma(\xi)}{2\xi}-\frac{p_\varphi^2}{4\xi^2}}\,\dd\xi\\
+   &+\int\sqrt{\frac{mE}{2}-\frac{m\beta+mb(\eta)}{2\eta}-\frac{p_\varphi^2}{4\eta^2}}\,\dd\eta .
+  \end{aligned}
+  \label{eq:48-parabolikS}
+\end{equation}
+(Bu yerda $\beta$ --- ajratish o'zgarmasi.)
+
+\subsection{Elliptik koordinatalar}
+
+Ikki nuqta (fokuslar, orasi $2\sigma$, $z$ o'qida) masalalari uchun: $\xi=\frac{r_1+r_2}{2\sigma}\ge1$, $\eta=\frac{r_1-r_2}{2\sigma}\in[-1,1]$
+($r_{1,2}$ --- fokuslardan masofalar), $\varphi$ --- azimut. Gamilton funksiyasi
+\[
+  H=\frac{1}{2m\sigma^2(\xi^2-\eta^2)}\left[(\xi^2-1)p_\xi^2+(1-\eta^2)p_\eta^2+\Bigl(\frac{1}{\xi^2-1}+\frac{1}{1-\eta^2}\Bigr)p_\varphi^2\right]+U,
+\]
+va o'zgaruvchilar $U=\dfrac{a(\xi)+b(\eta)}{\xi^2-\eta^2}$ uchun ajraladi:
+\begin{equation}
+  \begin{aligned}
+  S=-Et+p_\varphi\varphi&+\int\sqrt{2m\sigma^2E+\frac{\beta-2m\sigma^2a(\xi)}{\xi^2-1}-\frac{p_\varphi^2}{(\xi^2-1)^2}}\,\dd\xi\\
+   &+\int\sqrt{2m\sigma^2E-\frac{\beta+2m\sigma^2b(\eta)}{1-\eta^2}-\frac{p_\varphi^2}{(1-\eta^2)^2}}\,\dd\eta .
+  \end{aligned}
+  \label{eq:48-elliptikS}
+\end{equation}
+(Hisob parabolik holdagiga o'xshash: tenglamani $2m\sigma^2(\xi^2-\eta^2)$ ga ko'paytirib, $\xi^2=(\xi^2-1)+1$, $\eta^2=1-(1-\eta^2)$
+almashtirishlar bilan har bir o'zgaruvchiga oid hadlarni ajratamiz; ajratish o'zgarmasi $\beta-2m\sigma^2E$ ko'rinishida tanlangan.)
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}[Shtark effekti]
+Zarra Kulon maydonida va bir jinsli tashqi maydonda harakatlanadi: $U=\frac\alpha r-Fz$. O'zgaruvchilar parabolik koordinatalarda ajralishini
+ko'rsating.
+\end{masala}
+\begin{yechim}
+$r=\frac{\xi+\eta}{2}$, $z=\frac{\xi-\eta}{2}$. $\frac\alpha r=\frac{2\alpha}{\xi+\eta}$;
+$Fz=\frac F2(\xi-\eta)=\frac F2\frac{\xi^2-\eta^2}{\xi+\eta}$. Demak,
+\[
+  U=\frac{\bigl(\alpha-\frac F2\xi^2\bigr)+\bigl(\alpha+\frac F2\eta^2\bigr)}{\xi+\eta},\qquad a(\xi)=\alpha-\frac F2\xi^2,\quad b(\eta)=\alpha+\frac F2\eta^2 .
+\]
+\eqref{eq:48-parabolikU} ko'rinishida --- ajraladi. \eqref{eq:48-parabolikS} ga qo'yish to'liq integralni beradi. Kvant mexanikasida xuddi shu ajralish
+vodorod atomi spektr chiziqlarining elektr maydonda ajralishini (Shtark effekti) hisoblashga imkon beradi (III tom).
+\end{yechim}
+
+\begin{masala}[ikki qo'zg'almas markaz]
+Zarra ikki qo'zg'almas markaz maydonida: $U=-\frac{\alpha_1}{r_1}-\frac{\alpha_2}{r_2}$. O'zgaruvchilar elliptik koordinatalarda ajralishini ko'rsating.
+\end{masala}
+\begin{yechim}
+$r_1=\sigma(\xi+\eta)$, $r_2=\sigma(\xi-\eta)$ (ta'rifdan). Demak,
+\[
+  U=-\frac{\alpha_1(\xi-\eta)+\alpha_2(\xi+\eta)}{\sigma(\xi^2-\eta^2)}=\frac{-\frac{\alpha_1+\alpha_2}{\sigma}\xi+\frac{\alpha_1-\alpha_2}{\sigma}\eta}{\xi^2-\eta^2},
+\]
+ya'ni $a(\xi)=-\frac{\alpha_1+\alpha_2}{\sigma}\xi$, $b(\eta)=\frac{\alpha_1-\alpha_2}{\sigma}\eta$. Bu Eyler topgan klassik integrallanuvchi masala;
+kvant mexanikasida --- H$_2^+$ molekulyar ioni.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $S=\sum S_k(q_k)-Et$; har bir $S_k$ oddiy differensial tenglamadan.
+  \item Ajraladigan potensiallar: sferik $a(r)+\frac{b(\theta)}{r^2}+\frac{c(\varphi)}{r^2\sin^2\theta}$; parabolik $\frac{a(\xi)+b(\eta)}{\xi+\eta}$;
+        elliptik $\frac{a(\xi)+b(\eta)}{\xi^2-\eta^2}$.
+\end{itemize}
+\end{xulosa}

@@ -1,0 +1,107 @@
+% =====================================================================
+\section{Liuvill teoremasi}
+\asl{§46. Теорема Лиувилля}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item \emph{Fazalar fazosi} $(q_1,\dots,q_s,p_1,\dots,p_s)$ va fazaviy hajm $\dd\Gamma=\dd q_1\dots\dd q_s\dd p_1\dots\dd p_s$.
+  \item Kanonik almashtirishda fazaviy hajm o'zgarmaydi (yakobian $=1$).
+  \item Natija: harakat davomida fazaviy hajm saqlanadi --- \textbf{Liuvill teoremasi}.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Fazalar fazosi}
+
+$2s$ o'lchovli fazo, uning nuqtasi $(q,p)$ sistemaning to'liq holatini beradi (§1 dagi determinizmga ko'ra holat $q,\dot q$ bilan, ya'ni
+$q,p$ bilan aniqlanadi). Sistema harakati --- bu fazoda nuqtaning chizig'i (\emph{fazaviy traektoriya}). Gamilton tenglamalari birinchi tartibli
+bo'lgani uchun har bir nuqtadan bittagina traektoriya o'tadi: fazaviy traektoriyalar \emph{kesishmaydi}.
+
+\subsection{Fazaviy hajmning invariantligi}
+
+\begin{ochib}[kanonik almashtirish yakobiani 1 ga teng]
+Fazaviy hajm elementi almashtirishda yakobian bilan ko'payadi: $\int\dd\Gamma'=\int D\,\dd\Gamma$,
+\[
+  D=\frac{\partial(Q_1,\dots,Q_s,P_1,\dots,P_s)}{\partial(q_1,\dots,q_s,p_1,\dots,p_s)} .
+\]
+\textbf{Yakobian xossasi:} ularni kasrlar kabi «bo'lish va qisqartirish» mumkin. Oraliq o'zgaruvchilar $(q,P)$ orqali:
+\[
+  D=\frac{\partial(Q,P)/\partial(q,P)}{\partial(q,p)/\partial(q,P)} .
+\]
+\textbf{Qisqartirish qoidasi:} agar ikkala to'plamda bir xil o'zgaruvchi bo'lsa (bu yerda suratda $P$, maxrajda $q$), yakobian qolgan o'zgaruvchilar
+bo'yicha yakobianga teng (o'sha bir xil o'zgaruvchi o'zgarmas):
+\[
+  D=\frac{\left\{\partial(Q_1,\dots,Q_s)/\partial(q_1,\dots,q_s)\right\}_{P=\const}}{\left\{\partial(p_1,\dots,p_s)/\partial(P_1,\dots,P_s)\right\}_{q=\const}} .
+\]
+\textbf{Hosil qiluvchi funksiya orqali.} \eqref{eq:45-Phi}: $Q_i=\frac{\partial\Phi}{\partial P_i}$, $p_i=\frac{\partial\Phi}{\partial q_i}$. Demak, suratdagi
+yakobian matritsasi $\frac{\partial Q_i}{\partial q_k}=\frac{\partial^2\Phi}{\partial q_k\partial P_i}$, maxrajdagisi
+$\frac{\partial p_i}{\partial P_k}=\frac{\partial^2\Phi}{\partial q_i\partial P_k}$ --- bir-birining transponirlangani. Transponirlangan matritsalar determinantlari
+teng, shuning uchun $D=1$.
+\end{ochib}
+
+Kanonik almashtirishda fazaviy hajm o'zgarmaydi:
+\begin{equation}
+  \int\dd\Gamma=\int\dd\Gamma' .
+  \label{eq:46-invariant}
+\end{equation}
+
+\subsection{Liuvill teoremasi}
+
+§45 ga ko'ra vaqt bo'yicha evolyutsiya kanonik almashtirish. Demak:
+
+\begin{teorema}[Liuvill]
+Fazalar fazosidagi istalgan soha nuqtalari Gamilton tenglamalari bo'yicha harakatlanganda, soha shaklini o'zgartirishi mumkin, lekin uning
+hajmi o'zgarmaydi:
+\begin{equation}
+  \int\dd\Gamma=\const .
+  \label{eq:46-liuvill}
+\end{equation}
+\end{teorema}
+
+\begin{ochib}[ikkinchi isbot: fazaviy oqimning divergensiyasi]
+Fazaviy nuqtalarni $2s$ o'lchovli fazodagi «suyuqlik» zarralari deb qaraymiz. Ularning «tezligi» $(\dot q,\dot p)$. Suyuqlik hajmi saqlanishi uchun
+tezlik maydonining divergensiyasi nol bo'lishi kerak (gidrodinamikadagi siqilmaslik sharti). Hisoblaymiz:
+\[
+  \sum_i\Bigl(\pdv{\dot q_i}{q_i}+\pdv{\dot p_i}{p_i}\Bigr)=\sum_i\Bigl(\frac{\partial^2H}{\partial q_i\partial p_i}-\frac{\partial^2H}{\partial p_i\partial q_i}\Bigr)=0 .
+\]
+Fazaviy oqim \emph{siqilmas}. Bu isbot ham sodda, ham fizik jihatdan yaqqol.
+\end{ochib}
+
+\begin{manosi}
+Liuvill teoremasi --- statistik fizikaning poydevori (V tom). Agar ko'p sonli bir xil sistemalar (ansambl) fazalar fazosida taqsimlangan
+bo'lsa, taqsimot zichligi har bir fazaviy traektoriya bo'ylab o'zgarmaydi. Shuningdek, u Puankare qaytish teoremasiga olib keladi: chekli
+fazaviy hajmda harakatlanuvchi sistema istalgan boshlang'ich holatga istalgancha yaqin qaytib keladi. Optikada esa u yorqinlikni (fazaviy
+hajmdagi nur zichligini) linzalar bilan oshirib bo'lmasligini ko'rsatadi.
+\end{manosi}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Garmonik ossillyator fazaviy tekisligida: (a) bir xil energiyali nuqtalar qanday chiziq hosil qiladi? (b) Bir paytda tinch turgan,
+lekin turli $x$ larda joylashgan nuqtalar to'plami vaqt o'tishi bilan qanday o'zgaradi? Liuvill teoremasini tekshiring.
+\end{masala}
+\begin{yechim}
+(a) $\frac{p^2}{2m}+\frac{m\omega^2x^2}{2}=E$ --- ellips, yarim o'qlari $\sqrt{2E/m\omega^2}$ va $\sqrt{2mE}$, yuzi $\frac{2\pi E}{\omega}$.
+
+(b) Harakat $x=x_0\cos\omega t+\frac{p_0}{m\omega}\sin\omega t$, $p=p_0\cos\omega t-m\omega x_0\sin\omega t$ --- $(x,\,p/m\omega)$ koordinatalarda
+burilish. Burilish yuzani saqlaydi. Masalan, $[x_0,x_0+\Delta x]\times[0,\Delta p]$ to'rtburchak buriladi, lekin yuzi $\Delta x\,\Delta p$ o'zgarmaydi.
+Yakobian $\frac{\partial(x,p)}{\partial(x_0,p_0)}=\cos^2\omega t+\sin^2\omega t=1$.
+\end{yechim}
+
+\begin{masala}
+So'nuvchi ossillyator ($\ddot x+2\lambda\dot x+\omega_0^2x=0$) uchun fazaviy yuza qanday o'zgaradi? Nima uchun Liuvill teoremasi buzildi?
+\end{masala}
+\begin{yechim}
+$\dot x=p/m$, $\dot p=-m\omega_0^2x-2\lambda p$. Divergensiya: $\frac{\partial\dot x}{\partial x}+\frac{\partial\dot p}{\partial p}=-2\lambda$. Demak,
+yuza $\e^{-2\lambda t}$ kabi kamayadi: barcha traektoriyalar muvozanat nuqtasiga «tortiladi» (attraktor). Ishqalanish Gamilton formalizmiga sig'maydi
+(sistema yopiq emas), shuning uchun teorema qo'llanilmaydi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Kanonik almashtirishda $\int\dd\Gamma$ invariant ($D=1$).
+  \item Harakat davomida fazaviy hajm saqlanadi; fazaviy oqim siqilmas: $\sum(\partial_q\dot q+\partial_p\dot p)=0$.
+\end{itemize}
+\end{xulosa}

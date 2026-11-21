@@ -1,0 +1,108 @@
+% =====================================================================
+\section{Gamilton--Yakobi tenglamasi}
+\asl{§47. Уравнение Гамильтона--Якоби}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $S(q,t)$ xususiy hosilali tenglamani qanoatlantiradi: $\dfrac{\partial S}{\partial t}+H\Bigl(q,\dfrac{\partial S}{\partial q},t\Bigr)=0$.
+  \item To'liq integral $S=f(t,q_1,\dots,q_s;\alpha_1,\dots,\alpha_s)+A$ ma'lum bo'lsa, harakat $\partial S/\partial\alpha_i=\beta_i$ dan topiladi (Yakobi teoremasi).
+  \item Konservativ sistema: $S=S_0(q)-Et$, $H(q,\partial S_0/\partial q)=E$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Tenglama}
+
+§43 dan $\frac{\partial S}{\partial t}=-H$ va $\frac{\partial S}{\partial q}=p$. Birinchisiga $p$ o'rniga $\frac{\partial S}{\partial q}$ ni qo'yamiz:
+\begin{equation}
+  \boxed{\ \pdv St+H\Bigl(q_1,\dots,q_s;\ \pdv S{q_1},\dots,\pdv S{q_s};\ t\Bigr)=0\ }
+  \label{eq:47-GY}
+\end{equation}
+Bu --- $S(q,t)$ funksiya uchun birinchi tartibli \emph{xususiy hosilali} differensial tenglama: \textbf{Gamilton--Yakobi tenglamasi}.
+
+\paragraph{To'liq integral.} Xususiy hosilali tenglamalarning yechimlari juda ko'p (ixtiyoriy funksiyalarga bog'liq). Bizga \textbf{to'liq integral}
+kerak: o'zgaruvchilar soniga teng ($s+1$) mustaqil ixtiyoriy o'zgarmasli yechim. $S$ tenglamaga faqat hosilalari orqali kiradi, shuning uchun
+o'zgarmaslardan biri additiv:
+\begin{equation}
+  S=f(t,q_1,\dots,q_s;\ \alpha_1,\dots,\alpha_s)+A .
+  \label{eq:47-toliq}
+\end{equation}
+
+\subsection{Yakobi teoremasi}
+
+\begin{teorema}[Yakobi]
+Agar \eqref{eq:47-toliq} to'liq integral ma'lum bo'lsa, harakat tenglamalarining umumiy yechimi
+\begin{equation}
+  \pdv S{\alpha_i}=\beta_i\quad(i=1,\dots,s),\qquad p_i=\pdv S{q_i}
+  \label{eq:47-yakobi}
+\end{equation}
+tenglamalardan topiladi; bunda $\beta_i$ --- yangi ixtiyoriy o'zgarmaslar. Birinchi $s$ ta tenglama $q(t,\alpha,\beta)$ ni, ikkinchilari --- $p(t,\alpha,\beta)$ ni beradi.
+\end{teorema}
+
+\begin{ochib}[isbot: kanonik almashtirish orqali]
+$f(t,q,\alpha)$ ni \eqref{eq:45-Phi} turidagi hosil qiluvchi funksiya deb olamiz: eski koordinatalar $q$, yangi impulslar $P\equiv\alpha$. U holda
+\[
+  p_i=\pdv f{q_i},\qquad Q_i=\pdv f{\alpha_i},\qquad H'=H+\pdv ft .
+\]
+Lekin $f$ Gamilton--Yakobi tenglamasini qanoatlantiradi: $H+\frac{\partial f}{\partial t}=0$. Demak, \emph{yangi Gamilton funksiyasi nol}:
+$H'=0$. Yangi o'zgaruvchilar uchun Gamilton tenglamalari: $\dot\alpha_i=-\frac{\partial H'}{\partial Q_i}=0$, $\dot Q_i=\frac{\partial H'}{\partial\alpha_i}=0$.
+Yangi impulslar ham, yangi koordinatalar ham o'zgarmas: $\alpha_i=\const$, $Q_i\equiv\beta_i=\const$. Ya'ni $\frac{\partial f}{\partial\alpha_i}=\beta_i$.
+\end{ochib}
+
+\begin{manosi}
+Gamilton--Yakobi usulining g'oyasi: shunday kanonik o'zgaruvchilar topamizki, ularda harakat «muzlab qoladi» --- barcha yangi o'zgaruvchilar
+o'zgarmas. Butun murakkablik almashtirishning o'ziga --- bitta $S$ funksiyaga yig'iladi. Bitta xususiy hosilali tenglamani yechish $2s$ ta oddiy
+tenglamani yechishdan qiyinroq ko'rinadi, lekin ko'p muhim hollarda u o'zgaruvchilarni ajratish (§48) bilan oson yechiladi.
+\end{manosi}
+
+\subsection{Konservativ sistemalar}
+
+$H$ vaqtga bog'liq bo'lmasa, vaqt bo'yicha o'zgaruvchi ajraladi:
+\begin{equation}
+  S=S_0(q)-Et,\qquad H\Bigl(q,\pdv{S_0}{q}\Bigr)=E .
+  \label{eq:47-konservativ}
+\end{equation}
+$S_0$ --- §44 dagi qisqartirilgan ta'sir. $E$ --- $\alpha$ lardan biri; unga mos Yakobi tenglamasi
+$\frac{\partial S}{\partial E}=\frac{\partial S_0}{\partial E}-t=\beta$ harakatning vaqtga bog'liqligini beradi.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Garmonik ossillyatorni Gamilton--Yakobi usuli bilan yeching.
+\end{masala}
+\begin{yechim}
+$H=\frac{p^2}{2m}+\frac{m\omega^2x^2}{2}$. \eqref{eq:47-konservativ}: $\frac{1}{2m}\bigl(\frac{\dd S_0}{\dd x}\bigr)^2+\frac{m\omega^2x^2}{2}=E$, ya'ni
+\[
+  S=\int\sqrt{2mE-m^2\omega^2x^2}\,\dd x-Et .
+\]
+Yakobi: $\frac{\partial S}{\partial E}=\int\frac{m\,\dd x}{\sqrt{2mE-m^2\omega^2x^2}}-t=\frac1\omega\arcsin\Bigl(x\omega\sqrt{\frac{m}{2E}}\Bigr)-t=\beta$.
+Demak,
+\[
+  x=\sqrt{\frac{2E}{m\omega^2}}\sin\bigl(\omega(t+\beta)\bigr).
+\]
+E'tibor bering: integralni hisoblash shart bo'lmadi --- faqat uning $E$ bo'yicha hosilasi kerak bo'ldi.
+\end{yechim}
+
+\begin{masala}
+Bir jinsli og'irlik maydonida ($U=mgz$) zarra uchun Gamilton--Yakobi tenglamasining to'liq integralini toping va traektoriyani aniqlang.
+\end{masala}
+\begin{yechim}
+$\frac{1}{2m}\bigl[(\partial_xS_0)^2+(\partial_yS_0)^2+(\partial_zS_0)^2\bigr]+mgz=E$. $x,y$ siklik: $S_0=p_xx+p_yy+Z(z)$,
+$Z'^2=2m(E-mgz)-p_x^2-p_y^2$:
+\[
+  S=p_xx+p_yy-\frac{\bigl[2m(E-mgz)-p_x^2-p_y^2\bigr]^{3/2}}{3m^2g}-Et .
+\]
+Yakobi tenglamalari: $\frac{\partial S}{\partial p_x}=x+\frac{p_x\sqrt{\cdot}}{m^2g}=\beta_x$; $\frac{\partial S}{\partial E}=-\frac{\sqrt{\cdot}}{mg}-t=\beta_E$.
+Ikkinchisidan $\sqrt{\cdot}=-mg(t+\beta_E)$; birinchisiga qo'yib $x=\beta_x+\frac{p_x}{m}(t+\beta_E)$ --- gorizontal tekis harakat;
+$2m(E-mgz)-p_\perp^2=m^2g^2(t+\beta_E)^2$ dan $z=\const-\frac{g}{2}(t+\beta_E)^2$ --- parabola. Kutilganidek.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\partial_tS+H(q,\partial_qS,t)=0$; to'liq integral $S=f(t,q,\alpha)+A$.
+  \item Harakat: $\partial S/\partial\alpha_i=\beta_i$, $p_i=\partial S/\partial q_i$.
+  \item Konservativ: $S=S_0(q)-Et$, $\partial S_0/\partial E=t+\beta$.
+\end{itemize}
+\end{xulosa}

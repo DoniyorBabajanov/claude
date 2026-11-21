@@ -1,0 +1,233 @@
+% =====================================================================
+%  ILOVALAR: matematik vositalar
+% =====================================================================
+\counterwithin*{section}{chapter}
+\renewcommand{\thesection}{\thechapter.\arabic{section}}
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{bobrang}}
+  {\thesection.}{0.6em}{}
+\renewcommand{\sectionmark}[1]{\markright{\thesection.\ #1}}
+\renewcommand{\chaptermark}[1]{\markboth{\thechapter\ ilova. #1}{}}
+
+% ---------------------------------------------------------------------
+\chapter{Variatsion hisob asoslari}\label{ilova:variatsion}
+% ---------------------------------------------------------------------
+
+\section{Funksional va uning variatsiyasi}
+
+\textbf{Funksional} --- har bir funksiyaga son mos qo'yuvchi qoida. Mexanikadagi asosiy misol --- ta'sir:
+$S[q]=\int_{t_1}^{t_2}L(q,\dot q,t)\,\dd t$. Boshqa misollar: egri chiziq uzunligi $\int\sqrt{1+y'^2}\,\dd x$, sirt yuzi, tushish vaqti.
+
+Funksiya $q(t)$ ni kichik $\delta q(t)$ ga o'zgartirganda funksionalning o'zgarishi $\Delta S=S[q+\delta q]-S[q]$. Uning $\delta q$ ga nisbatan
+chiziqli qismi --- \textbf{birinchi variatsiya} $\delta S$. Funksional ekstremumining zaruriy sharti $\delta S=0$ (oddiy funksiyalardagi $f'=0$ ning analogi).
+
+\section{Eyler--Lagranj tenglamasi}
+
+§2 da batafsil keltirilgan: chetlarda qayd qilingan funksiyalar sinfida
+\[
+  \delta\int_{t_1}^{t_2}L(q,\dot q,t)\,\dd t=0\quad\Longleftrightarrow\quad \dv{}{t}\pdv L{\dot q}-\pdv Lq=0 .
+\]
+Bir necha funksiya uchun --- har biriga alohida tenglama. Isbotning kaliti --- variatsion hisobning asosiy lemmasi (Lemma~\ref{lem:asosiy}).
+
+\paragraph{Birinchi integrallar.} (a) Agar $L$ ga $q$ kirmasa: $\partial L/\partial\dot q=\const$. (b) Agar $L$ ga $t$ kirmasa:
+$\dot q\,\partial L/\partial\dot q-L=\const$ (Beltrami ayniyati --- mexanikada energiya saqlanishi, §6).
+
+\paragraph{Yuqori hosilalar} (Ostrogradskiy). $L(q,\dot q,\ddot q)$ uchun chetlarda $\delta q=\delta\dot q=0$ talab qilinadi va
+\[
+  \pdv Lq-\dv{}{t}\pdv L{\dot q}+\frac{\dd^2}{\dd t^2}\pdv L{\ddot q}=0 .
+\]
+
+\section{Bog'lanishlar va Lagranj ko'paytuvchilari}
+
+\textbf{Golonom bog'lanish} $f(q_1,\dots,q_n,t)=0$. Uni hisobga olish uchun ikki yo'l bor: (1) mustaqil koordinatalar tanlash (Landau usuli);
+(2) bog'lanishni noaniq ko'paytuvchi $\lambda(t)$ bilan Lagranj funksiyasiga qo'shish: $L\to L+\lambda f$ va barcha $q$ larni mustaqil deb
+variatsiyalash:
+\[
+  \dv{}{t}\pdv L{\dot q_i}-\pdv L{q_i}=\lambda\pdv f{q_i} .
+\]
+O'ng tomon --- bog'lanish reaksiya kuchi. Golonom bo'lmagan bog'lanishlar uchun --- §38.
+
+\paragraph{Izoperimetrik masala.} Agar ekstremum qo'shimcha integral shart $\int G\,\dd t=\const$ ostida izlansa, $L\to L+\lambda G$, $\lambda$ ---
+o'zgarmas son. Misol: berilgan uzunlikdagi egri chiziq bilan eng katta yuzani o'rash --- aylana (Didona masalasi).
+
+\section{Misol: braxistoxrona}
+
+Og'irlik maydonida jism ishqalanishsiz sirpanib $A$ nuqtadan pastdagi $B$ nuqtaga eng qisqa vaqtda yetib boradigan egri chiziqni topamiz.
+$y$ o'qi pastga. Energiya: $v=\sqrt{2gy}$. Tushish vaqti
+\[
+  T=\int\frac{\dd l}{v}=\int\frac{\sqrt{1+y'^2}}{\sqrt{2gy}}\,\dd x .
+\]
+«Lagranj funksiyasi» $\mathcal L=\sqrt{\frac{1+y'^2}{y}}$ $x$ ga bog'liq emas, demak Beltrami ayniyati:
+$y'\frac{\partial\mathcal L}{\partial y'}-\mathcal L=\const$, ya'ni $\frac{1}{\sqrt{y(1+y'^2)}}=\const$, $y(1+y'^2)=2R$. Almashtirish $y=R(1-\cos\theta)$
+beradi $x=R(\theta-\sin\theta)$ --- \textbf{sikloida}. (Bu masalani 1696 yilda I.~Bernulli qo'ygan va Nyuton, Leybnits, Lopital bilan birga yechgan;
+variatsion hisobning tug'ilishi.)
+
+% ---------------------------------------------------------------------
+\chapter{Vektor va tenzor algebrasi}\label{ilova:vektor}
+% ---------------------------------------------------------------------
+
+\section{Indeks belgilash}
+
+Vektor $\vb a$ ning Dekart komponentalari $a_i$, $i=1,2,3$. \textbf{Eynshteyn qoidasi}: takrorlangan indeks bo'yicha yig'indi nazarda tutiladi:
+$a_ib_i\equiv\sum_ia_ib_i=\vb a\cdot\vb b$.
+
+\textbf{Kroneker belgisi:} $\delta_{ik}=1$ ($i=k$), $0$ ($i\ne k$). Xossalari: $\delta_{ii}=3$, $\delta_{ik}a_k=a_i$.
+
+\textbf{Levi-Chivita belgisi} $e_{ikl}$: $e_{123}=1$, har qanday ikki indeks o'rin almashganda ishora o'zgaradi (to'liq antisimmetrik), ikki indeks
+teng bo'lsa nol. Vektor ko'paytma: $(\vb a\times\vb b)_i=e_{ikl}a_kb_l$.
+
+\section{Asosiy ayniyatlar}
+
+\begin{equation}
+  e_{ikl}e_{imn}=\delta_{km}\delta_{ln}-\delta_{kn}\delta_{lm} .
+  \label{eq:B-ee}
+\end{equation}
+Bundan:
+\begin{align*}
+  \vb a\times(\vb b\times\vb c)&=\vb b(\vb a\cdot\vb c)-\vb c(\vb a\cdot\vb b)\quad\text{(«BAC minus CAB»)},\\
+  (\vb a\times\vb b)^2&=a^2b^2-(\vb a\cdot\vb b)^2,\\
+  \vb a\cdot(\vb b\times\vb c)&=\vb b\cdot(\vb c\times\vb a)=\vb c\cdot(\vb a\times\vb b)\quad\text{(siklik o'rin almashtirish)}.
+\end{align*}
+(Masalan, birinchisi: $[\vb a\times(\vb b\times\vb c)]_i=e_{ikl}a_ke_{lmn}b_mc_n=e_{lik}e_{lmn}a_kb_mc_n=(\delta_{im}\delta_{kn}-\delta_{in}\delta_{km})a_kb_mc_n=b_i(a_kc_k)-c_i(a_kb_k)$.)
+
+\paragraph{Vektor bo'yicha hosila.} $\partial f/\partial\vb r$ --- komponentalari $\partial f/\partial x_i$ bo'lgan vektor (gradiyent). Masalan:
+$\partial r/\partial\vb r=\vb r/r$, $\partial(\vb a\cdot\vb r)/\partial\vb r=\vb a$, $\partial(v^2)/\partial\vb v=2\vb v$.
+
+\section{Burilishlar}
+
+Koordinata o'qlarini burish: $x_i'=R_{ik}x_k$, bunda $R$ --- \textbf{ortogonal} matritsa: $R^TR=1$ (uzunliklar saqlanadi), $\det R=+1$.
+Cheksiz kichik burilish $R=1+\hat A$, $\hat A^T=-\hat A$ (§31), va $\hat A\vb r=\delta\boldsymbol\varphi\times\vb r$.
+Chekli burilishlar o'rin almashmaydi: $R_1R_2\ne R_2R_1$.
+
+\section{Ikkinchi rang tenzorlar}
+
+$T_{ik}$ --- burilishda $T'_{ik}=R_{il}R_{km}T_{lm}$ kabi almashadigan kattalik. Inersiya tenzori (§32), $\delta_{ik}$ --- misollar.
+
+\paragraph{Simmetrik tenzorni diagonallashtirish.} Haqiqiy simmetrik matritsa $T$ ning xos qiymatlari haqiqiy, turli xos qiymatlarga mos xos vektorlari
+ortogonal. Demak, shunday ortogonal $R$ mavjudki, $RTR^T=\mathrm{diag}(T_1,T_2,T_3)$ --- \textbf{bosh o'qlar}. Xos qiymatlar
+$\det|T_{ik}-\lambda\delta_{ik}|=0$ tenglamadan.
+
+\begin{ochib}[xos qiymatlarning haqiqiyligi]
+$T\vb u=\lambda\vb u$. $\vb u^*$ ga skalyar ko'paytiramiz: $\vb u^*\cdot T\vb u=\lambda|\vb u|^2$. Chap tomon haqiqiy, chunki uning kompleks qo'shmasi
+$\vb u\cdot T\vb u^*=\vb u^*\cdot T^T\vb u=\vb u^*\cdot T\vb u$. Demak, $\lambda$ haqiqiy.
+\end{ochib}
+
+\section{Ikki kvadratik formani bir vaqtda diagonallashtirish}
+
+§23 da kerak: $T=\frac12\dot x^TM\dot x$ ($M$ musbat aniqlangan) va $U=\frac12x^TKx$ ($K$ simmetrik). Algoritm:
+\begin{enumerate}
+  \item $M$ ni diagonallashtirib, koordinatalarni masshtablash bilan $M=1$ ga keltiramiz: $x=M^{-1/2}y$. Unda $T=\frac12\dot y^2$, $U=\frac12y^T\tilde Ky$,
+        $\tilde K=M^{-1/2}KM^{-1/2}$ --- simmetrik.
+  \item $\tilde K$ ni ortogonal almashtirish bilan diagonallashtiramiz. Ortogonal almashtirish $\dot y^2$ ni o'zgartirmaydi.
+\end{enumerate}
+Natija: $T=\frac12\sum\dot Q_\alpha^2$, $U=\frac12\sum\omega_\alpha^2Q_\alpha^2$; $\omega_\alpha^2$ --- $\det|K-\omega^2M|=0$ ning ildizlari.
+
+% ---------------------------------------------------------------------
+\chapter{Chiziqli differensial tenglamalar}\label{ilova:ode}
+% ---------------------------------------------------------------------
+
+\section{O'zgarmas koeffitsiyentli bir jinsli tenglama}
+
+$a\ddot x+b\dot x+cx=0$. Yechim $x=\e^{rt}$: \textbf{xarakteristik tenglama} $ar^2+br+c=0$.
+\begin{itemize}
+  \item Ikki turli haqiqiy ildiz: $x=C_1\e^{r_1t}+C_2\e^{r_2t}$.
+  \item Kompleks ildizlar $r=\mu\pm\iu\nu$: $x=\e^{\mu t}(C_1\cos\nu t+C_2\sin\nu t)$.
+  \item Karrali ildiz $r$: $x=(C_1+C_2t)\e^{rt}$.
+\end{itemize}
+Yuqori tartibli va sistemalar uchun ham xuddi shunday: $x=A\e^{rt}$, $\det(\dots)=0$.
+
+\section{Bir jinsli bo'lmagan tenglama}
+
+Umumiy yechim = bir jinsli tenglamaning umumiy yechimi + bitta xususiy yechim. Xususiy yechimni topish:
+\begin{itemize}
+  \item O'ng tomon $\e^{\gamma t}$, $\cos\gamma t$, ko'phad --- xuddi shu ko'rinishda izlash (aniqmas koeffitsiyentlar).
+  \item Rezonans (o'ng tomon chastotasi xarakteristik ildizga teng) --- qo'shimcha $t$ ko'paytuvchi (§22).
+  \item Umumiy usul --- o'zgarmasni variatsiyalash yoki Grin funksiyasi.
+\end{itemize}
+
+\section{Birinchi tartibli chiziqli tenglama}
+
+$\dot\xi+a(t)\xi=f(t)$. Integrallovchi ko'paytuvchi $\mu=\e^{\int a\,\dd t}$: $\frac{\dd}{\dd t}(\mu\xi)=\mu f$, demak
+\[
+  \xi(t)=\frac{1}{\mu(t)}\left[\int^t\mu(t')f(t')\,\dd t'+C\right].
+\]
+§22 da $a=-\iu\omega$, $\mu=\e^{-\iu\omega t}$.
+
+\section{Kompleks usul}
+
+Agar $L$ --- haqiqiy koeffitsiyentli chiziqli differensial operator bo'lsa va $Lz=F$ (kompleks), u holda $L(\mathrm{Re}\,z)=\mathrm{Re}\,F$. Shuning uchun
+$\cos\gamma t$ o'ng tomon o'rniga $\e^{\iu\gamma t}$ ni olib, yechimning haqiqiy qismini olish mumkin. Faqat chiziqli amallar uchun!
+
+\section{Davriy koeffitsiyentli tenglamalar}
+
+$\ddot x+\omega^2(t)x=0$, $\omega(t+T)=\omega(t)$ --- Xill tenglamasi. Floke teoremasi va barqarorlik --- §27 da to'liq.
+
+% ---------------------------------------------------------------------
+\chapter{Maxsus funksiyalar va foydali integrallar}\label{ilova:maxsus}
+% ---------------------------------------------------------------------
+
+\section{Gamma va Beta funksiyalar}
+
+\begin{equation}
+  \Gamma(z)=\int_0^\infty t^{z-1}\e^{-t}\,\dd t,\qquad \Gamma(z+1)=z\Gamma(z),\qquad \Gamma(n+1)=n!,\qquad \Gamma\bigl(\tfrac12\bigr)=\sqrt\pi .
+  \label{eq:D-gamma}
+\end{equation}
+($\Gamma(z+1)=z\Gamma(z)$ --- bo'laklab integrallash; $\Gamma(\frac12)=\int_0^\infty t^{-1/2}\e^{-t}\dd t=2\int_0^\infty\e^{-u^2}\dd u=\sqrt\pi$.)
+\begin{equation}
+  \mathrm B(p,q)=\int_0^1u^{p-1}(1-u)^{q-1}\,\dd u=\frac{\Gamma(p)\Gamma(q)}{\Gamma(p+q)} .
+  \label{eq:D-beta}
+\end{equation}
+Foydali ko'rinish: $\int_0^{\pi/2}\sin^{2p-1}\theta\cos^{2q-1}\theta\,\dd\theta=\frac12\mathrm B(p,q)$.
+
+\section{Elliptik integrallar}
+
+Birinchi va ikkinchi tur to'liq elliptik integrallar ($0\le k<1$):
+\begin{equation}
+  K(k)=\int_0^{\pi/2}\frac{\dd\xi}{\sqrt{1-k^2\sin^2\xi}},\qquad E(k)=\int_0^{\pi/2}\sqrt{1-k^2\sin^2\xi}\,\dd\xi .
+  \label{eq:D-KE}
+\end{equation}
+Qatorlar: $K=\frac\pi2\bigl[1+\frac14k^2+\frac{9}{64}k^4+\dots\bigr]$, $E=\frac\pi2\bigl[1-\frac14k^2-\frac{3}{64}k^4-\dots\bigr]$.
+$k\to1$ da $K\approx\ln\frac{4}{\sqrt{1-k^2}}$ --- logarifmik uzoqlashadi (mayatnikning separatrisaga yaqinlashishi, §11).
+
+\section{Yakobi elliptik funksiyalari}
+
+Chala integral $u=\int_0^\varphi\frac{\dd\xi}{\sqrt{1-k^2\sin^2\xi}}$ ning teskarisi: $\varphi=\mathrm{am}\,u$ (amplituda). Ta'rif:
+\begin{equation}
+  \mathrm{sn}\,u=\sin\varphi,\qquad \mathrm{cn}\,u=\cos\varphi,\qquad \mathrm{dn}\,u=\sqrt{1-k^2\sin^2\varphi} .
+  \label{eq:D-sncndn}
+\end{equation}
+Xossalar:
+\[
+  \mathrm{sn}^2+\mathrm{cn}^2=1,\qquad \mathrm{dn}^2+k^2\mathrm{sn}^2=1;\qquad
+  \frac{\dd\,\mathrm{sn}}{\dd u}=\mathrm{cn}\,\mathrm{dn},\quad \frac{\dd\,\mathrm{cn}}{\dd u}=-\mathrm{sn}\,\mathrm{dn},\quad \frac{\dd\,\mathrm{dn}}{\dd u}=-k^2\mathrm{sn}\,\mathrm{cn}.
+\]
+sn va cn davri $4K$, dn davri $2K$. $k=0$ da sn$=\sin$, cn$=\cos$, dn$=1$; $k=1$ da sn$=\tanh$, cn$=$dn$=1/\cosh$.
+Ta'rifdan: $s=\mathrm{sn}\,u$ funksiya $\bigl(\frac{\dd s}{\dd u}\bigr)^2=(1-s^2)(1-k^2s^2)$ tenglamani qanoatlantiradi (§37 da ishlatilgan).
+
+\section{Mexanikada uchraydigan integrallar}
+
+\begin{align}
+  &\int_{-a}^{a}\frac{\dd x}{\sqrt{a^2-x^2}}=\pi,\qquad \int_{-a}^{a}\sqrt{a^2-x^2}\,\dd x=\frac{\pi a^2}{2},\label{eq:D-1}\\
+  &\int_{r_1}^{r_2}\frac{\dd r}{\sqrt{(r-r_1)(r_2-r)}}=\pi,\qquad \int_{r_1}^{r_2}\frac{r\,\dd r}{\sqrt{(r-r_1)(r_2-r)}}=\frac\pi2(r_1+r_2),\label{eq:D-2}\\
+  &\int_{r_1}^{r_2}\frac{\dd r}{r\sqrt{(r-r_1)(r_2-r)}}=\frac{\pi}{\sqrt{r_1r_2}}\quad(0<r_1<r_2),\label{eq:D-3}\\
+  &\int_{r_1}^{r_2}\frac{\sqrt{(r-r_1)(r_2-r)}}{r}\,\dd r=\frac\pi2(r_1+r_2)-\pi\sqrt{r_1r_2},\label{eq:D-4}\\
+  &\int_{-a}^{a}\frac{\sqrt{a^2-x^2}}{1-x^2}\,\dd x=\pi\bigl(1-\sqrt{1-a^2}\bigr)\quad(a<1).\label{eq:D-5}
+\end{align}
+
+\begin{ochib}[\eqref{eq:D-4} va \eqref{eq:D-5} ni isbotlash]
+\eqref{eq:D-4}: surat va maxrajni $\sqrt{(r-r_1)(r_2-r)}$ ga ko'paytiramiz:
+$\frac{\sqrt{(r-r_1)(r_2-r)}}{r}=\frac{-r^2+(r_1+r_2)r-r_1r_2}{r\sqrt{(r-r_1)(r_2-r)}}=\frac{-r+(r_1+r_2)-r_1r_2/r}{\sqrt{\cdots}}$.
+\eqref{eq:D-2}--\eqref{eq:D-3} dan: $-\frac\pi2(r_1+r_2)+\pi(r_1+r_2)-\pi\sqrt{r_1r_2}$.
+(\eqref{eq:D-3} ni $r=1/u$ almashtirish \eqref{eq:D-2} ning birinchisiga keltiradi.)
+
+\eqref{eq:D-5}: $\frac{\sqrt{a^2-x^2}}{1-x^2}=\frac{a^2-x^2}{(1-x^2)\sqrt{a^2-x^2}}=\frac{1}{\sqrt{a^2-x^2}}-\frac{1-a^2}{(1-x^2)\sqrt{a^2-x^2}}$.
+Ikkinchi integral $x=a\sin t$ bilan $\int_{-\pi/2}^{\pi/2}\frac{\dd t}{1-a^2\sin^2t}=\frac{\pi}{\sqrt{1-a^2}}$. Natija $\pi-\pi\sqrt{1-a^2}$.
+§52 dagi $I_\theta$ uchun: $u=\cos\theta$, $a^2=1-M_z^2/M^2$ bilan $\frac1\pi\int\sqrt{M^2-\frac{M_z^2}{\sin^2\theta}}\dd\theta=M\bigl(1-\frac{|M_z|}{M}\bigr)=M-|M_z|$.
+\end{ochib}
+
+\paragraph{Gauss integrali va Furye almashtirishlari.}
+\[
+  \int_{-\infty}^\infty\e^{-t^2/\tau^2-\iu\omega t}\dd t=\sqrt\pi\,\tau\,\e^{-\omega^2\tau^2/4},\qquad
+  \int_{-\infty}^\infty\frac{\e^{-\iu\omega t}}{\cosh(t/\tau)}\dd t=\frac{\pi\tau}{\cosh(\pi\omega\tau/2)},\qquad
+  \int_{-\infty}^\infty\frac{\dd x}{x^2+\lambda^2}=\frac\pi\lambda .
+\]

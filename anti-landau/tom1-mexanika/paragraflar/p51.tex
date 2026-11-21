@@ -1,0 +1,86 @@
+% =====================================================================
+\section{Adiabatik invariant saqlanishining aniqligi}
+\asl{§51. Точность сохранения адиабатического инварианта}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Jarayon davomida $I$ $\dot\lambda$ tartibida tebranadi, lekin \emph{boshlang'ich va oxirgi} o'zgarmas holatlar orasidagi to'liq
+        o'zgarish $\Delta I$ \emph{eksponensial} kichik.
+  \item Ko'rsatkich $\lambda(t)$ funksiyaning kompleks tekislikdagi eng yaqin maxsus nuqtasi bilan aniqlanadi: $\Delta I\sim\e^{-\omega\tau_0}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Savol}
+
+§49--§50 da ko'rdik: $\avg{\dot I}=0$ birinchi tartibda $\dot\lambda$ bo'yicha. Lekin ikkinchi, uchinchi va hokazo tartiblarda nima bo'ladi?
+Landau ajoyib natija keltiradi: agar $\lambda$ $t\to-\infty$ da bir o'zgarmas qiymatdan $t\to+\infty$ da boshqa o'zgarmas qiymatga silliq
+(analitik) o'tsa, $I$ ning to'liq o'zgarishi $\dot\lambda$ ning \emph{hech bir darajasi}dan kichikroq --- eksponensial kichik.
+
+\subsection{Hisoblash g'oyasi}
+
+\begin{ochib}[Furye yoyilmasi va kompleks tekislik]
+\textbf{1.} \eqref{eq:50-Idot}: $\dot I=-\dot\lambda\,\frac{\partial\Lambda}{\partial w}$. $\Lambda$ --- $w$ ning davriy funksiyasi, Furye qatori:
+\[
+  \pdv\Lambda w=\sum_{l\ne0}\iu l\,\Lambda_l\,\e^{\iu lw}
+\]
+($l=0$ had yo'q --- hosila o'rtachasi nol).
+
+\textbf{2.} To'liq o'zgarish:
+\[
+  \Delta I=-\sum_{l\ne0}\int_{-\infty}^{\infty}\iu l\Lambda_l\,\dot\lambda\,\e^{\iu lw}\,\dd t .
+\]
+Asosiy yaqinlashishda $w\approx\omega t$ (sekin o'zgaruvchi $\omega$ bilan, $\dd w=\omega\,\dd t$). Integral ostida --- sekin o'zgaruvchi funksiya
+($\dot\lambda\Lambda_l$) va tez tebranuvchi eksponenta $\e^{\iu l\omega t}$.
+
+\textbf{3.} Bunday integrallar haqida asosiy fakt (Furye tahlilidan): agar $g(t)$ haqiqiy o'qda analitik bo'lsa va kompleks $t$ tekisligida eng yaqin
+maxsus nuqtasi (qutb, tarmoqlanish nuqtasi) $t_0=t_1+\iu\tau_0$ da bo'lsa, $\int g(t)\e^{\iu\nu t}\dd t\sim\e^{-\nu\tau_0}$ (katta $\nu$ uchun).
+Sababi: integrallash konturini yuqori yarim tekislikka maxsus nuqtagacha surish mumkin; u yerda $|\e^{\iu\nu t}|=\e^{-\nu\,\mathrm{Im}\,t}$.
+
+\textbf{4.} Sekin o'zgarish degani $\tau_0\gg1/\omega$ (xarakteristik o'zgarish vaqti davrdan katta). Shuning uchun asosiy hissani $l=1$ beradi
+(eng sekin so'nuvchi), va
+\begin{equation}
+  \Delta I\sim\exp\bigl(-\omega\tau_0\bigr) ,
+  \label{eq:51-DeltaI}
+\end{equation}
+aniqrog'i, ko'rsatkichda $\mathrm{Im}\,w(t_0)=\mathrm{Im}\int^{t_0}\omega\,\dd t$.
+\end{ochib}
+
+\begin{diqqat}[ikki xil kichiklik]
+Jarayon \emph{davomida} $I$ qiymati o'zgarmasdan $\dot\lambda$ tartibidagi miqdorga farq qiladi (bu $\partial\Lambda/\partial w$ ning tebranuvchi qismi).
+Lekin bu farq jarayon tugagach yo'qoladi. Faqat \emph{to'liq} o'zgarish $I(+\infty)-I(-\infty)$ eksponensial kichik. Agar $\lambda(t)$
+analitik bo'lmasa (masalan, uning hosilasi qayerdadir sakrasa), $\Delta I$ faqat darajali kichik bo'ladi.
+\end{diqqat}
+
+\subsection{Aniq yechiladigan misol}
+
+Eksponensial kichiklikni bevosita ko'rish uchun §22 dagi formuladan foydalanamiz. Ossillyatorga sekin o'zgaruvchi kuch ta'sir qiladi --- bu
+muvozanat holatini sekin siljitish, ya'ni parametr o'zgarishi bilan teng.
+
+\begin{masala}
+Dastlab tinch turgan ossillyatorga $F(t)=\dfrac{F_0}{\cosh(t/\tau)}$ kuch ta'sir qiladi ($\omega\tau\gg1$ --- sekin). Oxirida ossillyatorda qancha
+energiya qoladi?
+\end{masala}
+\begin{yechim}
+\eqref{eq:22-Efurye}: $E=\frac{1}{2m}\bigl|\int F\e^{-\iu\omega t}\dd t\bigr|^2$. Ma'lum integral:
+$\int_{-\infty}^{\infty}\frac{\e^{-\iu\omega t}}{\cosh(t/\tau)}\dd t=\frac{\pi\tau}{\cosh(\pi\omega\tau/2)}$. Demak,
+\[
+  E=\frac{\pi^2F_0^2\tau^2}{2m\cosh^2(\pi\omega\tau/2)}\approx\frac{2\pi^2F_0^2\tau^2}{m}\,\e^{-\pi\omega\tau} .
+\]
+Boshlang'ich $I=0$, oxirgi $I=E/\omega$ --- eksponensial kichik. Ko'rsatkichni tushunish: $1/\cosh(t/\tau)$ ning qutblari $t=\iu\pi\tau/2$ da
+($\cosh$ nolga aylanadi), ya'ni $\tau_0=\pi\tau/2$. Amplituda $\sim\e^{-\omega\tau_0}$, energiya (amplituda kvadrati) $\sim\e^{-2\omega\tau_0}=\e^{-\pi\omega\tau}$ ---
+\eqref{eq:51-DeltaI} bilan to'la mos.
+\end{yechim}
+
+\begin{manosi}
+Bu natija kvant mexanikasida \emph{adiabatik teorema}ga mos keladi: sekin o'zgaruvchi g'alayon sistemani bir sathdan boshqasiga o'tkazish
+ehtimolligi eksponensial kichik (Landau--Zener formulasi va Dyxne usuli, III tom). Klassik va kvant natijalar bir xil matematikaga ---
+kompleks tekislikdagi maxsus nuqtalarga asoslangan.
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Jarayon davomida $I-I_0\sim\dot\lambda$, lekin to'liq $\Delta I\sim\e^{-\omega\tau_0}$ (analitik $\lambda(t)$ uchun).
+  \item $\tau_0$ --- $\lambda(t)$ ning haqiqiy o'qqa eng yaqin kompleks maxsus nuqtasining mavhum qismi.
+\end{itemize}
+\end{xulosa}

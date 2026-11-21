@@ -1,0 +1,140 @@
+% =====================================================================
+\section{Adiabatik invariantlar}
+\asl{§49. Адиабатические инварианты}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Sistema parametri $\lambda$ juda sekin o'zgarsa, energiya saqlanmaydi, lekin
+        $I=\dfrac{1}{2\pi}\displaystyle\oint p\,\dd q$ deyarli saqlanadi --- \emph{adiabatik invariant}.
+  \item $I$ --- fazaviy traektoriya o'ragan yuza $/2\pi$; $\partial E/\partial I=\omega$.
+  \item Ossillyator uchun $I=E/\omega$; misollar: uzunligi o'zgaruvchi mayatnik, harakatlanuvchi devorlar.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Sekin o'zgaruvchi parametr}
+
+Bir o'lchovli sistema chekli (davriy) harakat qilsin, $T$ --- davr. Sistema tashqi parametr $\lambda$ ga bog'liq (masalan, mayatnik uzunligi,
+prujina bikirligi, idish o'lchami). $\lambda$ vaqt bilan \textbf{adiabatik}, ya'ni juda sekin o'zgarsin:
+\begin{equation}
+  T\,\dv\lambda t\ll\lambda
+  \label{eq:49-adiabatik}
+\end{equation}
+--- bir davr ichida $\lambda$ deyarli o'zgarmaydi. Sistema yopiq emas ($L$ vaqtga $\lambda(t)$ orqali bog'liq), energiya saqlanmaydi. Lekin energiya
+\emph{qanday} o'zgaradi? Ma'lum bo'lishicha, $\lambda$ va $E$ ning shunday kombinatsiyasi borki, u $\lambda$ o'zgargan sari deyarli o'zgarmaydi.
+
+\begin{ochib}[adiabatik invariantni keltirib chiqarish]
+\textbf{1. Energiya o'zgarishi.} $\dd E/\dd t=\partial H/\partial t=\frac{\partial H}{\partial\lambda}\dot\lambda$ (§40).
+
+\textbf{2. O'rtachalash.} $\dot\lambda$ sekin o'zgaradi, $\partial H/\partial\lambda$ esa bir davr ichida tez tebranadi. Bir davr bo'yicha o'rtachalaymiz,
+$\dot\lambda$ ni (va $\lambda$ ni) o'zgarmas deb:
+\[
+  \avg{\dv Et}=\dot\lambda\,\avg{\pdv H\lambda}=\frac{\dot\lambda}{T}\int_0^T\pdv H\lambda\dd t .
+\]
+\textbf{3. Vaqtdan koordinataga.} Bir davr ichidagi harakatni $\lambda=\const$ dagi yopiq traektoriya deb qaraymiz: $\dd t=\dd q/\dot q=\dd q/(\partial H/\partial p)$.
+\[
+  T=\oint\frac{\dd q}{\partial H/\partial p},\qquad \avg{\dv Et}=\dot\lambda\,\frac{\oint\frac{\partial H/\partial\lambda}{\partial H/\partial p}\dd q}{\oint\frac{\dd q}{\partial H/\partial p}} .
+\]
+(Integral yopiq traektoriya bo'ylab: $q$ ning bir yo'nalishda va qaytishda, $p$ ning ikkala ishorasi bilan.)
+
+\textbf{4. Implitsit funksiya.} Traektoriyada $H(q,p,\lambda)=E$, ya'ni $p=p(q,E,\lambda)$. Bu ayniyatni $\lambda$ bo'yicha ($q,E$ qayd qilingan) va $E$ bo'yicha
+differensiallaymiz:
+\[
+  \pdv H\lambda+\pdv Hp\pdv p\lambda=0\ \Rightarrow\ \frac{\partial H/\partial\lambda}{\partial H/\partial p}=-\pdv p\lambda;\qquad
+  \pdv Hp\pdv pE=1\ \Rightarrow\ \frac{1}{\partial H/\partial p}=\pdv pE .
+\]
+\textbf{5. Natija.}
+\[
+  \avg{\dv Et}=-\dot\lambda\frac{\oint\frac{\partial p}{\partial\lambda}\dd q}{\oint\frac{\partial p}{\partial E}\dd q}
+  \quad\Longleftrightarrow\quad
+  \oint\Bigl(\pdv pE\avg{\dv Et}+\pdv p\lambda\dv\lambda t\Bigr)\dd q=0 .
+\]
+Qavs ichida --- $p(q,E,\lambda)$ ning vaqt bo'yicha o'rtacha o'zgarishi ($E$ va $\lambda$ orqali). Demak,
+$\avg{\frac{\dd}{\dd t}\oint p\,\dd q}=0$.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ I=\frac{1}{2\pi}\oint p\,\dd q\ }
+  \label{eq:49-I}
+\end{equation}
+$\lambda$ adiabatik o'zgarganda saqlanadi. U \textbf{adiabatik invariant} deyiladi. ($2\pi$ ko'paytuvchi qulaylik uchun --- §50 ga qarang.)
+
+\subsection{Geometrik ma'no va xossalar}
+
+$\oint p\,\dd q$ --- fazaviy tekislikdagi yopiq traektoriya o'ragan yuza. Demak, $2\pi I$ --- fazaviy yuza.
+
+\begin{ochib}[$\partial I/\partial E=T/2\pi$]
+\[
+  2\pi\pdv IE=\oint\pdv pE\dd q=\oint\frac{\dd q}{\partial H/\partial p}=\oint\frac{\dd q}{\dot q}=T .
+\]
+\end{ochib}
+\begin{equation}
+  \pdv IE=\frac{T}{2\pi}=\frac1\omega,\qquad\text{ya'ni}\qquad \pdv EI=\omega .
+  \label{eq:49-dIdE}
+\end{equation}
+
+\begin{misol}[garmonik ossillyator]
+$H=\frac{p^2}{2m}+\frac{m\omega^2q^2}{2}$. Fazaviy traektoriya --- ellips, yarim o'qlari $\sqrt{2mE}$ va $\sqrt{2E/m\omega^2}$, yuzi
+$\pi\sqrt{2mE}\sqrt{2E/m\omega^2}=\frac{2\pi E}{\omega}$. Demak,
+\begin{equation}
+  I=\frac E\omega .
+  \label{eq:49-ossillyator}
+\end{equation}
+Agar ossillyator chastotasi sekin o'zgarsa, energiya chastotaga proporsional o'zgaradi: $E\propto\omega$.
+\end{misol}
+
+\begin{tarix}[Erenfest va kvant nazariyasi]
+1911 yilgi Solvey kongressida Lorents so'radi: agar mayatnik ipini sekin qisqartirsak, uning energiyasi qanday o'zgaradi? Eynshteyn darhol javob
+berdi: $E/\omega$ o'zgarmaydi. Bu muhim edi: Plank gipotezasi $E=n\hbar\omega$ ga ko'ra kvant soni $n=E/\hbar\omega$ --- aynan adiabatik invariant!
+Erenfest bundan \emph{adiabatik gipoteza}ni chiqardi: kvantlanishi kerak bo'lgan kattaliklar --- adiabatik invariantlar. Bu Bor--Zommerfeld
+kvantlash qoidasiga olib keldi: $\oint p\,\dd q=2\pi\hbar n$ (§52).
+\end{tarix}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Mayatnik ipining uzunligi $l$ sekin o'zgaradi. Kichik tebranishlar energiyasi va amplitudasi $l$ ga qanday bog'liq?
+\end{masala}
+\begin{yechim}
+$\omega=\sqrt{g/l}$, $I=E/\omega=\const$ $\Rightarrow$ $E\propto\omega\propto l^{-1/2}$. Energiya amplituda bilan:
+$E=\frac12mgl\varphi_0^2$. Demak, $\varphi_0^2\propto\frac{E}{l}\propto l^{-3/2}$:
+\[
+  \varphi_0\propto l^{-3/4} .
+\]
+Ip qisqarganda burchak amplitudasi ortadi. (Chiziqli amplituda $l\varphi_0\propto l^{1/4}$ esa kamayadi.)
+\end{yechim}
+
+\begin{masala}
+Elastik shar ikki parallel devor orasida perpendikulyar uchib, devorlardan qaytadi. Devorlar orasidagi masofa $l$ sekin o'zgaradi.
+Shar energiyasi qanday o'zgaradi?
+\end{masala}
+\begin{yechim}
+Fazaviy traektoriya --- to'rtburchak: $p=\pm\sqrt{2mE}$, $0<q<l$. $\oint p\,\dd q=2pl$, $I=\frac{pl}{\pi}=\const$, ya'ni $pl=\const$:
+\[
+  E\propto\frac{1}{l^2} .
+\]
+Bu --- ideal gazning adiabatik siqilishida temperatura ko'tarilishining mikroskopik mexanizmi (bir o'lchovli holda $Tl^2=\const$).
+Kvant mexanikasida «qutidagi zarra» sathlari $E_n=\frac{\pi^2\hbar^2n^2}{2ml^2}$ --- xuddi shunday bog'liqlik, $n$ --- adiabatik invariant.
+\end{yechim}
+
+\begin{masala}
+$U=A|x|^n$ potensialda $A$ sekin o'zgaradi. Energiya $A$ ga qanday bog'liq?
+\end{masala}
+\begin{yechim}
+$I=\frac{2}{\pi}\int_0^{x_0}\sqrt{2m(E-Ax^n)}\,\dd x$, $x_0=(E/A)^{1/n}$. $x=x_0u$ almashtirish: $I\propto\sqrt E\,x_0=E^{\frac12+\frac1n}A^{-\frac1n}$.
+$I=\const$ dan
+\[
+  E\propto A^{\frac{2}{n+2}} .
+\]
+$n=2$ da $E\propto\sqrt A\propto\omega$ --- ossillyator natijasi; $n\to\infty$ (devorlar) da $E$ $A$ ga bog'liq emas.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $T\dot\lambda\ll\lambda$ $\Rightarrow$ $I=\frac{1}{2\pi}\oint p\,\dd q\approx\const$.
+  \item $\partial E/\partial I=\omega$; ossillyator $I=E/\omega$.
+  \item Mayatnik: $\varphi_0\propto l^{-3/4}$; devorlar orasidagi zarra: $E\propto l^{-2}$.
+\end{itemize}
+\end{xulosa}

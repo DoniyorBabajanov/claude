@@ -1,0 +1,153 @@
+% =====================================================================
+\section{Puasson qavslari}
+\asl{§42. Скобки Пуассона}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Istalgan kattalikning vaqt bo'yicha hosilasi: $\dot f=\partial f/\partial t+[H,f]$.
+  \item Puasson qavsi $[f,g]$ ning xossalari, jumladan \emph{Yakobi ayniyati}.
+  \item Puasson teoremasi: ikki harakat integralining qavsi ham harakat integrali.
+  \item Impuls va impuls momenti komponentalarining qavslari.
+\end{itemize}
+\end{qisqacha}
+
+\begin{diqqat}[ishora kelishuvi --- juda muhim!]
+Landau Puasson qavsini
+\begin{equation}
+  [f,g]=\sum_k\left(\pdv f{p_k}\pdv g{q_k}-\pdv f{q_k}\pdv g{p_k}\right)
+  \label{eq:42-tarif}
+\end{equation}
+deb ta'riflaydi. Ko'pchilik boshqa darsliklarda (Goldstein, Arnold, zamonaviy kvant mexanikasi kurslari) \emph{teskari} ishora ishlatiladi:
+$\{f,g\}=\sum\bigl(\frac{\partial f}{\partial q}\frac{\partial g}{\partial p}-\frac{\partial f}{\partial p}\frac{\partial g}{\partial q}\bigr)=-[f,g]$.
+Biz Landau kelishuviga amal qilamiz, lekin boshqa kitoblarga o'tganda ishorani almashtirishni unutmang. Quyidagi jadval yordam beradi.
+\end{diqqat}
+
+\subsection{Harakat tenglamasi Puasson qavsi orqali}
+
+$f(p,q,t)$ --- ixtiyoriy kattalik. Uning to'liq hosilasi:
+\[
+  \dv ft=\pdv ft+\sum_k\Bigl(\pdv f{q_k}\dot q_k+\pdv f{p_k}\dot p_k\Bigr)
+  =\pdv ft+\sum_k\Bigl(\pdv H{p_k}\pdv f{q_k}-\pdv H{q_k}\pdv f{p_k}\Bigr)
+\]
+(Gamilton tenglamalaridan). Ta'rif \eqref{eq:42-tarif} bilan:
+\begin{equation}
+  \boxed{\ \dv ft=\pdv ft+[H,f]\ }
+  \label{eq:42-dfdt}
+\end{equation}
+Xususan, $f$ vaqtga oshkor bog'liq bo'lmasa, u harakat integrali bo'lishi uchun $[H,f]=0$ zarur va yetarli. Gamilton tenglamalarining o'zi:
+$\dot q_i=[H,q_i]$, $\dot p_i=[H,p_i]$.
+
+\subsection{Xossalar}
+
+To'g'ridan-to'g'ri ta'rifdan:
+\begin{align}
+  &[f,g]=-[g,f],\qquad [f,c]=0\ (c=\const),\label{eq:42-x1}\\
+  &[f_1+f_2,g]=[f_1,g]+[f_2,g],\qquad [f_1f_2,g]=f_1[f_2,g]+f_2[f_1,g],\label{eq:42-x2}\\
+  &\pdv{}{t}[f,g]=\Bigl[\pdv ft,g\Bigr]+\Bigl[f,\pdv gt\Bigr],\label{eq:42-x3}\\
+  &[f,q_k]=\pdv f{p_k},\qquad [f,p_k]=-\pdv f{q_k},\label{eq:42-x4}\\
+  &[q_i,q_k]=0,\qquad [p_i,p_k]=0,\qquad [p_i,q_k]=\delta_{ik}.\label{eq:42-kanonik}
+\end{align}
+\eqref{eq:42-kanonik} --- \textbf{kanonik qavslar}. Kvant mexanikasida ularga $[\hat p,\hat q]=-\iu\hbar$ kommutator mos keladi.
+
+\subsection{Yakobi ayniyati}
+
+\begin{equation}
+  \bigl[f,[g,h]\bigr]+\bigl[g,[h,f]\bigr]+\bigl[h,[f,g]\bigr]=0 .
+  \label{eq:42-yakobi}
+\end{equation}
+
+\begin{ochib}[Landauning chiroyli isboti]
+To'g'ridan-to'g'ri hisob uzun (barcha hadlarni yozib chiqish kerak). Landau buni oqilona qiladi.
+
+\textbf{1.} Har bir had (masalan $[f,[g,h]]$) uchta funksiyaning birinchi hosilalari va \emph{bitta} funksiyaning ikkinchi hosilalari
+ko'paytmalaridan iborat (qavs ichidagi qavsni hisoblaganda bir marta ikki marta differensiallash paydo bo'ladi). Demak, butun yig'indi
+ikkinchi hosilalarga nisbatan chiziqli, har bir hadda bitta ikkinchi hosila.
+
+\textbf{2.} $f$ ning ikkinchi hosilalarini o'z ichiga olgan hadlarni ko'raylik. Ular faqat $[g,[h,f]]$ va $[h,[f,g]]=-[h,[g,f]]$ dan keladi.
+$D_g(\phi)\equiv[g,\phi]$ --- birinchi tartibli differensial operator: $D_g=\sum_k\bigl(\xi_k\frac{\partial}{\partial x_k}\bigr)$,
+bunda $x_k$ --- barcha $q$ va $p$, $\xi_k$ --- $g$ ning hosilalari. U holda bu ikki had:
+\[
+  D_gD_hf-D_hD_gf .
+\]
+\textbf{3.} Ikki birinchi tartibli operatorning kommutatori yana \emph{birinchi} tartibli operator:
+$D_gD_h-D_hD_g=\sum_{k,l}\bigl(\xi_k\frac{\partial\eta_l}{\partial x_k}-\eta_k\frac{\partial\xi_l}{\partial x_k}\bigr)\frac{\partial}{\partial x_l}$ ---
+ikkinchi hosilalar $\xi_k\eta_l\frac{\partial^2}{\partial x_k\partial x_l}$ va $\eta_l\xi_k\frac{\partial^2}{\partial x_l\partial x_k}$ qisqaradi.
+Demak, yig'indida $f$ ning ikkinchi hosilalari yo'q.
+
+\textbf{4.} Simmetriya tufayli $g$ va $h$ ning ikkinchi hosilalari ham yo'q. Lekin 1-bandga ko'ra har bir had ikkinchi hosilalarni
+o'z ichiga olishi kerak edi. Demak, yig'indi aynan nol.
+\end{ochib}
+
+\subsection{Puasson teoremasi}
+
+\begin{teorema}[Puasson]
+Agar $f$ va $g$ harakat integrallari bo'lsa, $[f,g]$ ham harakat integrali.
+\end{teorema}
+\begin{proof}
+Vaqtga oshkor bog'liq bo'lmagan hol: $[H,f]=[H,g]=0$. Yakobi ayniyatida $h=H$:
+$[H,[f,g]]=-[f,[g,H]]-[g,[H,f]]=0$, chunki ichki qavslar nol. Demak, $\frac{\dd}{\dd t}[f,g]=0$. Oshkor bog'liqlik bo'lsa, \eqref{eq:42-x3}
+bilan xuddi shunday.
+\end{proof}
+
+Bu teorema ba'zan yangi integrallarni beradi, lekin ko'pincha yo funksional bog'liq, yo nol, yo o'zgarmas natija chiqadi.
+
+\subsection{Impuls va impuls momenti qavslari}
+
+$\vb M=\vb r\times\vb p$, $M_i=e_{ikl}x_kp_l$. Hisob (1-masala) quyidagi jadvalni beradi:
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{ccc}
+\toprule
+ & Landau: $[f,g]$ & Goldstein va b.: $\{f,g\}=-[f,g]$\\
+\midrule
+$q_i,p_k$ & $[p_i,q_k]=\delta_{ik}$ & $\{q_i,p_k\}=\delta_{ik}$\\
+$M_i,x_k$ & $[M_i,x_k]=-e_{ikl}x_l$ & $\{M_i,x_k\}=e_{ikl}x_l$\\
+$M_i,p_k$ & $[M_i,p_k]=-e_{ikl}p_l$ & $\{M_i,p_k\}=e_{ikl}p_l$\\
+$M_i,M_k$ & $[M_i,M_k]=-e_{ikl}M_l$ & $\{M_i,M_k\}=e_{ikl}M_l$\\
+$M_i,M^2$ & $0$ & $0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Masalan, Landau kelishuvida $[M_x,M_y]=-M_z$, $[M_x,p_y]=-p_z$.
+
+\begin{manosi}
+$[M_x,M_y]\propto M_z$ --- agar $M_x$ va $M_y$ saqlansa, Puasson teoremasiga ko'ra $M_z$ ham saqlanadi. Kvant mexanikasida bu qavslar
+$[\hat M_x,\hat M_y]=\iu\hbar\hat M_z$ kommutatorlarga aylanadi --- burchak momentining butun kvant nazariyasi shu munosabatlardan
+kelib chiqadi. Klassik $\vb M$ komponentalarini bir vaqtda «o'lchash» mumkin, lekin ularning qavsi nol emasligi kvant
+noaniqligining klassik «izi».
+\end{manosi}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+$[M_x,p_y]$, $[M_x,M_y]$ ni hisoblang (Landau kelishuvida).
+\end{masala}
+\begin{yechim}
+$M_x=yp_z-zp_y$. \eqref{eq:42-x4} ning teskarisi: $[f,g]$ da $g=p_y$ bo'lsa, $[M_x,p_y]=-[p_y,M_x]$, va
+$[p_y,M_x]=\sum_k\frac{\partial p_y}{\partial p_k}\frac{\partial M_x}{\partial q_k}=\frac{\partial M_x}{\partial y}=p_z$. Demak, $[M_x,p_y]=-p_z$.
+
+$[M_x,M_y]$: $M_y=zp_x-xp_z$. \eqref{eq:42-x2} bo'yicha
+$[M_x,M_y]=[M_x,zp_x]-[M_x,xp_z]=z[M_x,p_x]+p_x[M_x,z]-x[M_x,p_z]-p_z[M_x,x]$.
+$[M_x,p_x]=0$, $[M_x,x]=\partial M_x/\partial p_x=0$; $[M_x,z]=\partial M_x/\partial p_z=y$; $[M_x,p_z]=-\partial M_x/\partial z=p_y$. Demak,
+$[M_x,M_y]=p_xy-xp_y=-M_z$.
+\end{yechim}
+
+\begin{masala}
+Har qanday skalyar funksiya $\varphi(r^2,p^2,\vb r\cdot\vb p)$ uchun $[M_i,\varphi]=0$ ekanini ko'rsating.
+\end{masala}
+\begin{yechim}
+$[M_z,\varphi]=\pdv{\varphi}{(r^2)}[M_z,r^2]+\dots$ (zanjir qoidasi). $[M_z,r^2]=\sum\frac{\partial M_z}{\partial p_k}\frac{\partial r^2}{\partial x_k}=
+(-y)(2x)+(x)(2y)=0$. Xuddi shunday $[M_z,p^2]=-\sum\frac{\partial M_z}{\partial x_k}\frac{\partial p^2}{\partial p_k}=-(p_y\cdot2p_x-p_x\cdot2p_y)=0$, va
+$[M_z,\vb r\cdot\vb p]=0$. Fizik ma'nosi: $\vb M$ burilishlarni «hosil qiladi», skalyarlar esa burilishda o'zgarmaydi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $[f,g]=\sum\bigl(\frac{\partial f}{\partial p}\frac{\partial g}{\partial q}-\frac{\partial f}{\partial q}\frac{\partial g}{\partial p}\bigr)$ (Landau); $\dot f=\partial_tf+[H,f]$.
+  \item $[p_i,q_k]=\delta_{ik}$; Yakobi ayniyati; Puasson teoremasi.
+  \item $[M_i,M_k]=-e_{ikl}M_l$ (Landau kelishuvida).
+\end{itemize}
+\end{xulosa}

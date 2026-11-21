@@ -1,0 +1,120 @@
+% =====================================================================
+\section{Shartli-davriy harakat}
+\asl{§52. Условно-периодическое движение}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Ko'p o'lchovli sistema, o'zgaruvchilari to'liq ajraladigan: har bir koordinata uchun $I_k=\frac{1}{2\pi}\oint p_k\,\dd q_k$ va $w_k$.
+  \item $E=E(I_1,\dots,I_s)$, $\omega_k=\partial E/\partial I_k$; harakat --- $s$ chastotali \emph{shartli-davriy} (kvazidavriy).
+  \item \emph{Aynish}: chastotalar orasida ratsional bog'lanishlar; Kepler masalasi --- to'liq aynigan; Bor--Zommerfeld kvantlash.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Ko'p o'lchovli ta'sir--burchak o'zgaruvchilari}
+
+$s$ erkinlik darajali sistemaning Gamilton--Yakobi tenglamasida o'zgaruvchilar to'liq ajralsin (§48):
+$S_0=\sum_kS_k(q_k;\alpha_1,\dots,\alpha_s)$, va har bir $q_k$ chekli oraliqda harakatlansin. Har bir $p_k=\dd S_k/\dd q_k$ faqat «o'z» $q_k$ ga
+bog'liq, shuning uchun har bir koordinata uchun alohida ta'sir o'zgaruvchisi kiritish mumkin:
+\begin{equation}
+  I_k=\frac{1}{2\pi}\oint p_k\,\dd q_k ,
+  \label{eq:52-Ik}
+\end{equation}
+integral $q_k$ ning o'zgarish oralig'i bo'ylab (borish va qaytish). $I_k$ --- $\alpha$ larning funksiyalari; ularni teskarilab, $S_0$ va $E$ ni $I$ lar
+orqali ifodalaymiz. Burchak o'zgaruvchilari:
+\begin{equation}
+  w_k=\pdv{S_0(q,I)}{I_k},\qquad \dot w_k=\pdv{E(I)}{I_k}\equiv\omega_k(I),\qquad w_k=\omega_kt+\const .
+  \label{eq:52-wk}
+\end{equation}
+
+\begin{ochib}[koordinatalarning $w$ larga bog'liqligi]
+$q_k$ o'z oralig'ida bir to'liq tebranishni bajarsa, $S_k$ $2\pi I_k$ ga, qolgan $S_l$ lar esa o'zgarmaydi. Demak, $w_l=\partial S_0/\partial I_l$ ning orttirmasi
+$\Delta w_l=2\pi\delta_{kl}$. Ya'ni har bir $w_k$ $2\pi$ ga o'zgarganda (qolganlari qayd), sistema holati takrorlanadi. Natijada istalgan
+bir qiymatli kattalik $F(q,p)$ --- har bir $w_k$ bo'yicha $2\pi$ davrli funksiya:
+\begin{equation}
+  F=\sum_{l_1,\dots,l_s}A_{l_1\dots l_s}\exp\bigl[\iu(l_1w_1+\dots+l_sw_s)\bigr]
+  =\sum A_{l_1\dots l_s}\exp\Bigl[\iu t\sum_kl_k\omega_k\Bigr]\cdot\const .
+  \label{eq:52-furye}
+\end{equation}
+\end{ochib}
+
+\begin{manosi}
+\eqref{eq:52-furye} --- $s$ ta asosiy chastotaning barcha butun kombinatsiyalari $\sum l_k\omega_k$ dan iborat yig'indi. Agar chastotalar
+\emph{o'lchovsiz} (ratsional bog'lanmagan) bo'lsa, harakat hech qachon aynan takrorlanmaydi --- bu \textbf{shartli-davriy} (kvazidavriy) harakat.
+Fazalar fazosida harakat $s$ o'lchovli \emph{tor} ($I$ lar qayd) ustida yuz beradi va vaqt o'tishi bilan torni zich to'ldiradi.
+\end{manosi}
+
+\subsection{Aynish}
+
+Agar asosiy chastotalar orasida bir yoki bir necha ratsional bog'lanish \emph{aynan} (barcha $I$ larda) bajarilsa:
+\begin{equation}
+  \sum_kn_k\omega_k=0\qquad(n_k\ \text{--- butun sonlar}),
+  \label{eq:52-aynish}
+\end{equation}
+sistema \textbf{aynigan} deyiladi. Bunday holda mustaqil chastotalar soni kamayadi, $E$ $I$ larning kamroq kombinatsiyalariga bog'liq bo'ladi,
+va qo'shimcha bir qiymatli harakat integrallari paydo bo'ladi (masalan, mos burchak kombinatsiyalari). Agar $s-1$ ta bog'lanish bo'lsa
+(\textbf{to'liq aynish}), barcha chastotalar karrali, harakat davriy, orbitalar yopiq.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}[Kepler masalasi]
+$U=-\alpha/r$ maydonda sferik koordinatalarda ta'sir o'zgaruvchilarini toping va $E$ ni ular orqali ifodalang.
+\end{masala}
+\begin{yechim}
+§48: $p_\varphi=M_z$, $p_\theta=\sqrt{M^2-\frac{M_z^2}{\sin^2\theta}}$, $p_r=\sqrt{2m\bigl(E+\frac\alpha r\bigr)-\frac{M^2}{r^2}}$.
+
+\emph{$I_\varphi$}: $\varphi$ $0$ dan $2\pi$ gacha (aylanma koordinata): $I_\varphi=\frac{1}{2\pi}\int_0^{2\pi}M_z\,\dd\varphi=M_z$.
+
+\emph{$I_\theta$}: $I_\theta=\frac1\pi\int_{\theta_1}^{\theta_2}\sqrt{M^2-\frac{M_z^2}{\sin^2\theta}}\,\dd\theta=M-|M_z|$ (standart integral;
+\ref{ilova:maxsus}-ilovadagi usul bilan).
+
+\emph{$I_r$}: ildiz ostini ko'paytuvchilarga ajratamiz: $2mE+\frac{2m\alpha}{r}-\frac{M^2}{r^2}=\frac{2m|E|}{r^2}(r-r_1)(r_2-r)$, bunda
+$r_1+r_2=\frac{\alpha}{|E|}$, $r_1r_2=\frac{M^2}{2m|E|}$ (§15). Integral
+$\int_{r_1}^{r_2}\frac{\sqrt{(r-r_1)(r_2-r)}}{r}\dd r=\frac\pi2(r_1+r_2)-\pi\sqrt{r_1r_2}$ yordamida:
+\[
+  I_r=\frac1\pi\sqrt{2m|E|}\Bigl[\frac\pi2\frac{\alpha}{|E|}-\pi\frac{M}{\sqrt{2m|E|}}\Bigr]=\alpha\sqrt{\frac{m}{2|E|}}-M .
+\]
+\emph{Natija:} $I_r+I_\theta+I_\varphi=\alpha\sqrt{\frac{m}{2|E|}}$ ($M_z\ge0$ deb), ya'ni
+\[
+  E=-\frac{m\alpha^2}{2\,(I_r+I_\theta+I_\varphi)^2} .
+\]
+$E$ faqat yig'indiga bog'liq: $\omega_r=\omega_\theta=\omega_\varphi$ --- \emph{to'liq aynish}. Barcha orbitalar yopiq (§15 bilan mos).
+Davr: $\omega=\frac{\partial E}{\partial I}=\frac{m\alpha^2}{I^3}=\sqrt{\frac{\alpha}{ma^3}}$ ($a=\frac{\alpha}{2|E|}$) --- Keplerning uchinchi qonuni.
+\end{yechim}
+
+\begin{tarix}[Bor--Zommerfeld kvantlashi]
+Eski kvant nazariyasida (1913--1925) adiabatik invariantlar butun songa karrali deb postulat qilingan:
+$I_k=n_k\hbar$. Kepler masalasiga qo'llasak ($\alpha=e^2$, $m$ --- elektron massasi):
+\[
+  E_n=-\frac{me^4}{2\hbar^2n^2},\qquad n=n_r+n_\theta+n_\varphi=1,2,\dots
+\]
+--- vodorod atomi sathlari uchun Bor formulasi, va aynish tufayli sath $n$ ga mos ko'p holatlarga ega. Bu formula zamonaviy kvant mexanikasida
+ham aynan shunday chiqadi (bu yana Kulon maydonining «baxtli tasodifi», §19 ga qarang). Ko'p o'lchovli kvaziklassik kvantlash (Eynshteyn--
+Brillyuen--Keller qoidasi) esa aynan shu paragrafdagi torlar geometriyasiga asoslanadi.
+\end{tarix}
+
+\begin{diqqat}[Landau kursidan keyin: KAM va xaos]
+Landau paragrafi o'zgaruvchilari ajraladigan (integrallanuvchi) sistemalar haqida. Umumiy sistema esa integrallanuvchi emas. 1954--1963 yillarda
+Kolmogorov, Arnold va Mozer isbotladi (\textbf{KAM teoremasi}): integrallanuvchi sistemaga kichik g'alayon qo'shilsa, chastotalari «yetarlicha
+irratsional» bo'lgan torlarning ko'pchiligi saqlanib qoladi (biroz deformatsiyalanadi), ratsional chastotali torlar atrofida esa xaotik qatlamlar
+paydo bo'ladi. G'alayon kuchayganda xaos fazalar fazosining katta qismini egallaydi. Bu --- klassik mexanikaning XX asrdagi eng katta kashfiyoti;
+uning boshlang'ich nuqtasi aynan shu paragrafdagi tushunchalar.
+\end{diqqat}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $I_k=\frac{1}{2\pi}\oint p_k\dd q_k$, $w_k=\partial S_0/\partial I_k$, $\omega_k=\partial E/\partial I_k$.
+  \item Harakat --- $s$ o'lchovli tor ustida; kattaliklar $\sum A_l\e^{\iu\sum l_kw_k}$.
+  \item Kepler: $E=-\frac{m\alpha^2}{2(I_r+I_\theta+I_\varphi)^2}$ --- to'liq aynish, yopiq orbitalar.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Ikki o'lchovli anizotrop ossillyator $U=\frac m2(\omega_1^2x^2+\omega_2^2y^2)$ uchun $E(I_x,I_y)$ ni toping. Qachon orbitalar yopiq
+      (Lissaju figuralari)? (Javob: $E=\omega_1I_x+\omega_2I_y$; $\omega_1/\omega_2$ ratsional bo'lganda.)
+\item $I_\theta=M-|M_z|$ integralini $u=\cos\theta$ almashtirish bilan hisoblang.
+\end{enumerate}
+\end{mashq}

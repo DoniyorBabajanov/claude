@@ -1,0 +1,84 @@
+% =====================================================================
+\section{Kanonik o'zgaruvchilar}
+\asl{§50. Канонические переменные}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Bir o'lchovli davriy harakat uchun maxsus kanonik o'zgaruvchilar: \emph{ta'sir} $I$ va \emph{burchak} $w$.
+  \item $H=E(I)$, $\dot I=0$, $\dot w=\omega(I)$: harakat trivial bo'lib qoladi; $q$ va $p$ --- $w$ ning $2\pi$ davrli funksiyalari.
+  \item Parametr sekin o'zgarganda $I$ ning saqlanishining ikkinchi isboti.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Ta'sir--burchak o'zgaruvchilari}
+
+Bir o'lchovli konservativ sistema chekli harakat qilsin. §47 dagi $S_0(q,E)$ ni hosil qiluvchi funksiya sifatida ishlatamiz, lekin yangi impuls
+sifatida $E$ emas, balki adiabatik invariant $I(E)$ ni olamiz (ular bir-biriga bir qiymatli bog'liq). Hosil qiluvchi funksiya $S_0(q,I)$ --- \eqref{eq:45-Phi}
+turidagi ($q$ va yangi impuls $I$). Yangi koordinata:
+\begin{equation}
+  w=\pdv{S_0(q,I)}{I} .
+  \label{eq:50-w}
+\end{equation}
+$S_0$ vaqtga oshkor bog'liq emas, shuning uchun yangi gamiltonian $H'=H=E(I)$. Kanonik tenglamalar:
+\begin{equation}
+  \dot I=-\pdv{E(I)}{w}=0,\qquad \dot w=\dv{E(I)}{I}=\omega(I)
+  \label{eq:50-tenglamalar}
+\end{equation}
+(\eqref{eq:49-dIdE} dan). Demak,
+\begin{equation}
+  I=\const,\qquad w=\omega(I)\,t+\const .
+  \label{eq:50-yechim}
+\end{equation}
+$I$ --- \textbf{ta'sir o'zgaruvchisi}, $w$ --- \textbf{burchak o'zgaruvchisi}.
+
+\begin{ochib}[$w$ bir davrda aynan $2\pi$ ga o'zgaradi]
+$S_0(q,I)=\int p(q,I)\,\dd q$ --- ko'p qiymatli funksiya: $q$ bir to'liq tebranishni bajarib boshlang'ich qiymatga qaytganda, $S_0$
+$\oint p\,\dd q=2\pi I$ ga ortadi. Demak, bir davrda
+\[
+  \Delta w=\pdv{\Delta S_0}{I}=\pdv{(2\pi I)}{I}=2\pi .
+\]
+Shu sababli $I$ ta'rifida $\frac{1}{2\pi}$ ko'paytuvchi tanlangan: $w$ haqiqiy «burchak» bo'ladi. Natijada $q$ va $p$ --- $w$ ning $2\pi$
+davrli funksiyalari, va ularni Furye qatoriga yoyish mumkin: $q=\sum_lA_l\e^{\iu lw}$.
+\end{ochib}
+
+\begin{misol}[garmonik ossillyator]
+§45 dagi 1-masalada topilgan almashtirish aynan ta'sir--burchak: $I=E/\omega$, va
+\[
+  q=\sqrt{\frac{2I}{m\omega}}\sin w,\qquad p=\sqrt{2m\omega I}\cos w,\qquad H=\omega I .
+\]
+\end{misol}
+
+\begin{manosi}
+Fazalar tekisligida $I$ --- traektoriya «radiusi» (aniqrog'i, yuzi), $w$ --- traektoriya bo'ylab «burchak». Har qanday davriy harakat bu
+o'zgaruvchilarda aylana bo'ylab tekis aylanishga aylanadi. Ko'p o'lchovli holda (§52) bu --- tor bo'ylab tekis harakat. Ta'sir--burchak
+o'zgaruvchilari g'alayonlar nazariyasining (samoviy mexanika, tezlatkichlar fizikasi, plazma) asosiy tili.
+\end{manosi}
+
+\subsection{Parametr sekin o'zgarganda}
+
+Endi $\lambda=\lambda(t)$. $S_0(q,I;\lambda)$ endi $\lambda$ orqali vaqtga bog'liq, va \eqref{eq:45-Phi} dan yangi gamiltonian:
+\begin{equation}
+  H'=E(I;\lambda)+\pdv{S_0}t=E(I;\lambda)+\Lambda\,\dot\lambda,\qquad \Lambda\equiv\Bigl(\pdv{S_0}\lambda\Bigr)_{q,I} .
+  \label{eq:50-Hprime}
+\end{equation}
+$\Lambda$ ni $I$, $w$ (va $\lambda$) orqali ifodalaymiz. Kanonik tenglama:
+\begin{equation}
+  \dot I=-\Bigl(\pdv{H'}{w}\Bigr)_{I,\lambda}=-\Bigl(\pdv\Lambda w\Bigr)_{I,\lambda}\dot\lambda .
+  \label{eq:50-Idot}
+\end{equation}
+
+\begin{ochib}[nima uchun $\avg{\dot I}=0$]
+$S_0$ har davrda $2\pi I$ ga ortadi; bu orttirma $\lambda$ ga ($I$ qayd qilinganda) bog'liq emas. Demak, $\Lambda=\partial S_0/\partial\lambda$ ---
+\emph{bir qiymatli} (davriy) funksiya: $w$ ning $2\pi$ davrli funksiyasi. Davriy funksiya hosilasining davr bo'yicha o'rtachasi nol:
+$\avg{\partial\Lambda/\partial w}=0$. $\dot\lambda$ sekin o'zgarishini hisobga olsak, \eqref{eq:50-Idot} dan $\avg{\dot I}=0$ --- birinchi tartibda
+$\dot\lambda$ bo'yicha. Bu §49 natijasining ikkinchi, mustaqil isboti. $I$ ning tebranuvchi qismi esa $\dot\lambda$ tartibli va o'rtacha nol.
+\end{ochib}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $w=\partial S_0/\partial I$; $H=E(I)$; $\dot w=\omega(I)=\partial E/\partial I$.
+  \item $q$, $p$ --- $w$ ning $2\pi$ davrli funksiyalari.
+  \item $\lambda(t)$ bilan: $\dot I=-\dot\lambda\,\partial\Lambda/\partial w$, $\avg{\dot I}=0$.
+\end{itemize}
+\end{xulosa}

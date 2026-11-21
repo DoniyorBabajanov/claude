@@ -1,0 +1,112 @@
+% =====================================================================
+\section{Ta'sir koordinatalar funksiyasi sifatida}
+\asl{§43. Действие как функция координат}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Ta'sirni \emph{haqiqiy} traektoriyalar bo'ylab, oxirgi nuqtaning funksiyasi sifatida qaraymiz: $S(q,t)$.
+  \item $\partial S/\partial q_i=p_i$, $\partial S/\partial t=-H$; $\dd S=\sum p\,\dd q-H\,\dd t$.
+  \item Eng kichik ta'sir prinsipining fazalar fazosidagi ko'rinishi: $\delta\int(\sum p\,\dd q-H\,\dd t)=0$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Yangi nuqtai nazar}
+
+§2 da ta'sir $S$ ni \emph{yo'l}ning funksionali sifatida qaradik: chetki nuqtalar qayd qilingan, yo'l esa o'zgaradi. Endi boshqa savol beramiz:
+faqat \emph{haqiqiy} harakatlarni olaylik, boshlang'ich nuqta $(q^{(1)},t_1)$ qayd qilingan, oxirgi nuqta $(q,t)$ esa o'zgaruvchi. Har bir
+oxirgi nuqtaga bitta haqiqiy traektoriya va bitta ta'sir qiymati mos keladi. Demak, $S$ --- oxirgi nuqta koordinatalari va vaqtning
+\emph{funksiyasi}: $S(q,t)$.
+
+\subsection{Koordinatalar bo'yicha hosila}
+
+\begin{ochib}[$\partial S/\partial q=p$]
+§2 dagi \eqref{eq:2-dS2} formulani esga olamiz:
+\[
+  \delta S=\left[\sum_i\pdv{L}{\dot q_i}\delta q_i\right]_{t_1}^{t_2}+\int_{t_1}^{t_2}\sum_i\Bigl(\pdv L{q_i}-\dv{}{t}\pdv L{\dot q_i}\Bigr)\delta q_i\,\dd t .
+\]
+Endi ikkala yo'l ham haqiqiy, shuning uchun integral ostidagi qavs nol. Boshlang'ich nuqta qayd qilingan: $\delta q(t_1)=0$. Oxirgi nuqta
+siljiydi: $\delta q(t_2)=\delta q$. Qoladi:
+\[
+  \delta S=\sum_ip_i\,\delta q_i \quad\Longrightarrow\quad \pdv{S}{q_i}=p_i .
+\]
+\end{ochib}
+
+\subsection{Vaqt bo'yicha hosila}
+
+\begin{ochib}[$\partial S/\partial t=-H$]
+Ta'rifdan $\frac{\dd S}{\dd t}=L$ (haqiqiy yo'l bo'ylab). Boshqa tomondan, $S(q,t)$ funksiyaning to'liq hosilasi:
+\[
+  \dv St=\pdv St+\sum_i\pdv S{q_i}\dot q_i=\pdv St+\sum_ip_i\dot q_i .
+\]
+Tenglashtiramiz: $\pdv St=L-\sum p_i\dot q_i=-H$.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \pdv S{q_i}=p_i,\qquad \pdv St=-H,\qquad \dd S=\sum_ip_i\,\dd q_i-H\,\dd t\ }
+  \label{eq:43-dS}
+\end{equation}
+Ikkala chet ham o'zgarsa:
+\begin{equation}
+  \dd S=\sum_ip_i^{(2)}\dd q_i^{(2)}-H^{(2)}\dd t_2-\sum_ip_i^{(1)}\dd q_i^{(1)}+H^{(1)}\dd t_1 .
+  \label{eq:43-ikki}
+\end{equation}
+
+\subsection{Fazalar fazosidagi variatsion prinsip}
+
+\eqref{eq:43-dS} ta'sirni
+\begin{equation}
+  S=\int\Bigl(\sum_ip_i\,\dd q_i-H\,\dd t\Bigr)
+  \label{eq:43-S}
+\end{equation}
+ko'rinishida yozishga imkon beradi. Endi $p$ va $q$ ni \emph{mustaqil} funksiyalar sifatida variatsiyalaymiz:
+
+\begin{ochib}[Gamilton tenglamalari \eqref{eq:43-S} dan]
+\[
+  \delta S=\int\sum_i\Bigl(\delta p_i\,\dd q_i+p_i\,\dd\delta q_i-\pdv H{q_i}\delta q_i\,\dd t-\pdv H{p_i}\delta p_i\,\dd t\Bigr)=0 .
+\]
+Ikkinchi hadni bo'laklab integrallaymiz: $\int p\,\dd\delta q=[p\,\delta q]-\int\delta q\,\dd p$; chegaraviy had nol ($\delta q=0$ chetlarda):
+\[
+  \delta S=\int\sum_i\Bigl[\delta p_i\Bigl(\dd q_i-\pdv H{p_i}\dd t\Bigr)-\delta q_i\Bigl(\dd p_i+\pdv H{q_i}\dd t\Bigr)\Bigr]=0 .
+\]
+$\delta p$ va $\delta q$ mustaqil $\Rightarrow$ $\dd q_i=\frac{\partial H}{\partial p_i}\dd t$, $\dd p_i=-\frac{\partial H}{\partial q_i}\dd t$ --- Gamilton tenglamalari.
+\end{ochib}
+
+\begin{manosi}
+$S(q,t)$ --- fazalar fazosidagi to'lqin fazasiga o'xshaydi: $\nabla S=\vb p$ va $\partial S/\partial t=-E$ --- xuddi to'lqin vektori va chastota
+to'lqin fazasining gradiyenti va vaqt hosilasi bo'lganidek. Kvant mexanikasida bu o'xshashlik aniq: $\psi\approx a\,\e^{\iu S/\hbar}$
+(kvaziklassik yaqinlashish), va $\vb p=\hbar\vb k$, $E=\hbar\omega$ --- de Broyl munosabatlari. Klassik mexanika to'lqin mexanikasining
+geometrik optikaga mos limiti.
+\end{manosi}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Erkin zarra uchun $S(x,t;x_0,t_0)$ ni toping va \eqref{eq:43-dS} ni tekshiring.
+\end{masala}
+\begin{yechim}
+Haqiqiy harakat: $v=\frac{x-x_0}{t-t_0}$, $S=\frac{mv^2}{2}(t-t_0)=\frac{m(x-x_0)^2}{2(t-t_0)}$.
+$\frac{\partial S}{\partial x}=\frac{m(x-x_0)}{t-t_0}=mv=p$; $\frac{\partial S}{\partial t}=-\frac{m(x-x_0)^2}{2(t-t_0)^2}=-\frac{mv^2}{2}=-H$. To'g'ri.
+\end{yechim}
+
+\begin{masala}
+Garmonik ossillyator uchun $S(x,t;x_0,0)$ ni toping. $t=\pi/\omega$ da nima bo'ladi?
+\end{masala}
+\begin{yechim}
+Chegaraviy shartlarni qanoatlantiruvchi yechim: $x(\tau)=\frac{x_0\sin\omega(t-\tau)+x\sin\omega\tau}{\sin\omega t}$. Ta'sirni hisoblash
+(bo'laklab integrallash: $\int(\dot x^2-\omega^2x^2)\dd\tau=[x\dot x]-\int x(\ddot x+\omega^2x)\dd\tau=[x\dot x]$) beradi
+\[
+  S=\frac m2\bigl[x\dot x\bigr]_0^t=\frac{m\omega}{2\sin\omega t}\bigl[(x^2+x_0^2)\cos\omega t-2xx_0\bigr].
+\]
+$t\to\pi/\omega$ da $S$ cheksizlikka intiladi: bu --- §2 dagi \emph{qo'shma nuqta}. $x_0$ dan chiqqan barcha traektoriyalar $t=\pi/\omega$ da
+$-x_0$ ga yig'iladi, va boshqa nuqtaga yetib boradigan haqiqiy yo'l umuman yo'q --- $S(x,t)$ singulyar.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $S(q,t)$ haqiqiy yo'l bo'ylab: $\partial S/\partial q=p$, $\partial S/\partial t=-H$.
+  \item $S=\int(\sum p\,\dd q-H\,\dd t)$; $p,q$ mustaqil variatsiyasi Gamilton tenglamalarini beradi.
+\end{itemize}
+\end{xulosa}

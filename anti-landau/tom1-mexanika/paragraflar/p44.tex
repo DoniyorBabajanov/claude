@@ -1,0 +1,107 @@
+% =====================================================================
+\section{Mopertyui prinsipi}
+\asl{§44. Принцип Мопертюи}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Konservativ sistemada traektoriya (vaqtga bog'liqliksiz, faqat shakli) \emph{qisqartirilgan ta'sir}
+        $S_0=\int\sum p\,\dd q$ ning ekstremumi orqali aniqlanadi.
+  \item Yakobi shakli: $\delta\int\sqrt{2(E-U)\sum a_{ik}\dd q_i\dd q_k}=0$; zarra uchun $\delta\int\sqrt{2m(E-U)}\,\dd l=0$.
+  \item Optika bilan o'xshashlik: Ferma prinsipi, «sindirish ko'rsatkichi» $n\propto\sqrt{E-U}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Qisqartirilgan ta'sir}
+
+Eng kichik ta'sir prinsipi harakatni to'liq --- vaqtga bog'liqligi bilan --- aniqlaydi. Agar faqat traektoriya \emph{shakli} kerak bo'lsa,
+konservativ sistemalar uchun soddaroq prinsip bor.
+
+$H$ vaqtga bog'liq emas, energiya $E$ saqlanadi. Taqqoslanayotgan yo'llar: boshlang'ich va oxirgi \emph{nuqtalar} qayd qilingan, energiya
+$E$ bir xil, lekin oxirgi \emph{vaqt} $t$ qayd qilinmagan (turli yo'llar turli vaqt oladi).
+
+\begin{ochib}[Mopertyui prinsipini keltirib chiqarish]
+\textbf{1.} Haqiqiy yo'l uchun $S$ ni ikkala chet funksiyasi sifatida qaraymiz. Oxirgi koordinatalar qayd qilingan, oxirgi vaqt $\delta t$ ga
+o'zgarsa, \eqref{eq:43-ikki} dan
+\[
+  \delta S=-H\,\delta t=-E\,\delta t .
+\]
+\textbf{2.} Boshqa tomondan, konservativ sistemada $\sum p\,\dd q-H\dd t=\sum p\,\dd q-E\,\dd t$, ya'ni
+\[
+  S=\int\sum_ip_i\,\dd q_i-E(t-t_0)\equiv S_0-E(t-t_0),\qquad S_0=\int\sum_ip_i\,\dd q_i .
+\]
+\textbf{3.} Variatsiyasi: $\delta S=\delta S_0-E\,\delta t$. 1-band bilan solishtirib:
+\[
+  \delta S_0=0 .
+\]
+(Bu yerda variatsiya --- bir xil energiyali, bir xil chetki nuqtali yo'llar orasida.)
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \delta S_0=\delta\int\sum_ip_i\,\dd q_i=0\ }
+  \label{eq:44-maupertuis}
+\end{equation}
+$S_0$ --- \textbf{qisqartirilgan ta'sir}. Bu --- \textbf{Mopertyui prinsipi} (aniq shaklini Eyler va Lagranj bergan).
+
+\subsection{Yakobi shakli}
+
+$S_0$ dan foydalanish uchun $p$ ni $q$, $\dd q$ va $E$ orqali ifodalash kerak.
+
+\begin{ochib}[$\sum p\,\dd q$ ni koordinatalar orqali yozish]
+$L=\frac12\sum a_{ik}\dot q_i\dot q_k-U$: $p_i=\sum_ka_{ik}\dot q_k$, demak
+$\sum p_i\dd q_i=\sum a_{ik}\dot q_k\dd q_i=\sum a_{ik}\frac{\dd q_i\dd q_k}{\dd t}$.
+Energiyadan: $E=\frac12\sum a_{ik}\frac{\dd q_i\dd q_k}{\dd t^2}+U$, ya'ni
+\[
+  \dd t=\sqrt{\frac{\sum a_{ik}\dd q_i\dd q_k}{2(E-U)}} .
+\]
+Qo'yamiz: $\sum p\,\dd q=\frac{\sum a_{ik}\dd q_i\dd q_k}{\dd t}=\sqrt{2(E-U)\sum a_{ik}\dd q_i\dd q_k}$.
+\end{ochib}
+
+\begin{equation}
+  \delta\int\sqrt{2(E-U)\sum_{i,k}a_{ik}\,\dd q_i\,\dd q_k}=0 .
+  \label{eq:44-yakobi}
+\end{equation}
+Bitta zarra uchun ($\sum a_{ik}\dd q_i\dd q_k=m\,\dd l^2$):
+\begin{equation}
+  \delta\int\sqrt{2m(E-U)}\,\dd l=0 .
+  \label{eq:44-zarra}
+\end{equation}
+Erkin zarra ($U=0$): $\delta\int\dd l=0$ --- traektoriya eng qisqa chiziq (to'g'ri chiziq). Umumiy holda: $\sum a_{ik}\dd q_i\dd q_k$ ni
+konfiguratsiya fazosidagi «metrika» deb qarasak, erkin harakat --- shu metrikadagi \emph{geodezik} chiziq bo'ylab harakat.
+
+\begin{manosi}
+\eqref{eq:44-zarra} optikadagi \textbf{Ferma prinsipi} bilan bir xil: yorug'lik nuri $\delta\int n\,\dd l=0$ bo'ylab tarqaladi. Mexanikada
+«sindirish ko'rsatkichi» rolini $\sqrt{E-U}=\sqrt{mv^2/2}$ o'ynaydi --- zarra tezligi. (Diqqat: optikada yorug'lik muhitda sekinlashadi va
+$n\propto1/v_{\text{faza}}$; mexanikada esa $n\propto v_{\text{zarra}}$. Bu ziddiyat de Broyl to'lqinining faza tezligi zarra tezligiga teskari
+proporsionalligi bilan hal bo'ladi.) Gamilton aynan shu o'xshashlikdan boshlab mexanikani optika tiliga o'tkazgan; Shryodinger 1926 yilda
+undan to'lqin tenglamasiga borgan.
+\end{manosi}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Mopertyui prinsipidan traektoriyaning differensial tenglamasini keltirib chiqaring.
+\end{masala}
+\begin{yechim}
+$n(\vb r)\equiv\sqrt{E-U}$, $\vb t=\dd\vb r/\dd l$ --- urinma birlik vektor. $\delta\int n\,\dd l=0$ dan (Eyler--Lagranj tenglamasi, «vaqt» rolida $l$;
+yoki optikadagi nur tenglamasi kabi):
+\[
+  \dv{}{l}\bigl(n\,\vb t\bigr)=\nabla n .
+\]
+Ochamiz: $n\frac{\dd\vb t}{\dd l}+\vb t(\vb t\cdot\nabla n)=\nabla n$, ya'ni $\frac{\dd\vb t}{\dd l}=\frac{\nabla n-\vb t(\vb t\cdot\nabla n)}{n}$.
+$\nabla n=-\frac{\nabla U}{2\sqrt{E-U}}=\frac{\vb F}{2n}$:
+\[
+  \dv{\vb t}{l}=\frac{\vb F-\vb t(\vb t\cdot\vb F)}{2(E-U)}=\frac{\vb F_\perp}{mv^2} .
+\]
+$\frac{\dd\vb t}{\dd l}$ --- egrilik vektori (kattaligi $1/R$, egrilik markaziga yo'nalgan). Natija: $\frac{mv^2}{R}=F_\perp$ --- Nyuton qonunining
+normal komponentasi. Traektoriya kuchning normal tashkil etuvchisi tomonga egiladi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $E=\const$ bo'lganda: $\delta\int\sum p\,\dd q=0$ (oxirgi vaqt erkin).
+  \item Zarra uchun $\delta\int\sqrt{2m(E-U)}\,\dd l=0$ --- Ferma prinsipi analogi.
+\end{itemize}
+\end{xulosa}

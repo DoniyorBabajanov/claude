@@ -41,6 +41,7 @@
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{multicol}
+\usepackage{longtable}
 
 % ---------- Ranglar ----------
 \definecolor{bobrang}{RGB}{20,60,120}
@@ -91,6 +92,15 @@
 \fancyfoot[C]{\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
 \fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% ---------- Mundarija ----------
+\usepackage[titles]{tocloft}
+\setlength{\cftchapnumwidth}{2.4em}
+\setlength{\cftsecnumwidth}{2.6em}
+\setlength{\cftsubsecnumwidth}{3.2em}
+\renewcommand{\cftsecpresnum}{\S\,}
+\setlength{\cftsecindent}{1.5em}
+\setlength{\cftsubsecindent}{4.1em}
 
 % ---------- O'zbekcha nomlar ----------
 \addto\captionsenglish{%

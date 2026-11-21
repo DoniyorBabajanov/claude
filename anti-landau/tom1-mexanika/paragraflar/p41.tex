@@ -1,0 +1,83 @@
+% =====================================================================
+\section{Raus funksiyasi}
+\asl{§41. Функция Рауса}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Lejandr almashtirishini faqat \emph{bir qism} o'zgaruvchilarga qo'llash: $R=\sum p\dot q-L$ ($q$ lar bo'yicha), $\xi$ lar esa qoladi.
+  \item $q,p$ uchun --- Gamilton tenglamalari, $\xi$ uchun --- Lagranj tenglamalari ($-R$ Lagranj funksiyasi rolida).
+  \item Siklik koordinatalarni chiqarib tashlash uchun qulay.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Aralash tavsif}
+
+Ba'zan o'zgaruvchilarning bir qismini $(q,p)$, qolganini $(\xi,\dot\xi)$ orqali tavsiflash qulay. Soddalik uchun ikki erkinlik darajasi:
+$q$ va $\xi$. Lejandr almashtirishini faqat $q$ ga qo'llaymiz.
+
+\begin{ochib}[Raus funksiyasini keltirib chiqarish]
+$\dd L=\dot p\,\dd q+p\,\dd\dot q+\pdv L\xi\dd\xi+\pdv L{\dot\xi}\dd\dot\xi$. $p\,\dd\dot q=\dd(p\dot q)-\dot q\,\dd p$:
+\[
+  \dd(p\dot q-L)=-\dot p\,\dd q+\dot q\,\dd p-\pdv L\xi\dd\xi-\pdv L{\dot\xi}\dd\dot\xi .
+\]
+Belgilaymiz:
+\begin{equation}
+  R(q,p,\xi,\dot\xi)=p\dot q-L .
+  \label{eq:41-R}
+\end{equation}
+Differensiallar koeffitsiyentlarini taqqoslab:
+\begin{equation}
+  \dot q=\pdv Rp,\quad \dot p=-\pdv Rq;\qquad \pdv R\xi=-\pdv L\xi,\quad \pdv R{\dot\xi}=-\pdv L{\dot\xi}.
+  \label{eq:41-tenglamalar}
+\end{equation}
+Oxirgi ikkitasini $\xi$ uchun Lagranj tenglamasiga qo'ysak:
+\begin{equation}
+  \dv{}{t}\pdv R{\dot\xi}=\pdv R\xi .
+  \label{eq:41-lagranj}
+\end{equation}
+\end{ochib}
+
+$R$ --- \textbf{Raus funksiyasi} (rausian). U $q$ ga nisbatan gamiltonian, $\xi$ ga nisbatan esa (minus ishora bilan) lagranjian.
+Energiya: $E=R-\dot\xi\frac{\partial R}{\partial\dot\xi}$ (tekshiring: $E=p\dot q+\dot\xi\partial L/\partial\dot\xi-L$).
+
+\subsection{Siklik koordinatalarni yo'qotish}
+
+Raus funksiyasining asosiy qo'llanilishi. Agar $q$ siklik bo'lsa ($L$ ga faqat $\dot q$ kirsa), $R$ ham $q$ ga bog'liq emas, va
+$\dot p=-\partial R/\partial q=0$: $p=\const$. Bu o'zgarmasni $R$ ga son sifatida qo'yamiz; $R(p,\xi,\dot\xi)$ endi faqat $\xi$ ga nisbatan
+Lagranj funksiyasi (minus ishora bilan). Erkinlik darajalari soni siklik koordinatalar soniga kamaydi.
+Siklik koordinata vaqt bo'yicha o'zi keyin $\dot q=\partial R/\partial p$ ni integrallash bilan topiladi.
+
+\begin{diqqat}[nima uchun $L$ ga shunchaki $p=\const$ ni qo'yish mumkin emas]
+Siklik koordinatani yo'qotish uchun $L$ dagi $\dot q$ ni $p$ orqali ifodalab qo'yish \emph{xato} natija beradi --- ishoralar noto'g'ri chiqadi.
+Masalan, markaziy maydonda $L=\frac m2(\dot r^2+r^2\dot\varphi^2)-U$, $\dot\varphi=M/mr^2$ ni qo'ysak:
+$L\to\frac m2\dot r^2+\frac{M^2}{2mr^2}-U$, va bundan markazdan qochma had \emph{tortuvchi} bo'lib chiqadi (xato!). To'g'ri yo'l --- Raus funksiyasi:
+$R=M\dot\varphi-L=-\frac m2\dot r^2+\frac{M^2}{2mr^2}+U$, $-R=\frac m2\dot r^2-\bigl(U+\frac{M^2}{2mr^2}\bigr)$ --- §14 dagi effektiv potensial, to'g'ri
+ishora bilan.
+\end{diqqat}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Og'ir simmetrik pirildoq (§35) uchun siklik koordinatalar $\varphi$ va $\psi$ ni yo'qotib, Raus funksiyasini toping.
+\end{masala}
+\begin{yechim}
+$L=\frac{I_1'}{2}(\dot\theta^2+\dot\varphi^2\sin^2\theta)+\frac{I_3}{2}(\dot\psi+\dot\varphi\cos\theta)^2-\mu gl\cos\theta$. Siklik: $\varphi$, $\psi$;
+$p_\psi=M_3$, $p_\varphi=M_z$. $R=M_z\dot\varphi+M_3\dot\psi-L$, bunda $\dot\varphi,\dot\psi$ ni $M_z,M_3$ orqali ifodalaymiz (§35):
+$\dot\varphi=\frac{M_z-M_3\cos\theta}{I_1'\sin^2\theta}$, $\dot\psi+\dot\varphi\cos\theta=\frac{M_3}{I_3}$. Hisob:
+\[
+  R=-\frac{I_1'}{2}\dot\theta^2+\frac{(M_z-M_3\cos\theta)^2}{2I_1'\sin^2\theta}+\mu gl\cos\theta+\frac{M_3^2}{2I_3} .
+\]
+($M_z\dot\varphi+M_3\dot\psi=M_z\dot\varphi+M_3(\frac{M_3}{I_3}-\dot\varphi\cos\theta)=\dot\varphi(M_z-M_3\cos\theta)+\frac{M_3^2}{I_3}$ va
+$\frac{I_1'}{2}\dot\varphi^2\sin^2\theta=\frac12\dot\varphi(M_z-M_3\cos\theta)$; yig'ib, $\frac12\dot\varphi(M_z-M_3\cos\theta)=\frac{(M_z-M_3\cos\theta)^2}{2I_1'\sin^2\theta}$.)
+$-R$ --- $\theta$ uchun Lagranj funksiyasi: «kinetik» $\frac{I_1'}2\dot\theta^2$ va §35 dagi $U_\eff(\theta)$.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $R=\sum p\dot q-L$ (faqat $q$ lar bo'yicha); $q$ uchun Gamilton, $\xi$ uchun $\frac{\dd}{\dd t}\frac{\partial R}{\partial\dot\xi}=\frac{\partial R}{\partial\xi}$.
+  \item Siklik koordinatani yo'qotish: $p=\const$ ni $R$ ga qo'yish (lekin $L$ ga emas!).
+\end{itemize}
+\end{xulosa}
