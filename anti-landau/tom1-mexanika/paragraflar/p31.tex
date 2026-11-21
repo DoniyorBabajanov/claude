@@ -1,0 +1,105 @@
+% =====================================================================
+\section{Burchak tezlik}
+\asl{§31. Угловая скорость}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Qattiq jismning istalgan cheksiz kichik ko'chishi = biror nuqtaning ilgarilanma siljishi + shu nuqta atrofida
+        burilish.
+  \item Tezliklar formulasi: $\vb v=\vb V+\boldsymbol\Omega\times\vb r$.
+  \item Burchak tezlik $\boldsymbol\Omega$ koordinata boshi tanloviga bog'liq emas; oniy aylanish o'qi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Ikki sanoq sistemasi}
+
+Qattiq jism harakatini tavsiflash uchun ikki koordinata sistemasidan foydalanamiz:
+\begin{itemize}
+  \item \textbf{qo'zg'almas} (inersial) sistema $XYZ$;
+  \item jism bilan \textbf{qattiq bog'langan}, u bilan birga harakatlanuvchi sistema $x_1x_2x_3$. Uning boshini, odatda,
+        jismning inersiya markazi $O$ ga joylashtiramiz.
+\end{itemize}
+Jismning holati $O$ nuqtaning $XYZ$ dagi radius-vektori $\vb R$ (3 koordinata) va $x_1x_2x_3$ o'qlarining $XYZ$ ga
+nisbatan oriyentatsiyasi (3 burchak) bilan to'liq aniqlanadi --- jami 6.
+
+\subsection{Cheksiz kichik ko'chish --- siljish va burilish}
+
+Jismning ixtiyoriy nuqtasi $P$ ni olaylik: uning $XYZ$ dagi radius-vektori $\boldsymbol\rho$, $O$ ga nisbatan --- $\vb r$
+($\vb r$ ning $x_1x_2x_3$ dagi komponentalari o'zgarmas!). $\boldsymbol\rho=\vb R+\vb r$. Cheksiz kichik $\dd t$ vaqtda:
+\[
+  \dd\boldsymbol\rho=\dd\vb R+\dd\vb r .
+\]
+$\dd\vb R$ --- $O$ ning siljishi (barcha nuqtalar uchun bir xil). $\dd\vb r$ --- $O$ ga nisbatan nuqtaning siljishi.
+$|\vb r|$ o'zgarmas; Landau ta'kidlaydi: bu siljish $O$ dan o'tuvchi biror o'q atrofida cheksiz kichik burilish:
+$\dd\vb r=\dd\boldsymbol\varphi\times\vb r$ (§9).
+
+\begin{ochib}[nega aynan burilish? (Eyler teoremasining cheksiz kichik varianti)]
+Jismning barcha nuqtalari uchun $\dd\vb r$ ni $\vb r$ ning funksiyasi deb qaraymiz. Bu funksiya chiziqli: $\vb r$ lar
+jismda qattiq bog'langan, ularning chiziqli kombinatsiyalari ham jism nuqtalarini beradi (yoki beradigan qilib
+kengaytirish mumkin). Demak, $\dd\vb r=\hat A\,\vb r$, $\hat A$ --- $3\times3$ matritsa (cheksiz kichik).
+
+Endi masofalar saqlanishini ishlatamiz: jismning istalgan ikki nuqtasi uchun $\vb r_a\cdot\vb r_b$ o'zgarmas
+(chunki $|\vb r_a-\vb r_b|^2=r_a^2+r_b^2-2\vb r_a\cdot\vb r_b$ va uchala masofa ham o'zgarmas). Variatsiya:
+\[
+  \dd(\vb r_a\cdot\vb r_b)=\vb r_a\cdot\hat A\vb r_b+\hat A\vb r_a\cdot\vb r_b=\vb r_a\cdot(\hat A+\hat A^{T})\vb r_b=0
+\]
+barcha $\vb r_a,\vb r_b$ uchun. Demak, $\hat A^T=-\hat A$: matritsa \emph{antisimmetrik}. Antisimmetrik $3\times3$ matritsada
+faqat 3 ta mustaqil element bor:
+\[
+  \hat A=\begin{pmatrix}0&-\dd\varphi_3&\dd\varphi_2\\ \dd\varphi_3&0&-\dd\varphi_1\\ -\dd\varphi_2&\dd\varphi_1&0\end{pmatrix},\qquad
+  \hat A\vb r=\dd\boldsymbol\varphi\times\vb r .
+\]
+(Tekshiring: birinchi qator $\dd\varphi_2x_3-\dd\varphi_3x_2=(\dd\boldsymbol\varphi\times\vb r)_1$.) Shunday qilib, $O$ ga nisbatan har
+qanday cheksiz kichik ko'chish --- $\dd\boldsymbol\varphi$ vektor atrofidagi burilish.
+\end{ochib}
+
+\subsection{Tezliklar formulasi}
+
+$\dd t$ ga bo'lamiz:
+\begin{equation}
+  \boxed{\ \vb v=\vb V+\boldsymbol\Omega\times\vb r\ },\qquad
+  \vb V=\dv{\vb R}t,\quad \boldsymbol\Omega=\dv{\boldsymbol\varphi}{t} .
+  \label{eq:31-v}
+\end{equation}
+$\vb V$ --- $O$ nuqtaning tezligi (jismning \emph{ilgarilanma harakat tezligi}), $\boldsymbol\Omega$ --- \textbf{burchak tezlik}.
+Uning yo'nalishi --- oniy aylanish o'qi, kattaligi --- aylanish tezligi.
+
+\begin{diqqat}[$\boldsymbol\Omega$ --- hech qanday burchakning hosilasi emas]
+$\boldsymbol\Omega=\dd\boldsymbol\varphi/\dd t$ yozuvi shartli: $\dd\boldsymbol\varphi$ --- cheksiz kichik burilish vektori, lekin
+\emph{chekli} burilishlar vektor emas (ular o'rin almashmaydi: kitobni avval $x$ atrofida, keyin $y$ atrofida $90^\circ$ ga
+burish natijasi teskari tartibdagidan farq qiladi). Shuning uchun $\boldsymbol\Omega$ ni biror «burchaklar vektori»ning hosilasi
+deb qarab bo'lmaydi. Jism oriyentatsiyasini tavsiflovchi haqiqiy burchaklar (Eyler burchaklari) va $\boldsymbol\Omega$ orasidagi
+bog'lanish ancha murakkab (§35).
+\end{diqqat}
+
+\subsection{Koordinata boshini o'zgartirish}
+
+Jism bilan bog'langan sistema boshini $O$ dan boshqa $O'$ nuqtaga ko'chiraylik: $\vb r=\vb r'+\vb a$ ($\vb a=\overrightarrow{OO'}$).
+\eqref{eq:31-v} ga qo'yamiz:
+\[
+  \vb v=\vb V+\boldsymbol\Omega\times\vb a+\boldsymbol\Omega\times\vb r' .
+\]
+Ikkinchi tomondan, $O'$ dan foydalanib $\vb v=\vb V'+\boldsymbol\Omega'\times\vb r'$. Barcha $\vb r'$ uchun taqqoslab:
+\begin{equation}
+  \vb V'=\vb V+\boldsymbol\Omega\times\vb a,\qquad \boldsymbol\Omega'=\boldsymbol\Omega .
+  \label{eq:31-boshqa}
+\end{equation}
+\textbf{Burchak tezlik koordinata boshi tanloviga bog'liq emas} --- u butun jismga xos kattalik. Shuning uchun
+«jismning burchak tezligi» deyish mumkin.
+
+\paragraph{Oniy aylanish o'qi.} Agar $\vb V\perp\boldsymbol\Omega$ bo'lsa (masalan, tekis harakatda), $\vb a$ ni shunday
+tanlash mumkinki, $\vb V'=0$: $\vb V+\boldsymbol\Omega\times\vb a=0$. Unda jism harakati shu paytda $O'$ dan o'tuvchi
+o'q atrofida sof aylanishdan iborat --- \textbf{oniy aylanish o'qi}. (Masalan, dumalayotgan g'ildirak uchun --- yerga
+tegib turgan nuqta orqali o'tuvchi o'q.) Agar $\vb V$ va $\boldsymbol\Omega$ perpendikulyar bo'lmasa, $\vb V'$ ni
+$\boldsymbol\Omega$ ga parallel qilish mumkin --- harakat oniy \emph{vint} harakati.
+
+\begin{mashq}
+\begin{enumerate}
+\item Radiusi $R$ bo'lgan g'ildirak sirpanmasdan $V$ tezlik bilan dumalaydi. G'ildirak gardishidagi eng yuqori va
+      eng pastki nuqtalar tezliklarini toping. (Javob: $2V$ va $0$.)
+\item Ikki ketma-ket cheksiz kichik burilish $\dd\boldsymbol\varphi_1$ va $\dd\boldsymbol\varphi_2$ birinchi tartibda
+      $\dd\boldsymbol\varphi_1+\dd\boldsymbol\varphi_2$ burilishga teng ekanini ko'rsating (shuning uchun burchak tezliklar
+      vektor sifatida qo'shiladi).
+\end{enumerate}
+\end{mashq}

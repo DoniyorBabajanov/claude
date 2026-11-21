@@ -1,0 +1,197 @@
+% =====================================================================
+\section{Eyler burchaklari}
+\asl{§35. Эйлеровы углы}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Jism oriyentatsiyasini uchta burchak --- $\varphi$, $\theta$, $\psi$ bilan tavsiflash.
+  \item Burchak tezlik komponentalarining Eyler burchaklari orqali ifodasi.
+  \item Simmetrik pirildoq Lagranj funksiyasi; erkin simmetrik pirildoq Eyler burchaklarida.
+  \item Masala: og'ir simmetrik pirildoq (nutatsiya, uxlayotgan pirildoq barqarorligi).
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Ta'rif}
+
+Qo'zg'almas $XYZ$ va jism bilan bog'langan $x_1x_2x_3$ sistemalarning boshlari umumiy bo'lsin. $x_1x_2$ va $XY$ tekisliklarining
+kesishish chizig'i $ON$ --- \textbf{tugunlar chizig'i}. Uchta burchak:
+\begin{itemize}
+  \item $\theta$ --- $Z$ va $x_3$ o'qlar orasidagi burchak (\textbf{nutatsiya burchagi}), $0\le\theta\le\pi$;
+  \item $\varphi$ --- $X$ o'qi va $ON$ orasidagi burchak (\textbf{pretsessiya burchagi}), $XY$ tekislikda;
+  \item $\psi$ --- $ON$ va $x_1$ o'qi orasidagi burchak (\textbf{xususiy aylanish burchagi}), $x_1x_2$ tekislikda.
+\end{itemize}
+$XYZ$ dan $x_1x_2x_3$ ga uchta ketma-ket burilish bilan o'tiladi: $Z$ atrofida $\varphi$ ga ($X\to ON$); $ON$ atrofida $\theta$ ga
+($Z\to x_3$); $x_3$ atrofida $\psi$ ga ($ON\to x_1$).
+
+\begin{center}
+\begin{tikzpicture}[scale=2.1,x={(-0.55cm,-0.42cm)},y={(1cm,0cm)},z={(0cm,1cm)}]
+  \def\PH{50}\def\TH{38}\def\PS{35}
+  % qo'zg'almas o'qlar
+  \draw[-{Stealth},thick] (0,0,0) -- (1.4,0,0) node[below left] {$X$};
+  \draw[-{Stealth},thick] (0,0,0) -- (0,1.5,0) node[right] {$Y$};
+  \draw[-{Stealth},thick] (0,0,0) -- (0,0,1.45) node[above] {$Z$};
+  % tugunlar chizig'i
+  \draw[-{Stealth},thick,diqrang] (0,0,0) -- ({1.35*cos(\PH)},{1.35*sin(\PH)},0) node[below right] {$N$};
+  % x3
+  \draw[-{Stealth},very thick,bobrang] (0,0,0) -- ({1.35*sin(\TH)*sin(\PH)},{-1.35*sin(\TH)*cos(\PH)},{1.35*cos(\TH)}) node[above left] {$x_3$};
+  % x1
+  \draw[-{Stealth},very thick,bobrang] (0,0,0) --
+    ({1.3*(cos(\PS)*cos(\PH)-cos(\TH)*sin(\PH)*sin(\PS))},{1.3*(cos(\PS)*sin(\PH)+cos(\TH)*cos(\PH)*sin(\PS))},{1.3*sin(\PS)*sin(\TH)}) node[right] {$x_1$};
+  % x2
+  \draw[-{Stealth},very thick,bobrang] (0,0,0) --
+    ({1.3*(-sin(\PS)*cos(\PH)-cos(\TH)*sin(\PH)*cos(\PS))},{1.3*(-sin(\PS)*sin(\PH)+cos(\TH)*cos(\PH)*cos(\PS))},{1.3*cos(\PS)*sin(\TH)}) node[above] {$x_2$};
+  % burchak yoylari
+  \draw[ochrang,thick,domain=0:\PH,samples=20] plot ({0.45*cos(\x)},{0.45*sin(\x)},0);
+  \node[ochrang] at ({0.6*cos(\PH/2)},{0.6*sin(\PH/2)},0) {$\varphi$};
+  \draw[ochrang,thick,domain=0:\TH,samples=20] plot ({0.55*sin(\x)*sin(\PH)},{-0.55*sin(\x)*cos(\PH)},{0.55*cos(\x)});
+  \node[ochrang] at ({0.7*sin(\TH/2)*sin(\PH)},{-0.7*sin(\TH/2)*cos(\PH)},{0.7*cos(\TH/2)}) {$\theta$};
+  \draw[ochrang,thick,domain=0:\PS,samples=20] plot
+    ({0.55*(cos(\x)*cos(\PH)-cos(\TH)*sin(\PH)*sin(\x))},{0.55*(cos(\x)*sin(\PH)+cos(\TH)*cos(\PH)*sin(\x))},{0.55*sin(\x)*sin(\TH)});
+  \node[ochrang] at ({0.72*(cos(\PS/2)*cos(\PH)-cos(\TH)*sin(\PH)*sin(\PS/2))},{0.72*(cos(\PS/2)*sin(\PH)+cos(\TH)*cos(\PH)*sin(\PS/2))},{0.72*sin(\PS/2)*sin(\TH)}) {$\psi$};
+\end{tikzpicture}
+\captionof{figure}{Eyler burchaklari. $N$ --- tugunlar chizig'i ($XY$ va $x_1x_2$ tekisliklarning kesishishi).}
+\end{center}
+
+\subsection{Burchak tezlik komponentalari}
+
+Burchak tezlik vektori uchta qo'shiluvchidan iborat: $\dot\varphi$ ($Z$ o'qi bo'ylab), $\dot\theta$ ($ON$ bo'ylab), $\dot\psi$ ($x_3$ bo'ylab).
+(Cheksiz kichik burilishlar vektor kabi qo'shiladi, §31 mashqi.) Ularni jism o'qlari $x_1,x_2,x_3$ ga proyeksiyalaymiz.
+
+\begin{ochib}[proyeksiyalarni hisoblash]
+\textbf{$ON$ birlik vektori} $x_1x_2$ tekislikda yotadi va $x_1$ bilan $\psi$ burchak hosil qiladi ($ON$ dan $x_1$ ga $\psi$ burilish
+$x_3$ atrofida). Demak, jism o'qlarida $\vb n_{ON}=(\cos\psi,\ -\sin\psi,\ 0)$.
+
+\textbf{$Z$ birlik vektori} $x_3$ bilan $\theta$ burchak hosil qiladi: uning $x_3$ ga proyeksiyasi $\cos\theta$, $x_1x_2$ tekislikka
+proyeksiyasi $\sin\theta$. Bu proyeksiya $ON$ ga perpendikulyar (chunki $ON\perp Z$ va $ON\perp x_3$), va $x_2$ bilan $\psi$ burchak
+hosil qiladi. Demak, $\vb n_Z=(\sin\theta\sin\psi,\ \sin\theta\cos\psi,\ \cos\theta)$.
+
+\textbf{Yig'indi.} $\boldsymbol\Omega=\dot\varphi\,\vb n_Z+\dot\theta\,\vb n_{ON}+\dot\psi\,\vb e_3$:
+\end{ochib}
+
+\begin{equation}
+  \boxed{\begin{aligned}
+    \Omega_1&=\dot\varphi\sin\theta\sin\psi+\dot\theta\cos\psi,\\
+    \Omega_2&=\dot\varphi\sin\theta\cos\psi-\dot\theta\sin\psi,\\
+    \Omega_3&=\dot\varphi\cos\theta+\dot\psi .
+  \end{aligned}}
+  \label{eq:35-Omega}
+\end{equation}
+
+\begin{diqqat}
+\eqref{eq:35-Omega} --- $\boldsymbol\Omega$ ning \emph{jism o'qlaridagi} komponentalari. Qo'zg'almas o'qlardagi komponentalar
+boshqacha (mashqqa qarang). Shuningdek, $\Omega_1^2+\Omega_2^2=\dot\varphi^2\sin^2\theta+\dot\theta^2$ --- $\psi$ ga bog'liq emas,
+bu simmetrik pirildoq uchun muhim.
+\end{diqqat}
+
+\subsection{Simmetrik pirildoq}
+
+$I_1=I_2$ bo'lsa, $T_{\text{ayl}}=\frac{I_1}{2}(\Omega_1^2+\Omega_2^2)+\frac{I_3}{2}\Omega_3^2$, va \eqref{eq:35-Omega} dan:
+\begin{equation}
+  T_{\text{ayl}}=\frac{I_1}{2}\bigl(\dot\varphi^2\sin^2\theta+\dot\theta^2\bigr)+\frac{I_3}{2}\bigl(\dot\varphi\cos\theta+\dot\psi\bigr)^2 .
+  \label{eq:35-Tsim}
+\end{equation}
+(Simmetrik pirildoqda $x_1$ ni tugunlar chizig'i bo'ylab, ya'ni $\psi=0$ deb olish ham mumkin, lekin buni faqat oniy tanlov sifatida.)
+
+\paragraph{Erkin simmetrik pirildoq Eyler burchaklarida.} $Z$ o'qini o'zgarmas $\vb M$ bo'ylab yo'naltiramiz. Shu paytda $x_1$ ni
+tugunlar chizig'i bo'ylab tanlaymiz ($\psi=0$): $\Omega_1=\dot\theta$, $\Omega_2=\dot\varphi\sin\theta$, $\Omega_3=\dot\varphi\cos\theta+\dot\psi$.
+$\vb M$ ning jism o'qlaridagi komponentalari ($Z\parallel\vb M$ va \eqref{eq:35-Omega} dagi $\vb n_Z$ bilan, $\psi=0$):
+$M_1=0$, $M_2=M\sin\theta$, $M_3=M\cos\theta$. Boshqa tomondan $M_1=I_1\Omega_1=I_1\dot\theta$, $M_2=I_1\dot\varphi\sin\theta$,
+$M_3=I_3\Omega_3$. Demak:
+\begin{equation}
+  \dot\theta=0,\qquad \dot\varphi=\frac{M}{I_1},\qquad \Omega_3=\frac{M\cos\theta}{I_3}
+  \label{eq:35-erkin}
+\end{equation}
+--- §33 dagi muntazam pretsessiya natijasi.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}[og'ir simmetrik pirildoq]
+Pastki uchi qo'zg'almas bo'lgan simmetrik pirildoq og'irlik maydonida harakatlanadi. Harakatni kvadraturalarga keltiring.
+\end{masala}
+\begin{yechim}
+\emph{1. Lagranj funksiyasi.} Qo'zg'almas nuqta $O$ ga nisbatan aylanma harakat; $O$ dan inersiya markazigacha masofa $l$.
+Inersiya momenti $O$ ga nisbatan (Shteyner): $I_1'=I_1+\mu l^2$, $I_3$ o'zgarmaydi. $Z$ --- vertikal yuqoriga. Inersiya markazi
+balandligi $l\cos\theta$:
+\[
+  L=\frac{I_1'}{2}\bigl(\dot\theta^2+\dot\varphi^2\sin^2\theta\bigr)+\frac{I_3}{2}\bigl(\dot\psi+\dot\varphi\cos\theta\bigr)^2-\mu gl\cos\theta .
+\]
+\emph{2. Siklik koordinatalar} $\varphi$ va $\psi$ (§7):
+\begin{align*}
+  p_\psi&=I_3(\dot\psi+\dot\varphi\cos\theta)\equiv M_3=\const,\\
+  p_\varphi&=I_1'\dot\varphi\sin^2\theta+I_3\cos\theta(\dot\psi+\dot\varphi\cos\theta)=I_1'\dot\varphi\sin^2\theta+M_3\cos\theta\equiv M_z=\const .
+\end{align*}
+($M_3$ --- momentning pirildoq o'qiga, $M_z$ --- vertikalga proyeksiyasi.) Bulardan:
+\[
+  \dot\varphi=\frac{M_z-M_3\cos\theta}{I_1'\sin^2\theta},\qquad \dot\psi=\frac{M_3}{I_3}-\dot\varphi\cos\theta .
+\]
+\emph{3. Energiya.}
+$E=\frac{I_1'}{2}(\dot\theta^2+\dot\varphi^2\sin^2\theta)+\frac{M_3^2}{2I_3}+\mu gl\cos\theta$. $\dot\varphi$ ni qo'yib, o'zgarmaslarni
+chapga o'tkazamiz: $E'\equiv E-\frac{M_3^2}{2I_3}$,
+\[
+  E'=\frac{I_1'}{2}\dot\theta^2+U_\eff(\theta),\qquad U_\eff(\theta)=\frac{(M_z-M_3\cos\theta)^2}{2I_1'\sin^2\theta}+\mu gl\cos\theta .
+\]
+\emph{4. Kvadratura.}
+\[
+  t=\int\frac{\dd\theta}{\sqrt{\frac{2}{I_1'}\bigl[E'-U_\eff(\theta)\bigr]}} ,
+\]
+so'ng $\varphi$ va $\psi$ yuqoridagi formulalardan integrallanadi. Integrallar elliptik ($u=\cos\theta$ almashtirish bilan
+$\dot u^2$ --- $u$ ning kubik ko'phadi).
+
+\emph{5. Harakat tahlili.} $U_\eff\to\infty$ $\theta\to0,\pi$ da (agar $M_z\ne\pm M_3$), shuning uchun $\theta$ ikki chegara
+$\theta_1\le\theta\le\theta_2$ orasida tebranadi --- \textbf{nutatsiya}. Pirildoq o'qi esa vertikal atrofida aylanadi ---
+\textbf{pretsessiya}. Pirildoq o'qining sferadagi izi uch xil bo'lishi mumkin: agar $M_z-M_3\cos\theta$ nutatsiya oralig'ida
+ishorasini o'zgartirmasa --- to'lqinsimon; o'zgartirsa --- halqasimon; agar chegarada nolga aylansa --- uchli (pirildoqni
+og'dirib, tinch qo'yib yuborilganda, odatiy hol).
+\end{yechim}
+
+\begin{masala}[«uxlayotgan» pirildoq]
+Vertikal o'q atrofida aylanayotgan pirildoqning barqarorlik shartini toping.
+\end{masala}
+\begin{yechim}
+Vertikal aylanishda $\theta=0$, va $M_z=M_3$. Kichik $\theta$ da
+$\cos\theta\approx1-\frac{\theta^2}{2}$, $M_z-M_3\cos\theta\approx\frac{M_3\theta^2}{2}$, $\sin^2\theta\approx\theta^2$:
+\[
+  U_\eff\approx\frac{M_3^2\theta^4/4}{2I_1'\theta^2}+\mu gl\Bigl(1-\frac{\theta^2}{2}\Bigr)
+  =\const+\Bigl(\frac{M_3^2}{8I_1'}-\frac{\mu gl}{2}\Bigr)\theta^2 .
+\]
+$\theta=0$ --- minimum (barqaror), agar
+\[
+  M_3^2>4I_1'\mu gl,\qquad\text{ya'ni}\qquad \Omega_3^2>\frac{4I_1'\mu gl}{I_3^2}.
+\]
+Ishqalanish tufayli $\Omega_3$ asta-sekin kamayadi; chegaraviy qiymatdan o'tganda pirildoq «uyg'onadi» va chayqala boshlaydi.
+\end{yechim}
+
+\begin{masala}[tez pirildoq: giroskopik pretsessiya]
+Pirildoqning kinetik energiyasi og'irlik potensial energiyasidan ancha katta bo'lsin. Pretsessiyaning o'rtacha burchak
+tezligini toping.
+\end{masala}
+\begin{yechim}
+Tez pirildoqda $\vb M\approx M_3\vb n$ ($\vb n$ --- pirildoq o'qi), chunki asosiy aylanish o'z o'qi atrofida. Og'irlik kuchi
+momenti $\vb K=\mu l\,\vb n\times\vb g$. $\dot{\vb M}=\vb K$:
+\[
+  M_3\dot{\vb n}=-\mu gl\,\vb n\times\vb e_Z=\mu gl\,\vb e_Z\times\vb n .
+\]
+Bu --- $\vb n$ ning $\vb e_Z$ atrofida $\Omega_{\text{pr}}=\frac{\mu gl}{M_3}$ burchak tezlik bilan aylanishi ($\dot{\vb n}=\boldsymbol\Omega_{\text{pr}}\times\vb n$).
+Pirildoq qancha tez aylansa, pretsessiya shuncha sekin --- giroskopning «ajoyib» barqarorligi shundan. Nutatsiya esa tez
+($\sim M_3/I_1'$) va kichik amplitudali bo'ladi; o'rtachalanganda faqat sekin pretsessiya qoladi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\Omega_1=\dot\varphi\sin\theta\sin\psi+\dot\theta\cos\psi$, $\Omega_2=\dot\varphi\sin\theta\cos\psi-\dot\theta\sin\psi$, $\Omega_3=\dot\varphi\cos\theta+\dot\psi$.
+  \item Simmetrik pirildoq: $T=\frac{I_1}2(\dot\varphi^2\sin^2\theta+\dot\theta^2)+\frac{I_3}2(\dot\varphi\cos\theta+\dot\psi)^2$.
+  \item Og'ir pirildoq: $U_\eff=\frac{(M_z-M_3\cos\theta)^2}{2I_1'\sin^2\theta}+\mu gl\cos\theta$; uxlash sharti $M_3^2>4I_1'\mu gl$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item $\boldsymbol\Omega$ ning qo'zg'almas o'qlardagi komponentalarini toping. Javob:
+      $\Omega_X=\dot\theta\cos\varphi+\dot\psi\sin\theta\sin\varphi$, $\Omega_Y=\dot\theta\sin\varphi-\dot\psi\sin\theta\cos\varphi$,
+      $\Omega_Z=\dot\psi\cos\theta+\dot\varphi$.
+\item $\theta=0$ da Eyler burchaklari qanday «aynab qoladi»? (Ishora: faqat $\varphi+\psi$ aniqlangan.)
+\end{enumerate}
+\end{mashq}

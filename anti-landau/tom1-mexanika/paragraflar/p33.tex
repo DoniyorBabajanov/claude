@@ -1,0 +1,99 @@
+% =====================================================================
+\section{Qattiq jismning impuls momenti}
+\asl{§33. Момент импульса твердого тела}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $M_i=I_{ik}\Omega_k$: impuls momenti umuman burchak tezlikka parallel emas.
+  \item Erkin sharsimon pirildoq: tekis aylanish. Erkin simmetrik pirildoq: \emph{muntazam pretsessiya}
+        $\Omega_{\text{pr}}=M/I_1$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Impuls momenti va burchak tezlik}
+
+Impuls momenti koordinata boshi tanloviga bog'liq (§9). Qattiq jism uchun eng tabiiysi --- inersiya markaziga nisbatan
+olish; u holda $\vb M$ jismning «xususiy» harakati bilan bog'liq. Inersiya markazi tinch turgan sistemada $\vb v=\boldsymbol\Omega\times\vb r$:
+
+\begin{ochib}[$\vb M=\hat I\boldsymbol\Omega$]
+\[
+  \vb M=\sum m\,\vb r\times\vb v=\sum m\,\vb r\times(\boldsymbol\Omega\times\vb r)=\sum m\bigl[r^2\boldsymbol\Omega-\vb r(\vb r\cdot\boldsymbol\Omega)\bigr]
+\]
+($\vb a\times(\vb b\times\vb c)=\vb b(\vb a\cdot\vb c)-\vb c(\vb a\cdot\vb b)$ bo'yicha). Komponentalarda:
+\[
+  M_i=\sum m\bigl(x_l^2\Omega_i-x_ix_k\Omega_k\bigr)=\Omega_k\sum m\bigl(x_l^2\delta_{ik}-x_ix_k\bigr)=I_{ik}\Omega_k .
+\]
+Boshqa usul: $M_i=\partial T/\partial\Omega_i=I_{ik}\Omega_k$ (kvadratik formaning hosilasi, §23 dagi kabi) --- bu $\vb M$ ning
+$\boldsymbol\Omega$ ga mos «umumlashgan impuls» ekanini ko'rsatadi.
+\end{ochib}
+
+\begin{equation}
+  M_i=I_{ik}\Omega_k;\qquad\text{bosh o'qlarda:}\quad M_1=I_1\Omega_1,\ M_2=I_2\Omega_2,\ M_3=I_3\Omega_3 .
+  \label{eq:33-M}
+\end{equation}
+
+\begin{diqqat}[$\vb M\nparallel\boldsymbol\Omega$]
+Umumiy holda $\vb M$ va $\boldsymbol\Omega$ \emph{turli yo'nalishlarga} ega! Ular faqat aylanish bosh o'qlardan biri atrofida
+bo'lganda (yoki sharsimon pirildoqda) parallel. Bu qattiq jism dinamikasining barcha «g'aroyib» effektlarining manbai:
+erkin jismda $\vb M$ saqlanadi, $\boldsymbol\Omega$ esa umuman o'zgaradi. Avtomobil g'ildiragi muvozanatlanmagan bo'lsa (o'qi
+bosh o'q emas), $\vb M$ aylanish bilan birga buriladi va podshipniklarga o'zgaruvchan kuch momenti kerak bo'ladi --- titrash.
+\end{diqqat}
+
+\subsection{Erkin aylanish: sharsimon pirildoq}
+
+Tashqi kuchlar yo'q: $\vb M=\const$. Sharsimon pirildoqda $\vb M=I\boldsymbol\Omega$, demak $\boldsymbol\Omega=\const$:
+jism o'zgarmas o'q atrofida tekis aylanadi. Rotator uchun ham xuddi shunday (o'qqa perpendikulyar $\boldsymbol\Omega$ bilan).
+
+\subsection{Erkin simmetrik pirildoq: muntazam pretsessiya}
+
+$I_1=I_2\ne I_3$. $\vb M$ --- o'zgarmas vektor.
+
+\begin{ochib}[harakatni geometrik topish]
+\textbf{1. Qulay o'qlar.} Simmetrik pirildoqda $x_1,x_2$ o'qlarni $x_3$ ga perpendikulyar tekislikda ixtiyoriy tanlash mumkin.
+Berilgan paytda $x_2$ ni $\vb M$ va $x_3$ yotgan tekislikka \emph{perpendikulyar} qilib tanlaymiz. Unda $M_2=0$.
+
+\textbf{2. $\boldsymbol\Omega$ ham shu tekislikda.} $\Omega_2=M_2/I_2=0$. Demak, $\vb M$, $\boldsymbol\Omega$ va pirildoq o'qi $x_3$ ---
+bitta tekislikda.
+
+\textbf{3. O'qning harakati.} $x_3$ o'qidagi nuqtalarning tezligi $\boldsymbol\Omega\times\vb r$ shu tekislikka perpendikulyar.
+Demak, pirildoq o'qi $\vb M$ yo'nalishi atrofida aylanadi, $\vb M$ bilan o'zgarmas $\theta$ burchak saqlab (konus chizadi).
+
+\textbf{4. Burchak tezlikni ajratish.} $\boldsymbol\Omega$ ni ikki qo'shiluvchiga ajratamiz: $\vb M$ bo'ylab ($\Omega_{\text{pr}}$)
+va $x_3$ bo'ylab. Birinchisi pirildoq o'qini $\vb M$ atrofida aylantiradi (pretsessiya), ikkinchisi --- pirildoqni o'z o'qi
+atrofida aylantiradi. $x_3$ ga perpendikulyar komponentalarni solishtiramiz: $\Omega_{\perp}=\Omega_{\text{pr}}\sin\theta$
+(chunki $x_3$ bo'ylab qism perpendikulyar komponenta bermaydi). Boshqa tomondan, $\Omega_\perp=\Omega_1=M_1/I_1=\frac{M\sin\theta}{I_1}$.
+\end{ochib}
+
+\begin{equation}
+  \Omega_{\text{pr}}=\frac{M}{I_1},\qquad \Omega_3=\frac{M_3}{I_3}=\frac{M\cos\theta}{I_3}.
+  \label{eq:33-pretsessiya}
+\end{equation}
+Pirildoq o'qi $\vb M$ atrofida $\Omega_{\text{pr}}$ burchak tezlik bilan bir tekis aylanadi --- \textbf{muntazam pretsessiya}.
+Bir vaqtda pirildoq o'z o'qi atrofida $\Omega_3$ bilan aylanadi.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.2]
+  \draw[-{Stealth},very thick,diqrang] (0,0) -- (0,2.8) node[above] {$\vb M$};
+  \draw[dashed,tarrang] (0,2.3) ellipse (1.15 and 0.3);
+  \draw[-{Stealth},very thick,bobrang] (0,0) -- (1.15,2.3) node[right] {$x_3$};
+  \draw[-{Stealth},thick,ochrang] (0,0) -- (0.55,2.55) node[above] {$\boldsymbol\Omega$};
+  \draw (0,0.8) arc[start angle=90,end angle=63.4,radius=0.8]; \node at (0.2,1.0) {\small$\theta$};
+  \draw[-{Stealth},thin] (-0.9,2.05) arc[start angle=200,end angle=250,radius=0.9];
+  \node[font=\small] at (-1.4,1.9) {$\Omega_{\text{pr}}$};
+\end{tikzpicture}
+\captionof{figure}{Erkin simmetrik pirildoqning muntazam pretsessiyasi: $\vb M$, $\boldsymbol\Omega$, $x_3$ bitta tekislikda; o'q $\vb M$ atrofida aylanadi.}
+\end{center}
+
+\begin{manosi}
+Uchirilgan rugby to'pi yoki yomon otilgan disk «tebranib» uchadi --- bu aynan erkin pretsessiya. Ajablanarlisi: tashqi
+kuch momenti yo'q, lekin aylanish o'qi qo'zg'almas emas. Bu $\vb M$ saqlanishiga zid emas --- saqlanadigani $\vb M$, $\boldsymbol\Omega$ emas.
+\end{manosi}
+
+\begin{mashq}
+\begin{enumerate}
+\item Rotator (ikki atomli molekula) uchun $\boldsymbol\Omega\perp$ o'q bo'lishi shartmi? Nima uchun $\Omega_3$ ma'noga ega emas?
+\item Yassi simmetrik pirildoq (disk, $I_3=2I_1$) uchun $\theta$ kichik bo'lganda pretsessiya chastotasi o'z o'qi atrofidagi
+      aylanishdan taxminan ikki baravar tez ekanini ko'rsating.
+\end{enumerate}
+\end{mashq}

@@ -1,0 +1,156 @@
+% =====================================================================
+\section{Qattiq jismlarning tegishishi}
+\asl{§38. Соприкосновение твердых тел}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Tegib turgan jismlar: reaksiya kuchlari; muvozanat masalalari.
+  \item Sirpanmasdan dumalash --- \emph{golonom bo'lmagan} bog'lanish: $\vb V+\boldsymbol\Omega\times\vb a=0$.
+  \item Golonom bo'lmagan bog'lanishli Lagranj tenglamalari: noaniq ko'paytuvchilar usuli.
+  \item Masalalar: devorga suyangan sterjen; qiya tekislikdan dumalovchi shar.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Reaksiya kuchlari va muvozanat}
+
+Qattiq jismlar bir-biriga tegib tursa, tegish nuqtalarida \textbf{reaksiya kuchlari} paydo bo'ladi. Ular oldindan ma'lum emas ---
+harakat (yoki muvozanat) tenglamalaridan topiladi. Muvozanat shartlari \eqref{eq:34-muvozanat}:
+\[
+  \sum\vb f+\sum\vb R=0,\qquad \sum\vb r\times\vb f+\sum\vb r_R\times\vb R=0,
+\]
+bunda $\vb R$ --- reaksiyalar. Agar sirtlar \emph{silliq} (ishqalanishsiz) bo'lsa, reaksiya sirtga normal. Ishqalanish bo'lsa,
+urinma komponenta ham bor, va u $|\vb R_{\text{ur}}|\le k|\vb R_{\text{n}}|$ ($k$ --- ishqalanish koeffitsiyenti) shartni qanoatlantiradi.
+
+Oltita tenglama (3+3) har doim ham barcha reaksiyalarni aniqlashga yetmaydi: noma'lumlar soni ko'p bo'lsa, masala
+\emph{statik aniqmas} (masalan, to'rt oyoqli stol: oyoqlardagi kuchlarni aniqlash uchun stol va polning deformatsiyasini bilish
+kerak).
+
+\subsection{Dumalash --- golonom bo'lmagan bog'lanish}
+
+Jism boshqa sirt bo'ylab \emph{sirpanmasdan dumalasa}, tegish nuqtasidagi tezlik nolga teng (qo'zg'almas sirt uchun):
+\begin{equation}
+  \vb V+\boldsymbol\Omega\times\vb a=0,
+  \label{eq:38-dumalash}
+\end{equation}
+$\vb a$ --- inersiya markazidan tegish nuqtasigacha vektor. Bu bog'lanish \emph{tezliklarni} bog'laydi.
+
+\begin{ochib}[nima uchun bu bog'lanish golonom emas]
+Golonom bog'lanish (§1) koordinatalar orasidagi munosabat: $f(q)=0$. Uni differensiallab tezliklar orasidagi bog'lanishni olish mumkin.
+Teskarisi umuman to'g'ri emas: tezliklar orasidagi bog'lanish $\sum c_i(q)\dot q_i=0$ har doim ham integrallanmaydi.
+
+Misol: tekislik bo'ylab dumalayotgan shar. Uning holati 5 koordinata bilan aniqlanadi: markazning $x,y$ (balandlik o'zgarmas) va
+3 ta oriyentatsiya burchagi. \eqref{eq:38-dumalash} ikkita tenglama beradi (gorizontal komponentalar). Agar bu bog'lanishlar golonom
+bo'lganida, ular ikkita koordinatani yo'qotar edi va shar faqat 3 o'lchovli holatlar to'plamida harakatlanar edi. Lekin har qanday
+$(x,y)$ ga har qanday oriyentatsiya bilan yetib borish mumkin (shar «tsikl» bo'ylab dumalatilsa, oriyentatsiyasi o'zgaradi va
+qaytgan joyida boshqa oriyentatsiyada bo'ladi). Demak, bog'lanish koordinatalarni kamaytirmaydi --- \emph{golonom emas}.
+Erkinlik darajalari soni (mumkin bo'lgan tezliklar) 3 ga, konfiguratsiyalar soni esa 5 ga teng.
+\end{ochib}
+
+\subsection{Golonom bo'lmagan bog'lanishli Lagranj tenglamalari}
+
+Bog'lanishlar $\sum_ic_{\alpha i}\dot q_i=0$ ($\alpha=1,\dots,k$) ko'rinishida bo'lsin. Golonom bo'lmagan bog'lanishlar uchun
+koordinatalarni yo'qotib bo'lmaydi; buning o'rniga Lagranj ko'paytuvchilari usulidan foydalanamiz.
+
+\begin{ochib}[noaniq ko'paytuvchilar usuli]
+Ideal bog'lanishlarning reaksiya kuchlari mumkin bo'lgan virtual siljishlarda ish bajarmaydi. Mumkin bo'lgan siljishlar
+$\delta q_i$ bog'lanishni qanoatlantiradi: $\sum_ic_{\alpha i}\delta q_i=0$. Gamilton prinsipidagi $\delta S=0$ endi faqat shunday
+siljishlar uchun talab qilinadi:
+\[
+  \int\sum_i\Bigl(\pdv{L}{q_i}-\dv{}{t}\pdv{L}{\dot q_i}\Bigr)\delta q_i\,\dd t=0,\qquad \sum_ic_{\alpha i}\delta q_i=0 .
+\]
+$\delta q_i$ lar mustaqil emas. Har bir bog'lanishni $\lambda_\alpha(t)$ ga ko'paytirib qo'shamiz va $\lambda_\alpha$ larni shunday
+tanlaymizki, $k$ ta «bog'liq» $\delta q$ oldidagi koeffitsiyentlar nolga aylansin; qolgan $\delta q$ lar mustaqil. Natija:
+\begin{equation}
+  \dv{}{t}\pdv{L}{\dot q_i}-\pdv{L}{q_i}=\sum_\alpha\lambda_\alpha c_{\alpha i} .
+  \label{eq:38-lagranj}
+\end{equation}
+$s$ ta tenglama va $k$ ta bog'lanish tenglamasi --- $s+k$ noma'lum ($q_i$ va $\lambda_\alpha$) uchun yopiq sistema. O'ng tomon ---
+umumlashgan reaksiya kuchlari.
+\end{ochib}
+
+Amalda ko'pincha to'g'ridan-to'g'ri Nyuton--Eyler tenglamalari ($\dot{\vb P}=\vb F+\vb R$, $\dot{\vb M}=\vb K+\vb a\times\vb R$) va
+\eqref{eq:38-dumalash} dan foydalanish qulayroq --- quyidagi masalalardagidek.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Og'irligi $P$, uzunligi $l$ bo'lgan bir jinsli sterjen $BD$ silliq devorga ($D$ uchi) va silliq polga ($B$ uchi) suyangan,
+pol bilan $\alpha$ burchak hosil qiladi. Sterjen sirpanib ketmasligi uchun $B$ uchi gorizontal ip bilan devorga bog'langan.
+Reaksiya kuchlari va ip tarangligini toping.
+\end{masala}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.2]
+  \fill[pattern=north east lines] (-0.25,0) rectangle (0,2.6);
+  \fill[pattern=north east lines] (0,-0.25) rectangle (3.4,0);
+  \draw[thick] (0,2.6) -- (0,0) -- (3.4,0);
+  \coordinate (B) at (2.8,0); \coordinate (D) at (0,2.1);
+  \draw[very thick,bobrang] (B) -- (D);
+  \draw[thick,ochrang] (B) -- (0,0.02);
+  \node[ochrang,font=\small,below] at (1.4,0) {ip};
+  \fill (B) circle (1.5pt) node[below right] {$B$};
+  \fill (D) circle (1.5pt) node[left=3pt] {$D$};
+  \draw[-{Stealth},diqrang,thick] (1.4,1.05) -- (1.4,0.35) node[right,font=\small] {$P$};
+  \draw[-{Stealth},manorang,thick] (B) -- (2.8,0.8) node[right,font=\small] {$R_B$};
+  \draw[-{Stealth},manorang,thick] (D) -- (0.75,2.1) node[above,font=\small] {$R_D$};
+  \draw[-{Stealth},masrang,thick] (B) -- (2.05,0.25) node[above,font=\small] {$T$};
+  \draw (2.35,0) arc[start angle=180,end angle=143,radius=0.45]; \node at (2.15,0.22) {\small$\alpha$};
+\end{tikzpicture}
+\captionof{figure}{Devorga suyangan sterjen.}
+\end{center}
+
+\begin{yechim}
+Kuchlar: og'irlik $P$ (o'rtada, pastga), polning normal reaksiyasi $R_B$ (yuqoriga), devor reaksiyasi $R_D$ (gorizontal, devordan),
+ip tarangligi $T$ ($B$ da, gorizontal, devor tomon).
+\emph{Kuchlar yig'indisi:} vertikal $R_B=P$; gorizontal $R_D=T$.
+\emph{Momentlar} $B$ nuqtaga nisbatan (bu yerda $R_B$ va $T$ moment bermaydi --- qulay tanlov!):
+$R_D$ ning yelkasi --- $D$ ning balandligi $l\sin\alpha$; $P$ ning yelkasi --- gorizontal masofa $\frac l2\cos\alpha$:
+\[
+  R_Dl\sin\alpha=P\frac l2\cos\alpha\quad\Rightarrow\quad R_D=T=\frac P2\cot\alpha,\qquad R_B=P .
+\]
+$\alpha\to0$ da (sterjen deyarli yotganda) taranglik cheksiz o'sadi.
+\end{yechim}
+
+\begin{masala}
+Bir jinsli shar (massasi $\mu$, radiusi $a$) qiya tekislik ($\alpha$ burchak) bo'ylab sirpanmasdan dumalaydi. Tezlanishni,
+ishqalanish kuchini va sirpanmaslik shartini toping.
+\end{masala}
+\begin{yechim}
+$x$ o'qi qiya tekislik bo'ylab pastga. Kuchlar: og'irlik ($\mu g\sin\alpha$ tekislik bo'ylab), normal reaksiya $N=\mu g\cos\alpha$,
+ishqalanish $f$ (tekislik bo'ylab yuqoriga, tegish nuqtasida).
+\[
+  \mu\dot V=\mu g\sin\alpha-f,\qquad I\dot\Omega=fa,\qquad V=a\Omega\ \ \eqref{eq:38-dumalash},\qquad I=\tfrac25\mu a^2 .
+\]
+Uchinchisidan $\dot\Omega=\dot V/a$, ikkinchisidan $f=\frac{I}{a^2}\dot V=\frac25\mu\dot V$. Birinchisiga qo'yamiz:
+\[
+  \dot V=\frac57g\sin\alpha,\qquad f=\frac27\mu g\sin\alpha .
+\]
+Sirpanmaslik sharti $f\le kN$: $\frac27\sin\alpha\le k\cos\alpha$, ya'ni $\tan\alpha\le\frac72k$. (Silindr uchun $\dot V=\frac23g\sin\alpha$,
+halqa uchun $\frac12g\sin\alpha$ --- inersiya momenti qancha katta bo'lsa, shuncha sekin. Energiya usuli bilan tekshiring:
+$\frac12\mu V^2+\frac12I\Omega^2=\mu gh$.)
+\end{yechim}
+
+\begin{masala}
+Lagranj ko'paytuvchilari usuli bilan oldingi masalani yeching.
+\end{masala}
+\begin{yechim}
+Koordinatalar: $x$ (markaz siljishi) va $\varphi$ (burilish burchagi). $L=\frac12\mu\dot x^2+\frac12I\dot\varphi^2+\mu gx\sin\alpha$.
+Bog'lanish $\dot x-a\dot\varphi=0$ ($c_x=1$, $c_\varphi=-a$). Bu bog'lanish aslida golonom ($x=a\varphi$), lekin usulni ko'rsatish uchun
+\eqref{eq:38-lagranj} dan foydalanamiz:
+\[
+  \mu\ddot x-\mu g\sin\alpha=\lambda,\qquad I\ddot\varphi=-\lambda a .
+\]
+$\ddot\varphi=\ddot x/a$: $\lambda=-\frac{I}{a^2}\ddot x$, va $\ddot x(\mu+I/a^2)=\mu g\sin\alpha$ --- avvalgi natija.
+$\lambda=-f$ --- ishqalanish kuchi (umumlashgan reaksiya). Ko'paytuvchi reaksiya kuchini \emph{avtomatik} beradi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Muvozanat: $\sum$ kuchlar $=0$, $\sum$ momentlar $=0$ (momentlar nuqtasini qulay tanlang).
+  \item Dumalash: $\vb V+\boldsymbol\Omega\times\vb a=0$ --- golonom emas (umuman).
+  \item $\dfrac{\dd}{\dd t}\dfrac{\partial L}{\partial\dot q_i}-\dfrac{\partial L}{\partial q_i}=\sum_\alpha\lambda_\alpha c_{\alpha i}$.
+\end{itemize}
+\end{xulosa}

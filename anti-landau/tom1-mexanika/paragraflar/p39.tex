@@ -1,0 +1,189 @@
+% =====================================================================
+\section{Noinersial sanoq sistemasidagi harakat}
+\asl{§39. Движение в неинерциальной системе отсчета}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Ilgarilanma tezlanuvchi va aylanuvchi sanoq sistemasidagi Lagranj funksiyasi:
+        $L=\frac{mv^2}2+m\vb v\cdot(\boldsymbol\Omega\times\vb r)+\frac m2(\boldsymbol\Omega\times\vb r)^2-m\vb W\cdot\vb r-U$.
+  \item Inersiya kuchlari: ilgarilanma, Eyler, \emph{Koriolis} ($2m\vb v\times\boldsymbol\Omega$), \emph{markazdan qochma}.
+  \item Aylanuvchi sistemadagi energiya: $E=E_0-\vb M\cdot\boldsymbol\Omega$.
+  \item Masalalar: erkin tushishda sharqqa og'ish, Fuko mayatnigi, yuqoriga otilgan jism.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Muammo}
+
+Hozirgacha biz faqat inersial sistemalardan foydalandik. Lekin ko'pincha noinersial sistemada ishlash qulay yoki zarur: masalan,
+Yer bilan bog'langan sistema (Yer aylanadi), aylanuvchi platforma, tezlanayotgan vagon. Eng kichik ta'sir prinsipi istalgan
+koordinatalarda o'rinli, shuning uchun inersial sistemadagi Lagranj funksiyasini yangi koordinatalarga o'tkazish kifoya.
+
+\subsection{Birinchi qadam: ilgarilanma tezlanuvchi sistema}
+
+Inersial sistema $K_0$ da: $L_0=\frac{mv_0^2}{2}-U$. $K'$ sistema $K_0$ ga nisbatan ilgarilanma, $\vb V(t)$ tezlik bilan harakatlansin:
+$\vb v_0=\vb v'+\vb V(t)$.
+
+\begin{ochib}[$K'$ dagi Lagranj funksiyasi]
+\[
+  L'=\frac{mv'^2}{2}+m\vb v'\cdot\vb V(t)+\frac{mV^2(t)}{2}-U .
+\]
+\begin{itemize}
+  \item $\frac{mV^2(t)}{2}$ --- vaqtning ma'lum funksiyasi, ya'ni to'liq hosila: tashlaymiz.
+  \item $m\vb v'\cdot\vb V=m\frac{\dd\vb r'}{\dd t}\cdot\vb V=\frac{\dd}{\dd t}(m\vb r'\cdot\vb V)-m\vb r'\cdot\frac{\dd\vb V}{\dd t}$.
+        To'liq hosilani tashlaymiz.
+\end{itemize}
+\begin{equation}
+  L'=\frac{mv'^2}{2}-m\vb W(t)\cdot\vb r'-U,\qquad \vb W=\dv{\vb V}{t} .
+  \label{eq:39-Lprime}
+\end{equation}
+\end{ochib}
+
+Harakat tenglamasi: $m\dot{\vb v}'=-\pdv{U}{\vb r'}-m\vb W$. Tezlanuvchi sistemada barcha jismlarga qo'shimcha $-m\vb W$ kuch
+ta'sir qilayotgandek: u bir jinsli og'irlik maydonidan farq qilmaydi (\textbf{ekvivalentlik prinsipi}ning mexanik ko'rinishi).
+
+\subsection{Ikkinchi qadam: aylanuvchi sistema}
+
+Endi $K$ sistema $K'$ ga nisbatan (umumiy boshi atrofida) $\boldsymbol\Omega(t)$ burchak tezlik bilan aylansin. Zarra tezligi
+(§31, §36): $\vb v'=\vb v+\boldsymbol\Omega\times\vb r$ ($\vb r=\vb r'$ --- bir xil nuqta). Qo'ysak:
+\begin{equation}
+  \boxed{\ L=\frac{mv^2}{2}+m\vb v\cdot(\boldsymbol\Omega\times\vb r)+\frac m2(\boldsymbol\Omega\times\vb r)^2-m\vb W\cdot\vb r-U\ }
+  \label{eq:39-L}
+\end{equation}
+Bu --- ixtiyoriy noinersial sistemadagi zarraning Lagranj funksiyasi.
+
+\begin{ochib}[harakat tenglamasini keltirib chiqarish]
+\textbf{Impuls:} $\pdv{L}{\vb v}=m\vb v+m\boldsymbol\Omega\times\vb r$.
+
+\textbf{Koordinata bo'yicha hosila.} Uchta had:
+\begin{itemize}
+  \item $m\vb v\cdot(\boldsymbol\Omega\times\vb r)=m\vb r\cdot(\vb v\times\boldsymbol\Omega)$ (siklik almashtirish), $\vb r$ bo'yicha
+        hosila $m\vb v\times\boldsymbol\Omega$;
+  \item $\frac m2(\boldsymbol\Omega\times\vb r)^2=\frac m2[\Omega^2r^2-(\boldsymbol\Omega\cdot\vb r)^2]$, hosila
+        $m[\Omega^2\vb r-\boldsymbol\Omega(\boldsymbol\Omega\cdot\vb r)]=m(\boldsymbol\Omega\times\vb r)\times\boldsymbol\Omega$;
+  \item $-m\vb W$ va $-\partial U/\partial\vb r$.
+\end{itemize}
+\textbf{Lagranj tenglamasi:}
+$\frac{\dd}{\dd t}(m\vb v+m\boldsymbol\Omega\times\vb r)=m\dot{\vb v}+m\dot{\boldsymbol\Omega}\times\vb r+m\boldsymbol\Omega\times\vb v$
+$=m\vb v\times\boldsymbol\Omega+m(\boldsymbol\Omega\times\vb r)\times\boldsymbol\Omega-m\vb W-\partial U/\partial\vb r$.
+$m\dot{\vb v}$ ni ajratamiz; $-m\boldsymbol\Omega\times\vb v=m\vb v\times\boldsymbol\Omega$:
+\end{ochib}
+
+\begin{equation}
+  m\dv{\vb v}t=-\pdv U{\vb r}-m\vb W+m\vb r\times\dot{\boldsymbol\Omega}+2m\vb v\times\boldsymbol\Omega+m\boldsymbol\Omega\times(\vb r\times\boldsymbol\Omega) .
+  \label{eq:39-tenglama}
+\end{equation}
+O'ng tomondagi qo'shimcha hadlar --- \textbf{inersiya kuchlari}:
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{ll}
+\toprule
+$-m\vb W$ & sistema ilgarilanma tezlanishi bilan bog'liq \\
+$m\vb r\times\dot{\boldsymbol\Omega}$ & aylanishning notekisligi bilan bog'liq («Eyler kuchi») \\
+$2m\vb v\times\boldsymbol\Omega$ & \textbf{Koriolis kuchi} --- faqat harakatlanayotgan jismga ta'sir qiladi \\
+$m\boldsymbol\Omega\times(\vb r\times\boldsymbol\Omega)$ & \textbf{markazdan qochma kuch}: aylanish o'qidan tashqariga, kattaligi $m\Omega^2\rho$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+($\rho$ --- aylanish o'qidan masofa; $\boldsymbol\Omega\times(\vb r\times\boldsymbol\Omega)=\Omega^2\vb r-\boldsymbol\Omega(\boldsymbol\Omega\cdot\vb r)$ --- o'qqa
+perpendikulyar, o'qdan tashqariga yo'nalgan, kattaligi $\Omega^2\rho$.)
+
+\begin{manosi}
+Koriolis kuchi tezlikka perpendikulyar, shuning uchun ish bajarmaydi --- u faqat harakat yo'nalishini buradi. Shimoliy yarim sharda
+harakatlanuvchi jismlar o'ngga og'adi: daryolarning o'ng qirg'oqlari ko'proq yuviladi (Ber qonuni), siklonlar soat strelkasiga
+teskari aylanadi, passat shamollari g'arbga og'adi. Uzoq masofaga otilgan snaryadlar trayektoriyasini hisoblashda ham Koriolis
+kuchini hisobga olish kerak.
+\end{manosi}
+
+\subsection{Tekis aylanuvchi sistemadagi energiya}
+
+$\vb W=0$, $\boldsymbol\Omega=\const$. $L$ vaqtga bog'liq emas, demak energiya saqlanadi. Impuls $\vb p=m\vb v+m\boldsymbol\Omega\times\vb r$:
+\begin{equation}
+  E=\vb p\cdot\vb v-L=\frac{mv^2}{2}-\frac m2(\boldsymbol\Omega\times\vb r)^2+U .
+  \label{eq:39-E}
+\end{equation}
+$-\frac m2(\boldsymbol\Omega\times\vb r)^2=-\frac m2\Omega^2\rho^2$ --- \textbf{markazdan qochma potensial energiya}. Koriolis kuchi
+energiyaga kirmaydi (ish bajarmaydi).
+
+\begin{ochib}[$E=E_0-\vb M\cdot\boldsymbol\Omega$]
+$\vb p=m(\vb v+\boldsymbol\Omega\times\vb r)=m\vb v_0$ --- inersial sistemadagi impuls bilan bir xil! Shuning uchun $\vb M=\vb r\times\vb p$
+ham ikkala sistemada bir xil. Inersial sistemadagi energiya:
+$E_0=\frac{mv_0^2}{2}+U=\frac m2(\vb v+\boldsymbol\Omega\times\vb r)^2+U$. Ayirma:
+\[
+  E-E_0=-m\vb v\cdot(\boldsymbol\Omega\times\vb r)-m(\boldsymbol\Omega\times\vb r)^2=-m\vb v_0\cdot(\boldsymbol\Omega\times\vb r)
+  =-\boldsymbol\Omega\cdot(\vb r\times m\vb v_0)=-\vb M\cdot\boldsymbol\Omega .
+\]
+\begin{equation}
+  E=E_0-\vb M\cdot\boldsymbol\Omega .
+  \label{eq:39-EM}
+\end{equation}
+Bu formula statistik fizikada (aylanuvchi jismlar) va kvant mexanikasida (aylanuvchi yadrolar) muhim.
+\end{ochib}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+Quyidagi masalalarda Yer bilan bog'langan sistema: $z$ --- vertikal yuqoriga, $x$ --- sharqqa, $y$ --- shimolga; geografik kenglik
+$\lambda$; $\boldsymbol\Omega=\Omega(0,\cos\lambda,\sin\lambda)$, $\Omega=7{,}29\cdot10^{-5}$~s$^{-1}$. Markazdan qochma kuch $\vb g$ ga kiritilgan
+(«effektiv» og'irlik tezlanishi), $\Omega^2$ tartibli boshqa effektlarni tashlaymiz, faqat Koriolis kuchi qoladi:
+$\dot{\vb v}=\vb g+2\vb v\times\boldsymbol\Omega$.
+
+\begin{masala}[erkin tushish]
+$h$ balandlikdan tushgan jismning vertikaldan og'ishini toping.
+\end{masala}
+\begin{yechim}
+\emph{Ketma-ket yaqinlashishlar}, $\Omega$ bo'yicha. Nolinchi: $\vb v_0=\vb gt$, $\vb g=(0,0,-g)$.
+Birinchi: $\dot{\vb v}_1=2t\,\vb g\times\boldsymbol\Omega$. Hisob:
+$\vb g\times\boldsymbol\Omega=(0,0,-g)\times(0,\Omega\cos\lambda,\Omega\sin\lambda)=(g\Omega\cos\lambda,\,0,\,0)$. Demak
+$\ddot x=2g\Omega\cos\lambda\,t$, $x=\frac13g\Omega\cos\lambda\,t^3$ --- \textbf{sharqqa} og'ish. Tushish vaqti $t=\sqrt{2h/g}$:
+\[
+  x=\frac{h^{3/2}}{3}\sqrt{\frac8g}\,\Omega\cos\lambda .
+\]
+\emph{Son misol}: Toshkent ($\lambda\approx41^\circ$), $h=100$~m: $x\approx1{,}7$~sm.
+
+\emph{Ikkinchi yaqinlashish} (janubga og'ish): $\dot{\vb v}_2=2\vb v_1\times\boldsymbol\Omega$, $\vb v_1=(g\Omega\cos\lambda\,t^2,0,0)$:
+$\ddot y=-2g\Omega^2\sin\lambda\cos\lambda\,t^2$, $y=-\frac16g\Omega^2\sin\lambda\cos\lambda\,t^4=-\frac23\frac{h^2}{g}\Omega^2\sin\lambda\cos\lambda$
+(ekvator tomon; juda kichik).
+\end{yechim}
+
+\begin{masala}[yuqoriga otilgan jism]
+Jism $v_0$ tezlik bilan vertikal yuqoriga otildi. U qaytib tushganda qayerga tushadi?
+\end{masala}
+\begin{yechim}
+$\vb v_0=(0,0,v_0-gt)$, $(\vb v_0\times\boldsymbol\Omega)_x=-(v_0-gt)\Omega\cos\lambda$:
+$\ddot x=-2\Omega\cos\lambda(v_0-gt)$, $x=-2\Omega\cos\lambda\bigl(\frac{v_0t^2}{2}-\frac{gt^3}{6}\bigr)$. Qaytish vaqti $t=2v_0/g$:
+\[
+  x=-\frac43\Omega\cos\lambda\,\frac{v_0^3}{g^2}=-\frac43\Omega\cos\lambda\sqrt{\frac{8h^3}{g}} ,
+\]
+$h=v_0^2/2g$ --- ko'tarilish balandligi. Jism \textbf{g'arbga} tushadi, va og'ish shu balandlikdan erkin tushishdagi sharqqa og'ishdan
+4 marta katta (ko'tarilishda g'arbga og'ish to'planadi va tushishda to'liq qoplanmaydi).
+\end{yechim}
+
+\begin{masala}[Fuko mayatnigi]
+Mayatnik tebranish tekisligining Yer aylanishi tufayli burilishini toping.
+\end{masala}
+\begin{yechim}
+Kichik tebranishlarda gorizontal harakat: $\ddot x+\omega^2x=2\Omega_z\dot y$, $\ddot y+\omega^2y=-2\Omega_z\dot x$ ($\Omega_z=\Omega\sin\lambda$;
+vertikal tezlik kichik, shuning uchun gorizontal Koriolis kuchiga faqat $\Omega_z$ hissa qo'shadi). $\xi=x+\iu y$:
+\[
+  \ddot\xi+2\iu\Omega_z\dot\xi+\omega^2\xi=0 .
+\]
+$\xi=\e^{st}$: $s^2+2\iu\Omega_zs+\omega^2=0$, $s=-\iu\Omega_z\pm\iu\sqrt{\omega^2+\Omega_z^2}\approx-\iu\Omega_z\pm\iu\omega$ ($\Omega_z\ll\omega$):
+\[
+  \xi=\e^{-\iu\Omega_zt}\bigl(A_1\e^{\iu\omega t}+A_2\e^{-\iu\omega t}\bigr).
+\]
+Qavs ichidagi --- qo'zg'almas tekislikdagi oddiy tebranish; $\e^{-\iu\Omega_zt}$ ko'paytuvchi uni $\Omega_z$ burchak tezlik bilan
+\emph{soat strelkasi bo'yicha} (shimoliy yarim sharda, yuqoridan qaraganda) buradi. To'liq aylanish davri $\frac{24\text{ soat}}{\sin\lambda}$:
+qutbda 24 soat, Toshkentda $\approx36{,}5$ soat, ekvatorda burilish yo'q. (L.~Fuko, Parij, 1851 --- Yer aylanishining birinchi
+laboratoriya isboti.)
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $L=\frac{mv^2}2+m\vb v\cdot(\boldsymbol\Omega\times\vb r)+\frac m2(\boldsymbol\Omega\times\vb r)^2-m\vb W\cdot\vb r-U$.
+  \item Inersiya kuchlari: $-m\vb W$, $m\vb r\times\dot{\boldsymbol\Omega}$, $2m\vb v\times\boldsymbol\Omega$ (Koriolis), $m\boldsymbol\Omega\times(\vb r\times\boldsymbol\Omega)$.
+  \item $E=\frac{mv^2}2-\frac m2(\boldsymbol\Omega\times\vb r)^2+U=E_0-\vb M\cdot\boldsymbol\Omega$.
+  \item Erkin tushish: sharqqa $\frac13g\Omega\cos\lambda\,t^3$; Fuko: $\Omega\sin\lambda$.
+\end{itemize}
+\end{xulosa}

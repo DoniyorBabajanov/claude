@@ -1,0 +1,123 @@
+% =====================================================================
+\section{Eyler tenglamalari}
+\asl{§36. Уравнения Эйлера}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Aylanuvchi sistemada vektorning vaqt bo'yicha hosilasi: $\frac{\dd\vb A}{\dd t}=\frac{\dd'\vb A}{\dd t}+\boldsymbol\Omega\times\vb A$.
+  \item Jism o'qlarida harakat tenglamalari --- \emph{Eyler tenglamalari}:
+        $I_1\dot\Omega_1+(I_3-I_2)\Omega_2\Omega_3=K_1$ va hokazo.
+  \item Erkin simmetrik pirildoq: $\boldsymbol\Omega$ jism o'qi atrofida aylanadi; Yerning erkin nutatsiyasi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Nima uchun jism o'qlarida yozish kerak}
+
+$\dot{\vb M}=\vb K$ tenglamasi qo'zg'almas sistemada yozilgan. Lekin $\vb M=\hat I\boldsymbol\Omega$ munosabatdagi $I_{ik}$ faqat
+\emph{jism bilan bog'langan} o'qlarda o'zgarmas (qo'zg'almas o'qlarda jism aylanishi bilan $I_{ik}$ ham o'zgaradi). Shuning uchun
+tenglamalarni jism o'qlarida yozish tabiiy. Buning uchun aylanuvchi sistemada hosila qanday ko'rinishini bilish kerak.
+
+\begin{ochib}[aylanuvchi sistemadagi hosila]
+$\vb A$ --- ixtiyoriy vektor, $\vb e_i$ --- jism o'qlari ortlari: $\vb A=A_i\vb e_i$. Qo'zg'almas sistemaga nisbatan
+\[
+  \dv{\vb A}t=\dot A_i\,\vb e_i+A_i\,\dot{\vb e}_i .
+\]
+Birinchi had --- jism bilan birga aylanuvchi kuzatuvchi ko'radigan o'zgarish; uni $\frac{\dd'\vb A}{\dd t}$ deb belgilaymiz.
+Ikkinchi hadda: $\vb e_i$ jism bilan qattiq bog'langan vektor, demak uning uchi jism nuqtasi kabi harakatlanadi:
+$\dot{\vb e}_i=\boldsymbol\Omega\times\vb e_i$ (§31). Shuning uchun $A_i\dot{\vb e}_i=\boldsymbol\Omega\times\vb A$:
+\begin{equation}
+  \dv{\vb A}t=\frac{\dd'\vb A}{\dd t}+\boldsymbol\Omega\times\vb A .
+  \label{eq:36-hosila}
+\end{equation}
+Bu formula butun bobda (va §39 da) asosiy vosita.
+\end{ochib}
+
+\subsection{Eyler tenglamalari}
+
+\eqref{eq:36-hosila} ni $\vb M$ ga qo'llaymiz: $\frac{\dd'\vb M}{\dd t}+\boldsymbol\Omega\times\vb M=\vb K$. Bosh o'qlarda
+$\vb M=(I_1\Omega_1,I_2\Omega_2,I_3\Omega_3)$ va $\frac{\dd'\vb M}{\dd t}=(I_1\dot\Omega_1,I_2\dot\Omega_2,I_3\dot\Omega_3)$.
+Vektor ko'paytmaning birinchi komponentasi:
+$(\boldsymbol\Omega\times\vb M)_1=\Omega_2M_3-\Omega_3M_2=(I_3-I_2)\Omega_2\Omega_3$. Natija:
+\begin{equation}
+  \boxed{\begin{aligned}
+    I_1\dv{\Omega_1}{t}+(I_3-I_2)\Omega_2\Omega_3&=K_1,\\
+    I_2\dv{\Omega_2}{t}+(I_1-I_3)\Omega_3\Omega_1&=K_2,\\
+    I_3\dv{\Omega_3}{t}+(I_2-I_1)\Omega_1\Omega_2&=K_3 .
+  \end{aligned}}
+  \label{eq:36-eyler}
+\end{equation}
+Bular --- \textbf{Eyler tenglamalari}. (Ikkinchi va uchinchisi birinchisidan indekslarni siklik almashtirish bilan olinadi.)
+Xuddi shunday, $\dot{\vb P}=\vb F$ jism o'qlarida: $\mu\bigl(\dot V_1+\Omega_2V_3-\Omega_3V_2\bigr)=F_1$ va hokazo.
+
+\begin{diqqat}
+\eqref{eq:36-eyler} da $K_i$ ham jism o'qlaridagi komponentalar. Agar kuch momenti qo'zg'almas sistemada oddiy bo'lsa (masalan,
+og'irlik), uni jism o'qlariga proyeksiyalash Eyler burchaklarini talab qiladi --- shu sababli og'ir pirildoq uchun Lagranj usuli
+(§35) qulayroq.
+\end{diqqat}
+
+\subsection{Erkin aylanish: energiya va moment integrallari}
+
+$\vb K=0$. Eyler tenglamalarining ikkita integrali bor (tekshirish oson):
+\begin{equation}
+  2E=I_1\Omega_1^2+I_2\Omega_2^2+I_3\Omega_3^2=\const,\qquad M^2=I_1^2\Omega_1^2+I_2^2\Omega_2^2+I_3^2\Omega_3^2=\const .
+  \label{eq:36-integrallar}
+\end{equation}
+(Masalan, birinchisi: $\frac{\dd}{\dd t}\sum I_i\Omega_i^2=2\sum\Omega_iI_i\dot\Omega_i=-2\Omega_1\Omega_2\Omega_3[(I_3-I_2)+(I_1-I_3)+(I_2-I_1)]=0$.)
+
+\subsection{Erkin simmetrik pirildoq Eyler tenglamalarida}
+
+$I_1=I_2$, $K=0$. Uchinchi tenglama: $I_3\dot\Omega_3=0$, $\Omega_3=\const$. Qolgan ikkitasi:
+\[
+  \dot\Omega_1=-\omega\Omega_2,\qquad \dot\Omega_2=\omega\Omega_1,\qquad \omega\equiv\Omega_3\frac{I_3-I_1}{I_1}.
+\]
+(Ikkinchi tenglamada $I_1\dot\Omega_2+(I_1-I_3)\Omega_3\Omega_1=0$.) $\eta=\Omega_1+\iu\Omega_2$ uchun $\dot\eta=\iu\omega\eta$, $\eta=A\e^{\iu\omega t}$:
+\begin{equation}
+  \Omega_1=A\cos\omega t,\qquad \Omega_2=A\sin\omega t .
+  \label{eq:36-simmetrik}
+\end{equation}
+Jism o'qlarida $\boldsymbol\Omega$ vektor pirildoq o'qi atrofida $\omega$ burchak tezlik bilan aylanadi (konus chizadi). Bu §33 dagi
+manzaraning jism ichidagi kuzatuvchi nuqtai nazaridan ko'rinishi: qo'zg'almas sistemada o'q $\vb M$ atrofida $M/I_1$ bilan aylanadi,
+jismda esa $\boldsymbol\Omega$ o'q atrofida $\omega$ bilan.
+
+\begin{misol}[Yerning erkin nutatsiyasi]
+Yer --- biroz yassilangan simmetrik pirildoq: $\frac{I_3-I_1}{I_1}\approx\frac{1}{305}$. Agar Yerning aylanish o'qi simmetriya o'qi bilan
+biroz mos kelmasa, \eqref{eq:36-simmetrik} ga ko'ra aylanish o'qi Yer sirtida qutb atrofida
+\[
+  T=\frac{2\pi}{\omega}=\frac{2\pi}{\Omega_3}\cdot\frac{I_1}{I_3-I_1}\approx305\ \text{kun}
+\]
+davr bilan aylanishi kerak (Eyler bashorati, 1765). Haqiqatda qutb harakati kuzatilgan (S.~Chandler, 1891), lekin davri
+$\approx433$ kun. Farq Yerning mutlaq qattiq emasligidan (elastikligi va okeanlar) kelib chiqadi. Amplitudasi atigi bir necha metr.
+\end{misol}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Bosh o'qlardan biri atrofida aylanish barqarorligini Eyler tenglamalarini chiziqlilashtirish orqali tekshiring ($K=0$).
+\end{masala}
+\begin{yechim}
+$x_1$ atrofida aylanish: $\Omega_1=\Omega_0$, $\Omega_2,\Omega_3$ kichik. Kichiklarning ko'paytmasini tashlab:
+$I_1\dot\Omega_1\approx0$, va
+\[
+  I_2\dot\Omega_2=(I_3-I_1)\Omega_0\Omega_3,\qquad I_3\dot\Omega_3=(I_1-I_2)\Omega_0\Omega_2 .
+\]
+Birinchisini differensiallab ikkinchisini qo'yamiz:
+\[
+  \ddot\Omega_2=\frac{(I_3-I_1)(I_1-I_2)}{I_2I_3}\Omega_0^2\,\Omega_2 .
+\]
+Agar koeffitsiyent manfiy bo'lsa --- garmonik tebranish (barqaror); musbat bo'lsa --- eksponensial o'sish (beqaror).
+$(I_3-I_1)(I_1-I_2)<0$ $\Leftrightarrow$ $I_1$ eng katta yoki eng kichik. Demak, \textbf{eng katta va eng kichik inersiya
+momentli o'qlar atrofida aylanish barqaror, o'rtachasi atrofida --- beqaror}. (Kitob yoki telefonni uch o'q atrofida uloqtirib
+tekshiring: o'rta o'q atrofida aylanish albatta «ag'dariladi» --- «tennis raketkasi teoremasi».)
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\dfrac{\dd\vb A}{\dd t}=\dfrac{\dd'\vb A}{\dd t}+\boldsymbol\Omega\times\vb A$.
+  \item $I_1\dot\Omega_1+(I_3-I_2)\Omega_2\Omega_3=K_1$ (va siklik).
+  \item Erkin simmetrik pirildoq: $\boldsymbol\Omega$ jism o'qi atrofida $\omega=\Omega_3(I_3-I_1)/I_1$ bilan aylanadi.
+  \item Eng katta va eng kichik $I$ o'qlari atrofida aylanish barqaror.
+\end{itemize}
+\end{xulosa}

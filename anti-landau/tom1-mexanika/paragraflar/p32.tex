@@ -1,0 +1,197 @@
+% =====================================================================
+\section{Inersiya tenzori}
+\asl{§32. Тензор инерции}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Qattiq jismning kinetik energiyasi: $T=\frac{\mu V^2}{2}+\frac12I_{ik}\Omega_i\Omega_k$.
+  \item Inersiya tenzori $I_{ik}=\sum m(x_l^2\delta_{ik}-x_ix_k)$; bosh o'qlar va bosh inersiya momentlari.
+  \item Pirildoqlar tasnifi; Shteyner teoremasi.
+  \item Masalalar: turli jismlarning inersiya momentlari; dumalovchi jismlarning kinetik energiyasi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Kinetik energiya}
+
+Jismni diskret zarralar sistemasi deb qaraymiz (uzluksiz jismda yig'indi integralga aylanadi). \eqref{eq:31-v} dan:
+\[
+  T=\sum\frac{mv^2}{2}=\sum\frac m2\bigl(\vb V+\boldsymbol\Omega\times\vb r\bigr)^2
+   =\sum\frac m2V^2+\sum m\,\vb V\cdot(\boldsymbol\Omega\times\vb r)+\sum\frac m2(\boldsymbol\Omega\times\vb r)^2 .
+\]
+(Zarra indekslarini yozmaymiz.)
+
+\begin{ochib}[har bir hadni soddalashtirish]
+\textbf{1-had.} $\vb V$ barcha zarralar uchun bir xil: $\frac{V^2}{2}\sum m=\frac{\mu V^2}{2}$, $\mu=\sum m$ --- jism massasi.
+
+\textbf{2-had.} Aralash ko'paytmada siklik o'rin almashtirish:
+$\sum m\,\vb V\cdot(\boldsymbol\Omega\times\vb r)=(\vb V\times\boldsymbol\Omega)\cdot\sum m\vb r$. Koordinata boshi inersiya markazida
+bo'lgani uchun $\sum m\vb r=0$, va had yo'qoladi.
+
+\textbf{3-had.} Vektor ko'paytma kvadrati: $(\boldsymbol\Omega\times\vb r)^2=\Omega^2r^2-(\boldsymbol\Omega\cdot\vb r)^2$
+(Lagranj ayniyati). Indekslarda:
+\[
+  \Omega^2r^2-(\boldsymbol\Omega\cdot\vb r)^2=\Omega_i\Omega_k\delta_{ik}x_l^2-\Omega_i\Omega_kx_ix_k=\Omega_i\Omega_k\bigl(x_l^2\delta_{ik}-x_ix_k\bigr).
+\]
+($\Omega^2=\Omega_i\Omega_k\delta_{ik}$; $\boldsymbol\Omega\cdot\vb r=\Omega_ix_i$.)
+\end{ochib}
+
+Natija:
+\begin{equation}
+  T=\frac{\mu V^2}{2}+\frac12I_{ik}\Omega_i\Omega_k,\qquad
+  \boxed{\ I_{ik}=\sum m\bigl(x_l^2\delta_{ik}-x_ix_k\bigr)\ }
+  \label{eq:32-T}
+\end{equation}
+Kinetik energiya ilgarilanma va aylanma harakat energiyalarining yig'indisi (bu ajralish faqat koordinata boshi inersiya
+markazida bo'lgani uchun). $I_{ik}$ --- \textbf{inersiya tenzori}. Ochiq ko'rinishda ($x_1=x$, $x_2=y$, $x_3=z$):
+\begin{equation}
+  \hat I=\begin{pmatrix}
+    \sum m(y^2+z^2) & -\sum mxy & -\sum mxz\\
+    -\sum myx & \sum m(x^2+z^2) & -\sum myz\\
+    -\sum mzx & -\sum mzy & \sum m(x^2+y^2)
+  \end{pmatrix}.
+  \label{eq:32-matritsa}
+\end{equation}
+Diagonal elementlar --- o'qlarga nisbatan inersiya momentlari (o'qgacha masofa kvadrati $\times$ massa), diagonal
+bo'lmaganlari --- inersiya ko'paytmalari. Uzluksiz jism uchun $\sum m\to\int\rho\,\dd V$.
+
+Qattiq jismning Lagranj funksiyasi:
+\begin{equation}
+  L=\frac{\mu V^2}{2}+\frac12I_{ik}\Omega_i\Omega_k-U .
+  \label{eq:32-L}
+\end{equation}
+
+\subsection{Bosh o'qlar}
+
+$I_{ik}$ --- simmetrik tenzor. Chiziqli algebradan ma'lumki (\ref{ilova:vektor}-ilova), har qanday haqiqiy simmetrik
+matritsani o'qlarni burish bilan diagonal ko'rinishga keltirish mumkin. Bunday o'qlar \textbf{bosh inersiya o'qlari},
+diagonal elementlar $I_1,I_2,I_3$ --- \textbf{bosh inersiya momentlari}:
+\begin{equation}
+  T_{\text{ayl}}=\frac12\bigl(I_1\Omega_1^2+I_2\Omega_2^2+I_3\Omega_3^2\bigr).
+  \label{eq:32-Tbosh}
+\end{equation}
+
+\begin{ochib}[bosh momentlarning xossalari]
+Bosh o'qlarda $I_1=\sum m(x_2^2+x_3^2)$ va hokazo. Shuning uchun
+\[
+  I_1+I_2=\sum m(x_1^2+x_2^2+2x_3^2)\ge\sum m(x_1^2+x_2^2)=I_3 .
+\]
+Hech bir bosh moment qolgan ikkitasining yig'indisidan katta bo'la olmaydi (uchburchak tengsizligi kabi).
+\textbf{Yassi jism} ($x_3=0$ barcha zarralar uchun) uchun tenglik: $I_3=I_1+I_2$ --- perpendikulyar o'qlar teoremasi.
+\end{ochib}
+
+\paragraph{Pirildoqlar tasnifi.}
+\begin{itemize}
+  \item $I_1\ne I_2\ne I_3$ --- \textbf{asimmetrik pirildoq} (§37).
+  \item $I_1=I_2\ne I_3$ --- \textbf{simmetrik pirildoq}. $x_3$ --- pirildoq o'qi; $x_1x_2$ tekislikdagi istalgan o'qlar bosh o'qlar.
+  \item $I_1=I_2=I_3$ --- \textbf{sharsimon pirildoq}: istalgan o'qlar bosh o'qlar (masalan, kub!).
+  \item $I_3=0$, $I_1=I_2$ --- \textbf{rotator}: barcha zarralar bitta to'g'ri chiziqda (masalan, ikki atomli molekula).
+\end{itemize}
+
+\paragraph{Simmetriya va bosh o'qlar.} Agar jism simmetriya o'qiga ega bo'lsa, u bosh o'qlardan biri; simmetriya
+tekisligiga perpendikulyar o'q --- bosh o'q. Inersiya markazi ham simmetriya elementlarida yotadi.
+
+\subsection{Shteyner teoremasi}
+
+Ba'zan inersiya tenzorini inersiya markazidan boshqa $O'$ nuqtaga nisbatan hisoblash kerak. Agar $\vb r$ ---
+inersiya markazidan, $\vb r'=\vb r+\vb a$ esa $O'$ nuqtadan o'lchangan radius-vektor bo'lsa ($\vb a=\overrightarrow{O'O}$), u holda
+\begin{equation}
+  I'_{ik}=I_{ik}+\mu\bigl(a^2\delta_{ik}-a_ia_k\bigr).
+  \label{eq:32-shteyner}
+\end{equation}
+(Isbot: ta'rifga $\vb r+\vb a$ ni qo'ying; $\vb a$ ga chiziqli hadlar $\sum m\vb r=0$ tufayli yo'qoladi.) Xususan,
+o'qqa nisbatan moment: $I'=I+\mu d^2$, $d$ --- o'qlar orasidagi masofa.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Quyidagi jismlarning bosh inersiya momentlarini toping (koordinata boshi inersiya markazida):
+(a) bitta to'g'ri chiziqda yotgan atomlardan iborat molekula;
+(b) uch atomli molekula (atomlar uchburchak uchlarida) --- tekislikka perpendikulyar o'q uchun;
+(c) bir jinsli shar (radius $R$);
+(d) bir jinsli silindr (radius $R$, balandlik $h$);
+(e) bir jinsli to'g'ri burchakli parallelepiped (qirralari $a,b,c$);
+(f) bir jinsli doiraviy konus (balandlik $h$, asos radiusi $R$);
+(g) bir jinsli ellipsoid (yarim o'qlar $a,b,c$).
+\end{masala}
+\begin{yechim}
+(a) $I_1=I_2=I$, $I_3=0$. $I=\sum m_ax_a^2$ (inersiya markazidan). Qulay formula:
+\[
+  I=\frac1\mu\sum_{a<b}m_am_bl_{ab}^2 ,
+\]
+$l_{ab}$ --- atomlar orasidagi masofa. \emph{Isbot}: $\sum_{a<b}m_am_b(x_a-x_b)^2=\frac12\sum_{a,b}m_am_b(x_a^2+x_b^2-2x_ax_b)
+=\mu\sum m_ax_a^2-\bigl(\sum m_ax_a\bigr)^2=\mu I$. Ikki atom uchun $I=ml^2$, $m$ --- keltirilgan massa.
+
+(b) Xuddi shu ayniyat tekislikda ($x\to$ ikki o'lchovli radius-vektor): $I_3=\frac1\mu(m_1m_2l_{12}^2+m_1m_3l_{13}^2+m_2m_3l_{23}^2)$.
+
+(c) Sharsimon simmetriya: $I_1=I_2=I_3=I$. $3I=\sum m\cdot2r^2$, ya'ni $I=\frac23\int\rho r^2\dd V$.
+$\rho=\frac{3\mu}{4\pi R^3}$, $\int_0^Rr^2\cdot4\pi r^2\dd r=\frac{4\pi R^5}{5}$:
+\[
+  I=\frac23\cdot\frac{3\mu}{4\pi R^3}\cdot\frac{4\pi R^5}{5}=\frac25\mu R^2 .
+\]
+(d) O'q bo'ylab $I_3=\int\rho(x^2+y^2)\dd V=\frac12\mu R^2$ (disklar yig'indisi). Ko'ndalang o'q:
+$I_1=\int\rho(y^2+z^2)\dd V=\frac14\mu R^2+\frac{1}{12}\mu h^2$ ($\int\rho y^2=\frac12I_3$; $\int\rho z^2=\mu\frac{h^2}{12}$).
+
+(e) $I_1=\frac{\mu}{12}(b^2+c^2)$, $I_2=\frac\mu{12}(a^2+c^2)$, $I_3=\frac\mu{12}(a^2+b^2)$ ($\int x^2=\mu a^2/12$).
+
+(f) Uchdan $z$ masofadagi kesim radiusi $Rz/h$, massa $\dd\mu=\frac{3\mu}{h^3}z^2\dd z$. Inersiya markazi uchdan $\frac34h$
+masofada. O'q bo'yicha: $I_3=\int\frac12\bigl(\frac{Rz}{h}\bigr)^2\dd\mu=\frac{3}{10}\mu R^2$. Uchdan o'tuvchi ko'ndalang o'q:
+$I_1'=\int\bigl[\frac14\bigl(\frac{Rz}h\bigr)^2+z^2\bigr]\dd\mu=\frac3{20}\mu R^2+\frac35\mu h^2$. Shteyner:
+\[
+  I_1=I_1'-\mu\Bigl(\frac34h\Bigr)^2=\frac3{20}\mu\Bigl(R^2+\frac{h^2}{4}\Bigr).
+\]
+(g) Almashtirish $x=a\xi$, $y=b\eta$, $z=c\zeta$ ellipsoidni birlik sharga keltiradi: $\int x^2\dd\mu=a^2\int\xi^2\dd\mu=\frac{\mu a^2}{5}$
+(sharda $\int\xi^2=\frac13\cdot\frac35\mu=\frac\mu5$). Demak, $I_1=\frac\mu5(b^2+c^2)$ va hokazo.
+\end{yechim}
+
+\begin{masala}[fizik mayatnik]
+Jism inersiya markazidan $l$ masofadagi gorizontal o'q atrofida og'irlik maydonida aylana oladi. Kichik tebranishlar
+chastotasini toping.
+\end{masala}
+\begin{yechim}
+$\varphi$ --- og'ish burchagi. O'qqa nisbatan inersiya momenti (Shteyner): $I'=I+\mu l^2$. $T=\frac12I'\dot\varphi^2$,
+$U=-\mu gl\cos\varphi\approx\const+\frac12\mu gl\varphi^2$:
+\[
+  \omega^2=\frac{\mu gl}{I+\mu l^2} .
+\]
+«Keltirilgan uzunlik» $l_{\text{kelt}}=\frac{I+\mu l^2}{\mu l}$ --- shu chastotali matematik mayatnik uzunligi.
+\end{yechim}
+
+\begin{masala}[dumalovchi jismlar]
+Kinetik energiyani toping: (a) tekislik bo'ylab sirpanmasdan dumalayotgan bir jinsli silindr (radius $a$);
+(b) radiusi $R$ bo'lgan silindrik sirt ichida dumalayotgan shu silindr; (c) gorizontal tekislik bo'ylab dumalayotgan
+bir jinsli doiraviy konus (uchi qo'zg'almas, yarim burchagi $\alpha$, balandligi $h$).
+\end{masala}
+\begin{yechim}
+(a) Silindr o'qi tezligi $V=a\Omega$ (tegish nuqtasi tinch: $V-a\Omega=0$). $I_3=\frac12\mu a^2$:
+\[
+  T=\frac{\mu V^2}{2}+\frac{I_3\Omega^2}{2}=\frac{\mu a^2\Omega^2}{2}+\frac{\mu a^2\Omega^2}{4}=\frac34\mu V^2 .
+\]
+(b) Silindr o'qi radiusi $R-a$ bo'lgan aylana bo'ylab harakatlanadi: $V=(R-a)\dot\varphi$ ($\varphi$ --- tashqi silindr
+o'qidan o'tkazilgan chiziqning burchagi). Dumalash sharti tufayli $\Omega=V/a$:
+\[
+  T=\frac34\mu(R-a)^2\dot\varphi^2 .
+\]
+(c) Oniy aylanish o'qi --- konusning tekislikka tegib turgan yasovchisi $OA$. Bu chiziq vertikal o'q atrofida
+$\dot\theta$ burchak tezlik bilan aylanadi. Inersiya markazi konus o'qida, uchdan $a=\frac34h$ masofada; u tekislikdan
+$a\sin\alpha$ balandlikda, $O$ dan gorizontal $a\cos\alpha$ masofada aylanadi: $V=a\cos\alpha\,\dot\theta$.
+$\boldsymbol\Omega$ $OA$ bo'ylab yo'nalgan; inersiya markazining tezligi $V=\Omega\cdot a\sin\alpha$ (masofa $OA$ gacha), demak
+$\Omega=\dot\theta\cot\alpha$. $\boldsymbol\Omega$ ning konus o'qiga proyeksiyasi $\Omega\cos\alpha$, perpendikulyar --- $\Omega\sin\alpha$.
+$R=h\tan\alpha$ va (f) dagi momentlar bilan:
+\begin{align*}
+  T&=\frac{\mu a^2\cos^2\alpha}{2}\dot\theta^2+\frac{\Omega^2}{2}\bigl(I_3\cos^2\alpha+I_1\sin^2\alpha\bigr)\\
+   &=\mu h^2\dot\theta^2\Bigl[\frac{9}{32}\cos^2\alpha+\frac{3}{20}\cos^2\alpha+\frac{3}{40}\Bigl(\sin^2\alpha+\frac{\cos^2\alpha}{4}\Bigr)\Bigr]
+   =\frac{3\mu h^2}{40}\bigl(1+5\cos^2\alpha\bigr)\dot\theta^2 .
+\end{align*}
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $T=\frac{\mu V^2}2+\frac12I_{ik}\Omega_i\Omega_k$, $I_{ik}=\sum m(x_l^2\delta_{ik}-x_ix_k)$.
+  \item Bosh o'qlarda $T_{\text{ayl}}=\frac12(I_1\Omega_1^2+I_2\Omega_2^2+I_3\Omega_3^2)$; $I_1+I_2\ge I_3$.
+  \item Shteyner: $I'_{ik}=I_{ik}+\mu(a^2\delta_{ik}-a_ia_k)$.
+  \item Shar $\frac25\mu R^2$; silindr o'qi bo'yicha $\frac12\mu R^2$; dumalovchi silindr $T=\frac34\mu V^2$.
+\end{itemize}
+\end{xulosa}

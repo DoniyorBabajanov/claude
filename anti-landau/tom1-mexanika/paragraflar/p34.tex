@@ -1,0 +1,114 @@
+% =====================================================================
+\section{Qattiq jismning harakat tenglamalari}
+\asl{§34. Уравнения движения твердого тела}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Olti tenglama: $\dot{\vb P}=\vb F$ (inersiya markazi harakati) va $\dot{\vb M}=\vb K$ (aylanish).
+  \item Kuch momenti $\vb K=\sum\vb r\times\vb f$; uning koordinata boshiga bog'liqligi; juft kuchlar.
+  \item Lagranj funksiyasi orqali keltirib chiqarish: $\vb F=\partial L/\partial\vb R$, $\vb K=\partial L/\partial\boldsymbol\varphi$.
+  \item Muvozanat shartlari.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Ilgarilanma harakat}
+
+Qattiq jism 6 erkinlik darajali, demak 6 ta harakat tenglamasi kerak. Ularni ikki vektor tenglama ko'rinishida yozish mumkin.
+
+Birinchisi --- jismning har bir zarrasi uchun Nyuton tenglamasi $\dot{\vb p}=\vb f$ ni yig'ib olinadi:
+\begin{equation}
+  \dv{\vb P}t=\vb F,\qquad \vb P=\mu\vb V,\qquad \vb F=\sum\vb f .
+  \label{eq:34-P}
+\end{equation}
+Bu yerda $\vb f$ --- zarraga ta'sir qiluvchi kuchlar; jism ichidagi o'zaro ta'sir kuchlari yig'indida qisqaradi (§7), shuning
+uchun $\vb F$ --- faqat \emph{tashqi} kuchlar yig'indisi. Inersiya markazi xuddi massasi $\mu$ bo'lgan, unga barcha tashqi kuchlar
+qo'yilgan nuqtadek harakat qiladi.
+
+\begin{ochib}[Lagranj funksiyasi orqali]
+\eqref{eq:32-L} da $\vb R$ (inersiya markazi koordinatalari) umumlashgan koordinatalar sifatida.
+$\partial L/\partial\vb V=\mu\vb V=\vb P$. Jism $\delta\vb R$ ga siljiganda barcha zarralar $\delta\vb R$ ga siljiydi:
+$\delta U=\sum\frac{\partial U}{\partial\vb r}\cdot\delta\vb R=-\delta\vb R\cdot\sum\vb f$, ya'ni
+$\frac{\partial L}{\partial\vb R}=-\frac{\partial U}{\partial\vb R}=\vb F$. Lagranj tenglamasi --- \eqref{eq:34-P}.
+\end{ochib}
+
+\subsection{Aylanma harakat}
+
+\begin{ochib}[$\dot{\vb M}=\vb K$]
+$\vb M=\sum\vb r\times\vb p$ (inersiya markaziga nisbatan). Hosila:
+\[
+  \dot{\vb M}=\sum\dot{\vb r}\times\vb p+\sum\vb r\times\dot{\vb p}.
+\]
+Berilgan paytda inersiya markazi tinch turgan inersial sanoq sistemasini tanlaymiz (bu mumkin: $\vb V$ ga teng tezlik bilan
+harakatlanuvchi sistema). Unda shu paytda $\dot{\vb r}=\vb v$, $\vb p=m\vb v$, va $\dot{\vb r}\times\vb p=m\vb v\times\vb v=0$.
+Ikkinchi yig'indida $\dot{\vb p}=\vb f$:
+\begin{equation}
+  \dv{\vb M}t=\vb K,\qquad \vb K=\sum\vb r\times\vb f .
+  \label{eq:34-M}
+\end{equation}
+$\vb K$ --- \textbf{kuch momenti}. Ichki kuchlar momentlari yig'indisi nolga teng (ular juft-juft teng, qarama-qarshi va bitta
+chiziqda yotadi), shuning uchun $\vb K$ ham faqat tashqi kuchlardan.
+
+\emph{Lagranj usulida:} $\partial L/\partial\boldsymbol\Omega=\vb M$ (§33). Jismni $\delta\boldsymbol\varphi$ ga burganda
+$\delta\vb r=\delta\boldsymbol\varphi\times\vb r$ va
+$\delta U=-\sum\vb f\cdot(\delta\boldsymbol\varphi\times\vb r)=-\delta\boldsymbol\varphi\cdot\sum\vb r\times\vb f=-\vb K\cdot\delta\boldsymbol\varphi$,
+ya'ni $\vb K=-\partial U/\partial\boldsymbol\varphi$ --- «burilish burchagi bo'yicha umumlashgan kuch».
+\end{ochib}
+
+\paragraph{Koordinata boshiga bog'liqlik.} $\vb r=\vb r'+\vb a$:
+\begin{equation}
+  \vb K=\vb K'+\vb a\times\vb F .
+  \label{eq:34-Ka}
+\end{equation}
+Agar $\vb F=0$ bo'lsa (\textbf{juft kuch} --- teng va qarama-qarshi, lekin bitta chiziqda yotmagan ikki kuch), moment koordinata
+boshiga bog'liq emas.
+
+\paragraph{Bitta teng ta'sir etuvchi kuch.} Agar $\vb F\perp\vb K$ bo'lsa, $\vb a$ ni shunday tanlash mumkinki, $\vb K'=0$: barcha
+kuchlarni bitta nuqtaga qo'yilgan bitta $\vb F$ kuch bilan almashtirish mumkin. Masalan, \textbf{bir jinsli og'irlik maydonida}
+$\vb f=m\vb g$: $\vb F=\mu\vb g$, va inersiya markaziga nisbatan $\vb K=\sum m\vb r\times\vb g=(\sum m\vb r)\times\vb g=0$. Og'irlik kuchi
+inersiya markaziga (og'irlik markaziga) qo'yilgandek ta'sir qiladi.
+
+\subsection{Muvozanat}
+
+Qattiq jism tinch turishi uchun $\dot{\vb P}=0$ va $\dot{\vb M}=0$:
+\begin{equation}
+  \vb F=\sum\vb f=0,\qquad \vb K=\sum\vb r\times\vb f=0 .
+  \label{eq:34-muvozanat}
+\end{equation}
+$\vb F=0$ bo'lsa, \eqref{eq:34-Ka} ga ko'ra $\vb K=0$ shartini \emph{istalgan} nuqtaga nisbatan tekshirish mumkin --- amalda
+eng qulay nuqtani (masalan, noma'lum kuchlar qo'yilgan nuqtani) tanlaymiz. Bu §38 masalalarida ishlatiladi.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Qo'zg'almas gorizontal o'q atrofida aylana oladigan jismning (fizik mayatnik) harakat tenglamasini $\dot{\vb M}=\vb K$ dan
+keltirib chiqaring va §32 dagi natija bilan solishtiring.
+\end{masala}
+\begin{yechim}
+O'qqa nisbatan moment $M_z=I'\dot\varphi$ ($I'=I+\mu l^2$; o'q qo'zg'almas, uning reaksiya kuchi o'qqa nisbatan moment bermaydi).
+Og'irlik kuchi inersiya markaziga qo'yilgan: $K_z=-\mu gl\sin\varphi$. Demak, $I'\ddot\varphi=-\mu gl\sin\varphi$, kichik
+$\varphi$ da $\omega^2=\mu gl/I'$ --- §32 dagi 2-masala natijasi.
+\end{yechim}
+
+\begin{masala}
+Massasi $\mu$, radiusi $a$ bo'lgan g'altak (inersiya momenti $I$) ipga osilgan va ip o'qiga o'ralgan; g'altak ip yechilib
+tushadi («yo-yo»). Tezlanishni va ip tarangligini toping.
+\end{masala}
+\begin{yechim}
+Ip vertikal, taranglik $T$ yuqoriga. \eqref{eq:34-P}: $\mu\dot V=\mu g-T$. \eqref{eq:34-M} inersiya markaziga nisbatan: $I\dot\Omega=Ta$.
+Ip sirpanmaydi: $V=a\Omega$. Uchala tenglamadan:
+\[
+  \dot V=\frac{g}{1+I/\mu a^2},\qquad T=\frac{\mu g}{1+\mu a^2/I}.
+\]
+Bir jinsli silindr ($I=\frac12\mu a^2$): $\dot V=\frac23g$, $T=\frac13\mu g$.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\dot{\vb P}=\vb F$, $\dot{\vb M}=\vb K=\sum\vb r\times\vb f$ (faqat tashqi kuchlar).
+  \item $\vb K=\vb K'+\vb a\times\vb F$; bir jinsli maydonda og'irlik inersiya markaziga qo'yilgan.
+  \item Muvozanat: $\vb F=0$, $\vb K=0$.
+\end{itemize}
+\end{xulosa}

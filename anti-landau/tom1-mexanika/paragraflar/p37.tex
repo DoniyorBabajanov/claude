@@ -1,0 +1,133 @@
+% =====================================================================
+\section{Asimmetrik pirildoq}
+\asl{§37. Асимметрический волчок}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Erkin asimmetrik pirildoq: $\vb M$ ning jism o'qlaridagi uchi ellipsoid va sfera kesishish chizig'i bo'ylab harakatlanadi
+        (\emph{polodiyalar}).
+  \item Barqarorlikning geometrik ko'rinishi: o'rta o'q atrofida aylanish beqaror.
+  \item Aniq yechim Yakobi elliptik funksiyalarida; davr $T=4K(k)\sqrt{I_1I_2I_3/[(I_3-I_2)(M^2-2EI_1)]}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Geometrik manzara}
+
+Erkin aylanish ($\vb K=0$), $I_3>I_2>I_1$. Ikki integral \eqref{eq:36-integrallar} ni $\vb M$ ning jism o'qlaridagi komponentalari
+orqali yozamiz ($M_i=I_i\Omega_i$):
+\begin{equation}
+  \frac{M_1^2}{I_1}+\frac{M_2^2}{I_2}+\frac{M_3^2}{I_3}=2E,\qquad M_1^2+M_2^2+M_3^2=M^2 .
+  \label{eq:37-sirtlar}
+\end{equation}
+$M_1,M_2,M_3$ fazosida birinchisi --- yarim o'qlari $\sqrt{2EI_1}<\sqrt{2EI_2}<\sqrt{2EI_3}$ bo'lgan \textbf{ellipsoid}, ikkinchisi ---
+radiusi $M$ bo'lgan \textbf{sfera}. $\vb M$ vektorining uchi (jism o'qlarida) ikkalasining kesishish chizig'i bo'ylab harakatlanadi.
+Kesishish mavjud bo'lishi uchun
+\begin{equation}
+  2EI_1\le M^2\le2EI_3 .
+  \label{eq:37-shart}
+\end{equation}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.5]
+  \draw[thick,tarrang] (0,0) circle (1.5);
+  \foreach \c in {0.45,1.05,1.65}{
+    \pgfmathsetmacro{\m}{sqrt((2.25-\c)/2)}
+    \draw[ochrang,thick,domain=-\m:\m,samples=40] plot ({sqrt(\c+\x*\x)},\x);
+    \draw[ochrang,thick,domain=-\m:\m,samples=40] plot ({-sqrt(\c+\x*\x)},\x);
+    \draw[bobrang,thick,domain=-\m:\m,samples=40] plot (\x,{sqrt(\c+\x*\x)});
+    \draw[bobrang,thick,domain=-\m:\m,samples=40] plot (\x,{-sqrt(\c+\x*\x)});
+  }
+  \draw[diqrang,thick,dashed] (-1.06,-1.06) -- (1.06,1.06);
+  \draw[diqrang,thick,dashed] (-1.06,1.06) -- (1.06,-1.06);
+  \fill[diqrang] (0,0) circle (1.5pt);
+  \fill[bobrang] (0,1.5) circle (1.5pt); \fill[bobrang] (0,-1.5) circle (1.5pt);
+  \fill[ochrang] (1.5,0) circle (1.5pt); \fill[ochrang] (-1.5,0) circle (1.5pt);
+  \node[font=\small,bobrang!80!black,above] at (0,1.52) {$x_3$ ($I_{\max}$)};
+  \node[font=\small,ochrang!80!black,right] at (1.52,0) {$x_1$ ($I_{\min}$)};
+  \node[font=\small,diqrang,below] at (0,-0.08) {$x_2$};
+\end{tikzpicture}
+\captionof{figure}{$\vb M$ sferasidagi polodiyalar, $x_2$ o'qi bo'ylab qaraganda (old va orqa yarim sferadagi yoylar ustma-ust tushadi).
+Eng katta va eng kichik moment
+o'qlari atrofida yopiq kichik halqalar --- barqaror aylanish. O'rta o'q $x_2$ orqali separatrisa (uzuq chiziq) o'tadi --- beqaror.}
+\end{center}
+
+\begin{ochib}[chiziqlar shaklini tahlil qilish]
+\begin{itemize}
+  \item $M^2$ $2EI_1$ ga yaqin (sfera eng kichik yarim o'qqa deyarli teng): kesishish $x_1$ o'qi atrofidagi kichik yopiq egri chiziqlar.
+        $M^2=2EI_1$ da --- faqat $x_1$ o'qidagi ikki nuqta: $x_1$ atrofida sof aylanish.
+  \item $M^2$ $2EI_3$ ga yaqin: $x_3$ atrofida kichik halqalar.
+  \item $M^2=2EI_2$: sfera ellipsoidni $x_2$ o'qidan o'tuvchi ikki katta aylana bo'ylab kesadi --- \emph{separatrisa}. $x_2$ ning
+        istalgan kichik atrofida ham egri chiziqlar $x_2$ dan uzoqqa ketadi --- beqarorlik.
+\end{itemize}
+Jism o'qlarida $\vb M$ ning uchi yopiq egri chiziq bo'ylab harakatlangani uchun, bu harakat davriy. (Lekin qo'zg'almas sistemada
+jism harakati, umuman olganda, davriy \emph{emas} --- quyiga qarang.)
+\end{ochib}
+
+\subsection{Aniq yechim}
+
+\begin{ochib}[Yakobi elliptik funksiyalariga keltirish]
+\textbf{1.} \eqref{eq:36-integrallar} dan $\Omega_1^2$ va $\Omega_3^2$ ni $\Omega_2^2$ orqali ifodalaymiz. $2E$ tenglamani $I_3$ ga
+ko'paytirib $M^2$ dan ayiramiz va hokazo:
+\begin{align*}
+  \Omega_1^2&=\frac{(2EI_3-M^2)-I_2(I_3-I_2)\Omega_2^2}{I_1(I_3-I_1)},\\
+  \Omega_3^2&=\frac{(M^2-2EI_1)-I_2(I_2-I_1)\Omega_2^2}{I_3(I_3-I_1)} .
+\end{align*}
+\textbf{2.} Eyler tenglamasi $I_2\dot\Omega_2=(I_3-I_1)\Omega_3\Omega_1$ ga qo'yamiz --- $\Omega_2$ uchun birinchi tartibli tenglama, o'zgaruvchilar ajraladi.
+
+\textbf{3.} Masshtablash ($M^2>2EI_2$ holi): $\Omega_2=\sqrt{\frac{2EI_3-M^2}{I_2(I_3-I_2)}}\,s$. U holda
+\[
+  \Omega_1^2=\frac{2EI_3-M^2}{I_1(I_3-I_1)}(1-s^2),\qquad
+  \Omega_3^2=\frac{M^2-2EI_1}{I_3(I_3-I_1)}(1-k^2s^2),
+\]
+\[
+  k^2=\frac{(I_2-I_1)(2EI_3-M^2)}{(I_3-I_2)(M^2-2EI_1)}<1 ,
+\]
+va tenglama (koeffitsiyentlarni yig'ib) $\dot s=\sqrt{\frac{(I_3-I_2)(M^2-2EI_1)}{I_1I_2I_3}}\sqrt{(1-s^2)(1-k^2s^2)}$ ko'rinishini oladi.
+
+\textbf{4.} $\tau=t\sqrt{\frac{(I_3-I_2)(M^2-2EI_1)}{I_1I_2I_3}}$ bilan: $\tau=\int_0^s\frac{\dd s}{\sqrt{(1-s^2)(1-k^2s^2)}}$, ya'ni
+$s=\mathrm{sn}\,\tau$ --- Yakobi elliptik sinusi (\ref{ilova:maxsus}-ilova). $\sqrt{1-\mathrm{sn}^2}=\mathrm{cn}$,
+$\sqrt{1-k^2\mathrm{sn}^2}=\mathrm{dn}$.
+\end{ochib}
+
+\begin{equation}
+  \begin{aligned}
+    \Omega_1&=\sqrt{\frac{2EI_3-M^2}{I_1(I_3-I_1)}}\,\mathrm{cn}\,\tau,\qquad
+    \Omega_2=\sqrt{\frac{2EI_3-M^2}{I_2(I_3-I_2)}}\,\mathrm{sn}\,\tau,\\
+    \Omega_3&=\sqrt{\frac{M^2-2EI_1}{I_3(I_3-I_1)}}\,\mathrm{dn}\,\tau,\qquad
+    \tau=t\sqrt{\frac{(I_3-I_2)(M^2-2EI_1)}{I_1I_2I_3}} .
+  \end{aligned}
+  \label{eq:37-yechim}
+\end{equation}
+
+\begin{diqqat}[$k^2<1$ sharti]
+$k^2<1$ $\Leftrightarrow$ $(I_2-I_1)(2EI_3-M^2)<(I_3-I_2)(M^2-2EI_1)$ $\Leftrightarrow$ $M^2(I_3-I_1)>2EI_2(I_3-I_1)$, ya'ni $M^2>2EI_2$.
+Bu $x_3$ atrofidagi polodiyalarga mos ($\Omega_3$ ishorasini o'zgartirmaydi, chunki $\mathrm{dn}>0$). $M^2<2EI_2$ holda formulalarda
+$I_1$ va $I_3$ indekslarini almashtirish kerak ($x_1$ atrofidagi polodiyalar).
+\end{diqqat}
+
+\paragraph{Davr.} sn va cn ning davri $4K(k)$, bunda $K$ --- birinchi tur to'liq elliptik integral. Vaqt bo'yicha davr:
+\begin{equation}
+  T=4K(k)\sqrt{\frac{I_1I_2I_3}{(I_3-I_2)(M^2-2EI_1)}} .
+  \label{eq:37-T}
+\end{equation}
+Shu vaqtdan keyin $\boldsymbol\Omega$ jism o'qlariga nisbatan oldingi holatiga qaytadi.
+
+\paragraph{Fazodagi harakat.} $\vb M$ qo'zg'almas, va $Z$ ni $\vb M$ bo'ylab olsak, $\theta$ va $\psi$ ni $\Omega_i$ orqali topish mumkin
+($M_3=M\cos\theta$, $M_1=M\sin\theta\sin\psi$, $M_2=M\sin\theta\cos\psi$ --- §35). Ular $T$ davrli. Uchinchi burchak $\varphi$ uchun
+esa integral kerak; u $T$ vaqtda $T$ ga karrali bo'lmagan burchakka o'zgaradi. Natijada jism fazoda, umuman olganda, hech qachon
+aynan oldingi holatiga qaytmaydi --- harakat \emph{shartli-davriy} (§52).
+
+\begin{tarix}[Djanibekov effekti]
+1985 yilda «Salyut-7» stansiyasida kosmonavt V.~Djanibekov qanotli gaykani aylantirib yuborganda, u vaqti-vaqti bilan
+$180^\circ$ ga «ag'darilib» turishini payqadi. Bu o'rta o'q atrofidagi aylanishning beqarorligi --- separatrisa yaqinidagi harakat:
+$\vb M$ ning uchi $x_2$ yaqinidan bir tomonga ketib, sfera bo'ylab aylanib, qarama-qarshi tomondan qaytadi. Effekt Eyler davridan
+ma'lum, lekin vaznsizlikda shunchalik yaqqol ko'rinadi.
+\end{tarix}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\frac{M_1^2}{I_1}+\frac{M_2^2}{I_2}+\frac{M_3^2}{I_3}=2E$, $\sum M_i^2=M^2$; $\vb M$ ning uchi ularning kesishishida.
+  \item $\Omega_i$ --- Yakobi funksiyalari cn, sn, dn; jism o'qlarida davriy, fazoda shartli-davriy.
+\end{itemize}
+\end{xulosa}
