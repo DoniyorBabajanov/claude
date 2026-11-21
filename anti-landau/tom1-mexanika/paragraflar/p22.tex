@@ -1,0 +1,234 @@
+% =====================================================================
+\section{Majburiy tebranishlar}
+\asl{§22. Вынужденные колебания}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item O'zgaruvchan tashqi kuch ta'siridagi ossillyator: $\ddot x+\omega^2x=F(t)/m$.
+  \item Davriy kuch: majburiy tebranish amplitudasi $b=\frac{f}{m(\omega^2-\gamma^2)}$; \emph{rezonans} va \emph{tepkilar}.
+  \item Ixtiyoriy kuch: $\xi=\dot x+\iu\omega x$ usuli; ossillyatorga uzatilgan energiya kuchning Furye
+        komponentasi orqali.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Tashqi kuchli Lagranj funksiyasi}
+
+Sistemaga o'zgaruvchan tashqi maydon ta'sir qilsin. Uning potensial energiyasi $U_e(x,t)$. Tebranishlar kichik,
+shuning uchun uni $x$ bo'yicha yoyamiz:
+\[
+  U_e(x,t)\approx U_e(0,t)+x\left.\pdv{U_e}{x}\right|_{x=0}.
+\]
+Birinchi had faqat vaqtga bog'liq --- tashlaymiz. Ikkinchisida $F(t)\equiv-\partial U_e/\partial x|_{x=0}$ ---
+muvozanat holatidagi tashqi kuch. Lagranj funksiyasi:
+\begin{equation}
+  L=\frac{m\dot x^2}{2}-\frac{kx^2}{2}+xF(t),
+  \label{eq:22-L}
+\end{equation}
+harakat tenglamasi:
+\begin{equation}
+  \ddot x+\omega^2x=\frac{F(t)}{m}.
+  \label{eq:22-tenglama}
+\end{equation}
+
+\begin{ochib}[bir jinsli bo'lmagan tenglama yechimining tuzilishi]
+\eqref{eq:22-tenglama} chiziqli. Agar $x_p$ --- uning biror xususiy yechimi bo'lsa, umumiy yechim
+$x=x_p+x_0$, bunda $x_0$ --- bir jinsli tenglamaning umumiy yechimi ($F=0$; §21). Isbot: ayirma
+$x-x_p$ bir jinsli tenglamani qanoatlantiradi. Demak, \emph{bitta} xususiy yechim topish kifoya.
+\end{ochib}
+
+\subsection{Davriy kuch}
+
+$F(t)=f\cos(\gamma t+\beta)$. Xususiy yechimni shu chastotada izlaymiz: $x_p=b\cos(\gamma t+\beta)$. Qo'yamiz:
+$(-\gamma^2+\omega^2)b=f/m$, ya'ni
+\begin{equation}
+  x=a\cos(\omega t+\alpha)+\frac{f}{m(\omega^2-\gamma^2)}\cos(\gamma t+\beta).
+  \label{eq:22-davriy}
+\end{equation}
+Harakat ikki tebranish yig'indisi: xususiy chastotali (erkin) va kuch chastotasidagi (majburiy).
+Majburiy tebranish amplitudasi $\frac{f}{m|\omega^2-\gamma^2|}$ kuch chastotasi xususiy chastotaga
+yaqinlashganda cheksiz o'sadi.
+
+\subsection{Rezonans}
+
+$\gamma=\omega$ da \eqref{eq:22-davriy} ma'nosini yo'qotadi. Limitga o'tamiz.
+
+\begin{ochib}[$\gamma\to\omega$ limit]
+\eqref{eq:22-davriy} ni boshqacha yozamiz: erkin qismga $-\frac{f}{m(\omega^2-\gamma^2)}\cos(\omega t+\beta)$ ni
+qo'shib-ayiramiz (bu shunchaki $a$, $\alpha$ ni qayta belgilash):
+\[
+  x=a\cos(\omega t+\alpha)+\frac{f}{m(\omega^2-\gamma^2)}\bigl[\cos(\gamma t+\beta)-\cos(\omega t+\beta)\bigr].
+\]
+Endi kvadrat qavs ham, maxraj ham $\gamma\to\omega$ da nolga intiladi. Lopital qoidasi ($\gamma$ bo'yicha hosila):
+\[
+  \lim_{\gamma\to\omega}\frac{\cos(\gamma t+\beta)-\cos(\omega t+\beta)}{\omega^2-\gamma^2}
+  =\lim\frac{-t\sin(\gamma t+\beta)}{-2\gamma}=\frac{t\sin(\omega t+\beta)}{2\omega}.
+\]
+\end{ochib}
+
+\begin{equation}
+  x=a\cos(\omega t+\alpha)+\frac{f}{2m\omega}\,t\sin(\omega t+\beta).
+  \label{eq:22-rezonans}
+\end{equation}
+\textbf{Rezonansda} amplituda vaqt bilan \emph{chiziqli} o'sadi (tebranishlar kichikligi buzilguncha yoki
+ishqalanish uni cheklaguncha, §26).
+
+\subsection{Tepkilar}
+
+Rezonans yaqinida, $\gamma=\omega+\varepsilon$, $|\varepsilon|\ll\omega$. Kompleks ko'rinishda
+\[
+  x=\mathrm{Re}\bigl\{A\e^{\iu\omega t}+B\e^{\iu(\omega+\varepsilon)t}\bigr\}=\mathrm{Re}\bigl\{(A+B\e^{\iu\varepsilon t})\e^{\iu\omega t}\bigr\}.
+\]
+$C(t)=A+B\e^{\iu\varepsilon t}$ bir davr $2\pi/\omega$ davomida deyarli o'zgarmaydi, shuning uchun harakatni
+\emph{sekin o'zgaruvchi} amplitudali tebranish deb qarash mumkin. Amplituda kvadrati ($A=a\e^{\iu\alpha}$, $B=b\e^{\iu\beta}$):
+\begin{equation}
+  |C|^2=a^2+b^2+2ab\cos(\varepsilon t+\beta-\alpha).
+  \label{eq:22-tepki}
+\end{equation}
+Amplituda $|a-b|$ va $a+b$ orasida $\varepsilon$ chastota bilan tebranadi --- bu \textbf{tepkilar}
+(\rus{биения}). Ikki yaqin chastotali tovush kamertonlarining «g'uvillashi» --- tepkilarning eshitiladigan namunasi.
+Energetik nuqtai nazardan: kuch tebranish bilan «fazada» bo'lganda energiya beradi, fazadan chiqqanda qaytarib oladi.
+
+\begin{center}
+\begin{tikzpicture}
+  \begin{axis}[width=12cm,height=4.2cm,axis lines=middle,xlabel={$t$},ylabel={$x$},
+     xtick=\empty,ytick=\empty,xmin=0,xmax=60,ymin=-2.3,ymax=2.3,
+     every axis x label/.style={at={(current axis.right of origin)},anchor=west}]
+    \addplot[bobrang,thin,samples=1200,domain=0:60] {cos(deg(3*x))+0.9*cos(deg(3.2*x))};
+    \addplot[ochrang,thick,dashed,samples=200,domain=0:60] {sqrt(1+0.81+1.8*cos(deg(0.2*x)))};
+    \addplot[ochrang,thick,dashed,samples=200,domain=0:60] {-sqrt(1+0.81+1.8*cos(deg(0.2*x)))};
+  \end{axis}
+\end{tikzpicture}
+\captionof{figure}{Tepkilar: ikki yaqin chastotali tebranishlar yig'indisi. Uzuq chiziq --- \eqref{eq:22-tepki} amplituda.}
+\end{center}
+
+\subsection{Ixtiyoriy kuch: kompleks o'zgaruvchi usuli}
+
+Endi $F(t)$ ixtiyoriy. Landau juda chiroyli usulni taklif qiladi.
+
+\begin{ochib}[$\xi=\dot x+\iu\omega x$ usuli]
+\textbf{1.} Kompleks o'zgaruvchi kiritamiz:
+\begin{equation}
+  \xi=\dot x+\iu\omega x .
+  \label{eq:22-xi}
+\end{equation}
+\textbf{2.} Uning hosilasi: $\dot\xi=\ddot x+\iu\omega\dot x$. \eqref{eq:22-tenglama} dan $\ddot x=-\omega^2x+F/m$:
+\[
+  \dot\xi=-\omega^2x+\iu\omega\dot x+\frac Fm=\iu\omega(\dot x+\iu\omega x)+\frac Fm=\iu\omega\xi+\frac Fm .
+\]
+Ikkinchi tartibli haqiqiy tenglama o'rniga \emph{birinchi tartibli} kompleks tenglama:
+\begin{equation}
+  \dv\xi t-\iu\omega\xi=\frac{F(t)}{m}.
+  \label{eq:22-xitenglama}
+\end{equation}
+\textbf{3.} Integrallovchi ko'paytuvchi $\e^{-\iu\omega t}$: $\frac{\dd}{\dd t}(\xi\e^{-\iu\omega t})=\frac Fm\e^{-\iu\omega t}$. Integrallaymiz:
+\begin{equation}
+  \xi(t)=\e^{\iu\omega t}\left\{\int_0^t\frac{F(t')}{m}\e^{-\iu\omega t'}\dd t'+\xi_0\right\},
+  \label{eq:22-xiyechim}
+\end{equation}
+$\xi_0=\xi(0)$. \textbf{4.} $x$ ning o'zi: $x=\mathrm{Im}\,\xi/\omega$.
+\end{ochib}
+
+\paragraph{Energiya.} \eqref{eq:22-xi} dan $|\xi|^2=\dot x^2+\omega^2x^2$, shuning uchun ossillyator energiyasi
+\begin{equation}
+  E=\frac m2\bigl(\dot x^2+\omega^2x^2\bigr)=\frac m2|\xi|^2 .
+  \label{eq:22-Exi}
+\end{equation}
+Agar ossillyator $t=-\infty$ da tinch bo'lsa ($\xi_0=0$ shu paytda) va kuch faqat chekli vaqt ta'sir qilsa,
+$t=+\infty$ dagi energiya:
+\begin{equation}
+  \boxed{\ E=\frac{1}{2m}\left|\int_{-\infty}^{\infty}F(t)\,\e^{-\iu\omega t}\,\dd t\right|^2\ }
+  \label{eq:22-Efurye}
+\end{equation}
+
+\begin{manosi}
+\eqref{eq:22-Efurye} --- kuchning \emph{xususiy chastotadagi Furye komponentasi}ning kvadrati. Ossillyator faqat
+o'z chastotasini «eshitadi». Agar kuch juda sekin (adiabatik) o'zgarsa, uning yuqori chastotali Furye
+komponentalari eksponensial kichik, va ossillyator deyarli energiya olmaydi (pastdagi 4-masala). Bu §49--§51
+dagi adiabatik invariantlarning oldindan ko'rinishi. Kvant mexanikasida xuddi shu formula o'tish ehtimolligini
+beradi (g'alayonlar nazariyasi).
+\end{manosi}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+Barcha masalalarda $t=0$ da $x=0$, $\dot x=0$ (ossillyator tinch).
+
+\begin{masala}
+Quyidagi kuchlar ta'sirida majburiy tebranishlarni toping:
+(a) $F=F_0=\const$; (b) $F=at$; (c) $F=F_0\e^{-\alpha t}$.
+\end{masala}
+\begin{yechim}
+Har bir holda xususiy yechim + erkin tebranish, boshlang'ich shartlar orqali.
+
+(a) $x_p=\frac{F_0}{m\omega^2}$; $x=\frac{F_0}{m\omega^2}(1-\cos\omega t)$. Ossillyator yangi muvozanat holati
+$F_0/k$ atrofida, amplitudasi aynan shu siljishga teng tebranadi (kuch keskin qo'yilgani uchun).
+
+(b) $x_p=\frac{at}{m\omega^2}$; $\dot x(0)=0$ uchun $-\frac{a}{m\omega^3}\sin\omega t$ qo'shamiz:
+$x=\frac{a}{m\omega^3}(\omega t-\sin\omega t)$.
+
+(c) $x_p=A\e^{-\alpha t}$: $A(\alpha^2+\omega^2)=\frac{F_0}{m}$. Boshlang'ich shartlarga ko'ra
+\[
+  x=\frac{F_0}{m(\omega^2+\alpha^2)}\Bigl[\e^{-\alpha t}-\cos\omega t+\frac\alpha\omega\sin\omega t\Bigr].
+\]
+(Tekshirish: $x(0)=0$; $\dot x(0)\propto-\alpha+\alpha=0$.)
+\end{yechim}
+
+\begin{masala}
+O'zgarmas $F_0$ kuch chekli $T$ vaqt davomida ta'sir qildi. Shundan keyingi tebranish amplitudasini toping.
+\end{masala}
+\begin{yechim}
+\eqref{eq:22-xiyechim}, $\xi_0=0$, $t>T$:
+$\xi=\e^{\iu\omega t}\frac{F_0}{m}\int_0^T\e^{-\iu\omega t'}\dd t'=\e^{\iu\omega t}\frac{F_0}{m}\frac{1-\e^{-\iu\omega T}}{\iu\omega}$.
+$|1-\e^{-\iu\omega T}|=2|\sin\frac{\omega T}{2}|$. Amplituda $a=|\xi|/\omega$ (\eqref{eq:21-E} va \eqref{eq:22-Exi} dan):
+\[
+  a=\frac{2F_0}{m\omega^2}\Bigl|\sin\frac{\omega T}{2}\Bigr| .
+\]
+$T$ davrga karrali bo'lsa, kuch o'chgandan keyin ossillyator tinch qoladi!
+\end{yechim}
+
+\begin{masala}
+Kuch nol qiymatdan $F_0$ gacha $T$ vaqt davomida chiziqli o'sadi, so'ng o'zgarmas qoladi. Oxirgi holatdagi
+(yangi muvozanat atrofidagi) tebranish amplitudasini toping.
+\end{masala}
+\begin{yechim}
+\emph{Umumiy formula.} \eqref{eq:22-xiyechim} da bo'laklab integrallaymiz ($F(0)=0$):
+\[
+  \int_0^tF\e^{-\iu\omega t'}\dd t'=\frac{F(t)\e^{-\iu\omega t}}{-\iu\omega}+\frac{1}{\iu\omega}\int_0^t\dot F\e^{-\iu\omega t'}\dd t' .
+\]
+$t>T$ da $F=F_0$; $y=x-\frac{F_0}{m\omega^2}$ (yangi muvozanatdan chetlanish) uchun
+$\dot y+\iu\omega y=\xi-\frac{\iu F_0}{m\omega}$, va birinchi had aynan shu $\frac{\iu F_0}{m\omega}$ ni beradi.
+Natija: $\dot y+\iu\omega y=\frac{\e^{\iu\omega t}}{\iu\omega m}\int_0^T\dot F\e^{-\iu\omega t'}\dd t'$, amplituda
+\[
+  a=\frac{1}{m\omega^2}\left|\int_0^\infty\dot F\,\e^{-\iu\omega t}\dd t\right| .
+\]
+\emph{Bizning holda} $\dot F=F_0/T$ ($0<t<T$):
+\[
+  a=\frac{2F_0}{m\omega^3T}\Bigl|\sin\frac{\omega T}{2}\Bigr| .
+\]
+$T\gg1/\omega$ (sekin qo'yish) da $a\ll F_0/m\omega^2$: kuch sekin qo'yilsa, ossillyator deyarli tebranmasdan yangi
+muvozanatga o'tadi.
+\end{yechim}
+
+\begin{masala}
+Tinch ossillyatorga $F(t)=F_0\e^{-t^2/\tau^2}$ impuls ta'sir qildi. Uzatilgan energiyani toping.
+\end{masala}
+\begin{yechim}
+Gauss integrali: $\int_{-\infty}^\infty\e^{-t^2/\tau^2-\iu\omega t}\dd t=\sqrt\pi\,\tau\,\e^{-\omega^2\tau^2/4}$.
+\eqref{eq:22-Efurye}:
+\[
+  E=\frac{\pi F_0^2\tau^2}{2m}\,\e^{-\omega^2\tau^2/2} .
+\]
+Qisqa impuls ($\omega\tau\ll1$): $E\approx\frac{(\int F\dd t)^2}{2m}$ --- zarb: ossillyator impuls oladi.
+Uzun impuls ($\omega\tau\gg1$): energiya \emph{eksponensial} kichik --- adiabatiklik.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\ddot x+\omega^2x=F/m$; davriy kuch: $b=\frac{f}{m(\omega^2-\gamma^2)}$; rezonansda $x\propto t\sin\omega t$.
+  \item Tepkilar: amplituda $|\varepsilon|$ chastota bilan tebranadi.
+  \item $\xi=\dot x+\iu\omega x=\e^{\iu\omega t}\bigl[\int\frac Fm\e^{-\iu\omega t}\dd t+\xi_0\bigr]$; $E=\frac m2|\xi|^2$.
+  \item Uzatilgan energiya: $E=\frac{1}{2m}\bigl|\int F\e^{-\iu\omega t}\dd t\bigr|^2$.
+\end{itemize}
+\end{xulosa}

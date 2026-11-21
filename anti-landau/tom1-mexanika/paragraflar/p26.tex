@@ -1,0 +1,149 @@
+% =====================================================================
+\section{Ishqalanish bo'lgandagi majburiy tebranishlar}
+\asl{§26. Вынужденные колебания при наличии трения}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Ishqalanish rezonansdagi cheksiz amplitudani cheklaydi: $b=\dfrac{f}{m\sqrt{(\omega_0^2-\gamma^2)^2+4\lambda^2\gamma^2}}$.
+  \item Faza siljishi; rezonans yaqinida \emph{Lorents shakli}.
+  \item Yutilgan quvvat $I(\varepsilon)=\dfrac{f^2}{4m}\dfrac{\lambda}{\varepsilon^2+\lambda^2}$; kenglik $\lambda$, yuza $\lambda$ ga bog'liq emas.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Barqarorlashgan majburiy tebranish}
+
+Tenglama:
+\begin{equation}
+  \ddot x+2\lambda\dot x+\omega_0^2x=\frac fm\cos\gamma t .
+  \label{eq:26-tenglama}
+\end{equation}
+Umumiy yechim --- \S25 dagi so'nuvchi erkin tebranish va xususiy yechim yig'indisi. Erkin qism $\e^{-\lambda t}$ kabi
+so'nadi; yetarlicha vaqtdan keyin faqat majburiy tebranish qoladi (\emph{barqarorlashgan rejim}).
+
+\begin{ochib}[kompleks usul bilan xususiy yechim]
+O'ng tomonni $\mathrm{Re}\,\frac fm\e^{\iu\gamma t}$ ko'rinishida yozamiz va $x=\mathrm{Re}\,B\e^{\iu\gamma t}$ deb izlaymiz.
+Qo'ysak: $(-\gamma^2+2\iu\lambda\gamma+\omega_0^2)B=\frac fm$:
+\begin{equation}
+  B=\frac{f}{m(\omega_0^2-\gamma^2+2\iu\lambda\gamma)} .
+  \label{eq:26-B}
+\end{equation}
+$B=b\,\e^{-\iu\delta}$ ko'rinishida yozamiz. Kompleks sonning moduli va argumenti:
+\begin{equation}
+  b=\frac{f}{m\sqrt{(\omega_0^2-\gamma^2)^2+4\lambda^2\gamma^2}},\qquad
+  \tan\delta=\frac{2\lambda\gamma}{\omega_0^2-\gamma^2}.
+  \label{eq:26-b}
+\end{equation}
+Demak, $x=b\cos(\gamma t-\delta)$: tebranish kuchdan $\delta$ fazaga \emph{orqada} qoladi.
+\end{ochib}
+
+\begin{itemize}
+  \item $\gamma\ll\omega_0$: $\delta\approx0$, $b\approx\frac{f}{m\omega_0^2}=\frac fk$ --- kvazistatik siljish, tebranish kuch bilan fazada.
+  \item $\gamma=\omega_0$: $\delta=\pi/2$, $b=\frac{f}{2m\lambda\omega_0}$ --- chekli.
+  \item $\gamma\gg\omega_0$: $\delta\to\pi$, $b\approx\frac{f}{m\gamma^2}$ --- tebranish kuchga qarama-qarshi fazada (inersiya ustun).
+\end{itemize}
+
+\begin{center}
+\begin{tikzpicture}
+  \begin{axis}[width=7.6cm,height=5.5cm,axis lines=left,xlabel={$\gamma/\omega_0$},ylabel={$b\,m\omega_0^2/f$},
+     xmin=0,xmax=2,ymin=0,ymax=5.4,legend style={font=\scriptsize},
+     xtick={0,1,2},ytick={0,1,5}]
+    \addplot[bobrang,thick,samples=300,domain=0:2] {1/sqrt((1-x^2)^2+4*0.1^2*x^2)};
+    \addlegendentry{$\lambda=0{,}1\omega_0$}
+    \addplot[ochrang,thick,samples=300,domain=0:2] {1/sqrt((1-x^2)^2+4*0.25^2*x^2)};
+    \addlegendentry{$\lambda=0{,}25\omega_0$}
+    \addplot[diqrang,thick,samples=300,domain=0:2] {1/sqrt((1-x^2)^2+4*0.6^2*x^2)};
+    \addlegendentry{$\lambda=0{,}6\omega_0$}
+  \end{axis}
+\end{tikzpicture}\hfill
+\begin{tikzpicture}
+  \begin{axis}[width=7.6cm,height=5.5cm,axis lines=left,xlabel={$\gamma/\omega_0$},ylabel={$\delta$},
+     xmin=0,xmax=2,ymin=0,ymax=3.3,ytick={0,1.5708,3.1416},yticklabels={$0$,$\pi/2$,$\pi$},xtick={0,1,2}]
+    \addplot[bobrang,thick,samples=300,domain=0:2] {x<1 ? rad(atan(0.2*x/(1-x^2+1e-9))) : pi - rad(atan(0.2*x/(x^2-1+1e-9)))};
+    \addplot[ochrang,thick,samples=300,domain=0:2] {x<1 ? rad(atan(0.5*x/(1-x^2+1e-9))) : pi - rad(atan(0.5*x/(x^2-1+1e-9)))};
+    \addplot[diqrang,thick,samples=300,domain=0:2] {x<1 ? rad(atan(1.2*x/(1-x^2+1e-9))) : pi - rad(atan(1.2*x/(x^2-1+1e-9)))};
+  \end{axis}
+\end{tikzpicture}
+\captionof{figure}{Majburiy tebranish amplitudasi va faza siljishi kuch chastotasiga qarab.}
+\end{center}
+
+\subsection{Rezonans yaqinida}
+
+$\gamma=\omega_0+\varepsilon$, $|\varepsilon|\ll\omega_0$, va $\lambda\ll\omega_0$.
+$\omega_0^2-\gamma^2=(\omega_0-\gamma)(\omega_0+\gamma)\approx-2\omega_0\varepsilon$, $2\iu\lambda\gamma\approx2\iu\lambda\omega_0$:
+\begin{equation}
+  B\approx-\frac{f}{2m\omega_0(\varepsilon-\iu\lambda)},\qquad
+  b^2=\frac{f^2}{4m^2\omega_0^2(\varepsilon^2+\lambda^2)},\qquad \tan\delta=-\frac\lambda\varepsilon .
+  \label{eq:26-rezonans}
+\end{equation}
+Amplituda kvadrati $\varepsilon$ ga \textbf{Lorents shakli}da bog'liq: maksimum $\varepsilon=0$ da, yarim balandlikdagi
+to'liq kenglik $2\lambda$. Ishqalanish qanchalik kichik bo'lsa, rezonans shunchalik baland va tor.
+
+\subsection{Yutilgan energiya}
+
+Barqarorlashgan rejimda sistema energiyasi o'rtacha o'zgarmaydi: tashqi kuch bergan energiya ishqalanish bilan sochiladi.
+
+\begin{ochib}[yutilish intensivligi]
+\eqref{eq:25-dEdt}: sochilish tezligi $2F=\alpha\dot x^2=2\lambda m\dot x^2$. $\dot x=-b\gamma\sin(\gamma t-\delta)$,
+$\avg{\sin^2}=\frac12$. O'rtacha yutilgan quvvat:
+\begin{equation}
+  I=2\lambda m\,\avg{\dot x^2}=\lambda m\gamma^2b^2 .
+  \label{eq:26-I}
+\end{equation}
+Rezonans yaqinida $\gamma\approx\omega_0$ va \eqref{eq:26-rezonans} dan:
+\begin{equation}
+  \boxed{\ I(\varepsilon)=\frac{f^2}{4m}\,\frac{\lambda}{\varepsilon^2+\lambda^2}\ }
+  \label{eq:26-Ilorents}
+\end{equation}
+\end{ochib}
+
+\paragraph{Rezonans egri chizig'ining yuzi.} $\int_{-\infty}^\infty\frac{\lambda\,\dd\varepsilon}{\varepsilon^2+\lambda^2}=\pi$, shuning uchun
+\begin{equation}
+  \int I\,\dd\varepsilon=\frac{\pi f^2}{4m},
+  \label{eq:26-yuza}
+\end{equation}
+\emph{ishqalanishga bog'liq emas}. Ishqalanish faqat yutilishni chastotalar bo'yicha qayta taqsimlaydi: kichik $\lambda$ ---
+tor va baland cho'qqi, katta $\lambda$ --- keng va past. (Integralni $\varepsilon$ bo'yicha $-\infty$ dan $\infty$ gacha olish
+mumkin, chunki $\lambda\ll\omega_0$ da integralga faqat rezonans yaqini hissa qo'shadi.)
+
+\begin{manosi}
+\eqref{eq:26-Ilorents} --- fizikaning eng ko'p uchraydigan formulalaridan biri. Atomning yutilish chizig'i, yadro magnit
+rezonansi, elektr konturidagi rezonans, elementar zarralarning rezonanslari (Breyt--Vigner formulasi) --- barchasi Lorents
+shakliga ega. Kenglik $2\lambda$ va so'nish vaqti $1/2\lambda$ (energiya uchun) teskari proporsional: bu «energiya--vaqt
+noaniqligi»ning klassik ko'rinishi.
+\end{manosi}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Amplituda $b(\gamma)$ maksimumga erishadigan chastotani va maksimal qiymatni toping.
+\end{masala}
+\begin{yechim}
+$b^{-2}\propto g(\gamma^2)=(\omega_0^2-\gamma^2)^2+4\lambda^2\gamma^2$. $u=\gamma^2$ bo'yicha minimum:
+$g'(u)=-2(\omega_0^2-u)+4\lambda^2=0$, $u=\omega_0^2-2\lambda^2$. Demak,
+\[
+  \gamma_{\max}=\sqrt{\omega_0^2-2\lambda^2},\qquad b_{\max}=\frac{f}{2m\lambda\sqrt{\omega_0^2-\lambda^2}} .
+\]
+($g_{\min}=4\lambda^4+4\lambda^2(\omega_0^2-2\lambda^2)=4\lambda^2(\omega_0^2-\lambda^2)$.) Amplituda rezonansi $\omega_0$ dan biroz past
+chastotada; $\lambda>\omega_0/\sqrt2$ da maksimum umuman yo'q ($\gamma=0$ da eng katta). Yutilish \eqref{eq:26-I} esa aniq
+$\gamma=\omega_0$ da maksimal (tekshiring).
+\end{yechim}
+
+\begin{masala}
+Kuch qo'yilgandan keyin barqarorlashgan rejim qancha vaqtda o'rnatiladi? Energiyaning sistemada «saqlanish» vaqtini baholang.
+\end{masala}
+\begin{yechim}
+Erkin qism $\e^{-\lambda t}$ kabi so'nadi, shuning uchun o'rnatilish vaqti $\sim1/\lambda$. Boshqa tomondan, barqarorlashgan
+rejimda sistemadagi o'rtacha energiya $\avg E=\frac12m\gamma^2b^2$ (rezonansda), sochilish quvvati $I=\lambda m\gamma^2b^2$.
+Nisbat $\avg E/I=\frac{1}{2\lambda}$ --- energiya so'nish vaqti. Ikkala baho mos.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $b=\dfrac{f}{m\sqrt{(\omega_0^2-\gamma^2)^2+4\lambda^2\gamma^2}}$, $\tan\delta=\dfrac{2\lambda\gamma}{\omega_0^2-\gamma^2}$.
+  \item Rezonans yaqinida: $b^2=\dfrac{f^2}{4m^2\omega_0^2(\varepsilon^2+\lambda^2)}$.
+  \item $I=\dfrac{f^2}{4m}\dfrac{\lambda}{\varepsilon^2+\lambda^2}$; $\int I\,\dd\varepsilon=\dfrac{\pi f^2}{4m}$.
+\end{itemize}
+\end{xulosa}

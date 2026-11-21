@@ -1,0 +1,205 @@
+% =====================================================================
+\section{Bir o'lchovli erkin tebranishlar}
+\asl{§21. Свободные одномерные колебания}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Barqaror muvozanat atrofida kichik tebranishlar: $L=\frac{m\dot x^2}{2}-\frac{kx^2}{2}$,
+        chastota $\omega=\sqrt{k/m}$.
+  \item Umumiy yechim $x=a\cos(\omega t+\alpha)$; amplituda, faza, energiya $E=\frac12m\omega^2a^2$.
+  \item Kompleks amplituda usuli.
+  \item Masalalar: prujinali sistemalar, markazdan qochma regulyator.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Kichik tebranishlar uchun Lagranj funksiyasi}
+
+Bir erkinlik darajali sistema barqaror muvozanat holatida bo'lsin. Muvozanat holati $q=q_0$
+--- potensial energiyaning \emph{minimumi}: unda umumlashgan kuch $-\dd U/\dd q$ nolga teng,
+va kichik chetlanishda kuch sistemani orqaga qaytaradi.
+
+\begin{ochib}[Teylor yoyilmasi va nima uchun faqat kvadratik hadlar]
+\textbf{Potensial energiya.} $x=q-q_0$ kichik. Teylor qatori:
+\[
+  U(q)=U(q_0)+U'(q_0)\,x+\frac12U''(q_0)\,x^2+\frac16U'''(q_0)\,x^3+\dots
+\]
+\begin{itemize}
+  \item $U(q_0)$ --- o'zgarmas, tashlaymiz (§5).
+  \item $U'(q_0)=0$ --- muvozanat sharti.
+  \item $U''(q_0)\equiv k>0$ --- minimum sharti (barqarorlik).
+  \item Kub va undan yuqori hadlar $x$ kichik bo'lganda kvadratik hadga nisbatan kichik: $|U'''x^3|\ll|U''x^2|$.
+\end{itemize}
+Demak, birinchi yaqinlashishda $U\approx\frac12kx^2$.
+
+\textbf{Kinetik energiya.} §5 ga ko'ra $T=\frac12a(q)\dot q^2$. $a(q)=a(q_0)+a'(q_0)x+\dots$, lekin
+$a'(q_0)x\dot x^2$ had $\dot x^2$ ga nisbatan uchinchi tartibli kichik (ikkita kichik ko'paytuvchi $\dot x$
+va bitta $x$). Shuning uchun $a(q)\approx a(q_0)\equiv m$:
+\begin{equation}
+  L=\frac{m\dot x^2}{2}-\frac{kx^2}{2}.
+  \label{eq:21-L}
+\end{equation}
+($m$ --- Dekart koordinatasida haqiqiy massa, umumlashgan koordinatada esa shunchaki koeffitsiyent;
+masalan, mayatnik uchun $m\to ml^2$.)
+\end{ochib}
+
+\subsection{Harakat tenglamasi va uning yechimi}
+
+Lagranj tenglamasi:
+\begin{equation}
+  m\ddot x+kx=0,\qquad\text{yoki}\qquad \ddot x+\omega^2x=0,\qquad \omega=\sqrt{\frac km}.
+  \label{eq:21-tenglama}
+\end{equation}
+
+\begin{ochib}[umumiy yechimni topish]
+Bu --- o'zgarmas koeffitsiyentli chiziqli bir jinsli tenglama. Yechimni $x=\e^{rt}$ ko'rinishida izlaymiz:
+$r^2\e^{rt}+\omega^2\e^{rt}=0$, ya'ni $r^2=-\omega^2$, $r=\pm\iu\omega$ (\emph{xarakteristik tenglama}).
+Ikkita chiziqli erkli yechim $\e^{\iu\omega t}$ va $\e^{-\iu\omega t}$, yoki ularning haqiqiy kombinatsiyalari
+$\cos\omega t$ va $\sin\omega t$. Umumiy yechim:
+\begin{equation}
+  x=c_1\cos\omega t+c_2\sin\omega t .
+  \label{eq:21-c1c2}
+\end{equation}
+\textbf{Amplituda va faza.} $c_1=a\cos\alpha$, $c_2=-a\sin\alpha$ deb belgilasak (bu har doim mumkin:
+$a=\sqrt{c_1^2+c_2^2}$, $\tan\alpha=-c_2/c_1$), $\cos(A+B)$ formulasi bo'yicha
+\begin{equation}
+  x=a\cos(\omega t+\alpha).
+  \label{eq:21-yechim}
+\end{equation}
+\end{ochib}
+
+\begin{itemize}
+  \item $a$ --- \textbf{amplituda}, $\omega t+\alpha$ --- \textbf{faza}, $\alpha$ --- boshlang'ich faza.
+  \item $\omega$ --- \textbf{siklik chastota}, davr $T=2\pi/\omega$. Chastota faqat sistemaning
+        xossalariga ($k$, $m$) bog'liq, boshlang'ich shartlarga (amplitudaga) emas --- bu kichik
+        tebranishlarning asosiy xususiyati (§10 ga qarang).
+\end{itemize}
+
+\paragraph{Energiya.}
+\begin{equation}
+  E=\frac{m\dot x^2}{2}+\frac{kx^2}{2}=\frac{m}{2}\bigl(\dot x^2+\omega^2x^2\bigr)=\frac12m\omega^2a^2 .
+  \label{eq:21-E}
+\end{equation}
+($\dot x=-a\omega\sin(\omega t+\alpha)$; $\dot x^2+\omega^2x^2=a^2\omega^2(\sin^2+\cos^2)$.) Energiya amplituda
+kvadratiga proporsional.
+
+\subsection{Kompleks amplituda}
+
+Hisoblashlarda trigonometrik funksiyalar o'rniga eksponentalardan foydalanish ancha qulay:
+\begin{equation}
+  x=\mathrm{Re}\bigl\{A\,\e^{\iu\omega t}\bigr\},\qquad A=a\,\e^{\iu\alpha}.
+  \label{eq:21-kompleks}
+\end{equation}
+$A$ --- \textbf{kompleks amplituda}: uning moduli amplituda, argumenti --- boshlang'ich faza.
+Tekshirish: $\mathrm{Re}\{a\e^{\iu\alpha}\e^{\iu\omega t}\}=a\cos(\omega t+\alpha)$.
+
+\begin{diqqat}[kompleks usuldan qachon foydalanish mumkin]
+Chiziqli amallar (qo'shish, haqiqiy songa ko'paytirish, differensiallash, integrallash) \textbf{Re} belgisi bilan
+o'rin almashadi, shuning uchun chiziqli tenglamalarni kompleks ko'rinishda yechib, oxirida haqiqiy qismni
+olish mumkin. Lekin \emph{ko'paytmalar} (masalan, energiya $\dot x^2$) uchun bunday qilib bo'lmaydi:
+$(\mathrm{Re}\,z)^2\ne\mathrm{Re}(z^2)$. Kvadratik kattaliklarning vaqt bo'yicha o'rtachasi esa
+$\avg{(\mathrm{Re}\,A\e^{\iu\omega t})^2}=\frac12|A|^2$.
+\end{diqqat}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+$m$ massali zarra to'g'ri chiziq bo'ylab harakatlana oladi va prujinaga biriktirilgan. Prujinaning ikkinchi
+uchi to'g'ri chiziqdan $l$ masofadagi $A$ nuqtaga mahkamlangan. Zarra muvozanatda bo'lganda (prujina uzunligi
+$l$) prujinaning taranglik kuchi $F$. Tebranishlar chastotasini toping.
+\end{masala}
+\begin{yechim}
+Zarra muvozanatdan $x$ ga siljisa, prujina uzunligi $\sqrt{l^2+x^2}\approx l+\frac{x^2}{2l}$, ya'ni
+$\delta l=\frac{x^2}{2l}$. Potensial energiyaning o'zgarishi --- prujinaning bajargan ishi:
+$U\approx F\,\delta l=\frac{Fx^2}{2l}$ (taranglikning $\delta l$ ga bog'liq o'zgarishi yuqori tartibli had beradi,
+chunki $\delta l\propto x^2$ ning o'zi kvadratik). Demak, $k=F/l$:
+\[
+  \omega^2=\frac{F}{ml} .
+\]
+E'tibor bering: prujina bikirligi umuman kirmadi; tiklovchi kuch faqat \emph{taranglik} tufayli
+(xuddi tortilgan torning ko'ndalang tebranishlaridagi kabi).
+\end{yechim}
+
+\begin{masala}
+Xuddi shu, lekin zarra radiusi $r$ bo'lgan aylana bo'ylab harakatlanadi; $A$ nuqta aylanadan tashqarida,
+aylana markazidan $r+l$ masofada.
+\end{masala}
+\begin{yechim}
+Zarra holati burchak $\varphi$ (muvozanatda $\varphi=0$, zarra $A$ ga eng yaqin nuqtada). Kosinuslar teoremasi:
+\[
+  d^2=r^2+(r+l)^2-2r(r+l)\cos\varphi\approx l^2+r(r+l)\varphi^2
+\]
+($\cos\varphi\approx1-\varphi^2/2$). $\delta l\approx\frac{r(r+l)\varphi^2}{2l}$, $U=F\,\delta l$,
+$T=\frac12mr^2\dot\varphi^2$. Demak,
+\[
+  \omega^2=\frac{F\,r(r+l)/l}{mr^2}=\frac{F(r+l)}{mrl} .
+\]
+$r\to\infty$ da avvalgi natijaga o'tadi.
+\end{yechim}
+
+\begin{masala}
+§5 dagi 2-masala mayatnigining (osilish nuqtasi gorizontal harakatlana oladi) kichik tebranishlar chastotasini toping.
+\end{masala}
+\begin{yechim}
+§14 dagi 3-masalada energiya $E=\frac{m_2l^2\dot\varphi^2}{2(m_1+m_2)}(m_1+m_2\sin^2\varphi)-m_2gl\cos\varphi$
+topilgan edi. Kichik $\varphi$ da $\sin^2\varphi\approx0$ (kinetik had oldidagi koeffitsiyentni muvozanatda olamiz),
+$-\cos\varphi\approx-1+\varphi^2/2$:
+$E\approx\frac{m_1m_2l^2}{2(m_1+m_2)}\dot\varphi^2+\frac{m_2gl}{2}\varphi^2$. Bu \eqref{eq:21-E} ko'rinish,
+$m\to\frac{m_1m_2l^2}{m_1+m_2}$, $k\to m_2gl$:
+\[
+  \omega=\sqrt{\frac{g(m_1+m_2)}{lm_1}} .
+\]
+$m_1\to\infty$ da oddiy mayatnik $\sqrt{g/l}$; $m_1$ yengillashganda chastota ortadi.
+\end{yechim}
+
+\begin{masala}[markazdan qochma regulyator]
+§5 dagi 4-masala sistemasining muvozanat holatini va uning atrofidagi kichik tebranishlar chastotasini toping.
+\end{masala}
+\begin{yechim}
+\emph{1. Effektiv potensial.} $L=m_1a^2(\dot\theta^2+\Omega^2\sin^2\theta)+2m_2a^2\dot\theta^2\sin^2\theta+2ga(m_1+m_2)\cos\theta$.
+Tezlikka bog'liq bo'lmagan hadlar $-U_\eff$ ni beradi:
+\[
+  U_\eff(\theta)=-m_1a^2\Omega^2\sin^2\theta-2ga(m_1+m_2)\cos\theta .
+\]
+(Bu tizimda $L$ vaqtga bog'liq emas va $T$ ning $\dot\theta$ ga bog'liq qismi kvadratik --- §6 dagi Yakobi integrali
+$T_2+U_\eff$ saqlanadi, shuning uchun $U_\eff$ haqiqatan «potensial» rolini o'ynaydi.)
+
+\emph{2. Muvozanat.} $U_\eff'=-2m_1a^2\Omega^2\sin\theta\cos\theta+2ga(m_1+m_2)\sin\theta=0$:
+$\theta=0$ yoki
+\[
+  \cos\theta_0=\frac{g(m_1+m_2)}{m_1a\Omega^2} .
+\]
+Ikkinchi yechim faqat $\Omega^2>\frac{g(m_1+m_2)}{m_1a}$ da mavjud: yetarlicha tez aylanishda yuklar «ko'tariladi».
+
+\emph{3. Ikkinchi hosila.} $U_\eff''=-2m_1a^2\Omega^2\cos2\theta+2ga(m_1+m_2)\cos\theta$. $\theta_0$ da
+$2ga(m_1+m_2)\cos\theta_0=2m_1a^2\Omega^2\cos^2\theta_0$, demak
+\[
+  U_\eff''(\theta_0)=2m_1a^2\Omega^2(\cos^2\theta_0-\cos2\theta_0)=2m_1a^2\Omega^2\sin^2\theta_0>0
+\]
+--- barqaror. (Shu shartda $\theta=0$ esa beqaror: $U''(0)=-2m_1a^2\Omega^2+2ga(m_1+m_2)<0$.)
+
+\emph{4. Chastota.} Kinetik energiya $\theta_0$ da: $T=(m_1+2m_2\sin^2\theta_0)a^2\dot\theta^2$, ya'ni «massa»
+$2a^2(m_1+2m_2\sin^2\theta_0)$:
+\[
+  \omega^2=\frac{2m_1a^2\Omega^2\sin^2\theta_0}{2a^2(m_1+2m_2\sin^2\theta_0)}=\frac{m_1\Omega^2\sin^2\theta_0}{m_1+2m_2\sin^2\theta_0} .
+\]
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $L=\frac{m\dot x^2}{2}-\frac{kx^2}{2}$, $\omega=\sqrt{k/m}$, $x=a\cos(\omega t+\alpha)=\mathrm{Re}(A\e^{\iu\omega t})$.
+  \item $E=\frac12m\omega^2a^2$; chastota amplitudaga bog'liq emas.
+  \item Umumlashgan koordinatada: $m=a(q_0)$, $k=U''(q_0)$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Kubik potensial $U=\frac12kx^2-\frac13\alpha x^3$ uchun tebranishlar qanday amplitudada «kichik» deb
+      hisoblanadi? (Javob: $a\ll k/\alpha$.)
+\item Ikki prujina orasidagi jism (bikirliklar $k_1$, $k_2$, ikkala uchi mahkamlangan) chastotasi
+      $\sqrt{(k_1+k_2)/m}$ ekanini ko'rsating.
+\end{enumerate}
+\end{mashq}

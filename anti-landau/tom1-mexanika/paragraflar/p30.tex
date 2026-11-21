@@ -1,0 +1,177 @@
+% =====================================================================
+\section{Tez tebranuvchi maydondagi harakat}
+\asl{§30. Движение в быстро осциллирующем поле}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Zarra sekin o'zgaruvchi $U(x)$ maydonda va tez tebranuvchi $f\cos\omega t$ kuch ta'sirida.
+  \item Harakatni «silliq» qism $X(t)$ va kichik tez titrash $\xi(t)$ ga ajratamiz.
+  \item Silliq harakat \emph{effektiv potensial}da: $U_\eff=U+\dfrac{\avg{f^2}}{2m\omega^2}$.
+  \item Kapitsa mayatnigi: tez tebranuvchi osilish nuqtasi teskari mayatnikni barqaror qiladi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Masalaning qo'yilishi}
+
+Zarra $U(x)$ maydonda harakatlanadi va unga qo'shimcha ravishda tez tebranuvchi kuch ta'sir qiladi:
+\begin{equation}
+  f=f_1\cos\omega t+f_2\sin\omega t,
+  \label{eq:30-f}
+\end{equation}
+$f_1,f_2$ koordinataga bog'liq bo'lishi mumkin. «Tez» degani: $\omega\gg1/T$, bunda $T$ --- $U$ maydondagi harakatning
+xarakteristik vaqti (masalan, davri). Ya'ni kuchning bir davri ichida zarra $U$ maydonda deyarli siljimaydi.
+
+Harakat tenglamasi:
+\begin{equation}
+  m\ddot x=-\dv Ux+f .
+  \label{eq:30-tenglama}
+\end{equation}
+
+\subsection{Silliq va tez harakatlarni ajratish}
+
+Intuitsiya: zarra qandaydir «silliq» traektoriya bo'ylab harakatlanadi va uning atrofida kichik amplituda bilan tez
+titraydi. Yozamiz:
+\begin{equation}
+  x(t)=X(t)+\xi(t),
+  \label{eq:30-ajratish}
+\end{equation}
+$\xi$ --- tez tebranuvchi kichik qism, uning o'rtachasi nol: $\avg\xi=0$ (o'rtacha davr $2\pi/\omega$ bo'yicha, bu vaqtda $X$ deyarli o'zgarmaydi).
+
+\begin{ochib}[$\xi$ ni topish]
+Tez qismda eng katta hadlar --- $m\ddot\xi$ (u $\omega^2\xi$ ga proporsional, katta) va tez kuch $f$. Ular muvozanatlashadi:
+\[
+  m\ddot\xi=f(X,t)\quad\Longrightarrow\quad \xi=-\frac{f}{m\omega^2}
+\]
+(\eqref{eq:30-f} ni ikki marta integrallab: $\cos\omega t$ va $\sin\omega t$ ning ikkinchi integrali $-\frac{1}{\omega^2}$ ga ko'payadi).
+Boshqa hadlar --- masalan, $\xi U''$ --- $\omega^{-2}$ tartibli, va $f$ ga nisbatan kichik.
+\end{ochib}
+
+\begin{ochib}[silliq harakat tenglamasi]
+\eqref{eq:30-ajratish} ni \eqref{eq:30-tenglama} ga qo'yamiz va $\xi$ bo'yicha birinchi tartibgacha yoyamiz:
+\[
+  m\ddot X+m\ddot\xi=-\dv UX-\xi\frac{\dd^2U}{\dd X^2}+f(X,t)+\xi\pdv fX .
+\]
+Endi vaqt bo'yicha \emph{o'rtachalaymiz} (davr $2\pi/\omega$ bo'yicha; $X$ va uning hosilalari bu vaqtda deyarli o'zgarmaydi):
+\begin{itemize}
+  \item $\avg{\ddot\xi}=0$, $\avg\xi=0$, $\avg f=0$ (sof tebranuvchi kattaliklar);
+  \item lekin $\avg{\xi\,\partial f/\partial X}\ne0$ --- ikki tebranuvchi kattalikning ko'paytmasi!
+\end{itemize}
+$\xi=-f/m\omega^2$ ni qo'yamiz:
+\[
+  m\ddot X=-\dv UX-\frac{1}{m\omega^2}\avg{f\pdv fX}=-\dv UX-\frac{1}{2m\omega^2}\dv{}{X}\avg{f^2} .
+\]
+\end{ochib}
+
+Natija: silliq harakat effektiv potensialdagi harakat kabi:
+\begin{equation}
+  m\ddot X=-\dv{U_\eff}{X},\qquad
+  \boxed{\ U_\eff=U+\frac{\avg{f^2}}{2m\omega^2}=U+\frac{f_1^2+f_2^2}{4m\omega^2}\ }
+  \label{eq:30-Ueff}
+\end{equation}
+($\avg{\cos^2}=\avg{\sin^2}=\frac12$, $\avg{\cos\sin}=0$.)
+
+\begin{manosi}
+Qo'shimcha had --- tez titrashning o'rtacha kinetik energiyasi: $\dot\xi=\frac{f_1\sin\omega t-f_2\cos\omega t}{m\omega}$,
+$\frac m2\avg{\dot\xi^2}=\frac{f_1^2+f_2^2}{4m\omega^2}$. Ya'ni zarra tez titrash energiyasi kichikroq bo'lgan joylarga
+«itariladi». Agar tez maydon bir jinsli bo'lmasa (kuchli joy va kuchsiz joy bo'lsa), zarra kuchsiz maydon sohasiga
+siqiladi --- \emph{ponderomotor kuch}. Bu effekt lazer nurida atomlarni ushlab turish va plazma fizikasida muhim.
+\end{manosi}
+
+\paragraph{Umumlashtirish.} Umumlashgan koordinatalarda ($T=\frac12\sum a_{ik}\dot q_i\dot q_k$):
+\begin{equation}
+  U_\eff=U+\frac{1}{2\omega^2}\sum_{i,k}a^{-1}_{ik}\,\avg{f_if_k},
+  \label{eq:30-umumiy}
+\end{equation}
+$a^{-1}_{ik}$ --- $a_{ik}$ ga teskari matritsa. Bir erkinlik darajasida $a=m$.
+
+\begin{diqqat}[yaqinlashishning qo'llanish sharti]
+Hisob $\xi$ kichik va $\omega$ katta deb olingan. Aniqrog'i: (1) $\omega T\gg1$; (2) titrash amplitudasi $|\xi|\sim f/m\omega^2$
+maydon o'zgaradigan masofalardan kichik. Kapitsa mayatnigida bu $a\ll l$ va $\gamma\gg\sqrt{g/l}$ degani.
+\end{diqqat}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}[Kapitsa mayatnigi]
+Mayatnikning osilish nuqtasi vertikal yo'nalishda yuqori chastota bilan tebranadi: $a\cos\gamma t$, $\gamma\gg\sqrt{g/l}$.
+Barqaror muvozanat holatlarini toping.
+\end{masala}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  \fill[pattern=north east lines] (-0.8,0.1) rectangle (0.8,0.35);
+  \draw[thick] (-0.8,0.1) -- (0.8,0.1);
+  \draw[{Stealth}-{Stealth},diqrang,thick] (1.05,-0.25) -- (1.05,0.45) node[right] {$a\cos\gamma t$};
+  \draw[thick] (0,0.1) -- (0.55,1.9);
+  \fill[bobrang] (0.55,1.9) circle (5pt);
+  \draw[dashed] (0,0.1) -- (0,2.1);
+  \draw (0,0.75) arc[start angle=90,end angle=73,radius=0.65]; \node at (0.22,1.05) {\small$\psi$};
+  \node[font=\small] at (0,-0.55) {teskari holat barqaror!};
+\end{tikzpicture}
+\captionof{figure}{Kapitsa mayatnigi.}
+\end{center}
+
+\begin{yechim}
+\emph{1. Tez kuch.} §5, 3(c)-masala: $L=\frac12ml^2\dot\varphi^2+mla\gamma^2\cos\gamma t\cos\varphi+mgl\cos\varphi$.
+Vaqtga bog'liq had $\varphi$ ga umumlashgan kuch beradi:
+$f=\pdv{}{\varphi}\bigl(mla\gamma^2\cos\gamma t\cos\varphi\bigr)=-mla\gamma^2\sin\varphi\cos\gamma t$.
+Bu $f_1=-mla\gamma^2\sin\varphi$, $f_2=0$.
+
+\emph{2. Effektiv potensial.} «Massa» $a_{\varphi\varphi}=ml^2$, $U=-mgl\cos\varphi$. \eqref{eq:30-umumiy}:
+\[
+  U_\eff=-mgl\cos\varphi+\frac{m^2l^2a^2\gamma^4\sin^2\varphi}{4ml^2\gamma^2}
+  =mgl\Bigl(-\cos\varphi+\frac{a^2\gamma^2}{4gl}\sin^2\varphi\Bigr).
+\]
+\emph{3. Muvozanatlar.} $U_\eff'=mgl\sin\varphi\bigl(1+\frac{a^2\gamma^2}{2gl}\cos\varphi\bigr)=0$: $\varphi=0$ va $\varphi=\pi$
+(va, ehtimol, $\cos\varphi=-2gl/a^2\gamma^2$ --- bu maksimum).
+
+\emph{4. Barqarorlik.} $\varphi=0$: $U_\eff''=mgl(1+\frac{a^2\gamma^2}{2gl})>0$ --- doim barqaror.
+$\varphi=\pi$: $\varphi=\pi+\psi$, $U_\eff\approx mgl\bigl(1-\frac{\psi^2}{2}+\frac{a^2\gamma^2}{4gl}\psi^2\bigr)$. Barqaror, agar
+\[
+  a^2\gamma^2>2gl .
+\]
+\emph{Yuqoriga qaragan} mayatnik barqaror bo'ladi! Masalan, $l=20$~sm, $a=1$~sm: $\gamma>\sqrt{2gl}/a\approx200$~s$^{-1}$, ya'ni
+$\approx32$~Gs --- oddiy elektr motori bilan erishiladi. P.~L.~Kapitsa 1951 yilda bu effektni nazariy va tajribada ko'rsatgan.
+Teskari holat atrofidagi tebranishlar chastotasi: $\Omega^2=\frac{U_\eff''}{ml^2}=\frac{a^2\gamma^2}{2l^2}-\frac gl$.
+\end{yechim}
+
+\begin{masala}
+Xuddi shu, lekin osilish nuqtasi gorizontal tebranadi: $a\cos\gamma t$.
+\end{masala}
+\begin{yechim}
+§5, 3(b)-masala: $L=\frac12ml^2\dot\varphi^2+mla\gamma^2\cos\gamma t\sin\varphi+mgl\cos\varphi$.
+$f_1=mla\gamma^2\cos\varphi$.
+\[
+  U_\eff=-mgl\cos\varphi+\frac{ma^2\gamma^2}{4}\cos^2\varphi .
+\]
+$U_\eff'=\sin\varphi\bigl(mgl-\frac{ma^2\gamma^2}{2}\cos\varphi\bigr)=0$: $\varphi=0$ yoki $\cos\varphi_0=\frac{2gl}{a^2\gamma^2}$.
+\begin{itemize}
+  \item $a^2\gamma^2<2gl$: faqat $\varphi=0$ barqaror ($U''(0)=mgl-\frac{ma^2\gamma^2}{2}>0$).
+  \item $a^2\gamma^2>2gl$: $\varphi=0$ beqaror bo'ladi, va $\cos\varphi_0=\frac{2gl}{a^2\gamma^2}$ holatlar barqaror
+        ($U''(\varphi_0)=\frac{ma^2\gamma^2}{2}\sin^2\varphi_0>0$): mayatnik vertikaldan og'gan holda «osilib» turadi.
+\end{itemize}
+\end{yechim}
+
+\begin{masala}[Paul tuzog'i g'oyasi]
+Zarra ikki o'lchovli maydonda $U=\frac12k\cos\omega t\,(x^2-y^2)$ harakatlanadi (statik qism yo'q). Bunday tez tebranuvchi
+«egar» potensial zarrani ushlab turishini ko'rsating.
+\end{masala}
+\begin{yechim}
+Tez kuchlar: $f_x=-kx\cos\omega t$, $f_y=ky\cos\omega t$. Har bir koordinata uchun alohida \eqref{eq:30-Ueff}:
+\[
+  U_\eff=\frac{k^2x^2}{4m\omega^2}+\frac{k^2y^2}{4m\omega^2}=\frac{k^2}{4m\omega^2}(x^2+y^2).
+\]
+Har qanday paytda potensial egar (bir yo'nalishda tortadi, ikkinchisida itaradi) bo'lsa ham, o'rtacha effektiv potensial ---
+chuqurlik. Zarra koordinata boshi atrofida $\Omega=\frac{k}{\sqrt2m\omega}$ chastota bilan tebranadi. Bu ionlarni ushlab
+turuvchi \emph{Paul tuzog'i}ning asosi (V.~Paul, 1989 yil Nobel mukofoti); kvant kompyuterlarida ionlar aynan shunday tutiladi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $x=X+\xi$, $\xi=-f/m\omega^2$; $U_\eff=U+\frac{\avg{f^2}}{2m\omega^2}$.
+  \item Kapitsa mayatnigi: teskari holat barqaror, agar $a^2\gamma^2>2gl$.
+  \item Tez tebranuvchi egar potensial o'rtacha chuqurlik hosil qiladi (Paul tuzog'i).
+\end{itemize}
+\end{xulosa}

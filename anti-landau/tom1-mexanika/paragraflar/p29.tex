@@ -1,0 +1,154 @@
+% =====================================================================
+\section{Nochiziqli tebranishlarda rezonans}
+\asl{§29. Резонанс в нелинейных колебаниях}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Angarmoniklik tufayli rezonans egri chizig'i «egiladi»: $b^2[(\varepsilon-\kappa b^2)^2+\lambda^2]=\frac{f^2}{4m^2\omega_0^2}$.
+  \item Kuch yetarlicha katta bo'lsa, bitta chastotaga uchta amplituda mos keladi; o'rtadagisi beqaror ---
+        \emph{gisterezis} va amplituda \emph{sakrashlari}.
+  \item Boshqa chastotalardagi rezonanslar: $\gamma\approx\omega_0/2$ va $\gamma\approx2\omega_0$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Rezonans egri chizig'ining egilishi}
+
+Ishqalanish va angarmoniklik bilan majburiy tebranishlar:
+\begin{equation}
+  \ddot x+2\lambda\dot x+\omega_0^2x=\frac fm\cos\gamma t-\alpha x^2-\beta x^3 .
+  \label{eq:29-tenglama}
+\end{equation}
+Rezonans yaqinida ($\gamma=\omega_0+\varepsilon$) Landau qisqa, lekin chuqur mulohaza yuritadi: §28 ga ko'ra angarmonik
+ossillyatorning «xususiy chastotasi» endi $\omega_0+\kappa b^2$, bunda
+\begin{equation}
+  \kappa=\frac{3\beta}{8\omega_0}-\frac{5\alpha^2}{12\omega_0^3}.
+  \label{eq:29-kappa}
+\end{equation}
+§26 dagi \eqref{eq:26-rezonans} formulada $\varepsilon=\gamma-\omega_0$ ni $\gamma-(\omega_0+\kappa b^2)=\varepsilon-\kappa b^2$ ga
+almashtirish kerak:
+\begin{equation}
+  \boxed{\ b^2\bigl[(\varepsilon-\kappa b^2)^2+\lambda^2\bigr]=\frac{f^2}{4m^2\omega_0^2}\ }
+  \label{eq:29-asosiy}
+\end{equation}
+
+\begin{ochib}[bu almashtirishni qat'iyroq asoslash ($\alpha=0$ holi)]
+Yechimni $x=b\cos(\gamma t-\delta)$ ko'rinishida izlaymiz ($b$, $\delta$ --- o'zgarmas, barqarorlashgan rejim) va
+\eqref{eq:29-tenglama} ga qo'yib, faqat $\gamma$ chastotali hadlarni saqlaymiz (\emph{garmonik balans}).
+$\theta=\gamma t-\delta$; $\cos^3\theta=\frac34\cos\theta+\frac14\cos3\theta$, $3\theta$ hadni tashlaymiz:
+\[
+  \bigl(\omega_0^2-\gamma^2+\tfrac34\beta b^2\bigr)b\cos\theta-2\lambda\gamma b\sin\theta=\frac fm\bigl(\cos\theta\cos\delta-\sin\theta\sin\delta\bigr).
+\]
+$\cos\theta$ va $\sin\theta$ koeffitsiyentlari:
+\[
+  \bigl(\omega_0^2-\gamma^2+\tfrac34\beta b^2\bigr)b=\frac fm\cos\delta,\qquad 2\lambda\gamma b=\frac fm\sin\delta .
+\]
+$\omega_0^2-\gamma^2\approx-2\omega_0\varepsilon$, $\gamma\approx\omega_0$: birinchi tenglama
+$-2\omega_0\bigl(\varepsilon-\frac{3\beta}{8\omega_0}b^2\bigr)b=\frac fm\cos\delta$. Kvadratga oshirib qo'shamiz:
+\[
+  4\omega_0^2b^2\Bigl[\Bigl(\varepsilon-\frac{3\beta}{8\omega_0}b^2\Bigr)^2+\lambda^2\Bigr]=\frac{f^2}{m^2},
+\]
+--- aynan \eqref{eq:29-asosiy}, $\kappa=\frac{3\beta}{8\omega_0}$. ($\alpha$ hadini hisobga olish uchun ikkinchi yaqinlashish
+kerak, va u \eqref{eq:29-kappa} dagi $-\frac{5\alpha^2}{12\omega_0^3}$ ni beradi.)
+\end{ochib}
+
+\subsection{Egri chiziq shakli va gisterezis}
+
+\eqref{eq:29-asosiy} --- $b^2$ ga nisbatan kubik tenglama. Uni $\varepsilon$ ga nisbatan yechish oson:
+\begin{equation}
+  \varepsilon=\kappa b^2\pm\sqrt{\frac{f^2}{4m^2\omega_0^2b^2}-\lambda^2} .
+  \label{eq:29-eps}
+\end{equation}
+Maksimal amplituda $b_{\max}=\frac{f}{2m\omega_0\lambda}$ (ildiz nolga teng bo'lganda) --- chiziqli holdagi bilan bir xil, faqat
+$\varepsilon=\kappa b_{\max}^2$ ga siljigan. Egri chiziq $\varepsilon=\kappa b^2$ parabola atrofida «egilgan».
+
+\begin{center}
+\begin{tikzpicture}
+  \begin{axis}[width=11cm,height=6.5cm,axis lines=left,xlabel={$\varepsilon$},ylabel={$b$},
+     xmin=-2.5,xmax=6,ymin=0,ymax=3.3,xtick=\empty,ytick=\empty,
+     every axis x label/.style={at={(current axis.right of origin)},anchor=west}]
+    % chiziqli
+    \addplot[tarrang,dashed,samples=300,domain=0.33:3] ({sqrt(1/(x*x)-0.1111)},{x});
+    \addplot[tarrang,dashed,samples=300,domain=0.33:3] ({-sqrt(1/(x*x)-0.1111)},{x});
+    % nochiziqli, kappa=0.6
+    \addplot[bobrang,very thick,samples=400,domain=0.334:2.999] ({0.6*x*x+sqrt(1/(x*x)-0.1111)},{x});
+    \addplot[bobrang,very thick,samples=400,domain=0.334:2.999] ({0.6*x*x-sqrt(1/(x*x)-0.1111)},{x});
+    \addplot[tarrang,thin,samples=100,domain=0:3.2] ({0.6*x*x},{x});
+    \draw[-{Stealth},diqrang,thick] (axis cs:5.4,2.9) -- (axis cs:5.4,0.3);
+    \draw[-{Stealth},manorang,thick] (axis cs:1.54,1.02) -- (axis cs:1.54,1.74);
+    \node[diqrang,font=\small] at (axis cs:4.75,1.3) {sakrash};
+    \node[manorang,font=\small] at (axis cs:2.3,1.15) {sakrash};
+    \node[font=\scriptsize,tarrang] at (axis cs:4.3,3.15) {$\varepsilon=\kappa b^2$};
+  \end{axis}
+\end{tikzpicture}
+\captionof{figure}{Nochiziqli rezonans egri chizig'i ($\kappa>0$). Uzuq chiziq --- chiziqli hol. Chastota sekin oshirilganda
+amplituda yuqori shoxcha bo'ylab o'sadi va keyin pastga sakraydi; kamaytirilganda pastki shoxcha bo'ylab borib, boshqa
+nuqtada yuqoriga sakraydi --- \emph{gisterezis}.}
+\end{center}
+
+\paragraph{Uch yechim.} Kuch amplitudasi $f$ yetarlicha katta bo'lganda, ma'lum $\varepsilon$ oralig'ida \eqref{eq:29-asosiy}
+uchta haqiqiy musbat ildizga ega. Tahlil (va tajriba) ko'rsatadiki, o'rtadagi yechim (egri chiziqning
+$\dd b/\dd\varepsilon\to\infty$ nuqtalar orasidagi qismi) \textbf{beqaror}: unga mos tebranish o'z-o'zidan qolgan ikkitadan biriga
+o'tadi. Natijada chastotani sekin o'zgartirganda amplituda uzluksiz emas, balki \emph{sakrab} o'zgaradi, va sakrash
+nuqtalari chastota oshirilayotganda va kamaytirilayotganda turlicha bo'ladi.
+
+\begin{ochib}[sakrash paydo bo'ladigan kritik kuch]
+Sakrash nuqtalari --- egri chiziqning vertikal urinma nuqtalari: $\frac{\dd\varepsilon}{\dd b}=0$. $u=b^2$,
+$\Phi(u,\varepsilon)=u[(\varepsilon-\kappa u)^2+\lambda^2]$ belgilaymiz; \eqref{eq:29-asosiy}: $\Phi=P\equiv\frac{f^2}{4m^2\omega_0^2}$.
+Implitsit funksiya hosilasi: $\frac{\dd\varepsilon}{\dd u}=-\frac{\partial\Phi/\partial u}{\partial\Phi/\partial\varepsilon}$, demak vertikal urinma
+$\partial\Phi/\partial u=0$ da:
+\[
+  (\varepsilon-\kappa u)^2-2\kappa u(\varepsilon-\kappa u)+\lambda^2=0 .
+\]
+Ikki shunday nuqta bor (sakrash nuqtalari). $f$ kamayganda ular yaqinlashadi va kritik $f_k$ da qo'shilib ketadi;
+bu nuqtada qo'shimcha ravishda $\partial^2\Phi/\partial u^2=0$. $y=\varepsilon-\kappa u$ belgilasak:
+$\partial^2\Phi/\partial u^2=-4\kappa y+2\kappa^2u=0$, ya'ni $y=\kappa u/2$. Birinchi shartga qo'yamiz:
+$\frac{\kappa^2u^2}{4}-\kappa^2u^2+\lambda^2=0$, $u=\frac{2\lambda}{\sqrt3|\kappa|}$, $|y|=\frac{\lambda}{\sqrt3}$. U holda
+$P=u(y^2+\lambda^2)=\frac{2\lambda}{\sqrt3|\kappa|}\cdot\frac{4\lambda^2}{3}$:
+\begin{equation}
+  f_k^2=\frac{32\,m^2\omega_0^2\lambda^3}{3\sqrt3\,|\kappa|} .
+  \label{eq:29-fk}
+\end{equation}
+$f<f_k$ da egri chiziq faqat egilgan, lekin bir qiymatli; $f>f_k$ da gisterezis paydo bo'ladi.
+\end{ochib}
+
+\subsection{Boshqa chastotalardagi rezonanslar}
+
+Nochiziqlilik tufayli rezonans nafaqat $\gamma\approx\omega_0$ da, balki boshqa chastotalarda ham yuz beradi.
+
+\paragraph{$\gamma\approx\omega_0/2$.} Birinchi yaqinlashishda sistema $\gamma$ chastotada majburiy tebranadi:
+$x^{(1)}=\frac{f}{m(\omega_0^2-\gamma^2)}\cos\gamma t\approx\frac{4f}{3m\omega_0^2}\cos\gamma t$. Kubik had $-\alpha x^2$ bu
+tebranishdan $2\gamma\approx\omega_0$ chastotali «kuch» hosil qiladi:
+$-\alpha(x^{(1)})^2\ni-\frac{8\alpha f^2}{9m^2\omega_0^4}\cos2\gamma t$. Bu esa rezonans kuch! Uning amplitudasi
+(massa birligiga) $\frac{8\alpha f^2}{9m^2\omega_0^4}$ va rezonansdan chetlanish $2\gamma-\omega_0=2\varepsilon$ ($\gamma=\frac{\omega_0}2+\varepsilon$).
+\eqref{eq:29-asosiy} ning o'xshashi:
+\begin{equation}
+  b^2\bigl[(2\varepsilon-\kappa b^2)^2+\lambda^2\bigr]=\frac{16\alpha^2f^4}{81\,m^4\omega_0^{10}} .
+  \label{eq:29-yarim}
+\end{equation}
+
+\paragraph{$\gamma\approx2\omega_0$: parametrik rezonans.} Majburiy tebranish $x^{(1)}\approx-\frac{f}{3m\omega_0^2}\cos\gamma t$
+mavjud bo'lganda, $-\alpha x^2$ had tufayli $x$ ning kichik og'ishi uchun tenglama
+$\ddot x+\omega_0^2\bigl[1+\frac{2\alpha x^{(1)}}{\omega_0^2}\bigr]x=0$ ko'rinishini oladi --- bu Matye tenglamasi (§27) ---
+$h=\frac{2\alpha f}{3m\omega_0^4}$. Amplituda parametrik rezonans tufayli o'sadi, lekin nochiziqli chastota siljishi uni
+cheklaydi: tebranish chastotasi $\omega_0+\kappa b^2$ bo'lgani uchun rezonansdan chetlanish $\varepsilon\to\varepsilon-2\kappa b^2$,
+va stasionar amplituda \eqref{eq:27-ishq} chegarasidan topiladi:
+\begin{equation}
+  b^2=\frac1\kappa\left[\frac\varepsilon2\pm\sqrt{\Bigl(\frac{h\omega_0}{4}\Bigr)^2-\lambda^2}\right],\qquad \gamma=2\omega_0+\varepsilon .
+  \label{eq:29-param}
+\end{equation}
+
+\begin{manosi}
+Nochiziqli rezonansning asosiy xulosasi: chiziqli nazariyadagi cheksiz o'sish (ishqalanishsiz) nochiziqlilik tufayli
+o'z-o'zidan cheklanadi --- amplituda ortishi bilan chastota siljiydi va sistema rezonansdan «chiqib ketadi». Bu
+sinxrotronlarda zarralar dastasining barqarorligida, mikro-elektromexanik rezonatorlarda va kvant
+optikada (Kerr nochiziqliligi) muhim rol o'ynaydi.
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $b^2[(\varepsilon-\kappa b^2)^2+\lambda^2]=\frac{f^2}{4m^2\omega_0^2}$, $\kappa=\frac{3\beta}{8\omega_0}-\frac{5\alpha^2}{12\omega_0^3}$.
+  \item $f>f_k$, $f_k^2=\frac{32m^2\omega_0^2\lambda^3}{3\sqrt3|\kappa|}$: uch yechim, gisterezis, sakrashlar.
+  \item Qo'shimcha rezonanslar: $\gamma\approx\omega_0/2$ (kuch orqali), $\gamma\approx2\omega_0$ (parametrik).
+\end{itemize}
+\end{xulosa}

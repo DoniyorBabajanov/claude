@@ -1,0 +1,164 @@
+% =====================================================================
+\section{Angarmonik tebranishlar}
+\asl{§28. Ангармонические колебания}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Potensial energiyadagi kubik va to'rtinchi darajali hadlarni hisobga olish: \emph{angarmonik} tebranishlar.
+  \item Ketma-ket yaqinlashishlar usuli; \emph{kombinatsion chastotalar} $\omega_\alpha\pm\omega_\beta$, $2\omega_\alpha$.
+  \item «Asriy hadlar» muammosi va uni chastotani ham yoyish bilan yechish (Lindshtedt usuli).
+  \item Natija: chastota amplitudaga bog'liq bo'lib qoladi:
+        $\omega=\omega_0+\Bigl(\dfrac{3\beta}{8\omega_0}-\dfrac{5\alpha^2}{12\omega_0^3}\Bigr)a^2$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Keyingi tartibdagi hadlar}
+
+Kichik tebranishlar nazariyasi Lagranj funksiyasini kvadratik hadlar bilan cheklashga asoslangan edi. Amplituda
+kattalashganda keyingi --- kubik --- hadlarni hisobga olish kerak. Normal koordinatalarda ($\omega_\alpha$ --- xususiy
+chastotalar) Lagranj funksiyasiga
+\[
+  L_3=\sum\lambda_{\alpha\beta\gamma}\dot Q_\alpha\dot Q_\beta Q_\gamma-\frac13\sum\mu_{\alpha\beta\gamma}Q_\alpha Q_\beta Q_\gamma
+\]
+ko'rinishidagi hadlar qo'shiladi (kinetik energiyadagi $a_{ik}(q)$ ning yoyilmasidan va potensialning uchinchi
+hosilalaridan). Harakat tenglamalari:
+\begin{equation}
+  \ddot Q_\alpha+\omega_\alpha^2Q_\alpha=f_\alpha(Q,\dot Q,\ddot Q),
+  \label{eq:28-tenglama}
+\end{equation}
+bunda $f_\alpha$ --- koordinatalar va tezliklarning \emph{kvadratik} funksiyalari.
+
+\subsection{Ketma-ket yaqinlashishlar va kombinatsion chastotalar}
+
+$Q_\alpha=Q_\alpha^{(1)}+Q_\alpha^{(2)}+\dots$, birinchi yaqinlashish --- garmonik:
+$Q_\alpha^{(1)}=a_\alpha\cos(\omega_\alpha t+\alpha_\alpha)$. Ikkinchi yaqinlashish uchun \eqref{eq:28-tenglama} ning o'ng
+tomoniga birinchi yaqinlashishni qo'yamiz:
+\[
+  \ddot Q_\alpha^{(2)}+\omega_\alpha^2Q_\alpha^{(2)}=f_\alpha\bigl(Q^{(1)},\dot Q^{(1)},\ddot Q^{(1)}\bigr).
+\]
+O'ng tomon --- ikki kosinusning ko'paytmalari, ya'ni
+$\cos[(\omega_\alpha\pm\omega_\beta)t+\dots]$ ko'rinishidagi hadlar. Bu --- \S22 dagi majburiy tebranishlar tenglamasi:
+$Q^{(2)}$ aynan shu chastotalardagi tebranishlar bo'ladi.
+
+\begin{manosi}
+Ikkinchi yaqinlashishda sistemada yangi chastotalar paydo bo'ladi: $2\omega_\alpha$ (ikkinchi garmonika),
+$\omega_\alpha+\omega_\beta$, $\omega_\alpha-\omega_\beta$ (\textbf{kombinatsion chastotalar}), va $0$ chastota --- muvozanat
+holatining siljishi. Bu nochiziqli sistemalarning umumiy xossasi: radiotexnikada chastotalarni aralashtirish
+(geterodin), optikada ikkinchi garmonika generatsiyasi (lazer nurini qizildan yashilga «aylantirish»), akustikada
+kombinatsion tonlar.
+\end{manosi}
+
+\subsection{Bitta erkinlik darajasi: chastotaning amplitudaga bog'liqligi}
+
+Endi eng sodda, lekin eng ibratli holni to'liq hisoblaymiz:
+\begin{equation}
+  \ddot x+\omega_0^2x=-\alpha x^2-\beta x^3 .
+  \label{eq:28-bir}
+\end{equation}
+(Bu $L=\frac m2\dot x^2-\frac{m\omega_0^2}{2}x^2-\frac{m\alpha}{3}x^3-\frac{m\beta}{4}x^4$ dan kelib chiqadi.)
+
+\begin{diqqat}[oddiy yoyilma nima uchun ishlamaydi]
+Agar sodda tarzda $x=x^{(1)}+x^{(2)}+x^{(3)}$, $x^{(1)}=a\cos\omega_0t$ deb, uchinchi tartibni hisoblasak,
+o'ng tomonda $\cos\omega_0t$ hadlar paydo bo'ladi --- aniq rezonans! \S22 ga ko'ra ular $t\sin\omega_0t$ kabi chegarasiz
+o'suvchi («asriy») hadlarni beradi. Lekin energiya saqlanadi va harakat chegaralangan --- demak, bu hadlar yolg'on.
+Ular haqiqiy chastotaning $\omega_0$ dan biroz farq qilishidan kelib chiqadi:
+$\cos(\omega_0+\delta)t\approx\cos\omega_0t-\delta\,t\sin\omega_0t$ --- xuddi shu asriy had! Davo: chastotani ham
+yoyish kerak.
+\end{diqqat}
+
+\begin{ochib}[Lindshtedt--Puankare usuli: to'liq hisob]
+\textbf{0. Tayyorgarlik.} Haqiqiy chastota $\omega=\omega_0+\omega^{(1)}+\omega^{(2)}+\dots$ noma'lum. Yangi vaqt o'zgaruvchisi
+$\tau=\omega t$ kiritamiz; unda yechim $\tau$ bo'yicha aniq $2\pi$ davrli. $x'$ --- $\tau$ bo'yicha hosila:
+\[
+  \omega^2x''+\omega_0^2x=-\alpha x^2-\beta x^3 .
+\]
+$\omega^2=\omega_0^2+2\omega_0\omega^{(1)}+\bigl[(\omega^{(1)})^2+2\omega_0\omega^{(2)}\bigr]+\dots$.
+
+\textbf{1-tartib.} $\omega_0^2(x_1''+x_1)=0$: $x_1=a\cos\tau$ (fazani nol qilib tanlaymiz).
+
+\textbf{2-tartib.} $\omega_0^2(x_2''+x_2)=-2\omega_0\omega^{(1)}x_1''-\alpha x_1^2
+=2\omega_0\omega^{(1)}a\cos\tau-\frac{\alpha a^2}{2}(1+\cos2\tau)$.
+Rezonans had $\cos\tau$ yo'qolishi kerak: $\omega^{(1)}=0$. Qolganlari uchun xususiy yechim
+($x_2=A+B\cos2\tau$: $\omega_0^2A=-\frac{\alpha a^2}{2}$, $\omega_0^2(1-4)B=-\frac{\alpha a^2}{2}$):
+\begin{equation}
+  x^{(2)}=-\frac{\alpha a^2}{2\omega_0^2}+\frac{\alpha a^2}{6\omega_0^2}\cos2\omega t .
+  \label{eq:28-x2}
+\end{equation}
+\textbf{3-tartib.} $\omega^{(1)}=0$ ni hisobga olib:
+$\omega_0^2(x_3''+x_3)=-2\omega_0\omega^{(2)}x_1''-2\alpha x_1x_2-\beta x_1^3$. Hadlarni ochamiz:
+\begin{align*}
+  -2\omega_0\omega^{(2)}x_1''&=2\omega_0\omega^{(2)}a\cos\tau,\\
+  -2\alpha x_1x_2&=\frac{\alpha^2a^3}{\omega_0^2}\cos\tau-\frac{\alpha^2a^3}{3\omega_0^2}\cos\tau\cos2\tau
+   =\Bigl(\frac{\alpha^2a^3}{\omega_0^2}-\frac{\alpha^2a^3}{6\omega_0^2}\Bigr)\cos\tau-\frac{\alpha^2a^3}{6\omega_0^2}\cos3\tau,\\
+  -\beta x_1^3&=-\frac{\beta a^3}{4}(3\cos\tau+\cos3\tau)
+\end{align*}
+($\cos^3\tau=\frac14(3\cos\tau+\cos3\tau)$). $\cos\tau$ koeffitsiyentini nolga tenglaymiz:
+\[
+  2\omega_0\omega^{(2)}a+\frac{5\alpha^2a^3}{6\omega_0^2}-\frac{3\beta a^3}{4}=0 .
+\]
+\end{ochib}
+
+Natija:
+\begin{equation}
+  \boxed{\ \omega=\omega_0+\Bigl(\frac{3\beta}{8\omega_0}-\frac{5\alpha^2}{12\omega_0^3}\Bigr)a^2\ }
+  \label{eq:28-omega}
+\end{equation}
+Uchinchi tartibli tuzatish ($\cos3\tau$ hadlardan; $-8\omega_0^2C=-\frac{\alpha^2a^3}{6\omega_0^2}-\frac{\beta a^3}{4}$):
+\begin{equation}
+  x^{(3)}=\frac{a^3}{16\omega_0^2}\Bigl(\frac{\alpha^2}{3\omega_0^2}+\frac\beta2\Bigr)\cos3\omega t .
+  \label{eq:28-x3}
+\end{equation}
+
+\begin{manosi}
+\begin{itemize}
+  \item Kubik had ($\alpha$) birinchi tartibda chastotani o'zgartirmaydi, lekin muvozanat holatini siljitadi:
+        $\avg x=-\frac{\alpha a^2}{2\omega_0^2}$. (Qattiq jismlarning issiqlikdan kengayishi aynan shu effekt:
+        atomlararo potensial asimmetrik, va tebranish amplitudasi ortishi bilan o'rtacha masofa o'zgaradi.)
+  \item $\alpha$ ham, $\beta$ ham chastotani amplituda kvadratiga proporsional o'zgartiradi. $\beta>0$ («qattiq»
+        prujina) chastotani oshiradi; kubik had esa \emph{har doim} kamaytiradi ($-\alpha^2$).
+  \item Endi tebranish chastotasi amplitudaga bog'liq --- izoxronlik buziladi. Bu §29 dagi nochiziqli rezonansning sababi.
+\end{itemize}
+\end{manosi}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Mayatnik chastotasining amplitudaga bog'liqligini \eqref{eq:28-omega} dan toping va §11 dagi natija bilan solishtiring.
+\end{masala}
+\begin{yechim}
+$\ddot\varphi+\omega_0^2\sin\varphi=0$, $\sin\varphi\approx\varphi-\frac{\varphi^3}{6}$:
+$\ddot\varphi+\omega_0^2\varphi=\frac{\omega_0^2}{6}\varphi^3$. Demak, $\alpha=0$, $\beta=-\frac{\omega_0^2}{6}$:
+\[
+  \omega=\omega_0\Bigl(1-\frac{\varphi_0^2}{16}\Bigr).
+\]
+Davr $T=\frac{2\pi}{\omega}\approx\frac{2\pi}{\omega_0}\bigl(1+\frac{\varphi_0^2}{16}\bigr)$ --- §11 dagi 1-masala natijasi bilan aynan mos.
+\end{yechim}
+
+\begin{masala}
+Ikki erkinlik darajali sistema $L=\frac12(\dot x^2+\dot y^2)-\frac12(\omega_1^2x^2+\omega_2^2y^2)-\alpha x^2y$. Ikkinchi
+yaqinlashishda qanday chastotalar paydo bo'ladi?
+\end{masala}
+\begin{yechim}
+Tenglamalar: $\ddot x+\omega_1^2x=-2\alpha xy$, $\ddot y+\omega_2^2y=-\alpha x^2$. Birinchi yaqinlashish
+$x=a\cos\omega_1t$, $y=b\cos\omega_2t$. O'ng tomonlar:
+$-2\alpha ab\cos\omega_1t\cos\omega_2t=-\alpha ab[\cos(\omega_1+\omega_2)t+\cos(\omega_1-\omega_2)t]$ va
+$-\alpha a^2\cos^2\omega_1t=-\frac{\alpha a^2}{2}(1+\cos2\omega_1t)$. Demak, $x^{(2)}$ da $\omega_1\pm\omega_2$, $y^{(2)}$ da $0$ va $2\omega_1$:
+\[
+  x^{(2)}=-\frac{\alpha ab\cos(\omega_1+\omega_2)t}{\omega_1^2-(\omega_1+\omega_2)^2}-\frac{\alpha ab\cos(\omega_1-\omega_2)t}{\omega_1^2-(\omega_1-\omega_2)^2},\quad
+  y^{(2)}=-\frac{\alpha a^2}{2\omega_2^2}-\frac{\alpha a^2\cos2\omega_1t}{2(\omega_2^2-4\omega_1^2)} .
+\]
+$\omega_2\approx2\omega_1$ bo'lsa, maxrajlar kichik --- \emph{ichki rezonans}: energiya modalar orasida kuchli almashadi
+(masalan, CO$_2$ dagi Fermi rezonansi, §24 mashqiga qarang).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Ikkinchi yaqinlashish: kombinatsion chastotalar $\omega_\alpha\pm\omega_\beta$, $2\omega_\alpha$, siljish.
+  \item $\ddot x+\omega_0^2x=-\alpha x^2-\beta x^3$:
+        $x^{(2)}=-\frac{\alpha a^2}{2\omega_0^2}+\frac{\alpha a^2}{6\omega_0^2}\cos2\omega t$,
+        $\omega=\omega_0+\bigl(\frac{3\beta}{8\omega_0}-\frac{5\alpha^2}{12\omega_0^3}\bigr)a^2$.
+\end{itemize}
+\end{xulosa}

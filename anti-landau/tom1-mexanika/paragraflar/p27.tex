@@ -1,0 +1,225 @@
+% =====================================================================
+\section{Parametrik rezonans}
+\asl{§27. Параметрический резонанс}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Sistemaning \emph{parametrlari} (massa, bikirlik) davriy o'zgarsa, muvozanat holati beqaror bo'lishi mumkin ---
+        tebranishlar eksponensial o'sadi. Bu \emph{parametrik rezonans}.
+  \item Floke teoremasi: $x(t+T)=\mu x(t)$, $\mu_1\mu_2=1$.
+  \item Asosiy rezonans $\gamma\approx2\omega_0$: beqarorlik sohasi $|\varepsilon|<h\omega_0/2$, o'sish tezligi
+        $s=\frac12\sqrt{(h\omega_0/2)^2-\varepsilon^2}$.
+  \item Ishqalanish bilan: chegaraviy amplituda $h>4\lambda/\omega_0$. Yuqori rezonanslar $\gamma\approx2\omega_0/n$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Masalaning qo'yilishi}
+
+Tashqi ta'sir ikki xil bo'lishi mumkin. §22 da u \emph{kuch} sifatida qatnashdi: tenglamaning o'ng tomonida, $x$ ga bog'liq
+bo'lmagan had. Endi boshqa holatni qaraymiz: tashqi ta'sir sistemaning \emph{parametrlarini} o'zgartiradi.
+Masalan, mayatnikning osilish nuqtasi vertikal tebranadi (§5, 3c-masala): effektiv og'irlik $g+a\gamma^2\cos\gamma t$ davriy
+o'zgaradi. Yoki arg'imchoqdagi bola: o'tirib-turib, u massa markazining holatini (effektiv uzunlikni) o'zgartiradi.
+
+Massa va bikirlik vaqtga bog'liq bo'lsin: $L=\frac12\bigl(m(t)\dot x^2-k(t)x^2\bigr)$. Tenglama
+$\frac{\dd}{\dd t}(m\dot x)+kx=0$. Yangi vaqt $\dd\tau=\dd t/m(t)$ kiritsak, u
+$\frac{\dd^2x}{\dd\tau^2}+mk\,x=0$ ko'rinishiga keladi. Shuning uchun umumiylikni cheklamasdan, quyidagi tenglamani qaraymiz:
+\begin{equation}
+  \ddot x+\omega^2(t)\,x=0,\qquad \omega(t+T)=\omega(t),\quad T=\frac{2\pi}{\gamma}.
+  \label{eq:27-tenglama}
+\end{equation}
+Bu --- \textbf{Xill tenglamasi}; $\omega^2(t)=\omega_0^2(1+h\cos\gamma t)$ bo'lsa --- \textbf{Matye tenglamasi}.
+
+\subsection{Floke teoremasi}
+
+\begin{ochib}[davriy koeffitsiyentli tenglama yechimlarining tuzilishi]
+\textbf{1.} \eqref{eq:27-tenglama} $t\to t+T$ almashtirishda o'zgarmaydi. Demak, agar $x(t)$ yechim bo'lsa, $x(t+T)$ ham yechim.
+
+\textbf{2.} Ikki chiziqli erkli yechim $x_1,x_2$ ni olaylik. $x_1(t+T)$ va $x_2(t+T)$ ham yechimlar, demak ular $x_1,x_2$ ning
+chiziqli kombinatsiyalari:
+$x_i(t+T)=\sum_ka_{ik}x_k(t)$. Bazisni shunday tanlash mumkinki, $a_{ik}$ matritsa diagonal bo'lsin (uning xos vektorlarini
+olish orqali):
+\begin{equation}
+  x_1(t+T)=\mu_1x_1(t),\qquad x_2(t+T)=\mu_2x_2(t).
+  \label{eq:27-floke}
+\end{equation}
+\textbf{3.} Bunday yechimlar umumiy ko'rinishi:
+\begin{equation}
+  x_1=\mu_1^{t/T}\Pi_1(t),\qquad x_2=\mu_2^{t/T}\Pi_2(t),
+  \label{eq:27-Pi}
+\end{equation}
+$\Pi_{1,2}$ --- $T$ davrli funksiyalar (tekshiring: $\mu^{(t+T)/T}\Pi(t+T)=\mu\cdot\mu^{t/T}\Pi(t)$).
+
+\textbf{4.} $\mu_1\mu_2=1$. Isbot: Vronskian $W=x_1\dot x_2-x_2\dot x_1$ uchun $\dot W=x_1\ddot x_2-x_2\ddot x_1=-\omega^2(x_1x_2-x_2x_1)=0$.
+Demak, $W(t+T)=W(t)$. Boshqa tomondan, \eqref{eq:27-floke} dan $W(t+T)=\mu_1\mu_2W(t)$. Demak, $\mu_1\mu_2=1$.
+
+\textbf{5.} \eqref{eq:27-tenglama} koeffitsiyentlari haqiqiy. Agar $x(t)$ yechim bo'lsa, $x^*(t)$ ham; demak, $\mu$ ning
+kompleks qo'shmasi ham multiplikator. Ikki imkoniyat:
+\begin{itemize}
+  \item $\mu_2=\mu_1^*$ va $\mu_1\mu_1^*=1$, ya'ni $|\mu_{1,2}|=1$: yechimlar chegaralangan --- \textbf{barqaror}.
+  \item $\mu_1$, $\mu_2$ haqiqiy va $\mu_2=1/\mu_1$: agar $|\mu_1|>1$ bo'lsa, $x_1$ vaqt bilan eksponensial o'sadi ---
+        \textbf{beqaror}: \emph{parametrik rezonans}.
+\end{itemize}
+\end{ochib}
+
+\subsection{Asosiy rezonans: $\gamma\approx2\omega_0$}
+
+Endi $\omega^2(t)=\omega_0^2(1+h\cos\gamma t)$, $h\ll1$ («modulyatsiya chuqurligi»). Tajriba va hisob ko'rsatadiki,
+eng kuchli rezonans $\gamma\approx2\omega_0$ da --- parametr xususiy chastotadan \emph{ikki baravar} tez o'zgarganda.
+(Arg'imchoqda bola har yarim tebranishda bir marta o'tiradi va bir marta turadi.)
+
+$\gamma=2\omega_0+\varepsilon$, $|\varepsilon|\ll\omega_0$. Yechimni sekin o'zgaruvchi koeffitsiyentlar bilan izlaymiz:
+\begin{equation}
+  x=a(t)\cos\Bigl(\omega_0+\frac\varepsilon2\Bigr)t+b(t)\sin\Bigl(\omega_0+\frac\varepsilon2\Bigr)t .
+  \label{eq:27-ansatz}
+\end{equation}
+
+\begin{ochib}[qisqartirilgan tenglamalarni keltirib chiqarish]
+Belgilaymiz: $\omega_1=\omega_0+\varepsilon/2$ (demak $\gamma=2\omega_1$), $C=\cos\omega_1t$, $S=\sin\omega_1t$.
+
+\textbf{1. Tartiblarni baholash.} $a,b$ sekin o'zgaradi: $\dot a\sim sa$, bunda $s\sim h\omega_0\sim\varepsilon$ --- birinchi tartibli kichik.
+Shuning uchun $\ddot a$, $\varepsilon\dot a$, $h\dot a$ --- ikkinchi tartibli, tashlaymiz.
+
+\textbf{2. Hosilalar.} $\ddot x\approx(2\omega_1\dot b-\omega_1^2a)C+(-2\omega_1\dot a-\omega_1^2b)S$.
+
+\textbf{3. Parametrik had.} $\omega_0^2h\cos2\omega_1t\cdot(aC+bS)$. Ko'paytmalarni yoyamiz:
+\[
+  \cos2\omega_1t\cos\omega_1t=\tfrac12(\cos\omega_1t+\cos3\omega_1t),\qquad
+  \cos2\omega_1t\sin\omega_1t=\tfrac12(\sin3\omega_1t-\sin\omega_1t).
+\]
+$3\omega_1$ chastotali hadlar rezonanssiz --- ular faqat kichik qo'shimcha tebranish beradi, tashlaymiz. Qoladi:
+$\frac{h\omega_0^2}{2}(aC-bS)$.
+
+\textbf{4. Yig'ish.} $\omega_0^2-\omega_1^2\approx-\omega_0\varepsilon$; $C$ va $S$ oldidagi koeffitsiyentlarni nolga tenglaymiz
+(ular mustaqil funksiyalar):
+\begin{align*}
+  C:&\quad 2\omega_0\dot b-\omega_0\varepsilon a+\tfrac12h\omega_0^2a=0\ \Rightarrow\ \dot b=\Bigl(\frac\varepsilon2-\frac{h\omega_0}{4}\Bigr)a,\\
+  S:&\quad -2\omega_0\dot a-\omega_0\varepsilon b-\tfrac12h\omega_0^2b=0\ \Rightarrow\ \dot a=-\Bigl(\frac\varepsilon2+\frac{h\omega_0}{4}\Bigr)b .
+\end{align*}
+\textbf{5. Yechim.} $a,b\propto\e^{st}$: $sa=-\bigl(\frac\varepsilon2+\frac{h\omega_0}4\bigr)b$, $sb=\bigl(\frac\varepsilon2-\frac{h\omega_0}4\bigr)a$.
+Ko'paytirsak: $s^2=\bigl(\frac{h\omega_0}{4}\bigr)^2-\frac{\varepsilon^2}{4}$.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ s^2=\frac14\left[\Bigl(\frac{h\omega_0}{2}\Bigr)^2-\varepsilon^2\right]\ }
+  \label{eq:27-s}
+\end{equation}
+Agar $s$ haqiqiy ($s^2>0$) bo'lsa, $\e^{st}$ o'sadi --- \textbf{parametrik rezonans}. Beqarorlik sohasi:
+\begin{equation}
+  -\frac{h\omega_0}{2}<\varepsilon<\frac{h\omega_0}{2}.
+  \label{eq:27-soha}
+\end{equation}
+Soha kengligi $h$ ga proporsional; markazda ($\varepsilon=0$) o'sish tezligi eng katta: $s=h\omega_0/4$.
+
+\begin{manosi}
+Oddiy rezonansdan (§22) farqi: (1) amplituda \emph{eksponensial} o'sadi (chiziqli emas); (2) agar boshida $x=0$, $\dot x=0$
+bo'lsa, hech narsa bo'lmaydi --- parametrik rezonans uchun dastlabki kichik tebranish kerak (u har doim bor: shovqin);
+(3) rezonans aniq chastotada emas, balki chekli \emph{chastotalar oralig'ida}.
+\end{manosi}
+
+\subsection{Ishqalanish ta'siri}
+
+Ishqalanish bo'lsa, tenglama $\ddot x+2\lambda\dot x+\omega_0^2(1+h\cos\gamma t)x=0$. $x=\e^{-\lambda t}y$ almashtirish
+$\lambda^2$ aniqligida $y$ uchun ishqalanishsiz tenglamani beradi. Demak, yechim $\e^{(s-\lambda)t}$ kabi o'zgaradi,
+va beqarorlik sharti $s>\lambda$:
+\begin{equation}
+  \Bigl(\frac{h\omega_0}{2}\Bigr)^2-\varepsilon^2>4\lambda^2,\qquad
+  -\sqrt{\Bigl(\frac{h\omega_0}{2}\Bigr)^2-4\lambda^2}<\varepsilon<\sqrt{\Bigl(\frac{h\omega_0}{2}\Bigr)^2-4\lambda^2}.
+  \label{eq:27-ishq}
+\end{equation}
+Muhim natija: parametrik rezonans faqat modulyatsiya chuqurligi \emph{chegaraviy qiymatdan} katta bo'lganda yuzaga keladi:
+\begin{equation}
+  h>h_k=\frac{4\lambda}{\omega_0}.
+  \label{eq:27-hk}
+\end{equation}
+
+\begin{center}
+\begin{tikzpicture}[x=4cm,y=5cm]
+  \fill[bobrang!25] (2,0) -- (1.6,0.8) -- (2.4,0.8) -- cycle;
+  \draw[bobrang,thick] (1.6,0.8) -- (2,0) -- (2.4,0.8);
+  \fill[ochrang!35] plot[domain=0:0.8,samples=40] ({1-5*\x*\x/24},\x) -- plot[domain=0.8:0,samples=40] ({1+\x*\x/24},\x) -- cycle;
+  \draw[ochrang,thick] plot[domain=0:0.8,samples=40] ({1-5*\x*\x/24},\x);
+  \draw[ochrang,thick] plot[domain=0:0.8,samples=40] ({1+\x*\x/24},\x);
+  \draw[-{Stealth}] (0.5,0) -- (2.7,0) node[right] {$\gamma/\omega_0$};
+  \draw[-{Stealth}] (0.5,0) -- (0.5,0.9) node[above] {$h$};
+  \foreach \t in {1,2} \draw (\t,0) -- (\t,-0.02) node[below] {\small$\t$};
+  \node[font=\small,bobrang!70!black] at (2,0.62) {$n=1$};
+  \node[font=\small,ochrang!70!black] at (0.97,0.86) {$n=2$};
+  \node[font=\small] at (1.5,0.35) {barqaror};
+\end{tikzpicture}
+\captionof{figure}{Matye tenglamasining beqarorlik sohalari («tillar») $(\gamma,h)$ tekisligida, ishqalanishsiz (sxematik).
+Asosiy soha ($n=1$) kengligi $\propto h$, ikkinchisi ($n=2$) $\propto h^2$; bo'yalgan sohalarda muvozanat beqaror.}
+\end{center}
+
+\subsection{Yuqori rezonanslar}
+
+Parametrik rezonans $\gamma\approx\frac{2\omega_0}{n}$, $n=1,2,3,\dots$ chastotalarda ham yuz beradi. Lekin beqarorlik soha
+kengligi $h^n$ kabi tez kamayadi, va chegaraviy ishqalanish shartlari ancha qattiqroq. Shuning uchun amalda asosan $n=1$
+muhim. $n=2$ hol quyidagi masalada to'liq hisoblangan.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+$\gamma=\omega_0+\varepsilon$ ($n=2$) rezonans uchun beqarorlik soha chegaralarini $h^2$ aniqligida toping.
+\end{masala}
+\begin{yechim}
+\emph{G'oya.} Beqarorlik soha chegarasida $s=0$, ya'ni $\mu=\pm1$: davriy yechim mavjud. $n=2$ da yechim davri
+$2\pi/\gamma$ ($\mu=+1$). Shuning uchun chegaralarni $\gamma$ chastotali davriy yechimlar mavjudlik sharti sifatida topamiz.
+Bunday yechimga $\gamma$ ning garmonikalari kiradi; $h$ kichik bo'lgani uchun asosiy had $\cos\gamma t$ yoki $\sin\gamma t$,
+qolganlari $h$ tartibli.
+
+\emph{Juft yechim:} $x=a\cos\gamma t+c+a_2\cos2\gamma t$ ($c,a_2\sim ha$). Tenglamaga qo'yamiz va
+$\cos\gamma t\cos\gamma t=\frac12(1+\cos2\gamma t)$, $\cos\gamma t\cos2\gamma t=\frac12(\cos\gamma t+\cos3\gamma t)$ dan foydalanamiz:
+\begin{align*}
+  \text{ozod had:}&\quad \omega_0^2c+\tfrac12h\omega_0^2a=0\ \Rightarrow\ c=-\tfrac h2a,\\
+  \cos2\gamma t:&\quad (\omega_0^2-4\gamma^2)a_2+\tfrac12h\omega_0^2a=0\ \Rightarrow\ a_2=\tfrac{h}{6}a\quad(\gamma\approx\omega_0),\\
+  \cos\gamma t:&\quad (\omega_0^2-\gamma^2)a+h\omega_0^2\bigl(c+\tfrac12a_2\bigr)=0 .
+\end{align*}
+Oxirgisiga qo'yamiz: $\omega_0^2-\gamma^2=h^2\omega_0^2\bigl(\frac12-\frac1{12}\bigr)=\frac5{12}h^2\omega_0^2$. $\omega_0^2-\gamma^2\approx-2\omega_0\varepsilon$:
+\[
+  \varepsilon_1=-\frac{5}{24}h^2\omega_0 .
+\]
+\emph{Toq yechim:} $x=b\sin\gamma t+b_2\sin2\gamma t$ (ozod had yo'q: $\cos\gamma t\sin\gamma t=\frac12\sin2\gamma t$).
+$\sin2\gamma t$: $b_2=\frac h6b$; $\sin\gamma t$: $(\omega_0^2-\gamma^2)b+\frac12h\omega_0^2b_2=0$, ya'ni
+$\omega_0^2-\gamma^2=-\frac{h^2\omega_0^2}{12}$:
+\[
+  \varepsilon_2=\frac{1}{24}h^2\omega_0 .
+\]
+\emph{Javob:} $-\frac{5}{24}h^2\omega_0<\varepsilon<\frac{1}{24}h^2\omega_0$. Soha kengligi $\frac14h^2\omega_0$ --- $h^2$ ga proporsional.
+\end{yechim}
+
+\begin{masala}
+Osilish nuqtasi vertikal yo'nalishda $a\cos\gamma t$ qonun bilan tebranadigan mayatnikda parametrik rezonans shartlarini toping.
+\end{masala}
+\begin{yechim}
+§5, 3(c)-masala: $L=\frac12ml^2\dot\varphi^2+ml(g+a\gamma^2\cos\gamma t)\cos\varphi$. Kichik $\varphi$ da tenglama
+\[
+  \ddot\varphi+\frac gl\Bigl(1+\frac{a\gamma^2}{g}\cos\gamma t\Bigr)\varphi=0 .
+\]
+Matye tenglamasi: $\omega_0^2=g/l$, $h=a\gamma^2/g$. Asosiy rezonansda $\gamma\approx2\omega_0$, $h\approx4a\omega_0^2/g=4a/l$.
+\eqref{eq:27-soha}:
+\[
+  |\gamma-2\omega_0|<\frac{h\omega_0}{2}=\frac{2a}{l}\sqrt{\frac gl} .
+\]
+Masalan, $l=1$~m, $a=1$~sm: $h=0{,}04$, soha nisbiy kengligi $\pm1\%$. Ishqalanish bilan \eqref{eq:27-hk}:
+$a/l>\lambda/\omega_0$.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\ddot x+\omega^2(t)x=0$, $\omega(t)$ davriy: $x(t+T)=\mu x(t)$, $\mu_1\mu_2=1$.
+  \item $\omega^2=\omega_0^2(1+h\cos\gamma t)$, $\gamma=2\omega_0+\varepsilon$: $s^2=\frac14[(h\omega_0/2)^2-\varepsilon^2]$.
+  \item Ishqalanish bilan: $h>4\lambda/\omega_0$. $n=2$: $-\frac5{24}h^2\omega_0<\varepsilon<\frac1{24}h^2\omega_0$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Arg'imchoqni «tebratish»ni parametrik rezonans nuqtai nazaridan tushuntiring. Nima uchun bola har bir tebranishda
+      \emph{ikki} marta o'tirib-turishi kerak?
+\item Kristall ichida harakatlanuvchi elektron uchun davriy potensial (Xill tenglamasi) va energetik zonalar orasida qanday
+      o'xshashlik bor? (Ishora: beqarorlik sohalari --- taqiqlangan zonalar.)
+\end{enumerate}
+\end{mashq}

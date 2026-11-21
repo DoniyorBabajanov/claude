@@ -1,0 +1,184 @@
+% =====================================================================
+\section{Molekulalarning tebranishlari}
+\asl{§24. Колебания молекул}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $N$ atomli molekulaning $3N$ erkinlik darajasidan $3N-6$ tasi (chiziqli molekulada $3N-5$) tebranma.
+  \item Ilgarilanma va aylanma harakatlarni chiqarib tashlash shartlari.
+  \item Simmetriya yordamida normal tebranishlarni topish.
+  \item Masalalar: chiziqli $ABA$ (masalan, CO$_2$) va uchburchak $ABA$ (masalan, H$_2$O) molekulalari.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Tebranma erkinlik darajalari}
+
+$N$ atomli molekula --- $3N$ erkinlik darajali sistema. Lekin ulardan ba'zilari tebranishga mos kelmaydi:
+\begin{itemize}
+  \item 3 tasi --- molekulaning butunligicha \emph{ilgarilanma} harakati (inersiya markazining harakati);
+  \item 3 tasi --- butunligicha \emph{aylanishi} (chiziqli molekula uchun 2 tasi: o'z o'qi atrofida aylanish
+        ma'noga ega emas, chunki atomlar o'qda yotadi).
+\end{itemize}
+Bu harakatlarga xarakteristik tenglamaning \emph{nol} chastotalari mos keladi (§23). Qolgani tebranma:
+\begin{equation}
+  s_{\text{teb}}=3N-6\quad(\text{chiziqli molekula uchun }3N-5).
+  \label{eq:24-steb}
+\end{equation}
+Masalan: ikki atomli molekula --- 1 tebranish; CO$_2$ (chiziqli, $N=3$) --- 4; H$_2$O (uchburchak) --- 3.
+
+\subsection{Ilgarilanma va aylanma harakatni chiqarib tashlash}
+
+Atomlarning muvozanat holatlari $\vb r_{a0}$, siljishlari $\vb u_a=\vb r_a-\vb r_{a0}$. Tebranishlarni ajratish uchun
+siljishlarga shartlar qo'yamiz:
+
+\textbf{1. Inersiya markazi qo'zg'almas:}
+\begin{equation}
+  \sum_am_a\vb u_a=0 .
+  \label{eq:24-im}
+\end{equation}
+
+\textbf{2. Impuls momenti nol} (aylanish yo'q). $\vb M=\sum m_a\vb r_a\times\dot{\vb u}_a$; birinchi tartibda
+$\vb r_a\approx\vb r_{a0}$, va $\sum m_a\vb r_{a0}\times\dot{\vb u}_a=\frac{\dd}{\dd t}\sum m_a\vb r_{a0}\times\vb u_a=0$.
+Shuning uchun
+\begin{equation}
+  \sum_am_a\,\vb r_{a0}\times\vb u_a=0 .
+  \label{eq:24-moment}
+\end{equation}
+
+\begin{ochib}[nima uchun bu shartlar normal tebranishlar uchun avtomatik bajariladi]
+Landau aytadi: shartlar normal tebranishlar uchun «o'z-o'zidan» bajariladi. Sababi --- §23 dagi ortogonallik.
+Ilgarilanma siljish $\vb u_a=\vb e$ (barcha atomlar uchun bir xil) va aylanish $\vb u_a=\delta\boldsymbol\varphi\times\vb r_{a0}$ ---
+nol chastotali modalar. Nol bo'lmagan chastotali har qanday moda ular bilan $m$-ortogonal:
+$\sum m_a\vb u_a\cdot\vb e=0$ barcha $\vb e$ uchun --- bu \eqref{eq:24-im};
+$\sum m_a\vb u_a\cdot(\delta\boldsymbol\varphi\times\vb r_{a0})=\delta\boldsymbol\varphi\cdot\sum m_a\vb r_{a0}\times\vb u_a=0$ --- bu \eqref{eq:24-moment}.
+Amalda esa bu shartlarni oldindan qo'yib, nol chastotalarni yo'qotib, masalani soddalashtiramiz.
+\end{ochib}
+
+\subsection{Simmetriyadan foydalanish}
+
+Molekulalar odatda simmetrik. Simmetriya operatsiyalari (burilishlar, ko'zguda aks ettirishlar) muvozanat
+konfiguratsiyasini o'z-o'ziga o'tkazadi va Lagranj funksiyasini o'zgartirmaydi. Shuning uchun normal tebranishlar
+simmetriya operatsiyalariga nisbatan aniq xossalarga ega: masalan, ko'zgu tekisligiga nisbatan simmetrik yoki
+antisimmetrik. Bu masalani kichik bloklarga ajratadi. To'liq nazariya --- guruhlar nazariyasi (III tom, XII bob).
+Bu yerda biz simmetriyadan oddiy «fizik» tarzda foydalanamiz.
+
+\paragraph{Potensial energiya.} Molekula potensial energiyasini atomlar orasidagi masofalar va
+valent burchaklarining o'zgarishlari orqali yozish qulay. Masalan, $ABA$ molekula uchun:
+\begin{equation}
+  U=\frac{k_1}{2}\bigl(\delta l_1^2+\delta l_2^2\bigr)+\frac{k_2}{2}\,l^2\delta^2,
+  \label{eq:24-U}
+\end{equation}
+bunda $\delta l_{1,2}$ --- $A$--$B$ bog'larining uzayishi, $\delta$ --- $ABA$ burchagining o'zgarishi, $l$ --- bog' uzunligi.
+($l^2$ ko'paytuvchi $k_2$ ni $k_1$ bilan bir xil o'lchamlikka keltirish uchun.)
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}[chiziqli simmetrik $ABA$ molekula]
+Chiziqli simmetrik $ABA$ molekulaning (masalan, CO$_2$) tebranish chastotalarini \eqref{eq:24-U} potensial bilan toping.
+\end{masala}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.1]
+  \foreach \x/\n/\c in {-2/A/bobrang,0/B/ochrang,2/A/bobrang}{\fill[\c] (\x,0) circle (6pt); \node[white,font=\scriptsize\bfseries] at (\x,0) {\n};}
+  \draw[thick] (-1.75,0) -- (-0.25,0); \draw[thick] (0.25,0) -- (1.75,0);
+  \node at (-1,0.25) {\small$l$}; \node at (1,0.25) {\small$l$};
+  \node[font=\small] at (0,-0.75) {simmetrik: $\leftarrow A\quad B\quad A\rightarrow$};
+  \node[font=\small] at (0,-1.2) {antisimmetrik: $\rightarrow A\ \leftarrow B\ \ A\rightarrow$};
+  \node[font=\small] at (0,-1.65) {egilish: $A\!\uparrow\ \ B\!\downarrow\ \ A\!\uparrow$ (ikki karrali)};
+\end{tikzpicture}
+\captionof{figure}{Chiziqli $ABA$ molekulaning uch turdagi normal tebranishi.}
+\end{center}
+
+\begin{yechim}
+Molekula $x$ o'qi bo'ylab: $A_1$ ($x=-l$), $B$ ($x=0$), $A_2$ ($x=+l$). Bo'ylama siljishlar $x_1,x_2,x_3$,
+ko'ndalang --- $y_1,y_2,y_3$ (va $z$ lar --- $y$ ga o'xshash).
+
+\textbf{Bo'ylama tebranishlar.} $\delta l_1=x_2-x_1$, $\delta l_2=x_3-x_2$ (burchak birinchi tartibda o'zgarmaydi).
+Inersiya markazi sharti: $m_A(x_1+x_3)+m_Bx_2=0$. Yangi koordinatalar:
+\[
+  Q_s=x_1-x_3\ (\text{simmetrik: }A\text{ lar qarama-qarshi}),\qquad Q_a=x_1+x_3,\ \ x_2=-\frac{m_A}{m_B}Q_a .
+\]
+$x_{1,3}=\frac{Q_a\pm Q_s}{2}$. Hisoblaymiz:
+\[
+  \delta l_{1,2}=-\frac{Q_s}{2}\mp\frac{Q_a}{2}\Bigl(1+\frac{2m_A}{m_B}\Bigr),\qquad
+  U=\frac{k_1}{4}Q_s^2+\frac{k_1\mu^2}{4m_B^2}Q_a^2,
+\]
+bunda $\mu=2m_A+m_B$ (molekula massasi). Kinetik energiya:
+\[
+  T=\frac{m_A}{2}(\dot x_1^2+\dot x_3^2)+\frac{m_B}{2}\dot x_2^2=\frac{m_A}{4}\dot Q_s^2+\frac{m_A\mu}{4m_B}\dot Q_a^2 .
+\]
+(Tekshirish: $\dot x_1^2+\dot x_3^2=\frac12(\dot Q_a^2+\dot Q_s^2)$; $\frac{m_B}{2}\frac{m_A^2}{m_B^2}\dot Q_a^2+\frac{m_A}{4}\dot Q_a^2=\frac{m_A(m_B+2m_A)}{4m_B}\dot Q_a^2$.)
+Aralash hadlar yo'q --- $Q_s,Q_a$ normal koordinatalar:
+\[
+  \omega_s^2=\frac{k_1}{m_A},\qquad \omega_a^2=\frac{k_1\mu}{m_Am_B}.
+\]
+Simmetrik tebranishda $B$ qo'zg'almaydi, $A$ lar unga nisbatan simmetrik tebranadi; antisimmetrik tebranishda $A$ lar
+bir tomonga, $B$ qarama-qarshi tomonga.
+
+\textbf{Ko'ndalang (egilish) tebranishlari.} Shartlar: inersiya markazi $m_A(y_1+y_3)+m_By_2=0$; aylanish yo'q
+\eqref{eq:24-moment}: $m_A(-l)y_1+m_A(l)y_3=0$, ya'ni $y_1=y_3$. Demak, $y_1=y_3=-\frac{m_B}{2m_A}y_2$.
+Burchakning $\pi$ dan chetlanishi: $\delta=\frac{(y_1-y_2)+(y_3-y_2)}{l}=-\frac{\mu}{m_Al}y_2$.
+\[
+  U=\frac{k_2l^2}{2}\delta^2=\frac{k_2\mu^2}{2m_A^2}y_2^2,\qquad
+  T=m_A\dot y_1^2+\frac{m_B}{2}\dot y_2^2=\frac{m_B\mu}{4m_A}\dot y_2^2 .
+\]
+\[
+  \omega_e^2=\frac{2k_2\mu}{m_Am_B}.
+\]
+$y$ va $z$ yo'nalishlardagi egilishlar bir xil chastotaga ega --- \textbf{ikki karrali aynigan} chastota (molekula o'qi
+atrofidagi simmetriya natijasi). Jami: $\omega_s,\omega_a,\omega_e,\omega_e$ --- 4 ta tebranish, \eqref{eq:24-steb} ga mos.
+\end{yechim}
+
+\begin{masala}[uchburchak $ABA$ molekula]
+Xuddi shu, lekin molekula teng yonli uchburchak shaklida: $B$ uchda, $ABA$ burchagi $2\alpha$ (masalan, H$_2$O).
+\end{masala}
+\begin{yechim}
+$B$ koordinata boshida, $A$ lar $(\mp l\sin\alpha,\ -l\cos\alpha)$ nuqtalarda. Molekula tekisligidagi
+$3\cdot2-3=3$ tebranish (tekislik tashqarisidagi siljishlar aylanish va ilgarilanmaga ketadi).
+Bog' yo'nalishi birlik vektori $\vb e_1=(-\sin\alpha,-\cos\alpha)$ (B dan $A_1$ ga).
+
+\textbf{Antisimmetrik tebranish} (simmetriya o'qi $y$ ga nisbatan): $\vb u_{A_1}=(x,y)$, $\vb u_{A_2}=(x,-y)$, $\vb u_B=(x_B,0)$.
+Inersiya markazi: $x_B=-\frac{2m_A}{m_B}x$. Aylanish yo'q \eqref{eq:24-moment}:
+$m_A[(-l\sin\alpha)y-(-l\cos\alpha)x]+m_A[(l\sin\alpha)(-y)-(-l\cos\alpha)x]=0$, ya'ni $y=x\cot\alpha$.
+Bu tebranishda burchak birinchi tartibda o'zgarmaydi (simmetriya: burchak juft kattalik, siljish toq), $\delta l_2=-\delta l_1$:
+\[
+  \delta l_1=(\vb u_{A_1}-\vb u_B)\cdot\vb e_1=-\frac{x}{\sin\alpha}\Bigl(1+\frac{2m_A}{m_B}\sin^2\alpha\Bigr).
+\]
+$U=k_1\delta l_1^2$, $T=m_A(\dot x^2+\dot y^2)+\frac{m_B}{2}\dot x_B^2=\frac{m_A\dot x^2}{\sin^2\alpha}\Bigl(1+\frac{2m_A}{m_B}\sin^2\alpha\Bigr)$.
+\[
+  \omega_a^2=\frac{k_1}{m_A}\Bigl(1+\frac{2m_A}{m_B}\sin^2\alpha\Bigr).
+\]
+\textbf{Simmetrik tebranishlar:} $\vb u_{A_1}=(-x,y)$, $\vb u_{A_2}=(x,y)$, $\vb u_B=(0,y_B)$, $y_B=-\frac{2m_A}{m_B}y$.
+$Y\equiv y-y_B=y\frac{\mu}{m_B}$ belgilaymiz. Hisob ko'rsatadiki,
+$\delta l_1=\delta l_2=x\sin\alpha-Y\cos\alpha$, burchak o'zgarishi $\delta=\frac2l(x\cos\alpha+Y\sin\alpha)$, va
+\[
+  U=k_1(x\sin\alpha-Y\cos\alpha)^2+2k_2(x\cos\alpha+Y\sin\alpha)^2,\qquad T=m_A\dot x^2+\frac{m_Am_B}{\mu}\dot Y^2 .
+\]
+Asriy tenglama (ikki o'zgaruvchi; hisob to'g'ridan-to'g'ri, lekin biroz uzun):
+\[
+  \omega^4-\omega^2\Bigl[\frac{k_1}{m_A}\Bigl(1+\frac{2m_A}{m_B}\cos^2\alpha\Bigr)+\frac{2k_2}{m_A}\Bigl(1+\frac{2m_A}{m_B}\sin^2\alpha\Bigr)\Bigr]
+  +\frac{2k_1k_2}{m_A^2}\Bigl(1+\frac{2m_A}{m_B}\Bigr)=0 .
+\]
+\emph{Tekshirish}: $\alpha=\pi/2$ (chiziqli molekula) da ildizlar $\omega^2=\frac{k_1}{m_A}$ va $\frac{2k_2\mu}{m_Am_B}$ ---
+1-masaladagi $\omega_s$ va $\omega_e$; antisimmetrik esa $\omega_a^2=\frac{k_1\mu}{m_Am_B}$ ga o'tadi. Mos keladi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Tebranma erkinlik darajalari: $3N-6$ ($3N-5$ chiziqli).
+  \item Shartlar: $\sum m_a\vb u_a=0$, $\sum m_a\vb r_{a0}\times\vb u_a=0$.
+  \item $ABA$ chiziqli: $\omega_s^2=\frac{k_1}{m_A}$, $\omega_a^2=\frac{k_1\mu}{m_Am_B}$, $\omega_e^2=\frac{2k_2\mu}{m_Am_B}$ (2 karrali).
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item CO$_2$ uchun $\omega_a/\omega_s=\sqrt{\mu/m_B}=\sqrt{44/12}\approx1{,}91$. Tajribada
+      $\nu_a\approx2349$~sm$^{-1}$, $\nu_s\approx1388$~sm$^{-1}$, nisbat $1{,}69$. Farq nimadan dalolat beradi?
+      (Ishora: \eqref{eq:24-U} da $\delta l_1\delta l_2$ aralash hadni ham hisobga olish kerak.)
+\item Ikki atomli molekula uchun $\omega^2=k/m$ ($m$ --- keltirilgan massa) ekanini ko'rsating.
+\end{enumerate}
+\end{mashq}

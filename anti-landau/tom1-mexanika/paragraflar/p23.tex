@@ -1,0 +1,242 @@
+% =====================================================================
+\section{Ko'p erkinlik darajali sistemalarning tebranishlari}
+\asl{§23. Колебания систем со многими степенями свободы}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $s$ erkinlik darajali sistema: $L=\frac12\sum(m_{ik}\dot x_i\dot x_k-k_{ik}x_ix_k)$.
+  \item \emph{Xarakteristik (asriy) tenglama} $\det|k_{ik}-\omega^2m_{ik}|=0$ va \emph{xususiy chastotalar}.
+  \item \emph{Normal koordinatalar}: sistema $s$ ta mustaqil ossillyatorga ajraladi.
+  \item Masalalar: bog'langan ossillyatorlar (tepkilar), qo'sh mayatnik.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Lagranj funksiyasi}
+
+Endi $s$ erkinlik darajali sistemaning barqaror muvozanat ($x_i=0$) atrofidagi kichik tebranishlarini qaraymiz.
+§21 dagi kabi yoyamiz:
+\begin{itemize}
+  \item Potensial energiya: $U=\frac12\sum_{i,k}k_{ik}x_ix_k$, $k_{ik}=\left.\frac{\partial^2U}{\partial x_i\partial x_k}\right|_0$.
+        Matritsa simmetrik ($k_{ik}=k_{ki}$, aralash hosilalar tengligi) va musbat aniqlangan (minimum).
+  \item Kinetik energiya: §5 dagi $T=\frac12\sum a_{ik}(q)\dot q_i\dot q_k$ da $a_{ik}$ ni muvozanatda olamiz:
+        $m_{ik}=a_{ik}(0)$. Simmetrik va musbat aniqlangan.
+\end{itemize}
+\begin{equation}
+  L=\frac12\sum_{i,k}\bigl(m_{ik}\dot x_i\dot x_k-k_{ik}x_ix_k\bigr).
+  \label{eq:23-L}
+\end{equation}
+
+\begin{ochib}[harakat tenglamalari]
+$x_l$ bo'yicha hosilalarni hisoblaymiz. Kvadratik formaning hosilasi:
+\[
+  \pdv{}{\dot x_l}\frac12\sum_{i,k}m_{ik}\dot x_i\dot x_k=\frac12\Bigl(\sum_km_{lk}\dot x_k+\sum_im_{il}\dot x_i\Bigr)=\sum_km_{lk}\dot x_k
+\]
+(simmetriya tufayli ikki yig'indi teng). Xuddi shunday $\partial U/\partial x_l=\sum_kk_{lk}x_k$. Lagranj tenglamalari:
+\begin{equation}
+  \sum_k\bigl(m_{ik}\ddot x_k+k_{ik}x_k\bigr)=0,\qquad i=1,\dots,s .
+  \label{eq:23-tenglama}
+\end{equation}
+Matritsa ko'rinishida: $\hat m\ddot{\vb x}+\hat k\vb x=0$.
+\end{ochib}
+
+\subsection{Xarakteristik tenglama}
+
+Yechimni barcha koordinatalar bir xil chastota bilan tebranadigan ko'rinishda izlaymiz:
+\begin{equation}
+  x_k=A_k\e^{\iu\omega t}.
+  \label{eq:23-ansatz}
+\end{equation}
+\eqref{eq:23-tenglama} ga qo'yib, $\e^{\iu\omega t}$ ga qisqartiramiz:
+\begin{equation}
+  \sum_k\bigl(-\omega^2m_{ik}+k_{ik}\bigr)A_k=0 .
+  \label{eq:23-algebraik}
+\end{equation}
+Bu --- $A_k$ larga nisbatan $s$ ta bir jinsli chiziqli tenglama. Noldan farqli yechim bo'lishi uchun determinant
+nolga teng bo'lishi kerak:
+\begin{equation}
+  \boxed{\ \det\bigl|k_{ik}-\omega^2m_{ik}\bigr|=0\ }
+  \label{eq:23-asriy}
+\end{equation}
+Bu --- $\omega^2$ ga nisbatan $s$-darajali tenglama (\textbf{xarakteristik} yoki \textbf{asriy} tenglama;
+nom samoviy mexanikadagi «asriy g'alayonlar»dan qolgan). Uning ildizlari $\omega_\alpha^2$, $\alpha=1,\dots,s$ ---
+sistemaning \textbf{xususiy chastotalari}.
+
+\begin{ochib}[$\omega_\alpha^2$ haqiqiy va musbat ekanining isboti]
+Landau: «Ildizlar haqiqiy va musbat». Isbotlaymiz.
+\eqref{eq:23-algebraik} ni $A_i^*$ (kompleks qo'shma) ga ko'paytirib, $i$ bo'yicha yig'amiz:
+\[
+  \omega^2\sum_{i,k}m_{ik}A_i^*A_k=\sum_{i,k}k_{ik}A_i^*A_k ,\qquad
+  \omega^2=\frac{\sum k_{ik}A_i^*A_k}{\sum m_{ik}A_i^*A_k}.
+\]
+\textbf{Haqiqiylik:} $S=\sum k_{ik}A_i^*A_k$ ning kompleks qo'shmasi
+$S^*=\sum k_{ik}A_iA_k^*=\sum k_{ki}A_kA_i^*=S$ ($k$ haqiqiy va simmetrik). Demak, surat va maxraj haqiqiy.
+\textbf{Musbatlik:} $A_k=a_k+\iu b_k$ deb yozsak, $\sum k_{ik}A_i^*A_k=\sum k_{ik}a_ia_k+\sum k_{ik}b_ib_k$
+(aralash hadlar simmetriya tufayli qisqaradi) --- ikki musbat aniqlangan formaning yig'indisi, musbat.
+Maxraj ham xuddi shunday. Demak, $\omega^2>0$.
+
+Fizik ma'nosi: agar $\omega^2<0$ yoki kompleks bo'lganida, $\e^{\iu\omega t}$ vaqt bilan eksponensial o'suvchi
+yechim bo'lar edi --- energiya saqlanishiga zid (energiya chegaralangan, chunki $T$ va $U$ musbat aniqlangan).
+\end{ochib}
+
+\subsection{Normal koordinatalar}
+
+Har bir $\omega_\alpha$ uchun \eqref{eq:23-algebraik} dan $A_k$ larni (o'zgarmas ko'paytuvchi aniqligida) topamiz:
+$A_k=\Delta_{k\alpha}C_\alpha$, bunda $\Delta_{k\alpha}$ --- determinantning minorlari (aniq sonlar), $C_\alpha$ ---
+ixtiyoriy kompleks o'zgarmas. Umumiy yechim --- barcha xususiy yechimlar yig'indisining haqiqiy qismi:
+\begin{equation}
+  x_k=\mathrm{Re}\sum_\alpha\Delta_{k\alpha}C_\alpha\e^{\iu\omega_\alpha t}\equiv\sum_\alpha\Delta_{k\alpha}\Theta_\alpha,\qquad
+  \Theta_\alpha=\mathrm{Re}\bigl\{C_\alpha\e^{\iu\omega_\alpha t}\bigr\}.
+  \label{eq:23-umumiy}
+\end{equation}
+Har bir $\Theta_\alpha$ faqat bitta chastota bilan tebranadi:
+\begin{equation}
+  \ddot\Theta_\alpha+\omega_\alpha^2\Theta_\alpha=0 .
+  \label{eq:23-normal}
+\end{equation}
+$\Theta_\alpha$ (yoki ularga proporsional $Q_\alpha$) --- \textbf{normal koordinatalar}, ularga mos tebranishlar ---
+\textbf{normal tebranishlar} (modalar). Sistemaning har qanday kichik tebranishi normal tebranishlarning ustma-ust
+tushishi (superpozitsiyasi).
+
+\begin{ochib}[normal koordinatalarda Lagranj funksiyasi diagonal]
+\eqref{eq:23-umumiy} ni $x_k$ dan $\Theta_\alpha$ ga o'tish (chiziqli almashtirish) deb qaraymiz. Bu almashtirishda
+$L$ qanday bo'ladi? Asosiy fakt --- turli chastotalarga mos amplituda vektorlari $m$-\emph{ortogonal}:
+\[
+  \sum_{i,k}m_{ik}\Delta_{i\alpha}\Delta_{k\beta}=0\quad(\alpha\ne\beta).
+\]
+\emph{Isbot.} \eqref{eq:23-algebraik} ni $\alpha$ uchun yozib, $\Delta_{i\beta}$ ga ko'paytirib yig'amiz; keyin
+$\alpha\leftrightarrow\beta$:
+\[
+  \omega_\alpha^2\sum m_{ik}\Delta_{i\beta}\Delta_{k\alpha}=\sum k_{ik}\Delta_{i\beta}\Delta_{k\alpha},\qquad
+  \omega_\beta^2\sum m_{ik}\Delta_{i\alpha}\Delta_{k\beta}=\sum k_{ik}\Delta_{i\alpha}\Delta_{k\beta}.
+\]
+O'ng tomonlar simmetriya tufayli teng. Ayirsak: $(\omega_\alpha^2-\omega_\beta^2)\sum m_{ik}\Delta_{i\alpha}\Delta_{k\beta}=0$.
+$\omega_\alpha\ne\omega_\beta$ bo'lsa, yig'indi nol. Bundan $\sum k_{ik}\Delta_{i\alpha}\Delta_{k\beta}=0$ ham kelib chiqadi.
+
+Demak, $T$ va $U$ ga $x=\sum\Delta\Theta$ ni qo'yganda aralash $\Theta_\alpha\Theta_\beta$ hadlar yo'qoladi:
+\begin{equation}
+  L=\sum_\alpha\frac{m_\alpha}{2}\bigl(\dot\Theta_\alpha^2-\omega_\alpha^2\Theta_\alpha^2\bigr),\qquad
+  m_\alpha=\sum m_{ik}\Delta_{i\alpha}\Delta_{k\alpha}.
+  \label{eq:23-Ldiag}
+\end{equation}
+\textbf{Normallash:} $Q_\alpha=\sqrt{m_\alpha}\,\Theta_\alpha$ desak,
+\begin{equation}
+  L=\frac12\sum_\alpha\bigl(\dot Q_\alpha^2-\omega_\alpha^2Q_\alpha^2\bigr).
+  \label{eq:23-LQ}
+\end{equation}
+Matematik tilda: musbat aniqlangan $\hat m$ va simmetrik $\hat k$ matritsalarni \emph{bir vaqtda}
+diagonallashtirish mumkin (\ref{ilova:ode}-ilova).
+\end{ochib}
+
+\begin{manosi}
+Normal koordinatalarda $s$ erkinlik darajali bog'langan sistema $s$ ta \emph{mustaqil} ossillyatorga ajraladi.
+Bu fizikaning eng kuchli g'oyalaridan biri: kristallning tebranishlari --- fononlar, elektromagnit maydon ---
+fotonlar, har biri o'z normal modasida mustaqil ossillyator. Kvant nazariyasida har bir normal moda
+$\hbar\omega_\alpha$ kvantlarga ega bo'ladi.
+\end{manosi}
+
+\paragraph{Aynigan chastotalar.} Agar xarakteristik tenglamaning karrali ildizi bo'lsa (masalan, ikkita chastota teng),
+mos normal koordinatalar bir qiymatli aniqlanmaydi: ularning istalgan chiziqli kombinatsiyasi (ortogonal
+almashtirishi) ham normal koordinata. Ortogonallikni esa qo'lda tanlash bilan ta'minlash mumkin.
+\emph{Aynish} odatda simmetriyaning natijasi (masalan, chiziqli molekulaning ikki perpendikulyar tekislikdagi
+egilish tebranishlari, §24).
+
+\paragraph{Nol chastota.} Agar $\hat k$ faqat musbat \emph{yarim}aniqlangan bo'lsa (masalan, sistema butunligicha erkin
+siljiy olsa), $\omega=0$ ildizi paydo bo'ladi. Unga tebranish emas, balki erkin ilgarilanma (yoki aylanma) harakat mos
+keladi: $\ddot Q=0$.
+
+\paragraph{Majburiy tebranishlar.} Tashqi kuchlar $F_i(t)$ ta'sir qilsa, normal koordinatalarda har bir modaga alohida
+\eqref{eq:22-tenglama} turidagi tenglama: $\ddot Q_\alpha+\omega_\alpha^2Q_\alpha=f_\alpha(t)$, bunda
+$f_\alpha=\sum_iF_i\Delta_{i\alpha}/\sqrt{m_\alpha}$. Har bir moda o'z rezonansiga ega.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}[bog'langan ossillyatorlar]
+Ikki bir xil ossillyator (xususiy chastota $\omega_0$) $-\alpha xy$ o'zaro ta'sir bilan bog'langan:
+$L=\frac12(\dot x^2+\dot y^2)-\frac12\omega_0^2(x^2+y^2)+\alpha xy$. Tebranishlarni toping.
+\end{masala}
+\begin{yechim}
+\emph{1. Asriy tenglama.} $m_{ik}=\delta_{ik}$, $\hat k=\begin{pmatrix}\omega_0^2&-\alpha\\-\alpha&\omega_0^2\end{pmatrix}$:
+$(\omega_0^2-\omega^2)^2-\alpha^2=0$, ya'ni
+\[
+  \omega_1^2=\omega_0^2-\alpha,\qquad \omega_2^2=\omega_0^2+\alpha .
+\]
+\emph{2. Modalar.} $\omega_1$: \eqref{eq:23-algebraik} dan $(\omega_0^2-\omega_1^2)A_x-\alpha A_y=0$, ya'ni $A_x=A_y$:
+ikkala ossillyator \emph{fazada}. $\omega_2$: $A_x=-A_y$ --- \emph{qarama-qarshi fazada}. Normal koordinatalar:
+\[
+  Q_1=\frac{x+y}{\sqrt2},\qquad Q_2=\frac{x-y}{\sqrt2}.
+\]
+Tekshirish: $x^2+y^2=Q_1^2+Q_2^2$, $xy=\frac12(Q_1^2-Q_2^2)$, $L=\frac12(\dot Q_1^2+\dot Q_2^2)-\frac12(\omega_0^2-\alpha)Q_1^2-\frac12(\omega_0^2+\alpha)Q_2^2$.
+
+\emph{3. Kuchsiz bog'lanish va energiya almashinuvi} ($\alpha\ll\omega_0^2$). Faraz qilaylik, $t=0$ da faqat $x$ tebranadi:
+$x=a$, $y=0$, tezliklar nol. U holda $Q_1=Q_2=a/\sqrt2$ boshida, va $Q_{1,2}=\frac{a}{\sqrt2}\cos\omega_{1,2}t$:
+\[
+  x=\frac a2(\cos\omega_1t+\cos\omega_2t)=a\cos\frac{\Delta\omega\,t}{2}\cos\bar\omega t,\qquad
+  y=\frac a2(\cos\omega_1t-\cos\omega_2t)=a\sin\frac{\Delta\omega\,t}{2}\sin\bar\omega t,
+\]
+$\bar\omega=\frac{\omega_1+\omega_2}{2}\approx\omega_0$, $\Delta\omega=\omega_2-\omega_1\approx\alpha/\omega_0$.
+Energiya birinchi ossillyatordan ikkinchisiga to'liq o'tadi va qaytadi, davri $2\pi/\Delta\omega\approx2\pi\omega_0/\alpha$
+--- bog'lanish qanchalik kuchsiz bo'lsa, almashinuv shuncha sekin. (Ikki bir xil mayatnikni kuchsiz prujina
+bilan bog'lab, buni stol ustida ko'rish mumkin.)
+\end{yechim}
+
+\begin{masala}[qo'sh mayatnikning kichik tebranishlari]
+§5 dagi qo'sh mayatnikning kichik tebranishlari chastotalarini toping.
+\end{masala}
+\begin{yechim}
+\emph{1. Kvadratik $L$.} Kinetik hadda $\cos(\varphi_1-\varphi_2)\to1$, potensialda $\cos\varphi\approx1-\varphi^2/2$:
+\[
+  L=\frac{m_1+m_2}{2}l_1^2\dot\varphi_1^2+\frac{m_2}{2}l_2^2\dot\varphi_2^2+m_2l_1l_2\dot\varphi_1\dot\varphi_2
+   -\frac{m_1+m_2}{2}gl_1\varphi_1^2-\frac{m_2}{2}gl_2\varphi_2^2 .
+\]
+\emph{2. Matritsalar.}
+$\hat m=\begin{pmatrix}(m_1+m_2)l_1^2&m_2l_1l_2\\ m_2l_1l_2&m_2l_2^2\end{pmatrix}$,
+$\hat k=\begin{pmatrix}(m_1+m_2)gl_1&0\\0&m_2gl_2\end{pmatrix}$.
+
+\emph{3. Asriy tenglama.}
+$(m_1+m_2)l_1(g-\omega^2l_1)\cdot m_2l_2(g-\omega^2l_2)-\omega^4m_2^2l_1^2l_2^2=0$. $m_2l_1l_2$ ga bo'lib, ochamiz:
+\[
+  m_1l_1l_2\,\omega^4-(m_1+m_2)(l_1+l_2)g\,\omega^2+(m_1+m_2)g^2=0 .
+\]
+\emph{4. Ildizlar.}
+\[
+  \omega_{1,2}^2=\frac{g}{2m_1l_1l_2}\Bigl[(m_1+m_2)(l_1+l_2)\pm\sqrt{(m_1+m_2)\bigl[(m_1+m_2)(l_1+l_2)^2-4m_1l_1l_2\bigr]}\Bigr].
+\]
+\emph{5. Xususiy hol} $m_1=m_2$, $l_1=l_2=l$: $\omega^2=\frac gl(2\pm\sqrt2)$. Sekin modada mayatniklar bir tomonga
+($\varphi_2=\sqrt2\varphi_1$), tez modada qarama-qarshi tomonlarga ($\varphi_2=-\sqrt2\varphi_1$) og'adi.
+\emph{$m_2\ll m_1$ chegara}: $\omega^2\approx g/l_1$ va $g/l_2$ --- ikki deyarli mustaqil mayatnik.
+\end{yechim}
+
+\begin{masala}[nol chastotali moda]
+§5 dagi 2-masala mayatnigi (osilish nuqtasi harakatlanuvchi) uchun asriy tenglamani yozing va ikkala chastotani toping.
+\end{masala}
+\begin{yechim}
+Kvadratik $L=\frac{m_1+m_2}{2}\dot x^2+m_2l\dot x\dot\varphi+\frac{m_2l^2}{2}\dot\varphi^2-\frac{m_2gl}{2}\varphi^2$.
+$\hat m=\begin{pmatrix}m_1+m_2&m_2l\\m_2l&m_2l^2\end{pmatrix}$, $\hat k=\begin{pmatrix}0&0\\0&m_2gl\end{pmatrix}$.
+$\det$: $-\omega^2(m_1+m_2)(m_2gl-\omega^2m_2l^2)-\omega^4m_2^2l^2=0$, ya'ni
+$\omega^2\bigl[\omega^2m_1m_2l^2-(m_1+m_2)m_2gl\bigr]=0$:
+\[
+  \omega_1=0,\qquad \omega_2^2=\frac{g(m_1+m_2)}{m_1l} .
+\]
+$\omega_1=0$ --- sistemaning butunligicha gorizontal siljishi (inersiya markazining erkin harakati); $\omega_2$ ---
+§21 dagi 3-masala natijasi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\sum(m_{ik}\ddot x_k+k_{ik}x_k)=0$; $\det|k_{ik}-\omega^2m_{ik}|=0$; barcha $\omega_\alpha^2>0$.
+  \item Normal koordinatalarda $L=\frac12\sum(\dot Q_\alpha^2-\omega_\alpha^2Q_\alpha^2)$ --- mustaqil ossillyatorlar.
+  \item Kuchsiz bog'langan bir xil ossillyatorlar: energiya almashinuvi, davri $\approx2\pi\omega_0/\alpha$.
+\end{itemize}
+\end{xulosa}
+
+\begin{mashq}
+\begin{enumerate}
+\item Uchta bir xil massa, to'rtta bir xil prujina bilan ikki devor orasida zanjir qilib bog'langan. Bo'ylama
+      tebranishlar chastotalarini toping. (Javob: $\omega^2=\frac km(2-\sqrt2),\ \frac{2k}{m},\ \frac km(2+\sqrt2)$.)
+\item $N$ ta massa uchun umumlashtiring: $\omega_n=2\sqrt{k/m}\,\sin\frac{n\pi}{2(N+1)}$ --- bu bir o'lchovli
+      kristallning dispersiya qonunining namunasi.
+\end{enumerate}
+\end{mashq}

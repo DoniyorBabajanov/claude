@@ -1,0 +1,163 @@
+% =====================================================================
+\section{So'nuvchi tebranishlar}
+\asl{§25. Затухающие колебания}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Muhit qarshiligi (ishqalanish) $-\alpha\dot x$: tenglama $\ddot x+2\lambda\dot x+\omega_0^2x=0$.
+  \item Kuchsiz so'nish: $x=a\e^{-\lambda t}\cos(\omega t+\alpha)$, $\omega=\sqrt{\omega_0^2-\lambda^2}$;
+        kuchli so'nish: aperiodik harakat.
+  \item Ko'p erkinlik darajasi: \emph{dissipativ funksiya} $F$; energiyaning sochilishi $\dd E/\dd t=-2F$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Ishqalanish kuchi}
+
+Hozirgacha tebranishlar vakuumda, ishqalanishsiz deb qaraldi. Real muhitda (havo, suyuqlik) harakatga qarshilik bor.
+Bu holda mexanik sistema yopiq emas: energiya muhitga (issiqlikka) o'tadi. Qat'iy aytganda, bunday harakat sof
+mexanika masalasi emas --- muhitning molekulyar harakatini ham hisobga olish kerak. Lekin ko'p hollarda muhit
+ta'sirini \emph{fenomenologik} ravishda --- ishqalanish kuchi orqali tavsiflash mumkin.
+
+Tezlik kichik bo'lsa, ishqalanish kuchini tezlik darajalari bo'yicha yoyamiz. Nolinchi had yo'q (tinch jismga ishqalanish
+ta'sir qilmaydi), shuning uchun birinchi had:
+\begin{equation}
+  f_{\text{ishq}}=-\alpha\dot x,\qquad \alpha>0 .
+  \label{eq:25-ishq}
+\end{equation}
+Minus ishora --- kuch harakatga qarshi. Nyuton tenglamasi $m\ddot x=-kx-\alpha\dot x$, yoki
+\begin{equation}
+  \ddot x+2\lambda\dot x+\omega_0^2x=0,\qquad 2\lambda=\frac\alpha m,\ \ \omega_0^2=\frac km .
+  \label{eq:25-tenglama}
+\end{equation}
+$\lambda$ --- \textbf{so'nish koeffitsiyenti}.
+
+\subsection{Yechim}
+
+\begin{ochib}[xarakteristik tenglama va uchta hol]
+$x=\e^{rt}$: $r^2+2\lambda r+\omega_0^2=0$, ildizlar
+\[
+  r_{1,2}=-\lambda\pm\sqrt{\lambda^2-\omega_0^2}.
+\]
+\textbf{(a) Kuchsiz so'nish, $\lambda<\omega_0$.} Ildizlar kompleks: $r=-\lambda\pm\iu\omega$, $\omega=\sqrt{\omega_0^2-\lambda^2}$.
+$\e^{rt}=\e^{-\lambda t}\e^{\pm\iu\omega t}$, haqiqiy yechim:
+\begin{equation}
+  x=a\,\e^{-\lambda t}\cos(\omega t+\alpha).
+  \label{eq:25-kuchsiz}
+\end{equation}
+\textbf{(b) Kuchli so'nish, $\lambda>\omega_0$.} Ikkala ildiz haqiqiy va manfiy:
+\begin{equation}
+  x=c_1\e^{-(\lambda-\sqrt{\lambda^2-\omega_0^2})t}+c_2\e^{-(\lambda+\sqrt{\lambda^2-\omega_0^2})t}.
+  \label{eq:25-kuchli}
+\end{equation}
+Tebranish yo'q: \textbf{aperiodik} so'nish. Zarra muvozanatga monoton (ko'pi bilan bir marta o'tib) qaytadi.
+
+\textbf{(c) Kritik hol, $\lambda=\omega_0$.} Karrali ildiz $r=-\lambda$. Ikkinchi chiziqli erkli yechim $t\e^{-\lambda t}$
+(tekshiring: $(t\e^{rt})''+2\lambda(t\e^{rt})'+\lambda^2t\e^{rt}=\e^{rt}[t(r+\lambda)^2+2(r+\lambda)]=0$ chunki $r=-\lambda$):
+\begin{equation}
+  x=(c_1+c_2t)\,\e^{-\lambda t}.
+  \label{eq:25-kritik}
+\end{equation}
+\end{ochib}
+
+\begin{center}
+\begin{tikzpicture}
+  \begin{axis}[width=12cm,height=5cm,axis lines=middle,xlabel={$t$},ylabel={$x$},
+     xtick=\empty,ytick=\empty,xmin=0,xmax=10,ymin=-0.8,ymax=1.1,
+     legend style={font=\scriptsize,at={(0.98,0.98)},anchor=north east},
+     every axis x label/.style={at={(current axis.right of origin)},anchor=west}]
+    \addplot[bobrang,thick,samples=300,domain=0:10] {exp(-0.25*x)*(cos(deg(sqrt(4-0.0625)*x))+0.25/sqrt(4-0.0625)*sin(deg(sqrt(4-0.0625)*x)))};
+    \addlegendentry{$\lambda<\omega_0$}
+    \addplot[ochrang,thick,samples=200,domain=0:10] {(1+2*x)*exp(-2*x)};
+    \addlegendentry{$\lambda=\omega_0$}
+    \addplot[diqrang,thick,samples=200,domain=0:10] {(1/(2*sqrt(12)))*((4+sqrt(12))*exp(-(4-sqrt(12))*x) - (4-sqrt(12))*exp(-(4+sqrt(12))*x))};
+    \addlegendentry{$\lambda>\omega_0$}
+    \addplot[tarrang,dashed,samples=100,domain=0:10] {exp(-0.25*x)};
+    \addplot[tarrang,dashed,samples=100,domain=0:10] {-exp(-0.25*x)};
+  \end{axis}
+\end{tikzpicture}
+\captionof{figure}{So'nuvchi tebranishlar ($x(0)=1$, $\dot x(0)=0$, $\omega_0=2$): kuchsiz, kritik va kuchli so'nish.
+Kritik so'nishda sistema muvozanatga eng tez qaytadi.}
+\end{center}
+
+\paragraph{Energiyaning so'nishi.} Kuchsiz so'nishda ($\lambda\ll\omega$) bir davr ichida amplituda deyarli o'zgarmaydi.
+Energiyaning davr bo'yicha o'rtachasi amplituda kvadratiga proporsional:
+\begin{equation}
+  \avg E=\avg E_0\,\e^{-2\lambda t}.
+  \label{eq:25-E}
+\end{equation}
+Amplitudaning bir davrdagi nisbiy kamayishi logarifmi $\lambda T=2\pi\lambda/\omega$ --- \textbf{logarifmik dekrement}.
+Ko'pincha \textbf{asllik} (Q-faktor) ishlatiladi: $Q=\omega_0/2\lambda$ --- taxminan, tebranishlar $\e$ marta so'nguncha
+nechta tebranish (radianlarda) bo'lishini ko'rsatadi. Kvarts rezonatorlarda $Q\sim10^5$--$10^6$.
+
+\begin{diqqat}[chastota ham o'zgaradi]
+So'nish nafaqat amplitudani kamaytiradi, balki chastotani ham $\omega_0$ dan $\omega=\sqrt{\omega_0^2-\lambda^2}$ ga
+kamaytiradi. Lekin $\lambda\ll\omega_0$ da bu ikkinchi tartibli effekt: $\omega\approx\omega_0-\frac{\lambda^2}{2\omega_0}$.
+\end{diqqat}
+
+\subsection{Ko'p erkinlik darajasi: dissipativ funksiya}
+
+$s$ erkinlik darajali sistemada ishqalanish kuchlari tezliklarning chiziqli funksiyasi:
+$f_{\text{ishq},i}=-\sum_k\alpha_{ik}\dot x_k$. Statistik fizikadan (Onsager prinsipi) ma'lumki, $\alpha_{ik}=\alpha_{ki}$.
+Shuning uchun ularni bitta kvadratik formaning hosilasi sifatida yozish mumkin:
+\begin{equation}
+  F=\frac12\sum_{i,k}\alpha_{ik}\dot x_i\dot x_k,\qquad f_{\text{ishq},i}=-\pdv{F}{\dot x_i}.
+  \label{eq:25-F}
+\end{equation}
+$F$ --- \textbf{dissipativ funksiya} (Reley funksiyasi). Harakat tenglamalari:
+\begin{equation}
+  \dv{}{t}\pdv{L}{\dot x_i}-\pdv{L}{x_i}=-\pdv{F}{\dot x_i}.
+  \label{eq:25-lagranjF}
+\end{equation}
+
+\begin{ochib}[$F$ ning fizik ma'nosi: $\dd E/\dd t=-2F$]
+Energiyaning o'zgarish tezligi: $E=\sum\dot x_i\partial L/\partial\dot x_i-L$ (§6). Hosila:
+\[
+  \dv Et=\sum_i\ddot x_i\pdv{L}{\dot x_i}+\sum_i\dot x_i\dv{}{t}\pdv{L}{\dot x_i}-\sum_i\Bigl(\pdv{L}{x_i}\dot x_i+\pdv{L}{\dot x_i}\ddot x_i\Bigr)
+  =\sum_i\dot x_i\Bigl(\dv{}{t}\pdv{L}{\dot x_i}-\pdv{L}{x_i}\Bigr).
+\]
+\eqref{eq:25-lagranjF} va Eyler teoremasi ($F$ --- 2-darajali bir jinsli):
+\begin{equation}
+  \dv Et=-\sum_i\dot x_i\pdv{F}{\dot x_i}=-2F .
+  \label{eq:25-dEdt}
+\end{equation}
+Demak, $F$ --- energiya sochilish tezligining yarmi. Energiya kamayishi kerak, shuning uchun $F\ge0$: $\alpha_{ik}$ ---
+musbat aniqlangan forma.
+\end{ochib}
+
+\paragraph{Xarakteristik tenglama.} $x_k=A_k\e^{rt}$:
+\begin{equation}
+  \det\bigl|m_{ik}r^2+\alpha_{ik}r+k_{ik}\bigr|=0 .
+  \label{eq:25-det}
+\end{equation}
+Bu $r$ ga nisbatan $2s$-darajali tenglama; ildizlarning haqiqiy qismlari manfiy (barcha harakatlar so'nadi).
+Umuman olganda, ishqalanish bo'lganda uchta kvadratik formani bir vaqtda diagonallashtirib bo'lmaydi,
+shuning uchun normal koordinatalar odatdagi ma'noda mavjud emas.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+$x(0)=x_0$, $\dot x(0)=0$ boshlang'ich shartlar uchun kritik so'nishda va kuchli so'nishda harakatni toping. Qaysi holda
+sistema muvozanatga tezroq yaqinlashadi?
+\end{masala}
+\begin{yechim}
+\emph{Kritik:} \eqref{eq:25-kritik}, $c_1=x_0$, $\dot x(0)=c_2-\lambda c_1=0$: $x=x_0(1+\lambda t)\e^{-\lambda t}$.
+Uzoq vaqtlarda $\sim\e^{-\omega_0t}$.
+
+\emph{Kuchli:} $r_{1,2}=-\lambda\pm\kappa$, $\kappa=\sqrt{\lambda^2-\omega_0^2}$. $c_1+c_2=x_0$, $r_1c_1+r_2c_2=0$:
+$x=\frac{x_0}{2\kappa}\bigl[(\lambda+\kappa)\e^{-(\lambda-\kappa)t}-(\lambda-\kappa)\e^{-(\lambda+\kappa)t}\bigr]$.
+Uzoq vaqtlarda sekin eksponenta ustun: $\sim\e^{-(\lambda-\kappa)t}$, va
+$\lambda-\kappa=\frac{\omega_0^2}{\lambda+\kappa}<\omega_0$. Demak, kuchli so'nishda muvozanatga yaqinlashish
+\emph{sekinroq}: haddan tashqari katta ishqalanish sistemani «qotiradi». Kritik so'nish eng tezi ---
+shuning uchun o'lchov asboblarining strelkalari kritik so'nishga yaqin qilib sozlanadi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\ddot x+2\lambda\dot x+\omega_0^2x=0$; $\lambda<\omega_0$: $x=a\e^{-\lambda t}\cos(\omega t+\alpha)$, $\omega=\sqrt{\omega_0^2-\lambda^2}$.
+  \item $\lambda>\omega_0$: aperiodik; $\lambda=\omega_0$: $x=(c_1+c_2t)\e^{-\lambda t}$.
+  \item $F=\frac12\sum\alpha_{ik}\dot x_i\dot x_k$; $\dd E/\dd t=-2F$.
+\end{itemize}
+\end{xulosa}
