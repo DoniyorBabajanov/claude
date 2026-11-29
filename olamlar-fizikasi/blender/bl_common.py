@@ -39,13 +39,19 @@ def lin(hexcol, a=1.0):
 
 
 # ---------------------------------------------------------------- sahna
+_mats = {}
+
+
 def reset(samples=64, transparent=True):
+    _mats.clear()
     bpy.ops.wm.read_factory_settings(use_empty=True)
     sc = bpy.context.scene
     sc.render.engine = "CYCLES"
     sc.cycles.device = "CPU"
     sc.cycles.samples = samples
     sc.cycles.use_denoising = True
+    sc.cycles.transparent_max_bounces = 128
+    sc.cycles.max_bounces = 12
     sc.render.film_transparent = transparent
     sc.view_settings.view_transform = "Standard"   # palitra ranglari buzilmasin
     sc.view_settings.look = "None"
@@ -113,8 +119,6 @@ def project(p):
     return (v.x * W, (1 - v.y) * H)
 
 
-# ---------------------------------------------------------------- materiallar
-_mats = {}
 
 
 def mat(name, hexcol, rough=0.55, metal=0.0, alpha=1.0, emit=0.0, spec=0.25):
@@ -268,6 +272,10 @@ def render(name):
     raw = os.path.join(OUT_PNG, f"_{name}_alfa.png")
     sc.render.filepath = raw
     bpy.ops.render.render(write_still=True)
+    try:
+        bpy.ops.file.pack_all()       # teksturalar .blend ichiga
+    except Exception:
+        pass
     bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT_BLEND, f"{name}.blend"))
     return raw
 
@@ -320,3 +328,156 @@ def text3d(name, body, loc, rot_matrix, size_, material, coll=None):
     ob.rotation_euler = rot_matrix.to_euler()
     cu.materials.append(material)
     return _link(ob, coll)
+
+
+# ---------------------------------------------------------------- qo'shimcha
+def vcol_mesh(name, verts, faces, colors, material, coll=None, smooth=True):
+    """Har bir uchga rang beriladigan mesh (colors: N x 4, chiziqli RGB, >1 ham mumkin)."""
+    ob = mesh(name, verts, faces, material, smooth, coll)
+    me = ob.data
+    attr = me.color_attributes.new("rang", "FLOAT_COLOR", "POINT")
+    attr.data.foreach_set("color", np.asarray(colors, dtype=np.float32).ravel())
+    me.color_attributes.active_color = attr
+    return ob
+
+
+def vcol_mat(name, emission=True, strength=1.0, rough=0.6, alpha=1.0):
+    """Uch ranglaridan foydalanadigan material (emission yoki diffuz)."""
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    ca = nt.nodes.new("ShaderNodeVertexColor")
+    ca.layer_name = "rang"
+    if emission:
+        for n in list(nt.nodes):
+            if n.type == "BSDF_PRINCIPLED":
+                nt.nodes.remove(n)
+        out = nt.nodes["Material Output"]
+        em = nt.nodes.new("ShaderNodeEmission")
+        em.inputs[1].default_value = strength
+        nt.links.new(ca.outputs["Color"], em.inputs[0])
+        nt.links.new(em.outputs[0], out.inputs[0])
+    else:
+        b = nt.nodes["Principled BSDF"]
+        b.inputs["Roughness"].default_value = rough
+        if "Specular IOR Level" in b.inputs:
+            b.inputs["Specular IOR Level"].default_value = 0.2
+        nt.links.new(ca.outputs["Color"], b.inputs["Base Color"])
+        if alpha < 1:
+            b.inputs["Alpha"].default_value = alpha
+    return m
+
+
+def image_mat(name, path, emission=True, strength=1.0):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    tex = nt.nodes.new("ShaderNodeTexImage")
+    tex.image = bpy.data.images.load(path)
+    tex.interpolation = "Cubic"
+    if emission:
+        for n in list(nt.nodes):
+            if n.type == "BSDF_PRINCIPLED":
+                nt.nodes.remove(n)
+        em = nt.nodes.new("ShaderNodeEmission")
+        em.inputs[1].default_value = strength
+        nt.links.new(tex.outputs["Color"], em.inputs[0])
+        nt.links.new(em.outputs[0], nt.nodes["Material Output"].inputs[0])
+    else:
+        nt.links.new(tex.outputs["Color"], nt.nodes["Principled BSDF"].inputs["Base Color"])
+    return m
+
+
+def plane_uv(name, corners, material, coll=None):
+    """To'rt burchakli tekislik, UV (0..1) bilan. corners: chap-past, o'ng-past, o'ng-tepa, chap-tepa."""
+    ob = mesh(name, corners, [(0, 1, 2, 3)], material, smooth=False, coll=coll)
+    uv = ob.data.uv_layers.new(name="UV")
+    for li, (u, v) in zip(range(4), [(0, 0), (1, 0), (1, 1), (0, 1)]):
+        uv.data[li].uv = (u, v)
+    return ob
+
+
+def glow(path, radius_px=18, amount=0.9, threshold=60):
+    """Faqat yorqin joylardan yumshoq porlash qo'shadi (fon rangi o'zgarmaydi)."""
+    from PIL import Image, ImageFilter
+    im = Image.open(path).convert("RGB")
+    a = np.asarray(im).astype(np.float32)
+    lum = a.max(axis=2, keepdims=True)
+    hi = a * np.clip((lum - threshold) / (255 - threshold), 0, 1)
+    hb = np.asarray(Image.fromarray(hi.astype(np.uint8)).filter(ImageFilter.GaussianBlur(radius_px))).astype(np.float32)
+    out = np.clip(a + hb * amount, 0, 255).astype(np.uint8)
+    Image.fromarray(out).save(path, dpi=(DPI, DPI))
+    return path
+
+
+def img_tag(path, x, y, w, h, clip_circle=None, cid="klip"):
+    """Qo'shimcha rasterni SVG overlay sifatida qo'yish (ixtiyoriy doiraviy kesim bilan)."""
+    with open(path, "rb") as fh:
+        b64 = base64.b64encode(fh.read()).decode()
+    clip = ""
+    attr = ""
+    if clip_circle:
+        cx, cy, r = clip_circle
+        clip = f'<clipPath id="{cid}"><circle cx="{C.f(cx)}" cy="{C.f(cy)}" r="{C.f(r)}"/></clipPath>\n'
+        attr = f' clip-path="url(#{cid})"'
+    return (clip + f'<image x="{C.f(x)}" y="{C.f(y)}" width="{C.f(w)}" height="{C.f(h)}" '
+            f'preserveAspectRatio="none" href="data:image/png;base64,{b64}" '
+            f'xlink:href="data:image/png;base64,{b64}"{attr}/>')
+
+
+def stitch(parts, w_units, h_units, out, bg=(255, 255, 255)):
+    """Bir nechta render bo'laklarini bitta kanvasga yig'adi. parts: (png, x_units, y_units)."""
+    from PIL import Image
+    W = math.ceil(w_units / 254 * DPI)
+    H = math.ceil(h_units / 254 * DPI)
+    base = Image.new("RGBA", (W, H), bg + (255,))
+    for p, x, y in parts:
+        im = Image.open(p).convert("RGBA")
+        base.alpha_composite(im, (int(round(x / 254 * DPI)), int(round(y / 254 * DPI))))
+    base.convert("RGB").save(out, dpi=(DPI, DPI), optimize=True)
+    return out
+
+
+def emission_mat(name, hexcol, strength=1.0, alpha=1.0):
+    m = flat_mat(name, hexcol, strength)
+    if alpha < 1:
+        nt = m.node_tree
+        out = nt.nodes["Material Output"]
+        em = [n for n in nt.nodes if n.type == "EMISSION"][0]
+        tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+        mx = nt.nodes.new("ShaderNodeMixShader")
+        mx.inputs[0].default_value = alpha
+        nt.links.new(tr.outputs[0], mx.inputs[1])
+        nt.links.new(em.outputs[0], mx.inputs[2])
+        nt.links.new(mx.outputs[0], out.inputs[0])
+    return m
+
+
+def box(name, center, size_, material, coll=None, rot=(0, 0, 0)):
+    import bmesh
+    me = bpy.data.meshes.new(name)
+    bm = bmesh.new()
+    bmesh.ops.create_cube(bm, size=1.0)
+    bm.to_mesh(me)
+    bm.free()
+    ob = bpy.data.objects.new(name, me)
+    ob.location = center
+    ob.scale = size_
+    ob.rotation_euler = rot
+    me.materials.append(material)
+    return _link(ob, coll)
+
+
+def lathe(name, profile, material, loc, coll=None, seg=48):
+    """Aylanish jismi: profile = [(radius, z), ...]."""
+    verts, faces = [], []
+    n = len(profile)
+    for k in range(seg):
+        a = 2 * math.pi * k / seg
+        for r, z in profile:
+            verts.append((loc[0] + r * math.cos(a), loc[1] + r * math.sin(a), loc[2] + z))
+    for k in range(seg):
+        k2 = (k + 1) % seg
+        for i in range(n - 1):
+            faces.append((k * n + i, k2 * n + i, k2 * n + i + 1, k * n + i + 1))
+    return mesh(name, verts, faces, material, True, coll)

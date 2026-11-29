@@ -51,29 +51,33 @@ Topshiriqdagi 19 ta rasm, kitobdagi raqamlanish bo‘yicha.
 - Topshiriqda avval qora qalamda eskiz so‘ralgan edi. Bu yerda darhol rangli variantlar tayyorlandi;
   ilmiy aniqlikni tekshirib, izohlarni bering — tuzatish oson.
 
-## Blender varianti (9 ta rasm)
+## Blender varianti (barcha 19 rasm)
 
-Hajmli mavzudagi 9 ta rasm qo‘shimcha ravishda Blender’da (Cycles) ham yaratildi:
-**2.2, 2.4, 3.2, 3.4, 4.1, 4.3, 4.4, 6.3, 6.4**.
+Hamma 19 rasm Blender’da (Cycles) ham yaratildi. Yozuvlar Blender’da emas, SVG’ning alohida
+«yozuvlar» qatlamida — tahrirlanadigan matn bo‘lib qoladi.
 
 | Papka / fayl | Nima bor |
 |---|---|
-| `blender/svg/` | Render rasm «rasm» qatlamida, yozuvlar alohida «yozuvlar» qatlamida (tahrirlanadigan matn). |
+| `blender/svg/` | Render rasm «rasm» qatlamida, yozuvlar alohida «yozuvlar» qatlamida. |
 | `blender/png/` | Yozuvlari bilan, 300 dpi. |
-| `blender/render/` | Yozuvsiz toza render, 300 dpi. |
-| `blender/blend/` | Blender sahnalari — kamera, yorug‘lik va ranglarni o‘zingiz o‘zgartirishingiz mumkin. |
-| `olamlar_fizikasi_rasmlar_maket_blender.pdf` | Maket: shu 9 rasm Blender variantida, qolgan 10 tasi vektor. |
+| `blender/render/` | Yozuvsiz toza render, 300 dpi (4.2 uchun lupa ichidagi alohida render ham bor). |
+| `blender/blend/` | Blender sahnalari (teksturalar ichiga joylangan) — kamera, yorug‘lik, ranglarni o‘zgartirish mumkin. |
+| `olamlar_fizikasi_rasmlar_maket_blender.pdf` | 19 rasmning Blender variantidagi A5 maketi. |
 | `olamlar_fizikasi_rasmlar_oq-qora_blender.pdf` | O‘sha maketning oq-qora ko‘rinishi. |
 
 E’tiborga oling:
-- Blender rasmlari rastr (300 dpi) va yumshoq soyali hajmli uslubda. Topshiriqdagi «tekis vektor
-  uslubi» talabidan farq qiladi — qaysi variantni tanlash muallifning ixtiyorida.
-- Qolgan 10 rasm (2.1, 2.3, 3.1, 3.3, 4.2, 5.1, 5.2, 5.3, 6.1, 6.2) mohiyatan tekis sxema yoki
-  xarita, shuning uchun ular faqat vektor variantda. Masalan, 3.1 da figuralar «mutlaqo yassi» bo‘lishi shart.
+- Blender rasmlari rastr (300 dpi) va yumshoq soyali hajmli uslubda — topshiriqdagi «tekis vektor
+  uslubi»dan farq qiladi. Vektor variant (`svg/`, `png/`) ham saqlangan; qaysi birini olish muallif ixtiyorida.
+- **3.1** — topshiriq talabiga ko‘ra figuralar soyasiz va tekis rangda; pastki qism shu sahnaning
+  ikkinchi kamerasi — aynan tekislik sathidan olingan render (figuralar chiziq bo‘lib ko‘rinadi).
+- **2.3, 3.3** — porlash Blender renderidan keyin qo‘shilgan (faqat yorqin joylarga).
+- **6.2** — xarita bo‘rtma relyef sifatida render qilingan; rang shkalasi va ellips chegarasi vektor.
+- Ba’zi tushuntiruvchi elementlar (strelkalar, punktir proyeksiya chiziqlari, lupa doirasi, rang shkalasi)
+  vektor qatlamda qoldi — ular aniq va ingichka bo‘lishi kerak.
 - Unsplash ishlatilmadi: topshiriqning 6-bandi internetdagi rasmlarni, 3-bandi esa fotorealizmni taqiqlaydi.
 
 Qayta yaratish: `pip install bpy` (Blender 5.3, Python 3.13), so‘ng
-`cd blender && python3 bl_rasmlar.py 2-2 2-4 3-2 3-4 4-1 4-3 4-4 6-3 6-4`.
+`cd blender && python3 bl_rasmlar.py 2-2 2-4 3-2 3-4 4-1 4-3 4-4 6-3 6-4 && python3 bl_rasmlar2.py 2-1 2-3 3-1 3-3 4-2 5-1 5-2 5-3 6-1 6-2`.
 
 ## Qayta yaratish
 
