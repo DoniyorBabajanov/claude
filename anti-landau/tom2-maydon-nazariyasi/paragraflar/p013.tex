@@ -1,0 +1,108 @@
+% =====================================================================
+\section{Zarralarning elastik to'qnashuvi}
+\asl{§13. Упругие столкновения частиц}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Inersiya markazi sistemasi, invariant $s=(\mathcal E_1+\mathcal E_2)^2-(\vp_1+\vp_2)^2c^2$.
+  \item Tinch nishon: tepki zarra energiyasi va burchagi orasidagi bog'lanish; maksimal uzatiladigan energiya.
+  \item Teng massalar: zarralar orasidagi burchak $<\pi/2$; $\tan\theta_1\tan\theta_2=\dfrac{2}{\gamma+1}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Inersiya markazi sistemasi}
+
+To'qnashuvchi ikki zarra; to'liq energiya va impuls saqlanadi. Shunday sistema bor-ki, unda to'liq impuls nol: uning tezligi
+\begin{equation}
+  \vb V=\frac{(\vp_1+\vp_2)c^2}{\mathcal E_1+\mathcal E_2}
+  \label{eq:13-V}
+\end{equation}
+(\eqref{eq:9-Ep} dagi $\vv=\vp c^2/\mathcal E$ ning sistema uchun analogi). Bu sistemada (C) elastik to'qnashuv natijasi oddiy: zarralar
+impulslari kattaligi va energiyalari o'zgarmaydi, faqat yo'nalishi buriladi (I tom §17 dagi kabi --- isbot o'sha: energiya saqlanishi va
+$\mathcal E(p)$ ning monotonligi).
+
+\paragraph{Invariant energiya.} C-sistemadagi to'liq energiya $\mathcal E_C$ invariant $s$ orqali:
+\begin{equation}
+  s\equiv\mathcal E_C^2=(\mathcal E_1+\mathcal E_2)^2-(\vp_1+\vp_2)^2c^2=m_1^2c^4+m_2^2c^4+2\bigl(\mathcal E_1\mathcal E_2-\vp_1\cdot\vp_2c^2\bigr).
+  \label{eq:13-s}
+\end{equation}
+Tinch nishon uchun ($\vp_2=0$): $\mathcal E_C=\sqrt{m_1^2c^4+m_2^2c^4+2m_2c^2\mathcal E_1}$. Yuqori energiyalarda $\mathcal E_C\approx\sqrt{2m_2c^2\mathcal E_1}$ ---
+faqat kvadrat ildiz kabi o'sadi! Shuning uchun zamonaviy tezlatkichlar \emph{kollayder} (uchrashuvchi dastalar): u yerda $\mathcal E_C=2\mathcal E$.
+
+\subsection{Tinch nishon: tepki zarra}
+
+$m_1$ zarra ($\mathcal E_1$, $\vp_1$) tinch $m_2$ ga uriladi. To'qnashuvdan keyin tepki zarra $\theta_2$ burchakka uchadi.
+
+\begin{ochib}[tepki zarra kinetik energiyasi]
+Saqlanish: $\vp_1=\vp_1'+\vp_2'$, $\mathcal E_1+m_2c^2=\mathcal E_1'+\mathcal E_2'$. Birinchi zarraga oid kattaliklarni yo'qotamiz:
+\[
+  \mathcal E_1'^2=m_1^2c^4+c^2(\vp_1-\vp_2')^2,\qquad \mathcal E_1'=\mathcal E_1+m_2c^2-\mathcal E_2' .
+\]
+Ikkinchisini kvadratga oshirib birinchisiga tenglashtiramiz va $\mathcal E_1^2-c^2p_1^2=m_1^2c^4$, $\mathcal E_2'^2-c^2p_2'^2=m_2^2c^4$ dan foydalanamiz.
+Ko'p hadlar qisqaradi va qoladi:
+\[
+  (\mathcal E_1+m_2c^2)(\mathcal E_2'-m_2c^2)=c^2p_1p_2'\cos\theta_2 .
+\]
+$T_2=\mathcal E_2'-m_2c^2$ (tepki kinetik energiyasi), $c^2p_2'^2=T_2(T_2+2m_2c^2)$. Kvadratga oshirib, $T_2$ ga bo'lamiz:
+$(\mathcal E_1+m_2c^2)^2T_2=c^2p_1^2\cos^2\theta_2\,(T_2+2m_2c^2)$.
+\end{ochib}
+\begin{equation}
+  T_2=\frac{2m_2c^4p_1^2\cos^2\theta_2}{(\mathcal E_1+m_2c^2)^2-c^2p_1^2\cos^2\theta_2} .
+  \label{eq:13-T2}
+\end{equation}
+Maksimal qiymat $\theta_2=0$ da (markaziy to'qnashuv):
+\begin{equation}
+  T_{2\max}=\frac{2m_2c^2\,p_1^2c^2}{m_1^2c^4+m_2^2c^4+2m_2c^2\mathcal E_1} .
+  \label{eq:13-Tmax}
+\end{equation}
+
+\begin{manosi}
+Og'ir zarra ($m_1=M$) elektronni ($m_2=m$) urganda, kichik energiyalarda klassik natija $T_{2\max}\approx\frac{4mM}{(M+m)^2}T_1\approx\frac{4m}{M}T_1$
+(I tom §17). Lekin juda yuqori energiyalarda ($\mathcal E_1\gg M^2c^2/m$) $T_{2\max}\to\mathcal E_1$: ultrarelyativistik og'ir zarra
+elektronga deyarli butun energiyasini bera oladi. Kosmik nurlar fizikasida bu muhim.
+\end{manosi}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Teng massali zarralar ($m_1=m_2=m$) to'qnashuvida $L$-sistemadagi uchish burchaklari $\theta_1,\theta_2$ uchun $\tan\theta_1\tan\theta_2=\frac{2}{\gamma+1}$
+ekanini ko'rsating ($\gamma=\mathcal E_1/mc^2$ --- tushuvchi zarraniki).
+\end{masala}
+\begin{yechim}
+C-sistemada ikkala zarra tezligi kattaligi C-sistema tezligi $V$ ga teng (teng massalar; nishon C da $-V$ bilan harakatlanadi). Sochilish
+burchagi $\chi$. $L$ ga o'tish \eqref{eq:11-tan} (bu yerda $v_0=V$):
+\[
+  \tan\theta_1=\frac{V\sin\chi}{\gamma_V(V\cos\chi+V)}=\frac{1}{\gamma_V}\tan\frac\chi2,\qquad
+  \tan\theta_2=\frac{1}{\gamma_V}\cot\frac\chi2
+\]
+(ikkinchi zarra C da $\pi-\chi$ burchakka uchadi). Ko'paytma $\tan\theta_1\tan\theta_2=\frac{1}{\gamma_V^2}$. C-sistemaning lorents-faktori:
+$\gamma_V=\frac{\mathcal E_1+mc^2}{\mathcal E_C}$, $\mathcal E_C^2=2mc^2(\mathcal E_1+mc^2)$, ya'ni $\gamma_V^2=\frac{\mathcal E_1+mc^2}{2mc^2}=\frac{\gamma+1}{2}$. Demak
+$\tan\theta_1\tan\theta_2=\frac{2}{\gamma+1}$. Klassik limitda ($\gamma=1$) $\theta_1+\theta_2=\frac\pi2$ (I tom §17); relyativistik holda
+$\tan\theta_1\tan\theta_2<1$, ya'ni $\theta_1+\theta_2<\frac\pi2$ --- uchib ketish burchagi to'g'ri burchakdan kichik (pufakli kamerada protonlar
+to'qnashuvi suratlarida yaqqol ko'rinadi).
+\end{yechim}
+
+\begin{masala}
+Massasi $m_1$ bo'lgan zarra tinch $m_2$ bilan to'qnashib, $m_3+m_4$ zarralarni hosil qiladi ($m_3+m_4>m_1+m_2$). Reaksiyaning chegaraviy
+(minimal) energiyasini toping.
+\end{masala}
+\begin{yechim}
+Chegarada mahsulotlar C-sistemada tinch: $\mathcal E_C=(m_3+m_4)c^2$. \eqref{eq:13-s}:
+$m_1^2c^4+m_2^2c^4+2m_2c^2\mathcal E_1=(m_3+m_4)^2c^4$, ya'ni
+\[
+  \mathcal E_{1\min}=c^2\frac{(m_3+m_4)^2-m_1^2-m_2^2}{2m_2} .
+\]
+Misol: antiproton hosil qilish $p+p\to p+p+p+\bar p$: $\mathcal E_{\min}=c^2\frac{(4m_p)^2-2m_p^2}{2m_p}=7m_pc^2$, kinetik energiya $6m_pc^2\approx5{,}6$~GeV.
+1955 yilda aynan shu energiyaga mo'ljallangan Bevatron tezlatkichida antiproton kashf qilindi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\vb V=(\sum\vp)c^2/\sum\mathcal E$; $s=(\sum\mathcal E)^2-(\sum\vp)^2c^2$ --- invariant.
+  \item $T_2=\frac{2m_2c^4p_1^2\cos^2\theta_2}{(\mathcal E_1+m_2c^2)^2-c^2p_1^2\cos^2\theta_2}$.
+  \item Teng massalar: $\tan\theta_1\tan\theta_2=\frac{2}{\gamma+1}$; chegaraviy energiya $\mathcal E_{\min}=c^2\frac{(\sum m_f)^2-m_1^2-m_2^2}{2m_2}$.
+\end{itemize}
+\end{xulosa}

@@ -1,0 +1,65 @@
+% =====================================================================
+\section{Eng kichik ta'sir prinsipi}
+\asl{§8. Принцип наименьшего действия}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Erkin zarra ta'siri Lorents invariant bo'lishi kerak: $S=-mc\int_a^b\dd s$.
+  \item Lagranj funksiyasi $L=-mc^2\sqrt{1-v^2/c^2}$; kichik tezliklarda $L\approx-mc^2+\frac{mv^2}{2}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Ta'sir invariant bo'lishi kerak}
+
+I tomda (§2) ta'sir $S=\int L\,\dd t$ ning ekstremumi harakatni aniqladi. Nisbiylik prinsipi talab qiladi: harakat tenglamalari
+barcha inersial sistemalarda bir xil bo'lsin. Buning eng tabiiy yo'li --- ta'sirning o'zini \emph{invariant} (skalyar) qilish.
+Bundan tashqari, integral ostida faqat birinchi tartibli differensiallar bo'lishi kerak (§1 dagi determinizm, I tom §2).
+
+\begin{ochib}[erkin zarra uchun yagona imkoniyat]
+Erkin zarra uchun bizda faqat bitta invariant differensial bor: dunyo chizig'i bo'ylab interval $\dd s$. (Boshqa skalyarlar
+$\dd x^i\dd x_i=\dd s^2$ --- xuddi shu narsa.) Demak,
+\[
+  S=-\alpha\int_a^b\dd s ,
+\]
+integral $a$ va $b$ dunyo nuqtalari orasidagi dunyo chizig'i bo'ylab; $\alpha$ --- zarrani xarakterlovchi o'zgarmas.
+
+\textbf{Nima uchun minus?} §3 ga ko'ra $\int\dd s$ to'g'ri (inersial) dunyo chizig'ida \emph{maksimal}. Ta'sir haqiqiy harakatda
+minimal bo'lishi kerak (I tom, §2), demak oldida minus va $\alpha>0$. Aks holda $S$ ning minimumi bo'lmas edi: $\int\dd s$ ni yorug'likka
+yaqin tezliklar bilan aylanma yo'l tanlab istalgancha kichik qilish mumkin, lekin katta qilib bo'lmaydi.
+\end{ochib}
+
+\subsection{Lagranj funksiyasi}
+
+$\dd s=c\,\dd t\sqrt{1-v^2/c^2}$ (§3). Demak,
+\[
+  S=-\alpha c\int_{t_1}^{t_2}\sqrt{1-\frac{v^2}{c^2}}\,\dd t,\qquad L=-\alpha c\sqrt{1-\frac{v^2}{c^2}} .
+\]
+\textbf{$\alpha$ ni aniqlash.} $c\to\infty$ da $L$ klassik $\frac{mv^2}{2}$ ga (o'zgarmas aniqligida) o'tishi kerak. Yoyamiz:
+$\sqrt{1-v^2/c^2}\approx1-\frac{v^2}{2c^2}$, $L\approx-\alpha c+\frac{\alpha v^2}{2c}$. O'zgarmas $-\alpha c$ harakat tenglamalariga ta'sir
+qilmaydi; $\frac{\alpha}{2c}v^2=\frac{m}{2}v^2$ dan $\alpha=mc$.
+
+\begin{equation}
+  \boxed{\ S=-mc\int_a^b\dd s,\qquad L=-mc^2\sqrt{1-\frac{v^2}{c^2}}\ }
+  \label{eq:8-L}
+\end{equation}
+
+\begin{manosi}
+Erkin zarraning relyativistik ta'siri --- uning xususiy vaqtiga proporsional: $S=-mc^2\tau$. Eng kichik ta'sir prinsipi ---
+«zarra shunday harakatlanadiki, uning xususiy vaqti maksimal bo'lsin». Bu go'zal geometrik prinsip X bobda gravitatsion maydonda
+ham o'z kuchida qoladi: u yerda dunyo chiziqlari geodezik chiziqlar bo'ladi.
+\end{manosi}
+
+\begin{masala}
+\eqref{eq:8-L} dan erkin zarraning harakat tenglamasini oling va uning to'g'ri chiziqli tekis harakat ekanini ko'rsating.
+\end{masala}
+\begin{yechim}
+$L$ koordinatalarga bog'liq emas: $\frac{\dd}{\dd t}\frac{\partial L}{\partial\vv}=0$, $\frac{\partial L}{\partial\vv}=\frac{m\vv}{\sqrt{1-v^2/c^2}}=\const$.
+$\vv\mapsto\frac{m\vv}{\sqrt{1-v^2/c^2}}$ monoton (I tom §3 dagi shart bajariladi), demak $\vv=\const$.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $S=-mc\int\dd s=-mc^2\int\dd\tau$; $L=-mc^2\sqrt{1-v^2/c^2}\approx-mc^2+\frac{mv^2}2$.
+\end{itemize}
+\end{xulosa}

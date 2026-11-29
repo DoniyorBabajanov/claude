@@ -1,0 +1,68 @@
+% =====================================================================
+\section{Invariant kesim}
+\asl{§12. Инвариантное сечение}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Effektiv kesim $\sigma$ --- invariant; to'qnashuvlar soni:
+        $\dd\nu=\sigma\sqrt{(\vv_1-\vv_2)^2-\frac{(\vv_1\times\vv_2)^2}{c^2}}\,n_1n_2\,\dd V\dd t$.
+  \item Kovariant ko'rinish 4-impulslar orqali.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Masalaning qo'yilishi}
+
+Klassik mexanikada (I tom §18) kesim $\sigma$ to'qnashuvlar sonini beradi: zarralardan biri tinch turgan sistemada vaqt birligida birlik
+hajmda $\dd\nu=\sigma v_{\text{nis}}n_1n_2\,\dd V\dd t$ to'qnashuv sodir bo'ladi. Relyativistik nazariyada $\sigma$ ni \emph{invariant} deb
+ta'riflaymiz (ko'ndalang yuza --- harakat yo'nalishiga perpendikulyar, Lorents qisqarishi unga ta'sir qilmaydi). Endi bu formulani
+\emph{istalgan} sistemada yozish kerak.
+
+\subsection{Invariant yozuv}
+
+\begin{ochib}[keltirib chiqarish]
+\textbf{1. Invariantlar.} $\dd\nu$ (to'qnashuvlar soni) va $\dd V\dd t$ (4-hajm, §6) --- invariant. Zarralar zichligi $n$ esa Lorents qisqarishi
+tufayli $n=n_0\gamma$ kabi o'zgaradi, ya'ni energiya kabi: $\frac{n}{\mathcal E}=\frac{n_0}{mc^2}$ --- invariant.
+
+\textbf{2. Ikkinchi zarraning tinch sistemasida} ($\mathcal E_2=m_2c^2$, $\vp_2=0$): $\dd\nu=\sigma v_1n_1n_2\,\dd V\dd t$, $v_1=p_1c^2/\mathcal E_1$.
+4-impulslar ko'paytmasi $p_{1i}p_2^i=\frac{\mathcal E_1\mathcal E_2}{c^2}-\vp_1\cdot\vp_2=\mathcal E_1m_2$, va
+$(p_{1i}p_2^i)^2-m_1^2m_2^2c^4=m_2^2(\mathcal E_1^2-m_1^2c^4)=m_2^2p_1^2c^2$. Demak
+\[
+  v_1n_1n_2=\frac{p_1c^2}{\mathcal E_1}n_1n_2=c^3\frac{\sqrt{(p_{1i}p_2^i)^2-m_1^2m_2^2c^4}}{\mathcal E_1\mathcal E_2}\,n_1n_2
+\]
+(chunki $\mathcal E_2=m_2c^2$). O'ng tomon invariantlardan qurilgan ($n/\mathcal E$ va $p_{1i}p_2^i$) --- demak u har qanday sistemada to'g'ri.
+
+\textbf{3. Tezliklar orqali.} $p_{1i}p_2^i=\gamma_1\gamma_2m_1m_2c^2\bigl(1-\frac{\vv_1\cdot\vv_2}{c^2}\bigr)$ va algebraik ayniyat
+\[
+  \gamma_1^2\gamma_2^2\Bigl(1-\frac{\vv_1\cdot\vv_2}{c^2}\Bigr)^2-1=\frac{\gamma_1^2\gamma_2^2}{c^2}\Bigl[(\vv_1-\vv_2)^2-\frac{(\vv_1\times\vv_2)^2}{c^2}\Bigr]
+\]
+(ochib tekshiring: $(1-\vv_1\cdot\vv_2/c^2)^2-(1-v_1^2/c^2)(1-v_2^2/c^2)$). Natijada ildiz $m_1m_2c\gamma_1\gamma_2\bar v$ ga teng,
+$\mathcal E_1\mathcal E_2=\gamma_1\gamma_2m_1m_2c^4$, va kasr $\bar v$ ga qisqaradi.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \dd\nu=\sigma\,\bar v\,n_1n_2\,\dd V\dd t,\qquad \bar v=\sqrt{(\vv_1-\vv_2)^2-\frac{(\vv_1\times\vv_2)^2}{c^2}}\ }
+  \label{eq:12-dnu}
+\end{equation}
+
+\begin{diqqat}[$\bar v$ nisbiy tezlik emas]
+$\bar v$ --- nisbiy tezlik $v_{\text{nis}}$ (§5 masalasi) bilan bir xil emas: $\bar v=v_{\text{nis}}\bigl(1-\frac{\vv_1\cdot\vv_2}{c^2}\bigr)$. Faqat
+zarralardan biri tinch bo'lsa ular teng. Masalan, uchrashuvchi dastalarda ($\vv_1=-\vv_2$, $v\to c$) $\bar v=2v\to2c$ --- yorug'lik tezligidan
+katta bo'lishi mumkin, chunki bu haqiqiy jismning tezligi emas, balki «oqimlar ko'paytmasi» koeffitsiyenti.
+\end{diqqat}
+
+\begin{masala}
+Bir-biriga qarama-qarshi $v$ tezlik bilan harakatlanuvchi ikki dasta (kollayder) uchun to'qnashuvlar sonini tinch nishon bilan solishtiring.
+\end{masala}
+\begin{yechim}
+Kollayderda $\bar v=2v$, va $\dd\nu=2\sigma vn_1n_2$. Bu klassik intuitsiyaga mos («nisbiy tezlik» $2v$). Lekin bitta zarra sistemasida
+nisbiy tezlik $v_{\text{nis}}=\frac{2v}{1+v^2/c^2}<c$, zichlik ham boshqacha; \eqref{eq:12-dnu} invariant bo'lgani uchun natija har qanday
+sistemada bir xil chiqadi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\sigma$ --- invariant; $\dd\nu=\sigma\bar vn_1n_2\dd V\dd t$, $\bar v=\sqrt{(\vv_1-\vv_2)^2-(\vv_1\times\vv_2)^2/c^2}$.
+  \item $n/\mathcal E$ --- invariant; $\bar v n_1n_2=c^3\frac{\sqrt{(p_1p_2)^2-m_1^2m_2^2c^4}}{\mathcal E_1\mathcal E_2}n_1n_2$.
+\end{itemize}
+\end{xulosa}

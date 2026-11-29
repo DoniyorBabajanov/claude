@@ -1,0 +1,73 @@
+% =====================================================================
+\section{Impuls momenti}
+\asl{§14. Момент импульса}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item 4-o'lchovli «burilishlar»ga invariantlikdan antisimmetrik 4-tenzor $M^{ik}=\sum(x^ip^k-x^kp^i)$ saqlanadi.
+  \item Fazoviy komponentalari --- odatdagi impuls momenti $\vb M$.
+  \item Vaqt--fazo komponentalari saqlanishi: \emph{energiya markazi} $\vb R=\sum\mathcal E\vr/\sum\mathcal E$ tekis harakatlanadi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{To'rt o'lchovli burilishlar}
+
+I tomda (§9) impuls momentining saqlanishi fazoviy burilishlarga invariantlikdan kelib chiqdi. Relyativistik nazariyada fazoviy burilishlar
+va Lorents almashtirishlari birgalikda to'rt o'lchovli «burilishlar» guruhini tashkil etadi. Cheksiz kichik 4-burilish:
+\begin{equation}
+  \delta x^i=\Omega^{ik}x_k,\qquad \Omega^{ik}=-\Omega^{ki}
+  \label{eq:14-burilish}
+\end{equation}
+(antisimmetriya $x^ix_i$ saqlanishi shartidan: $\delta(x^ix_i)=2x_i\Omega^{ik}x_k=0$ barcha $x$ uchun $\Leftrightarrow$ $\Omega^{ik}$ antisimmetrik).
+
+\begin{ochib}[saqlanuvchi tenzorni keltirib chiqarish]
+Yopiq erkin zarralar sistemasi uchun ta'sirning variatsiyasi, \S9 dagi kabi:
+$\delta S=-\sum p_i\delta x^i$ (dunyo chiziqlari oxirida). 4-burilishda ta'sir o'zgarmaydi, ya'ni oxirgi vaqtda yig'indi
+$\sum p_i\delta x^i=\Omega^{ik}\sum p_ix_k$ boshlang'ich paytdagiga teng --- saqlanadi. $\Omega^{ik}$ antisimmetrik, shuning uchun faqat
+$\sum p_ix_k$ ning antisimmetrik qismi qatnashadi:
+$\Omega^{ik}\sum p_ix_k=\frac12\Omega^{ik}\sum(p_ix_k-p_kx_i)$. $\Omega^{ik}$ ixtiyoriy, demak
+\end{ochib}
+
+\begin{equation}
+  M^{ik}=\sum\bigl(x^ip^k-x^kp^i\bigr)=\const .
+  \label{eq:14-M}
+\end{equation}
+(Yig'indi sistemadagi barcha zarralar bo'yicha; o'zaro ta'sirlashuvchi sistemalarda maydon hissasi ham qo'shiladi, IV bob.)
+
+\paragraph{Fazoviy komponentalar.} $M^{12}=\sum(xp_y-yp_x)=M_z$ va hokazo: odatdagi impuls momenti $\vb M=\sum\vr\times\vp$ saqlanadi.
+
+\paragraph{Vaqt--fazo komponentalari.} $M^{0\alpha}=\sum\bigl(ct\,p^\alpha-x^\alpha\frac{\mathcal E}{c}\bigr)$. Saqlanishi:
+\[
+  t\sum\vp-\frac{1}{c^2}\sum\mathcal E\vr=\const .
+\]
+$\sum\mathcal E=\const$ ga bo'lamiz va \textbf{energiya markazini} kiritamiz:
+\begin{equation}
+  \vb R=\frac{\sum\mathcal E\vr}{\sum\mathcal E},\qquad \vb R=\frac{\vb Pc^2}{\mathcal E}\,t+\const .
+  \label{eq:14-R}
+\end{equation}
+Energiya markazi $\vb V=\vb Pc^2/\mathcal E$ tezlik bilan tekis harakatlanadi (\eqref{eq:13-V} bilan mos). Kichik tezliklarda
+$\mathcal E\approx mc^2$ va $\vb R$ oddiy inersiya markaziga o'tadi (I tom §8).
+
+\begin{diqqat}[relyativistik inersiya markazi sistemaga bog'liq]
+Klassik inersiya markazi sistemaning ma'lum nuqtasi edi, va uning o'rni sanoq sistemasiga bog'liq emas edi. Relyativistik energiya markazi esa
+\emph{sanoq sistemasiga bog'liq}: turli sistemalarda u turli nuqtalar bo'lib chiqadi (sabab --- bir vaqtlilikning nisbiyligi va $\mathcal E$ ning
+o'zgarishi). Bu ajablanarli emas: $M^{0\alpha}$ --- tenzorning bir qismi, u boshqa komponentalar bilan aralashadi.
+\end{diqqat}
+
+\begin{masala}
+Impuls momenti tenzorining Lorents almashtirishini yozing va $\vb M$ qanday o'zgarishini ko'rsating.
+\end{masala}
+\begin{yechim}
+$M^{ik}$ --- antisimmetrik tenzor, §6 dagi 2-masala formulalari qo'llaniladi. $x$ bo'ylab almashtirishda
+$M_x=M^{23}$ va $M^{01}$ o'zgarmaydi; $M_y=M^{31}=-M^{13}$ va $M_z=M^{12}$ esa $M^{03}$, $M^{02}$ bilan aralashadi:
+$M^{12}=\gamma(M'^{12}+\beta M'^{02})$ va hokazo. Demak, bir sistemadagi impuls momenti ikkinchi sistemada energiya markazi harakati bilan
+bog'liq hadlarni oladi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $M^{ik}=\sum(x^ip^k-x^kp^i)$ saqlanadi; $M^{\alpha\beta}\to\vb M$; $M^{0\alpha}\to$ energiya markazining tekis harakati.
+  \item $\vb R=\sum\mathcal E\vr/\sum\mathcal E$, $\dot{\vb R}=\vb Pc^2/\mathcal E$; $\vb R$ sanoq sistemasiga bog'liq.
+\end{itemize}
+\end{xulosa}

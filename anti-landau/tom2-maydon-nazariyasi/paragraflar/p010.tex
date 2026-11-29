@@ -1,0 +1,80 @@
+% =====================================================================
+\section{Taqsimot funksiyasining almashtirilishi}
+\asl{§10. Преобразование функции распределения}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $\dd^3p/\mathcal E$ --- invariant; $\mathcal E\,\dd V$ --- invariant; demak fazaviy hajm $\dd V\dd^3p$ invariant.
+  \item Zarralarning fazalar fazosidagi taqsimot funksiyasi $f(\vr,\vp)$ --- skalyar.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Masala}
+
+Ko'p zarralar sistemasi (gaz, zarralar dastasi) taqsimot funksiyasi bilan tavsiflanadi: $\dd N=f(\vr,\vp)\,\dd V\,\dd^3p$ ---
+$\dd V$ hajmda, $\dd^3p=\dd p_x\dd p_y\dd p_z$ impuls oralig'idagi zarralar soni. Zarralar soni --- invariant. $f$ qanday almashadi?
+Buning uchun $\dd V\,\dd^3p$ ning almashishini bilish kerak.
+
+\subsection{$\dd^3p/\mathcal E$ ning invariantligi}
+
+\begin{ochib}[Landau isboti, to'liq]
+$K'$ dan $K$ ga o'tamiz ($x$ bo'ylab $V$ tezlik). \eqref{eq:9-almash}: $p_x=\gamma(p'_x+V\mathcal E'/c^2)$, $p_y=p'_y$, $p_z=p'_z$.
+$p'_y,p'_z$ ni qayd qilib, $p'_x$ ni $\dd p'_x$ ga o'zgartiramiz. $\mathcal E'^2=c^2p'^2+m^2c^4$ dan $\dd\mathcal E'=\frac{c^2p'_x}{\mathcal E'}\dd p'_x$:
+\[
+  \dd p_x=\gamma\Bigl(\dd p'_x+\frac{V}{c^2}\frac{c^2p'_x}{\mathcal E'}\dd p'_x\Bigr)=\gamma\frac{\mathcal E'+Vp'_x}{\mathcal E'}\dd p'_x=\frac{\mathcal E}{\mathcal E'}\dd p'_x
+\]
+(oxirgi tenglik \eqref{eq:9-almash} dagi energiya formulasi). $\dd p_y=\dd p'_y$, $\dd p_z=\dd p'_z$. Demak,
+\begin{equation}
+  \frac{\dd p_x\dd p_y\dd p_z}{\mathcal E}=\frac{\dd p'_x\dd p'_y\dd p'_z}{\mathcal E'} .
+  \label{eq:10-d3p}
+\end{equation}
+\end{ochib}
+
+\subsection{$\mathcal E\,\dd V$ ning invariantligi}
+
+Impulslari $\vp$ atrofida (ya'ni deyarli bir xil tezlikli) zarralar egallagan $\dd V$ hajmni qaraymiz. Ularning tinch sistemasida
+hajm $\dd V_0$. §4 dagi Lorents qisqarishiga ko'ra $\dd V=\dd V_0\sqrt{1-v^2/c^2}=\dd V_0\frac{mc^2}{\mathcal E}$. Demak,
+\begin{equation}
+  \mathcal E\,\dd V=mc^2\dd V_0=\text{invariant}.
+  \label{eq:10-EdV}
+\end{equation}
+
+\subsection{Natija}
+
+\eqref{eq:10-d3p} va \eqref{eq:10-EdV} ni ko'paytirsak:
+\begin{equation}
+  \dd V\,\dd^3p=\text{invariant},\qquad f(\vr,\vp)=\text{skalyar}.
+  \label{eq:10-natija}
+\end{equation}
+Bu --- I tom §46 dagi Liuvill teoremasining relyativistik «hamrohi»: fazaviy hajm nafaqat harakat davomida, balki sanoq sistemasini
+almashtirganda ham saqlanadi. Bu relyativistik kinetik nazariya va statistik fizikaning asosi.
+
+\begin{diqqat}
+Alohida $\dd V$ va $\dd^3p$ invariant emas! Faqat ularning ko'paytmasi invariant. To'rt o'lchovli tilda: $\dd^3p/\mathcal E$ ---
+$p^ip_i=m^2c^2$ «massa giperboloidi»dagi invariant hajm elementi; u $\dd^4p\,\delta(p^ip_i-m^2c^2)$ ga proporsional.
+\end{diqqat}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+$K'$ sistemada fotonlar (yorug'lik) yo'nalishlar bo'yicha taqsimlangan. $K$ ga o'tganda fazoviy burchak elementi $\dd o$ qanday o'zgaradi?
+\end{masala}
+\begin{yechim}
+Foton uchun $\mathcal E=pc=\hbar\omega$, $\dd^3p=p^2\dd p\,\dd o$, demak $\frac{\dd^3p}{\mathcal E}\propto\omega\,\dd\omega\,\dd o$ --- invariant.
+Berilgan yo'nalishda Doppler effekti $\omega=\omega'\cdot\varphi(\theta')$ (chastotalar nisbati faqat yo'nalishga bog'liq, §48),
+shuning uchun $\frac{\dd\omega}{\omega}=\frac{\dd\omega'}{\omega'}$. Unda $\omega^2\dd o=\omega'^2\dd o'$:
+\[
+  \dd o=\Bigl(\frac{\omega'}{\omega}\Bigr)^2\dd o'=\frac{\bigl(1-\frac Vc\cos\theta\bigr)^2}{1-V^2/c^2}\,\dd o' .
+\]
+(Doppler formulasi: $\omega'=\omega\gamma(1-\frac Vc\cos\theta)$, $\theta$ --- $K$ da nur va $\vb V$ orasidagi burchak.) Harakat
+yo'nalishida ($\theta\approx0$) fazoviy burchak $\frac{1+V/c}{1-V/c}$ marta siqiladi --- aberratsiya (§5).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\dd^3p/\mathcal E$, $\mathcal E\,\dd V$, $\dd V\dd^3p$ --- invariantlar; taqsimot funksiyasi $f$ --- skalyar.
+\end{itemize}
+\end{xulosa}

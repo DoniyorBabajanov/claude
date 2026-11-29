@@ -1,0 +1,121 @@
+% =====================================================================
+\section{Energiya va impuls}
+\asl{§9. Энергия и импульс}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $\vp=\dfrac{m\vv}{\sqrt{1-v^2/c^2}}$, $\mathcal E=\dfrac{mc^2}{\sqrt{1-v^2/c^2}}$; tinchlikdagi energiya $mc^2$.
+  \item $\mathcal E^2=p^2c^2+m^2c^4$, $\vv=\vp c^2/\mathcal E$; massasiz zarralar: $\mathcal E=pc$.
+  \item 4-impuls $p^i=(\mathcal E/c,\vp)=mcu^i$, $p^ip_i=m^2c^2$; $p_i=-\partial S/\partial x^i$.
+  \item Relyativistik Gamilton--Yakobi tenglamasi; 4-kuch.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Impuls va energiya}
+
+I tomdagi ta'riflarni \eqref{eq:8-L} ga qo'llaymiz (I tom, §6--§7).
+
+\begin{ochib}[hisoblash]
+\textbf{Impuls:} $\pdv{}{\vv}\sqrt{1-\frac{v^2}{c^2}}=-\frac{\vv/c^2}{\sqrt{1-v^2/c^2}}$, demak
+$\vp=\pdv L\vv=\frac{m\vv}{\sqrt{1-v^2/c^2}}$.
+
+\textbf{Energiya:} $\mathcal E=\vp\cdot\vv-L=\frac{mv^2}{\sqrt{1-v^2/c^2}}+mc^2\sqrt{1-\frac{v^2}{c^2}}
+=\frac{mv^2+mc^2(1-v^2/c^2)}{\sqrt{1-v^2/c^2}}=\frac{mc^2}{\sqrt{1-v^2/c^2}}$.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \vp=\frac{m\vv}{\sqrt{1-\frac{v^2}{c^2}}},\qquad \mathcal E=\frac{mc^2}{\sqrt{1-\frac{v^2}{c^2}}}\ }
+  \label{eq:9-pE}
+\end{equation}
+Kichik tezliklarda $\vp\approx m\vv$ va $\mathcal E\approx mc^2+\frac{mv^2}{2}$. $v\to c$ da ikkalasi cheksizlikka intiladi: massali zarrani
+yorug'lik tezligigacha tezlatib bo'lmaydi.
+
+\paragraph{Tinchlikdagi energiya.} $v=0$ da $\mathcal E=mc^2$ --- nolga teng emas! Klassik mexanikada energiya o'zgarmas aniqligida
+aniqlangan edi; relyativistik mexanikada esa erkin zarra energiyasi to'liq aniqlangan, va tinch jism ham $mc^2$ energiyaga ega.
+Murakkab jism uchun $mc^2$ uning \emph{ichki} energiyasini --- tarkibiy zarralar tinchlikdagi energiyalari, ularning harakat va o'zaro
+ta'sir energiyalarini o'z ichiga oladi. Shuning uchun murakkab jism massasi tarkibiy qismlar massalari yig'indisiga teng emas
+(\emph{massa defekti}); massaning saqlanish qonuni yo'q --- faqat energiya saqlanadi.
+
+\subsection{Energiya va impuls orasidagi bog'lanish}
+
+\eqref{eq:9-pE} ni kvadratga oshirib solishtiramiz:
+$\frac{\mathcal E^2}{c^2}-p^2=\frac{m^2c^2-m^2v^2}{1-v^2/c^2}=m^2c^2$:
+\begin{equation}
+  \boxed{\ \frac{\mathcal E^2}{c^2}=p^2+m^2c^2,\qquad \mathcal H=c\sqrt{p^2+m^2c^2},\qquad \vv=\frac{\vp c^2}{\mathcal E}\ }
+  \label{eq:9-Ep}
+\end{equation}
+$\mathcal H$ --- energiyaning impuls orqali ifodasi, ya'ni Gamilton funksiyasi. Kichik impulslarda $\mathcal H\approx mc^2+\frac{p^2}{2m}$.
+Uchinchi formula \eqref{eq:9-pE} ni bo'lishdan.
+
+\paragraph{Massasiz zarralar.} \eqref{eq:9-Ep} $m=0$ da ham ma'noga ega: $\mathcal E=pc$, $v=c$. Massasi nol zarralar (foton, graviton)
+doim yorug'lik tezligida harakatlanadi. (Ultrarelyativistik zarralar uchun ham $\mathcal E\approx pc$.)
+
+\subsection{4-impuls}
+
+\begin{ochib}[impuls va energiya 4-vektorni tashkil etadi]
+Ta'sirning variatsiyasini dunyo chizig'ining oxiri siljiganda hisoblaymiz (I tom, §43 dagi kabi). $\dd s=\sqrt{\dd x_i\dd x^i}$,
+$\delta\dd s=\frac{\dd x_i\,\delta\dd x^i}{\dd s}=u_i\,\dd\delta x^i$:
+\[
+  \delta S=-mc\int_a^bu_i\,\dd\delta x^i=-mcu_i\delta x^i\Big|_a^b+mc\int_a^b\delta x^i\frac{\dd u_i}{\dd s}\dd s .
+\]
+Haqiqiy harakatda $\dd u_i/\dd s=0$ (erkin zarra; bu harakat tenglamasining o'zi). $a$ qayd qilingan, $b$ siljiydi:
+$\delta S=-mcu_i\delta x^i$. Demak, $-\partial S/\partial x^i=mcu_i$ --- 4-vektor.
+\end{ochib}
+
+\begin{equation}
+  p^i=mcu^i=\Bigl(\frac{\mathcal E}{c},\ \vp\Bigr),\qquad p_i=-\pdd{S}{i},\qquad p^ip_i=m^2c^2 .
+  \label{eq:9-4impuls}
+\end{equation}
+$p_i=-\partial S/\partial x^i$ ning komponentalari: $\frac{\partial S}{\partial t}=-\mathcal E$, $\nabla S=\vp$ (I tom §43 bilan bir xil). Energiya va
+impuls --- \emph{bitta} 4-vektor komponentalari: Lorents almashtirishida ular \eqref{eq:6-almash} kabi aralashadi:
+\begin{equation}
+  p_x=\frac{p'_x+\frac{V}{c^2}\mathcal E'}{\sqrt{1-V^2/c^2}},\qquad p_y=p'_y,\qquad p_z=p'_z,\qquad
+  \mathcal E=\frac{\mathcal E'+Vp'_x}{\sqrt{1-V^2/c^2}} .
+  \label{eq:9-almash}
+\end{equation}
+
+\paragraph{4-kuch.}
+$g^i=\frac{\dd p^i}{\dd s}=mc\frac{\dd u^i}{\dd s}$. Komponentalari ($\vb f=\dd\vp/\dd t$ --- oddiy kuch):
+$g^i=\Bigl(\frac{\vb f\cdot\vv}{c^2\sqrt{1-v^2/c^2}},\ \frac{\vb f}{c\sqrt{1-v^2/c^2}}\Bigr)$. ($\dd\mathcal E/\dd t=\vb f\cdot\vv$ --- kuch quvvati.)
+
+\subsection{Relyativistik Gamilton--Yakobi tenglamasi}
+
+$p_i=-\partial S/\partial x^i$ ni $p^ip_i=m^2c^2$ ga qo'yamiz:
+\begin{equation}
+  g^{ik}\pdd{S}{i}\pdd{S}{k}=m^2c^2,\qquad\text{ya'ni}\qquad \frac{1}{c^2}\Bigl(\pdv St\Bigr)^2-(\nabla S)^2=m^2c^2 .
+  \label{eq:9-GY}
+\end{equation}
+
+\begin{ochib}[klassik limit]
+$S=-mc^2t+S'$ almashtirishni qilamiz (tinchlikdagi energiyani ajratamiz). $\frac{1}{c^2}\bigl(-mc^2+\partial_tS'\bigr)^2-(\nabla S')^2=m^2c^2$, ya'ni
+$-2m\,\partial_tS'+\frac{1}{c^2}(\partial_tS')^2-(\nabla S')^2=0$. $c\to\infty$ da o'rtadagi had yo'qoladi:
+$\partial_tS'+\frac{1}{2m}(\nabla S')^2=0$ --- erkin zarra uchun klassik Gamilton--Yakobi tenglamasi (I tom, §47).
+\end{ochib}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Elektron ($mc^2\approx0{,}511$~MeV) $1$~MeV potensial farqdan o'tib tezlatildi. Uning tezligi va impulsini toping. Klassik formula
+nimani beradi?
+\end{masala}
+\begin{yechim}
+Kinetik energiya $T=\mathcal E-mc^2=1$~MeV, $\mathcal E=1{,}511$~MeV. $\sqrt{1-v^2/c^2}=\frac{mc^2}{\mathcal E}=0{,}338$, $v=0{,}941c$.
+$pc=\sqrt{\mathcal E^2-m^2c^4}=1{,}422$~MeV. Klassik $T=\frac{mv^2}{2}$ dan $v=\sqrt{2T/m}=1{,}98c$ --- ma'nosiz natija.
+\end{yechim}
+
+\begin{masala}
+Massasi $m$, kinetik energiyasi $T$ bo'lgan zarra impulsini $T$ orqali ifodalang.
+\end{masala}
+\begin{yechim}
+$\mathcal E=T+mc^2$, $p^2c^2=\mathcal E^2-m^2c^4=T(T+2mc^2)$, $p=\frac1c\sqrt{T(T+2mc^2)}$. $T\ll mc^2$: $p=\sqrt{2mT}$; $T\gg mc^2$: $p=T/c$.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\vp=\gamma m\vv$, $\mathcal E=\gamma mc^2$; $\mathcal E^2=p^2c^2+m^2c^4$; $\vv=\vp c^2/\mathcal E$.
+  \item $p^i=(\mathcal E/c,\vp)=mcu^i$; $p_i=-\partial S/\partial x^i$; $g^{ik}\partial_iS\,\partial_kS=m^2c^2$.
+\end{itemize}
+\end{xulosa}
