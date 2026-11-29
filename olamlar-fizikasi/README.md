@@ -79,6 +79,14 @@ E’tiborga oling:
 Qayta yaratish: `pip install bpy` (Blender 5.3, Python 3.13), so‘ng
 `cd blender && python3 bl_rasmlar.py 2-2 2-4 3-2 3-4 4-1 4-3 4-4 6-3 6-4 && python3 bl_rasmlar2.py 2-1 2-3 3-1 3-3 4-2 5-1 5-2 5-3 6-1 6-2`.
 
+## ChatGPT varianti (rasm 2.1)
+
+Muallif ChatGPT’da (GPT Image) yaratgan «to‘rt o‘lchamli odam» rasmi kitob formatiga moslandi:
+`chatgpt/svg/rasm_2-1.svg` (rasm + alohida «yozuvlar» qatlami), `chatgpt/png/rasm_2-1.png` (300 dpi),
+`chatgpt/render/rasm_2-1.png` (yozuvsiz, ~400 dpi). Rastrdagi «vaqt (t)» yozuvi va strelka olib tashlanib,
+vektor strelka va tahrirlanadigan matn bilan almashtirildi; fon toza oq qilindi; o‘lcham 112 × 50 mm.
+
+
 ## Qayta yaratish
 
 ```bash
