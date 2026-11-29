@@ -1,0 +1,56 @@
+% =====================================================================
+\section{O'zgarmas magnit maydon}
+\asl{§43. Постоянное магнитное поле}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Magnitostatika: $\rot\vH=\frac{4\pi}{c}\avg{\vb j}$, $\divg\vH=0$; $\divg\vA=0$ kalibrlashda $\Delta\vA=-\frac{4\pi}c\vb j$.
+  \item $\vA=\frac1c\int\frac{\vb j\,\dd V}{R}$; Bio--Savar qonuni $\vH=\frac1c\int\frac{\vb j\times\vb R}{R^3}\dd V$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Statsionar harakat}
+
+O'zgarmas magnit maydon zaryadlarning \emph{statsionar} (chekli sohadagi, vaqt bo'yicha o'rtachasi o'zgarmas) harakati tufayli. Maksvell tenglamalarini vaqt
+bo'yicha o'rtachalaymiz: $\avg{\partial_t\vE}=0$ (chegaralangan funksiya hosilasi):
+\[
+  \rot\vH=\frac{4\pi}{c}\avg{\vb j},\qquad \divg\vH=0
+\]
+(bundan keyin o'rtacha belgisini tushiramiz).
+
+\begin{ochib}[vektor potensial tenglamasi]
+$\vH=\rot\vA$; $\rot\rot\vA=\grad\divg\vA-\Delta\vA=\frac{4\pi}{c}\vb j$. Kalibrlash erkinligidan (§18) foydalanib $\divg\vA=0$ ni tanlaymiz (agar
+$\divg\vA\ne0$ bo'lsa, $\vA\to\vA+\grad f$, $\Delta f=-\divg\vA$ bilan tuzatamiz):
+\end{ochib}
+\begin{equation}
+  \Delta\vA=-\frac{4\pi}{c}\vb j,\qquad \vA=\frac1c\int\frac{\vb j\,\dd V}{R}
+  \label{eq:43-A}
+\end{equation}
+(\eqref{eq:36-puasson} bilan to'liq o'xshashlik: har bir komponenta uchun Puasson tenglamasi).
+
+\begin{ochib}[Bio--Savar qonuni]
+$\vH=\rot\vA=\frac1c\int\rot_{\vr}\frac{\vb j(\vr')}{|\vr-\vr'|}\dd V'=\frac1c\int\grad\frac1R\times\vb j\,\dd V'$, $\grad\frac1R=-\frac{\vb R}{R^3}$ ($\vb R=\vr-\vr'$).
+\end{ochib}
+\begin{equation}
+  \vH=\frac1c\int\frac{\vb j\times\vb R}{R^3}\,\dd V .
+  \label{eq:43-BS}
+\end{equation}
+Ingichka sim uchun ($\vb j\dd V\to J\,\dd\vb l$): $\vH=\frac Jc\oint\frac{\dd\vb l\times\vb R}{R^3}$.
+
+\begin{masala}
+Cheksiz to'g'ri simdan $J$ tok o'tadi. Magnit maydonni toping.
+\end{masala}
+\begin{yechim}
+Simmetriya: $\vH$ sim atrofida aylanma. Radiusi $r$ bo'lgan aylana bo'yicha integral ko'rinishdagi tenglama:
+$\oint\vH\cdot\dd\vb l=\frac{4\pi}{c}J$, ya'ni $2\pi rH=\frac{4\pi J}{c}$:
+\[
+  H=\frac{2J}{cr} .
+\]
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\Delta\vA=-\frac{4\pi}c\vb j$ ($\divg\vA=0$); $\vA=\frac1c\int\frac{\vb j\dd V}R$; $\vH=\frac1c\int\frac{\vb j\times\vb R}{R^3}\dd V$; sim: $H=\frac{2J}{cr}$.
+\end{itemize}
+\end{xulosa}

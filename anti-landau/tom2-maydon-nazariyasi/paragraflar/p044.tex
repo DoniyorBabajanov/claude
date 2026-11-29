@@ -1,0 +1,63 @@
+% =====================================================================
+\section{Magnit moment}
+\asl{§44. Магнитный момент}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Statsionar toklar sistemasining uzoq masofadagi maydoni: $\vA=\dfrac{\vb m\times\vb R_0}{R_0^3}$, $\vb m=\dfrac{1}{2c}\sum e\,\vr\times\vv$.
+  \item Magnit dipol maydoni $\vH=\dfrac{3\vb n(\vb m\cdot\vb n)-\vb m}{R_0^3}$ --- elektr dipolnikiga o'xshash.
+  \item Bir xil $e/m$ li zaryadlar uchun $\vb m=\dfrac{e}{2mc}\vb M$; tashqi maydonda moment $\vb K=\vb m\times\vH$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Yoyilma}
+
+\begin{ochib}[birinchi nolmas had]
+$\vA=\frac1c\sum\frac{e\vv}{|\vb R_0-\vr|}$ (o'rtacha). Yoyamiz: $\frac{1}{|\vb R_0-\vr|}\approx\frac{1}{R_0}+\frac{\vr\cdot\vb R_0}{R_0^3}$.
+
+\textbf{Nolinchi had:} $\frac{1}{cR_0}\sum e\avg\vv=\frac{1}{cR_0}\avg{\frac{\dd}{\dd t}\sum e\vr}=0$ (chegaralangan kattalik hosilasi o'rtachasi).
+
+\textbf{Birinchi had:} $\frac{1}{cR_0^3}\sum e\vv(\vr\cdot\vb R_0)$. Ayniyat:
+$\vv(\vr\cdot\vb R_0)=\frac12\frac{\dd}{\dd t}\bigl[\vr(\vr\cdot\vb R_0)\bigr]+\frac12\bigl[\vv(\vr\cdot\vb R_0)-\vr(\vv\cdot\vb R_0)\bigr]$. Birinchi qism o'rtachada nol,
+ikkinchisi $\frac12(\vr\times\vv)\times\vb R_0$ («BAC--CAB»). Demak
+$\vA=\frac{1}{2cR_0^3}\sum e(\vr\times\vv)\times\vb R_0$.
+\end{ochib}
+
+\begin{equation}
+  \vA=\frac{\vb m\times\vb R_0}{R_0^3},\qquad \boxed{\ \vb m=\frac{1}{2c}\sum e\,\vr\times\vv\ }
+  \label{eq:44-m}
+\end{equation}
+$\vb m$ --- \textbf{magnit moment}. Uzluksiz tok uchun $\vb m=\frac{1}{2c}\int\vr\times\vb j\,\dd V$; yassi halqa tok uchun $m=\frac{JS}{c}$ ($S$ --- halqa yuzi).
+
+\paragraph{Maydon.} $\vH=\rot\vA$; hisob elektr dipolnikiga o'xshash:
+\begin{equation}
+  \vH=\frac{3\vb n(\vb m\cdot\vb n)-\vb m}{R_0^3} .
+  \label{eq:44-H}
+\end{equation}
+
+\subsection{Giromagnit nisbat}
+
+Agar barcha zaryadlarning $e/m$ nisbati bir xil bo'lsa (masalan, atomdagi elektronlar), $\vb m=\frac{e}{2mc}\sum m\vr\times\vv$. Kichik tezliklarda $\sum m\vr\times\vv=\vb M$:
+\begin{equation}
+  \vb m=\frac{e}{2mc}\vb M .
+  \label{eq:44-giro}
+\end{equation}
+$\frac{e}{2mc}$ --- klassik \textbf{giromagnit nisbat}. (Elektron spini uchun bu nisbat ikki marta katta --- $g\approx2$, bu kvant effekti; Dirak nazariyasi.)
+
+\subsection{Tashqi magnit maydonda}
+
+Bir jinsli tashqi maydonda $\vA=\frac12\vH\times\vr$ (§19). Lagranj funksiyasidagi o'zaro ta'sir hadi:
+$\sum\frac ec\vA\cdot\vv=\frac{1}{2c}\sum e(\vH\times\vr)\cdot\vv=\vH\cdot\frac{1}{2c}\sum e\,\vr\times\vv=\vb m\cdot\vH$. Demak
+\begin{equation}
+  L_{\text{o'zaro}}=\vb m\cdot\vH,\qquad \vb K=\vb m\times\vH,\qquad \vb F=\nabla(\vb m\cdot\vH)\ \ (\text{bir jinsli bo'lmagan maydonda}) .
+  \label{eq:44-L}
+\end{equation}
+Bu elektr dipolning $U=-\vb d\cdot\vE$ ga o'xshash ($L=-U$).
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\vb m=\frac{1}{2c}\sum e\vr\times\vv$; $\vA=\frac{\vb m\times\vb R}{R^3}$; $\vH=\frac{3\vb n(\vb m\cdot\vb n)-\vb m}{R^3}$.
+  \item $\vb m=\frac{e}{2mc}\vb M$; $L=\vb m\cdot\vH$, $\vb K=\vb m\times\vH$.
+\end{itemize}
+\end{xulosa}

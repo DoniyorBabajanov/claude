@@ -1,0 +1,49 @@
+% =====================================================================
+\section{Dipol momenti}
+\asl{§40. Дипольный момент}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Zaryadlar sistemasining uzoq masofalardagi maydoni: $\varphi\approx\dfrac{\sum e}{R_0}+\dfrac{\vb d\cdot\vb R_0}{R_0^3}$, $\vb d=\sum e\vr$.
+  \item Dipol maydoni $\vE=\dfrac{3\vb n(\vb n\cdot\vb d)-\vb d}{R_0^3}$; neytral sistemada $\vb d$ koordinata boshiga bog'liq emas.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Yoyilma}
+
+Zaryadlar sistemasi koordinata boshi atrofida, o'lchami $a$. Kuzatish nuqtasi $\vb R_0$, $R_0\gg a$.
+
+\begin{ochib}[Teylor yoyilmasi]
+$\varphi=\sum\frac{e}{|\vb R_0-\vr|}$. $\frac{1}{|\vb R_0-\vr|}$ ni $\vr$ bo'yicha yoyamiz:
+\[
+  \frac{1}{|\vb R_0-\vr|}=\frac{1}{R_0}-\vr\cdot\nabla\frac{1}{R_0}+\dots=\frac{1}{R_0}+\frac{\vr\cdot\vb R_0}{R_0^3}+\dots
+\]
+($\nabla\frac1{R_0}=-\frac{\vb R_0}{R_0^3}$).
+\end{ochib}
+
+\begin{equation}
+  \varphi=\frac{\sum e}{R_0}+\frac{\vb d\cdot\vb R_0}{R_0^3}+\dots,\qquad \boxed{\ \vb d=\sum e\vr\ }
+  \label{eq:40-d}
+\end{equation}
+$\vb d$ --- sistemaning \textbf{dipol momenti}. Neytral sistemada ($\sum e=0$) asosiy had --- dipol: $\varphi\sim1/R_0^2$.
+
+\paragraph{Koordinata boshiga bog'liqlik.} $\vr\to\vr+\vb a$ da $\vb d\to\vb d+\vb a\sum e$. Neytral sistemada $\vb d$ boshga bog'liq emas --- sistemaning ichki
+xossasi. Musbat va manfiy zaryadlarning «markazlari» $\vr_+$, $\vr_-$ bo'lsa, $\vb d=e(\vr_+-\vr_-)$.
+
+\subsection{Dipol maydoni}
+
+\begin{ochib}[gradiyentni hisoblash]
+$\varphi=\frac{\vb d\cdot\vb R}{R^3}$ ($\vb R\equiv\vb R_0$). $\vE=-\nabla\varphi=-\frac{\vb d}{R^3}-(\vb d\cdot\vb R)\nabla\frac1{R^3}=-\frac{\vb d}{R^3}+\frac{3(\vb d\cdot\vb R)\vb R}{R^5}$.
+\end{ochib}
+\begin{equation}
+  \vE=\frac{3\vb n(\vb n\cdot\vb d)-\vb d}{R_0^3},\qquad \vb n=\frac{\vb R_0}{R_0} .
+  \label{eq:40-E}
+\end{equation}
+Dipol o'qi bo'ylab $E=2d/R^3$, perpendikulyar yo'nalishda $E=-d/R^3$ (ya'ni $\vb d$ ga qarshi).
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\vb d=\sum e\vr$; $\varphi=\frac{\vb d\cdot\vb n}{R_0^2}$, $\vE=\frac{3\vb n(\vb n\cdot\vb d)-\vb d}{R_0^3}$.
+\end{itemize}
+\end{xulosa}

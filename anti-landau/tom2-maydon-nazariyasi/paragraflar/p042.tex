@@ -1,0 +1,49 @@
+% =====================================================================
+\section{Tashqi maydondagi zaryadlar sistemasi}
+\asl{§42. Система зарядов во внешнем поле}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Sekin o'zgaruvchi tashqi maydonda potensial energiya: $U=\varphi_0\sum e-\vb d\cdot\vE_0+\frac16D_{\alpha\beta}\frac{\partial^2\varphi_0}{\partial x_\alpha\partial x_\beta}+\dots$
+  \item Dipolga ta'sir qiluvchi kuch $\vb F=(\vb d\cdot\nabla)\vE$, moment $\vb K=\vb d\times\vE$.
+  \item Ikki dipolning o'zaro ta'siri.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Potensial energiya}
+
+Sistema tashqi maydonda, maydon sistema o'lchamida sekin o'zgaradi. $U=\sum e\varphi(\vr)$; $\varphi$ ni sistema markazi atrofida yoyamiz:
+\begin{equation}
+  U=\varphi_0\sum e+\vb d\cdot\grad\varphi_0+\frac16D_{\alpha\beta}\frac{\partial^2\varphi_0}{\partial x_\alpha\partial x_\beta}+\dots
+  =\varphi_0\sum e-\vb d\cdot\vE_0-\frac16D_{\alpha\beta}\frac{\partial E_\beta}{\partial x_\alpha}+\dots
+  \label{eq:42-U}
+\end{equation}
+(Kvadrupol hadda §41 dagi hiyla: $\Delta\varphi_0=0$ tashqi zaryadlar sistemadan uzoqda bo'lgani uchun, shuning uchun $r^2\delta_{\alpha\beta}$ qo'shimchasi nolni beradi.)
+
+\paragraph{Dipolga kuch va moment.} Neytral sistema, bir jinsli bo'lmagan maydon:
+\begin{equation}
+  \vb F=-\nabla U=\nabla(\vb d\cdot\vE)=(\vb d\cdot\nabla)\vE,\qquad \vb K=\vb d\times\vE
+  \label{eq:42-FK}
+\end{equation}
+($\rot\vE=0$ bo'lgani uchun $\nabla(\vb d\cdot\vE)=(\vb d\cdot\nabla)\vE$; moment --- §34 dagi kabi burilishga nisbatan). Bir jinsli maydonda kuch nol, lekin moment
+dipolni maydon bo'ylab burishga intiladi; minimal energiya $\vb d\parallel\vE$ da.
+
+\begin{masala}
+Ikki dipol $\vb d_1$, $\vb d_2$ orasidagi o'zaro ta'sir energiyasini toping (masofa $\vb R=R\vb n$).
+\end{masala}
+\begin{yechim}
+$U=-\vb d_2\cdot\vE_1$, $\vE_1$ --- \eqref{eq:40-E}:
+\[
+  U=\frac{\vb d_1\cdot\vb d_2-3(\vb d_1\cdot\vb n)(\vb d_2\cdot\vb n)}{R^3} .
+\]
+Bir chiziqda va bir yo'nalishda: $U=-\frac{2d_1d_2}{R^3}$ (tortishish); yonma-yon va bir yo'nalishda: $U=+\frac{d_1d_2}{R^3}$ (itarish).
+Molekulalar orasidagi van-der-Vaals kuchlari aynan dipol--dipol ta'sirga asoslangan.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $U=\varphi_0\sum e-\vb d\cdot\vE_0-\frac16D_{\alpha\beta}\partial_\alpha E_\beta$; $\vb F=(\vb d\cdot\nabla)\vE$, $\vb K=\vb d\times\vE$.
+  \item $U_{12}=\frac{\vb d_1\cdot\vb d_2-3(\vb d_1\cdot\vb n)(\vb d_2\cdot\vb n)}{R^3}$.
+\end{itemize}
+\end{xulosa}

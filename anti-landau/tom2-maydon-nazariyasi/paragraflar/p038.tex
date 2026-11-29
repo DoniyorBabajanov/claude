@@ -1,0 +1,77 @@
+% =====================================================================
+\section{Tekis harakatlanuvchi zaryad maydoni}
+\asl{§38. Поле равномерно движущегося заряда}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Kulon maydonini Lorents almashtirishi bilan o'tkazib: $\vE=\dfrac{e\vb R}{R^3}\dfrac{1-v^2/c^2}{\bigl(1-\frac{v^2}{c^2}\sin^2\theta\bigr)^{3/2}}$,
+        $\vH=\frac1c\vv\times\vE$.
+  \item Maydon harakat yo'nalishiga perpendikulyar tekislikda «yassilanadi».
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Potensiallar}
+
+Zaryad $K$ sistemada $x$ o'qi bo'ylab $V$ tezlik bilan harakatlanadi; uning tinch sistemasi $K'$. $K'$ da: $\varphi'=e/R'$, $\vA'=0$,
+$R'^2=x'^2+y'^2+z'^2$.
+
+\begin{ochib}[$K$ ga o'tish]
+$A^i=(\varphi,\vA)$ --- 4-vektor, \eqref{eq:6-almash}:
+$\varphi=\gamma(\varphi'+\frac VcA'_x)=\gamma\frac{e}{R'}$, $A_x=\gamma(A'_x+\frac Vc\varphi')=\gamma\frac Vc\frac{e}{R'}$. $R'$ ni $K$ koordinatalari orqali
+ifodalaymiz: $x'=\gamma(x-Vt)$, $y'=y$, $z'=z$:
+\[
+  R'^2=\gamma^2(x-Vt)^2+y^2+z^2 .
+\]
+$\vb R=(x-Vt,y,z)$ --- zaryadning \emph{hozirgi} o'rnidan kuzatish nuqtasigacha vektor, $\theta$ --- $\vb R$ va $\vv$ orasidagi burchak.
+$R'^2=\gamma^2R^2\cos^2\theta+R^2\sin^2\theta=\gamma^2R^2\bigl(1-\frac{V^2}{c^2}\sin^2\theta\bigr)$.
+\end{ochib}
+
+\begin{equation}
+  \varphi=\frac{e}{R\sqrt{1-\frac{V^2}{c^2}\sin^2\theta}},\qquad \vA=\frac{\vv}{c}\varphi .
+  \label{eq:38-potensial}
+\end{equation}
+
+\subsection{Maydonlar}
+
+\begin{ochib}[$\vE$ ni topish]
+$K'$ da $\vE'=e\vb R'/R'^3$. \eqref{eq:24-almash} ($\vH'=0$): $E_x=E'_x=\frac{ex'}{R'^3}$, $E_y=\gamma E'_y=\gamma\frac{ey}{R'^3}$. $x'=\gamma(x-Vt)$
+bo'lgani uchun ikkala komponenta $\gamma\frac{e}{R'^3}\vb R$ ko'rinishida: $\vE=\frac{\gamma e\vb R}{R'^3}$. $R'^3$ ni qo'yamiz:
+\[
+  \vE=\frac{\gamma e\vb R}{\gamma^3R^3\bigl(1-\frac{V^2}{c^2}\sin^2\theta\bigr)^{3/2}} .
+\]
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \vE=\frac{e\vb R}{R^3}\,\frac{1-\frac{V^2}{c^2}}{\bigl(1-\frac{V^2}{c^2}\sin^2\theta\bigr)^{3/2}},\qquad \vH=\frac1c\vv\times\vE\ }
+  \label{eq:38-E}
+\end{equation}
+(magnit maydon --- §24 dagi 1-masala natijasi).
+
+\begin{manosi}
+\begin{itemize}
+  \item Maydon hamon \emph{radial} (zaryadning hozirgi o'rnidan), lekin izotrop emas: harakat yo'nalishida ($\theta=0$) $E=\frac{e}{R^2}(1-V^2/c^2)$
+        --- kuchsizlangan; perpendikulyar yo'nalishda ($\theta=\pi/2$) $E=\frac{e}{R^2}\frac{1}{\sqrt{1-V^2/c^2}}$ --- kuchaygan.
+  \item $V\to c$ da maydon perpendikulyar tekislik atrofidagi yupqa «disk»ga to'planadi (kengligi $\sim\sqrt{1-V^2/c^2}$). Ultrarelyativistik zaryadning
+        maydoni xuddi tekis elektromagnit to'lqin impulsiga o'xshaydi --- bu relyativistik og'ir ionlar to'qnashuvi fizikasida ishlatiladi.
+\end{itemize}
+\end{manosi}
+
+\begin{masala}
+Bir xil $\vv$ tezlik bilan harakatlanuvchi ikki zaryad orasidagi o'zaro ta'sir kuchini toping.
+\end{masala}
+\begin{yechim}
+$e_2$ ga kuch $\vb F=e_2\vE+\frac{e_2}{c}\vv\times\vH$, $\vH=\frac1c\vv\times\vE_1$. $\vv\times(\vv\times\vE)=\vv(\vv\cdot\vE)-v^2\vE$:
+\[
+  \vb F=e_2\Bigl[\vE\Bigl(1-\frac{v^2}{c^2}\Bigr)+\frac{\vv(\vv\cdot\vE)}{c^2}\Bigr].
+\]
+Masalan, zaryadlar yonma-yon (tezlikka perpendikulyar chiziqda) bo'lsa, $\vv\cdot\vE=0$: $F=\frac{e_1e_2}{R^2}\frac{1-v^2/c^2}{\sqrt{1-v^2/c^2}}=\frac{e_1e_2}{R^2}\sqrt{1-v^2/c^2}$
+--- Kulon itarishi magnit tortishish bilan qisman kompensatsiyalanadi. Zaryadlar bilan birga harakatlanuvchi sistemada kuch $\frac{e_1e_2}{R^2}$, va
+$\sqrt{1-v^2/c^2}$ ko'paytuvchi --- kuchning Lorents almashtirishi (impuls o'zgarishi bir xil, vaqt esa cho'zilgan).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\varphi=\frac{e}{R\sqrt{1-V^2\sin^2\theta/c^2}}$, $\vA=\frac{\vv}c\varphi$; $\vE=\frac{e\vb R}{R^3}\frac{1-V^2/c^2}{(1-V^2\sin^2\theta/c^2)^{3/2}}$, $\vH=\frac1c\vv\times\vE$.
+\end{itemize}
+\end{xulosa}

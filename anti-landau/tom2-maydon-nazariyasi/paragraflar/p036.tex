@@ -1,0 +1,70 @@
+% =====================================================================
+\section{Kulon qonuni}
+\asl{§36. Закон Кулона}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Elektrostatik maydon: $\vE=-\grad\varphi$, Puasson tenglamasi $\Delta\varphi=-4\pi\rho$.
+  \item Nuqtaviy zaryad: $\varphi=e/R$, $\vE=e\vb R/R^3$ (Kulon qonuni); $\Delta\frac1r=-4\pi\delta(\vr)$.
+  \item Umumiy yechim $\varphi=\int\frac{\rho\,\dd V}{R}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Elektrostatika tenglamalari}
+
+Maydon o'zgarmas: Maksvell tenglamalaridan
+\[
+  \divg\vE=4\pi\rho,\qquad \rot\vE=0 .
+\]
+$\rot\vE=0$ $\Rightarrow$ $\vE=-\grad\varphi$ (§19), va birinchisiga qo'yib:
+\begin{equation}
+  \boxed{\ \Delta\varphi=-4\pi\rho\ }
+  \label{eq:36-puasson}
+\end{equation}
+--- \textbf{Puasson tenglamasi}; zaryadlar yo'q joyda $\Delta\varphi=0$ (Laplas tenglamasi).
+
+\subsection{Nuqtaviy zaryad maydoni}
+
+\begin{ochib}[Gauss teoremasi bilan]
+Zaryad $e$ koordinata boshida. Simmetriyaga ko'ra $\vE$ radial va faqat $R$ ga bog'liq. Radiusi $R$ bo'lgan sfera bo'yicha \eqref{eq:30-integral}:
+$4\pi R^2E=4\pi e$, ya'ni $E=e/R^2$. Potensial: $-\frac{\dd\varphi}{\dd R}=\frac{e}{R^2}$, $\varphi=\frac eR$ (cheksizlikda nol).
+\end{ochib}
+
+\begin{equation}
+  \varphi=\frac eR,\qquad \vE=\frac{e\vb R}{R^3} .
+  \label{eq:36-kulon}
+\end{equation}
+Ikki zaryad orasidagi kuch $e_1e_2/R^2$ --- \textbf{Kulon qonuni}. U «postulat» emas: Maksvell tenglamalarining natijasi.
+
+\begin{ochib}[$\Delta\frac1r=-4\pi\delta(\vr)$]
+$\varphi=e/r$ nuqtaviy zaryad zichligi $\rho=e\delta(\vr)$ uchun \eqref{eq:36-puasson} ning yechimi bo'lishi kerak, ya'ni $\Delta\frac1r=-4\pi\delta(\vr)$. Tekshiramiz:
+\begin{itemize}
+  \item $r\ne0$ da: $\Delta\frac1r=\frac1{r^2}\frac{\dd}{\dd r}\Bigl(r^2\frac{\dd}{\dd r}\frac1r\Bigr)=\frac{1}{r^2}\frac{\dd}{\dd r}(-1)=0$.
+  \item Koordinata boshini o'rab olgan sfera ichida integral: $\int\Delta\frac1r\dd V=\oint\nabla\frac1r\cdot\dd\vb f=-\frac{1}{r^2}4\pi r^2=-4\pi$.
+\end{itemize}
+Funksiya hamma joyda nol, lekin integrali $-4\pi$ --- bu aynan $-4\pi\delta(\vr)$.
+\end{ochib}
+
+\subsection{Umumiy yechim}
+
+Superpozitsiya: har bir $\rho\,\dd V$ element $\frac{\rho\,\dd V}{R}$ potensial beradi:
+\begin{equation}
+  \varphi(\vr)=\int\frac{\rho(\vr')\,\dd V'}{|\vr-\vr'|} .
+  \label{eq:36-yechim}
+\end{equation}
+(Tekshirish: $\Delta\varphi=\int\rho(\vr')\Delta\frac{1}{|\vr-\vr'|}\dd V'=-4\pi\rho(\vr)$.)
+
+\begin{masala}
+Radiusi $a$ bo'lgan shar hajmi bo'yicha $e$ zaryad tekis taqsimlangan. Maydon va potensialni toping.
+\end{masala}
+\begin{yechim}
+Gauss teoremasi: tashqarida ($r>a$) $E=e/r^2$, $\varphi=e/r$. Ichkarida $r$ radiusli sfera ichidagi zaryad $e r^3/a^3$:
+$E=\frac{er}{a^3}$. Potensial uzluksiz bo'lishi kerak: $\varphi=\frac{e}{2a}\bigl(3-\frac{r^2}{a^2}\bigr)$ ($r\le a$). Markazda $\varphi=\frac{3e}{2a}$.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\Delta\varphi=-4\pi\rho$; $\varphi=\int\frac{\rho\dd V}{R}$; $\Delta\frac1r=-4\pi\delta(\vr)$; $\varphi=e/R$.
+\end{itemize}
+\end{xulosa}

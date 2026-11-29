@@ -1,0 +1,60 @@
+% =====================================================================
+\section{Multipol momentlar}
+\asl{§41. Мультипольные моменты}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Yoyilmaning keyingi hadi --- kvadrupol: $\varphi^{(2)}=\dfrac{D_{\alpha\beta}n_\alpha n_\beta}{2R_0^3}$, $D_{\alpha\beta}=\sum e(3x_\alpha x_\beta-r^2\delta_{\alpha\beta})$.
+  \item Umumiy holda: Lejandr ko'phadlari va sferik funksiyalar bo'yicha yoyilma, $2^l$-pol momentlar.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Kvadrupol moment}
+
+\begin{ochib}[ikkinchi tartibli had]
+Teylor yoyilmasining ikkinchi hadi: $\frac12x_\alpha x_\beta\frac{\partial^2}{\partial X_\alpha\partial X_\beta}\frac1{R_0}$. $\frac1{R_0}$ garmonik funksiya
+($\Delta\frac1{R_0}=0$, $R_0\ne0$), shuning uchun $r^2\delta_{\alpha\beta}\frac{\partial^2}{\partial X_\alpha\partial X_\beta}\frac1{R_0}=r^2\Delta\frac1{R_0}=0$ ni ayirish mumkin:
+\[
+  \varphi^{(2)}=\frac16\sum e\bigl(3x_\alpha x_\beta-r^2\delta_{\alpha\beta}\bigr)\frac{\partial^2}{\partial X_\alpha\partial X_\beta}\frac{1}{R_0} .
+\]
+$\frac{\partial^2}{\partial X_\alpha\partial X_\beta}\frac{1}{R_0}=\frac{3n_\alpha n_\beta-\delta_{\alpha\beta}}{R_0^3}$; $\delta_{\alpha\beta}$ hadi $D_{\alpha\alpha}=0$ tufayli tushadi.
+\end{ochib}
+
+\begin{equation}
+  \varphi^{(2)}=\frac{D_{\alpha\beta}n_\alpha n_\beta}{2R_0^3},\qquad D_{\alpha\beta}=\sum e\bigl(3x_\alpha x_\beta-r^2\delta_{\alpha\beta}\bigr) .
+  \label{eq:41-D}
+\end{equation}
+$D_{\alpha\beta}$ --- \textbf{kvadrupol moment tenzori}: simmetrik, izi nol ($D_{\alpha\alpha}=0$), demak 5 ta mustaqil komponenta. U koordinata boshiga
+bog'liq emas, agar $\sum e=0$ va $\vb d=0$ bo'lsa.
+
+\paragraph{O'qiy simmetrik sistema.} $z$ --- simmetriya o'qi: $D_{zz}\equiv D$, $D_{xx}=D_{yy}=-\frac D2$, va $\varphi^{(2)}=\frac{D}{4R_0^3}(3\cos^2\theta-1)$.
+Yadro fizikasida $Q=D/e$ --- yadroning kvadrupol momenti: $Q>0$ cho'zilgan (sigarasimon), $Q<0$ yassilangan yadro.
+
+\subsection{Umumiy yoyilma}
+
+\begin{ochib}[Lejandr ko'phadlari orqali]
+$\frac{1}{|\vb R_0-\vr|}=\sum_{l=0}^\infty\frac{r^l}{R_0^{l+1}}P_l(\cos\chi)$, $\chi$ --- $\vr$ va $\vb R_0$ orasidagi burchak (Lejandr ko'phadlarining hosil qiluvchi
+funksiyasi). Sferik funksiyalar uchun qo'shish teoremasi $P_l(\cos\chi)=\frac{4\pi}{2l+1}\sum_mY_{lm}^*(\theta,\phi)Y_{lm}(\Theta,\Phi)$ bilan:
+\[
+  \varphi=\sum_l\frac{1}{R_0^{l+1}}\sum_{m=-l}^{l}\sqrt{\frac{4\pi}{2l+1}}\,Q_l^{(m)}Y_{lm}(\Theta,\Phi),\qquad
+  Q_l^{(m)}=\sqrt{\frac{4\pi}{2l+1}}\sum er^lY^*_{lm}(\theta,\phi) .
+\]
+\end{ochib}
+$l$-tartibli ($2^l$-pol) moment $2l+1$ ta komponentaga ega. $l=0$ --- zaryad, $l=1$ --- dipol (3), $l=2$ --- kvadrupol (5), va hokazo. Har bir keyingi
+had $a/R_0$ marta kichik. Muhim fakt: eng past nolmas $2^l$-pol moment koordinata boshiga bog'liq emas.
+
+\begin{masala}
+Bir jinsli zaryadlangan ellipsoid (yarim o'qlari $a,b,c$, zaryadi $e$) ning kvadrupol momentini toping.
+\end{masala}
+\begin{yechim}
+I tom §32 dagi kabi: $\langle x^2\rangle=\frac{a^2}{5}$ va hokazo (ellipsoid bo'yicha o'rtacha). $D_{zz}=e(3\langle z^2\rangle-\langle r^2\rangle)=\frac e5(2c^2-a^2-b^2)$,
+xuddi shunday $D_{xx}=\frac e5(2a^2-b^2-c^2)$, $D_{yy}=\frac e5(2b^2-a^2-c^2)$; diagonal bo'lmaganlari nol. Aylanma ellipsoid ($a=b$): $D_{zz}=\frac{2e}{5}(c^2-a^2)$.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $D_{\alpha\beta}=\sum e(3x_\alpha x_\beta-r^2\delta_{\alpha\beta})$, $\varphi^{(2)}=\frac{D_{\alpha\beta}n_\alpha n_\beta}{2R_0^3}$.
+  \item $\varphi=\sum_l\frac{1}{R_0^{l+1}}\sum_m\sqrt{\frac{4\pi}{2l+1}}Q_l^{(m)}Y_{lm}$.
+\end{itemize}
+\end{xulosa}

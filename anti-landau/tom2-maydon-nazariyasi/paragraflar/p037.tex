@@ -1,0 +1,60 @@
+% =====================================================================
+\section{Zaryadlarning elektrostatik energiyasi}
+\asl{§37. Электростатическая энергия зарядов}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $U=\frac12\int\rho\varphi\,\dd V=\frac{1}{8\pi}\int E^2\dd V$.
+  \item Nuqtaviy zaryadlar: $U=\frac12\sum e_a\varphi_a$ (o'z maydonisiz); xususiy energiya cheksiz.
+  \item Klassik elektron radiusi va «elektromagnit massa» muammosi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Energiya ifodalari}
+
+\begin{ochib}[maydon energiyasidan zaryadlar energiyasiga]
+§31 ga ko'ra maydon energiyasi $U=\frac{1}{8\pi}\int E^2\dd V$ (statikada $H=0$). $\vE=-\grad\varphi$:
+\[
+  U=-\frac{1}{8\pi}\int\vE\cdot\grad\varphi\,\dd V=-\frac{1}{8\pi}\int\divg(\varphi\vE)\,\dd V+\frac{1}{8\pi}\int\varphi\,\divg\vE\,\dd V .
+\]
+Birinchi had sirt integraliga aylanadi; cheksiz uzoq sirtda $\varphi\vE\sim1/R^3$, sirt $\sim R^2$ --- nolga intiladi. Ikkinchisida $\divg\vE=4\pi\rho$.
+\end{ochib}
+
+\begin{equation}
+  U=\frac{1}{8\pi}\int E^2\,\dd V=\frac12\int\rho\varphi\,\dd V .
+  \label{eq:37-U}
+\end{equation}
+Nuqtaviy zaryadlar uchun $U=\frac12\sum e_a\varphi_a$, $\varphi_a$ --- $a$-zaryad joyidagi potensial. Lekin bu potensial $a$-zaryadning \emph{o'z}
+maydonini ham o'z ichiga oladi --- u yerda cheksiz. Shuning uchun:
+\begin{equation}
+  U=\frac12\sum_ae_a\varphi_a',\qquad \varphi_a'=\sum_{b\ne a}\frac{e_b}{R_{ab}},\qquad U=\sum_{a<b}\frac{e_ae_b}{R_{ab}}
+  \label{eq:37-nuqtaviy}
+\end{equation}
+($\frac12$ har bir juft ikki marta sanalganini tuzatadi) --- odatdagi o'zaro ta'sir energiyasi, \emph{plus} cheksiz xususiy energiya.
+
+\subsection{Xususiy energiya va uning muammosi}
+
+\begin{ochib}[nuqtaviy zaryadning xususiy energiyasi]
+$U_{\text{xususiy}}=\frac{1}{8\pi}\int\frac{e^2}{r^4}4\pi r^2\dd r=\frac{e^2}{2}\int_{r_{\min}}^\infty\frac{\dd r}{r^2}=\frac{e^2}{2r_{\min}}$. $r_{\min}\to0$ da cheksiz.
+\end{ochib}
+
+Nuqtaviy zaryadning xususiy energiyasi cheksiz katta. Nisbiylik nazariyasiga ko'ra energiya massaga mos keladi ($\mathcal E=mc^2$), shuning uchun cheksiz
+«elektromagnit massa» ham paydo bo'ladi. Bu klassik elektrodinamikaning ichki ziddiyati. Agar elektron massasining hammasi elektromagnit desak,
+$e^2/r\sim mc^2$ dan elektron o'lchami $r_0=e^2/mc^2\approx2{,}8\cdot10^{-13}$~sm (§15). Bundan kichik masofalarda klassik elektrodinamika
+qo'llanilmaydi. (Kvant elektrodinamikasida bu cheksizliklar «renormalizatsiya» yo'li bilan --- kuzatiladigan massaga yutilib --- yo'qotiladi.)
+
+\begin{masala}
+Radiusi $a$ bo'lgan shar hajmi bo'yicha tekis zaryadlangan. Elektrostatik energiyasini toping.
+\end{masala}
+\begin{yechim}
+§36 dagi maydondan: $U=\frac{1}{8\pi}\Bigl[\int_0^a\Bigl(\frac{er}{a^3}\Bigr)^24\pi r^2\dd r+\int_a^\infty\frac{e^2}{r^4}4\pi r^2\dd r\Bigr]
+=\frac{e^2}{2}\Bigl[\frac{1}{5a}+\frac1a\Bigr]=\frac{3e^2}{5a}$. (Yadro fizikasida atom yadrosi Kulon energiyasi $\frac35\frac{Z^2e^2}{R}$ --- yarim
+empirik massa formulasining bir hadi.)
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $U=\frac{1}{8\pi}\int E^2\dd V=\frac12\int\rho\varphi\dd V$; nuqtaviy zaryadlar: $U=\sum_{a<b}e_ae_b/R_{ab}$ + cheksiz xususiy energiya.
+\end{itemize}
+\end{xulosa}
