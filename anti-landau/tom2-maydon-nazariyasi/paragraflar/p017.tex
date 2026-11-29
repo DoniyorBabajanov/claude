@@ -1,0 +1,65 @@
+% =====================================================================
+\section{Zaryadning maydondagi harakat tenglamalari}
+\asl{§17. Уравнения движения заряда в поле}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Lagranj tenglamalaridan Lorents kuchi: $\dfrac{\dd\vp}{\dd t}=e\vE+\dfrac ec\vv\times\vH$.
+  \item Maydon kuchlanganliklari: $\vE=-\dfrac1c\pdv\vA t-\nabla\varphi$, $\vH=\rot\vA$.
+  \item Energiya o'zgarishi $\dd\mathcal E_{\text{kin}}/\dd t=e\vE\cdot\vv$: magnit maydon ish bajarmaydi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Tenglamalarni keltirib chiqarish}
+
+\begin{ochib}[Lagranj tenglamalaridan Lorents kuchigacha]
+$\frac{\dd}{\dd t}\pdv L\vv=\pdv L\vr$. \textbf{Chap tomon:} $\pdv L\vv=\vp+\frac ec\vA$, va
+$\frac{\dd\vA}{\dd t}=\pdv\vA t+(\vv\cdot\nabla)\vA$ ($\vA$ zarra joylashgan nuqtada olinadi, zarra esa harakatlanadi):
+\[
+  \dv{}{t}\Bigl(\vp+\frac ec\vA\Bigr)=\dv\vp t+\frac ec\pdv\vA t+\frac ec(\vv\cdot\nabla)\vA .
+\]
+\textbf{O'ng tomon:} $\pdv L\vr=\frac ec\nabla(\vA\cdot\vv)-e\nabla\varphi$. Vektor analizi formulasi ($\vv$ --- o'zgarmas vektor sifatida):
+\[
+  \nabla(\vA\cdot\vv)=(\vv\cdot\nabla)\vA+\vv\times\rot\vA .
+\]
+\textbf{Tenglashtirish.} $(\vv\cdot\nabla)\vA$ hadlari qisqaradi:
+\[
+  \dv\vp t=-\frac ec\pdv\vA t-e\nabla\varphi+\frac ec\vv\times\rot\vA .
+\]
+\end{ochib}
+
+Belgilaymiz:
+\begin{equation}
+  \boxed{\ \vE=-\frac1c\pdv\vA t-\grad\varphi,\qquad \vH=\rot\vA\ }
+  \label{eq:17-EH}
+\end{equation}
+$\vE$ --- \textbf{elektr maydon kuchlanganligi}, $\vH$ --- \textbf{magnit maydon kuchlanganligi}. Harakat tenglamasi:
+\begin{equation}
+  \boxed{\ \dv\vp t=e\vE+\frac ec\,\vv\times\vH\ }
+  \label{eq:17-lorents}
+\end{equation}
+O'ng tomon --- \textbf{Lorents kuchi}: elektr qismi tezlikka bog'liq emas, magnit qismi tezlikka va maydonga perpendikulyar.
+
+\subsection{Energiya}
+
+\eqref{eq:17-lorents} ni $\vv$ ga skalyar ko'paytiramiz. $(\vv\times\vH)\cdot\vv=0$, va $\vv\cdot\frac{\dd\vp}{\dd t}=\frac{\dd\mathcal E_{\text{kin}}}{\dd t}$
+($\mathcal E_{\text{kin}}=mc^2/\sqrt{1-v^2/c^2}$; bu \eqref{eq:9-Ep} dagi $\dd\mathcal E=\vv\cdot\dd\vp$ dan):
+\begin{equation}
+  \dv{\mathcal E_{\text{kin}}}{t}=e\vE\cdot\vv .
+  \label{eq:17-energiya}
+\end{equation}
+Energiyani faqat elektr maydon o'zgartiradi; \textbf{magnit maydon ish bajarmaydi} --- faqat harakat yo'nalishini buradi.
+
+\subsection{Vaqt qaytarilishi}
+
+Klassik mexanikada tenglamalar $t\to-t$ da o'zgarmas edi (I tom §5). Lorents kuchi bilan bu faqat maydonlar ham almashtirilsa to'g'ri:
+\eqref{eq:17-lorents} da $t\to-t$ da $\vp$ va $\vv$ ishorasini o'zgartiradi; tenglama saqlanishi uchun $\vE\to\vE$, $\vH\to-\vH$.
+\eqref{eq:17-EH} ga ko'ra bu $\varphi\to\varphi$, $\vA\to-\vA$ ga mos.
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\vE=-\frac1c\partial_t\vA-\grad\varphi$, $\vH=\rot\vA$; $\dot\vp=e\vE+\frac ec\vv\times\vH$.
+  \item $\dd\mathcal E_{\text{kin}}/\dd t=e\vE\cdot\vv$; $t\to-t$ da $\vE\to\vE$, $\vH\to-\vH$.
+\end{itemize}
+\end{xulosa}

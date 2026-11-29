@@ -1,0 +1,73 @@
+% =====================================================================
+\section{O'zgarmas bir jinsli magnit maydondagi harakat}
+\asl{§21. Движение в постоянном однородном магнитном поле}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Bir jinsli $\vH$ da zaryad vint chiziq bo'ylab harakatlanadi; burchak chastota $\omega=\dfrac{ecH}{\mathcal E}$ (klassik limitda $eH/mc$).
+  \item Aylana radiusi $r=\dfrac{cp_t}{eH}$.
+  \item Masala: zaryadlangan ossillyator magnit maydonda --- klassik Zeeman effekti.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Yechim}
+
+$\vH$ --- $z$ o'qi bo'ylab. \eqref{eq:17-lorents}: $\dot\vp=\frac ec\vv\times\vH$. Magnit maydon ish bajarmaydi, demak $\mathcal E$ va $|\vv|$
+o'zgarmas, va $\vp=\frac{\mathcal E}{c^2}\vv$ dan
+\begin{equation}
+  \frac{\mathcal E}{c^2}\dot\vv=\frac ec\vv\times\vH .
+  \label{eq:21-tenglama}
+\end{equation}
+
+\begin{ochib}[komponentalarda]
+$(\vv\times\vH)_x=v_yH$, $(\vv\times\vH)_y=-v_xH$. $\omega\equiv\frac{ecH}{\mathcal E}$:
+\[
+  \dot v_x=\omega v_y,\qquad \dot v_y=-\omega v_x,\qquad \dot v_z=0 .
+\]
+Kompleks o'zgaruvchi $v_x+\iu v_y$: $\frac{\dd}{\dd t}(v_x+\iu v_y)=\omega v_y-\iu\omega v_x=-\iu\omega(v_x+\iu v_y)$, demak
+$v_x+\iu v_y=v_t\e^{-\iu(\omega t+\alpha)}$ ($v_t$ --- tezlikning $xy$ tekisligidagi o'zgarmas kattaligi). Integrallab:
+\[
+  x=x_0+r\sin(\omega t+\alpha),\qquad y=y_0+r\cos(\omega t+\alpha),\qquad z=z_0+v_zt,\qquad r=\frac{v_t}{\omega}=\frac{cp_t}{eH}
+\]
+($p_t=\mathcal Ev_t/c^2$ --- ko'ndalang impuls).
+\end{ochib}
+
+Zaryad maydon yo'nalishida tekis siljib, ko'ndalang tekislikda aylana bo'ylab aylanadi --- \textbf{vint chiziq}.
+\begin{equation}
+  \omega=\frac{ecH}{\mathcal E},\qquad r=\frac{cp_t}{eH} .
+  \label{eq:21-omega}
+\end{equation}
+Klassik limitda $\omega=\frac{eH}{mc}$ --- \textbf{siklotron chastotasi}, energiyaga bog'liq emas. Relyativistik holda chastota energiya
+oshishi bilan kamayadi --- shuning uchun oddiy siklotronda zarralarni katta energiyalargacha tezlatib bo'lmaydi (sinxrosiklotronlarda
+generator chastotasi zarra bilan birga o'zgartiriladi).
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}[klassik Zeeman effekti]
+Zaryad ($e$, $m$) izotrop garmonik kuch ta'sirida $\omega_0$ chastota bilan tebranadi. Kuchsiz bir jinsli magnit maydon $\vH\parallel z$ qo'yilganda
+tebranish chastotalarini toping.
+\end{masala}
+\begin{yechim}
+$m\ddot\vr=-m\omega_0^2\vr+\frac ec\dot\vr\times\vH$. $z$ bo'ylab: $\ddot z+\omega_0^2z=0$ --- chastota $\omega_0$ o'zgarmaydi.
+$xy$ tekisligida: $\ddot x=-\omega_0^2x+\Omega\dot y$, $\ddot y=-\omega_0^2y-\Omega\dot x$, $\Omega=\frac{eH}{mc}$. $\xi=x+\iu y$:
+\[
+  \ddot\xi+\iu\Omega\dot\xi+\omega_0^2\xi=0 .
+\]
+$\xi\propto\e^{\iu\omega t}$: $\omega^2+\Omega\omega-\omega_0^2=0$, $\omega=-\frac\Omega2\pm\sqrt{\omega_0^2+\frac{\Omega^2}{4}}\approx\pm\omega_0-\frac\Omega2$.
+Ikki aylanma qutblangan tebranish chastotalari:
+\[
+  \omega_0\pm\frac{eH}{2mc} .
+\]
+Spektr chizig'i uchta chiziqqa ajraladi: $\omega_0$ (maydon bo'ylab tebranish) va $\omega_0\pm\frac{eH}{2mc}$ --- \emph{normal Zeeman effekti}
+(P.~Zeeman, 1896; nazariyasi --- H.~Lorents). $\frac{eH}{2mc}$ --- Larmor chastotasi (§45).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Vint harakat: $\omega=ecH/\mathcal E$, $r=cp_t/eH$; klassik limitda $\omega=eH/mc$.
+  \item Zeeman: $\omega_0\pm eH/2mc$.
+\end{itemize}
+\end{xulosa}

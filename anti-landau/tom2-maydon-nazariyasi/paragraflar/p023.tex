@@ -1,0 +1,71 @@
+% =====================================================================
+\section{Elektromagnit maydon tenzori}
+\asl{§23. Тензор электромагнитного поля}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Harakat tenglamasini 4-ko'rinishda keltirib chiqarish: $mc\dfrac{\dd u_i}{\dd s}=\dfrac ecF_{ik}u^k$.
+  \item Maydon tenzori $F_{ik}=\dfrac{\partial A_k}{\partial x^i}-\dfrac{\partial A_i}{\partial x^k}$; uning komponentalari $\vE$ va $\vH$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Ta'sir variatsiyasi 4-ko'rinishda}
+
+§17 da biz harakat tenglamasini uch o'lchovli ko'rinishda oldik. Endi xuddi shuni kovariant qilib bajaramiz: natija avtomatik Lorents invariant
+ko'rinishda chiqadi.
+
+\begin{ochib}[variatsiya]
+$\delta S=\delta\int\bigl(-mc\,\dd s-\frac ecA_i\dd x^i\bigr)$. \S9 dagi kabi $\delta\,\dd s=u_i\,\dd\delta x^i$:
+\[
+  \delta S=-\int\Bigl(mcu_i\,\dd\delta x^i+\frac ecA_i\,\dd\delta x^i+\frac ec\delta A_i\,\dd x^i\Bigr).
+\]
+Birinchi ikki hadni bo'laklab integrallaymiz (chetlarda $\delta x^i=0$):
+\[
+  \delta S=\int\Bigl(mc\,\dd u_i\,\delta x^i+\frac ec\dd A_i\,\delta x^i-\frac ec\delta A_i\,\dd x^i\Bigr).
+\]
+$\dd A_i=\pdd{A_i}{k}\dd x^k$, $\delta A_i=\pdd{A_i}{k}\delta x^k$. Oxirgi hadda $i\leftrightarrow k$ soqov indekslarni almashtiramiz:
+$\delta A_i\dd x^i=\pdd{A_k}{i}\delta x^i\dd x^k$. Demak,
+\[
+  \delta S=\int\Bigl[mc\,\dd u_i-\frac ec\Bigl(\pdd{A_k}{i}-\pdd{A_i}{k}\Bigr)\dd x^k\Bigr]\delta x^i=0 .
+\]
+$\dd x^k=u^k\dd s$; $\delta x^i$ ixtiyoriy:
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ mc\dv{u_i}{s}=\frac ecF_{ik}u^k,\qquad F_{ik}=\pdd{A_k}{i}-\pdd{A_i}{k}\ }
+  \label{eq:23-harakat}
+\end{equation}
+$F_{ik}$ --- \textbf{elektromagnit maydon tenzori}, antisimmetrik ($F_{ik}=-F_{ki}$).
+
+\subsection{Komponentalar}
+
+\begin{ochib}[$F_{ik}$ ni $\vE$, $\vH$ orqali]
+$A_i=(\varphi,-\vA)$, $\partial/\partial x^i=(\frac1c\partial_t,\nabla)$.
+\[
+  F_{0\alpha}=\pdd{A_\alpha}{0}-\pdd{A_0}{\alpha}=-\frac1c\pdv{A^\alpha}{t}-\pdv{\varphi}{x^\alpha}=E_\alpha,\qquad
+  F_{12}=\pdd{A_2}{1}-\pdd{A_1}{2}=-\pdv{A_y}{x}+\pdv{A_x}{y}=-H_z .
+\]
+Xuddi shunday $F_{23}=-H_x$, $F_{31}=-H_y$.
+\end{ochib}
+
+\begin{equation}
+  F_{ik}=\begin{pmatrix}0&E_x&E_y&E_z\\-E_x&0&-H_z&H_y\\-E_y&H_z&0&-H_x\\-E_z&-H_y&H_x&0\end{pmatrix},\qquad
+  F^{ik}=\begin{pmatrix}0&-E_x&-E_y&-E_z\\E_x&0&-H_z&H_y\\E_y&H_z&0&-H_x\\E_z&-H_y&H_x&0\end{pmatrix}.
+  \label{eq:23-matritsa}
+\end{equation}
+§6 belgilashida: $F^{ik}=(-\vE,\vH)$, $F_{ik}=(\vE,\vH)$. Elektr va magnit maydon --- \emph{bitta} tenzorning qismlari.
+
+\begin{ochib}[tekshirish: \eqref{eq:23-harakat} --- Lorents kuchi]
+Fazoviy komponenta, kontravariant ko'rinishda $mc\frac{\dd u^\alpha}{\dd s}=\frac ecF^{\alpha k}u_k$. $u_k=(\gamma,-\gamma\vv/c)$.
+$\alpha=1$: $F^{10}u_0+F^{12}u_2+F^{13}u_3=E_x\gamma+(-H_z)(-\gamma v_y/c)+H_y(-\gamma v_z/c)=\gamma\bigl[E_x+\frac1c(\vv\times\vH)_x\bigr]$.
+Chap tomon: $\dd s=c\,\dd t/\gamma$, $u^\alpha=\gamma v^\alpha/c$: $mc\frac{\gamma}{c}\frac{\dd}{\dd t}\frac{\gamma v^\alpha}{c}=\frac\gamma c\frac{\dd p^\alpha}{\dd t}$.
+Natija $\frac{\dd\vp}{\dd t}=e\vE+\frac ec\vv\times\vH$ --- \eqref{eq:17-lorents}. Vaqt komponentasi $\frac{\dd\mathcal E}{\dd t}=e\vE\cdot\vv$ ni beradi.
+\end{ochib}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $F_{ik}=\partial_iA_k-\partial_kA_i$; $F_{0\alpha}=E_\alpha$, $F_{12}=-H_z$; $F^{ik}=(-\vE,\vH)$.
+  \item $mc\,\dd u_i/\dd s=\frac ecF_{ik}u^k$ --- Lorents kuchining kovariant ko'rinishi.
+\end{itemize}
+\end{xulosa}

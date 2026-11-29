@@ -1,0 +1,90 @@
+% =====================================================================
+\section{O'zgarmas bir jinsli elektr va magnit maydonlardagi harakat}
+\asl{§22. Движение заряда в постоянных однородных электрическом и магнитном полях}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Klassik yaqinlashishda: maydonga parallel tekis tezlanish + ko'ndalang tekislikda aylanish + \emph{dreyf} $\vv_d=c\,\dfrac{\vE\times\vH}{H^2}$.
+  \item Traektoriya --- troxoida (sikloida); dreyf tezligi zaryad va massaga bog'liq emas.
+  \item Relyativistik holat: maydonlardan birini yo'qotadigan sanoq sistemasiga o'tish (§25).
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Klassik hol}
+
+$v\ll c$. $\vH$ --- $z$ o'qi bo'ylab, $\vE$ esa $yz$ tekisligida: $\vE=(0,E_y,E_z)$.
+\[
+  m\dot\vv=e\vE+\frac ec\vv\times\vH .
+\]
+\textbf{$z$ bo'ylab:} $m\ddot z=eE_z$ --- tekis tezlanuvchan harakat (vaqt o'tishi bilan klassik yaqinlashish buziladi, agar $E_z\ne0$).
+
+\begin{ochib}[$xy$ tekisligidagi harakat va dreyf]
+$\omega=\frac{eH}{mc}$. Tenglamalar: $\ddot x=\omega\dot y$, $\ddot y=\frac emE_y-\omega\dot x$.
+
+\textbf{Hiyla:} $\dot x=\frac{cE_y}{H}+u$ deb belgilaymiz. Unda $\frac emE_y-\omega\dot x=\frac emE_y-\omega\frac{cE_y}{H}-\omega u=-\omega u$
+(chunki $\omega\frac cH=\frac em$). Tenglamalar: $\dot u=\omega\dot y$, $\ddot y=-\omega u$ --- §21 dagi aylanish tenglamalari. Demak
+$u+\iu\dot y=a\e^{-\iu\omega t}$:
+\[
+  \dot x=\frac{cE_y}{H}+a\cos\omega t,\qquad \dot y=-a\sin\omega t .
+\]
+Integrallab: $x=\frac{a}{\omega}\sin\omega t+\frac{cE_y}{H}t$, $y=\frac a\omega(\cos\omega t-1)$ (boshida $x=y=0$).
+\end{ochib}
+
+Harakat --- aylanish va $x$ bo'ylab o'zgarmas tezlikdagi siljish (\textbf{dreyf}) yig'indisi:
+\begin{equation}
+  \vv_d=c\,\frac{\vE\times\vH}{H^2} .
+  \label{eq:22-dreyf}
+\end{equation}
+Traektoriya --- \textbf{troxoida}. $a=-cE_y/H$ (zaryad boshida tinch) bo'lsa --- \textbf{sikloida}: zaryad har bir aylanishda to'xtaydi.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \draw[-{Stealth}] (0,0) -- (12.3,0) node[right] {$x$};
+  \draw[-{Stealth}] (0,0.3) -- (0,-2.6) node[below] {$y$};
+  \draw[ochrang,very thick,domain=0:3*6.2832,samples=400,variable=\t] plot ({0.62*(\t-sin(\t r))}, {-0.62*(1-cos(\t r))});
+  \draw[bobrang,thick,domain=0:3*6.2832,samples=400,variable=\t] plot ({0.62*(\t-0.5*sin(\t r))}, {-0.62*0.5*(1-cos(\t r))-0.0});
+  \draw[-{Stealth},thick,diqrang] (9.5,-2.1) -- (10.8,-2.1) node[right,font=\small] {$\vv_d$};
+  \draw[-{Stealth},thick,manorang] (11.8,-0.4) -- (11.8,-1.4) node[below,font=\small] {$\vE$};
+\end{tikzpicture}
+\captionof{figure}{O'zaro perpendikulyar $\vE$ va $\vH$ dagi harakat: sikloida (zaryad boshida tinch) va troxoida.}
+\end{center}
+
+\begin{manosi}
+Dreyf tezligi zaryadga ham, massaga ham bog'liq emas: elektronlar ham, ionlar ham bir xil yo'nalishda bir xil tezlik bilan siljiydi. Bu
+plazma fizikasining asosiy effektlaridan biri ($\vE\times\vb B$ dreyf). Fizik sabab: $\vv_d$ bilan harakatlanuvchi sistemada elektr
+maydon yo'qoladi (\S24: $\vE'=\vE+\frac1c\vv_d\times\vH=0$ birinchi tartibda), va u yerda zaryad shunchaki aylanadi.
+\end{manosi}
+
+\begin{diqqat}[qo'llanish sharti]
+Klassik yechim $v_d\ll c$, ya'ni $E_\perp\ll H$ da to'g'ri. Agar $E_\perp\ge H$ bo'lsa, $\vv_d\ge c$ chiqadi --- ma'nosiz; bu holda elektr
+maydon ustun keladi va zaryad cheksiz tezlanadi. To'g'ri relyativistik tahlil §25 dagi invariantlar orqali: $E^2-H^2$ ishorasiga qarab
+$\vE'=0$ yoki $\vH'=0$ bo'lgan sistema mavjud.
+\end{diqqat}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Parallel bir jinsli $\vE$ va $\vH$ maydonlardagi relyativistik harakatni toping (ikkalasi ham $z$ bo'ylab).
+\end{masala}
+\begin{yechim}
+\emph{Bo'ylama harakat.} $\dot p_z=eE$ --- §20 dagi kabi: $p_z=eEt$, $\mathcal E=\sqrt{\mathcal E_0^2+(ceEt)^2}$, $\mathcal E_0^2=m^2c^4+c^2p_t^2$,
+$z=\frac{1}{eE}\sqrt{\mathcal E_0^2+(ceEt)^2}$.
+
+\emph{Ko'ndalang harakat.} Ko'ndalang kuch $\frac ec\vv\times\vH$ ko'ndalang impulsga perpendikulyar, demak $|\vp_t|=p_t=\const$, va $\vp_t$
+$\frac{\dd\varphi}{\dd t}=\frac{ecH}{\mathcal E(t)}$ burchak tezlik bilan aylanadi (§21 dagi kabi, lekin $\mathcal E$ o'sadi):
+\[
+  \varphi=ecH\int_0^t\frac{\dd t}{\sqrt{\mathcal E_0^2+(ceEt)^2}}=\frac HE\,\mathrm{arsinh}\frac{ceEt}{\mathcal E_0} .
+\]
+Aylana radiusi $r=\frac{cp_t}{eH}$ o'zgarmas: $x=r\sin\varphi$, $y=r\cos\varphi$. Zaryad radiusi o'zgarmas, lekin qadami oshib boradigan va aylanish
+sekinlashib boradigan vint chiziq bo'ylab harakatlanadi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Klassik: $\vv_d=c\frac{\vE\times\vH}{H^2}$ ($E_\perp\ll H$); troxoida/sikloida.
+  \item $\vE\parallel\vH$: $\varphi=\frac HE\mathrm{arsinh}\frac{ceEt}{\mathcal E_0}$, $r=cp_t/eH$.
+\end{itemize}
+\end{xulosa}

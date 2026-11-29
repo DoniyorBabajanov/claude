@@ -1,0 +1,43 @@
+% =====================================================================
+\section{Kalibrlash invariantligi}
+\asl{§18. Калибровочная инвариантность}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Potensiallar bir qiymatli aniqlanmagan: $A_i\to A_i-\partial f/\partial x^i$ maydonlarni o'zgartirmaydi.
+  \item Fizik ma'noga faqat $\vE$ va $\vH$ ega; potensiallarga qo'shimcha shart qo'yish mumkin (kalibrlash).
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Potensiallarning bir qiymatli emasligi}
+
+\begin{ochib}[ta'sir to'liq differensialga o'zgaradi]
+$A_i\to A_i'=A_i-\pdd{f}{i}$, $f(x)$ --- ixtiyoriy funksiya. Ta'sirdagi o'zgarish:
+\[
+  -\frac ec\int A_i'\dd x^i=-\frac ec\int A_i\dd x^i+\frac ec\int\pdd fi\dd x^i=-\frac ec\int A_i\dd x^i+\frac ec\int\dd f .
+\]
+Qo'shimcha had --- to'liq differensial integrali, faqat chetki nuqtalarga bog'liq. I tom §2 ga ko'ra harakat tenglamalari o'zgarmaydi.
+\end{ochib}
+
+Uch o'lchovli ko'rinishda ($A_i=(\varphi,-\vA)$, $\partial f/\partial x^i=(\frac1c\partial_tf,\nabla f)$):
+\begin{equation}
+  \boxed{\ \vA\to\vA+\grad f,\qquad \varphi\to\varphi-\frac1c\pdv ft\ }
+  \label{eq:18-kalibr}
+\end{equation}
+Tekshirish: $\rot(\vA+\grad f)=\rot\vA$ (chunki $\rot\grad=0$); $\vE$ da $-\frac1c\partial_t\grad f+\grad\frac1c\partial_tf=0$. Maydonlar o'zgarmaydi.
+
+\begin{manosi}
+Potensiallar --- fizik kattaliklar emas, balki «yordamchi» kattaliklar: o'lchanadigan narsa faqat $\vE$, $\vH$ (klassik nazariyada).
+Bu erkinlik --- \textbf{kalibrlash invariantligi}. Undan foydalanib, potensiallarga qo'shimcha shart qo'yish mumkin. Masalan, o'zgarmas
+maydonda $\varphi$ ga o'zgarmas qo'shish yoki $\divg\vA=0$ shart (§46), yoki $\partial A^i/\partial x^i=0$ (Lorents sharti). Kvant
+mexanikasida va zamonaviy maydon nazariyasida kalibrlash invariantligi chuqur prinsipga aylanadi: elektromagnit o'zaro ta'sirning
+mavjudligi zaryadlangan maydon fazasining lokal o'zgarishlariga invariantlik talabidan kelib chiqadi. (Kvant mexanikasida potensial
+yanada muhim: Aaronov--Bom effekti.)
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $A_i\to A_i-\partial_if$: $\vA\to\vA+\grad f$, $\varphi\to\varphi-\frac1c\partial_tf$; $\vE,\vH$ o'zgarmaydi.
+\end{itemize}
+\end{xulosa}

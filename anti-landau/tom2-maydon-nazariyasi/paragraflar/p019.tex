@@ -1,0 +1,57 @@
+% =====================================================================
+\section{O'zgarmas elektromagnit maydon}
+\asl{§19. Постоянное электромагнитное поле}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item O'zgarmas maydonda $\vE=-\grad\varphi$, $\vH=\rot\vA$; energiya $\mathcal E=\frac{mc^2}{\sqrt{1-v^2/c^2}}+e\varphi$ saqlanadi.
+  \item Bir jinsli maydonlar uchun potensiallar: $\varphi=-\vE\cdot\vr$, $\vA=\frac12\vH\times\vr$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{O'zgarmas maydon}
+
+Agar maydon vaqtga bog'liq bo'lmasa, potensiallarni ham vaqtga bog'liq bo'lmaydigan qilib tanlash mumkin. Unda \eqref{eq:17-EH}:
+\begin{equation}
+  \vE=-\grad\varphi,\qquad \vH=\rot\vA .
+  \label{eq:19-EH}
+\end{equation}
+O'zgarmas maydonda $\varphi$ faqat additiv o'zgarmas aniqligida aniqlangan (\eqref{eq:18-kalibr} da $f=ct\cdot\const$); odatda cheksizlikda
+$\varphi=0$ deb olinadi.
+
+\paragraph{Energiyaning saqlanishi.} $L$ \eqref{eq:16-L} vaqtga oshkor bog'liq emas, demak (I tom §6) Gamilton funksiyasi saqlanadi:
+\begin{equation}
+  \mathcal E=\frac{mc^2}{\sqrt{1-v^2/c^2}}+e\varphi=\const .
+  \label{eq:19-E}
+\end{equation}
+$e\varphi$ --- zaryadning maydondagi potensial energiyasi. $\vA$ energiyaga kirmaydi (magnit maydon ish bajarmaydi).
+
+\subsection{Bir jinsli maydonlar}
+
+\begin{ochib}[$\vA=\frac12\vH\times\vr$ ni tekshirish]
+$\rot(\vH\times\vr)=\vH\,\divg\vr-(\vH\cdot\nabla)\vr=3\vH-\vH=2\vH$ ($\vH$ o'zgarmas; $\divg\vr=3$, $(\vH\cdot\nabla)\vr=\vH$). Demak
+$\rot\bigl(\frac12\vH\times\vr\bigr)=\vH$. $\varphi=-\vE\cdot\vr$ uchun $-\grad\varphi=\vE$.
+\end{ochib}
+
+\begin{equation}
+  \varphi=-\vE\cdot\vr,\qquad \vA=\frac12\vH\times\vr .
+  \label{eq:19-birjinsli}
+\end{equation}
+Boshqa kalibrlash ham mumkin, masalan $\vH\parallel z$ uchun $A_x=-Hy$, $A_y=A_z=0$ (Landau kalibrovkasi; kvant mexanikasida Landau
+sathlarini hisoblashda qulay). U \eqref{eq:19-birjinsli} dan $f=-\frac12Hxy$ bilan farq qiladi.
+
+\begin{masala}
+O'zgarmas maydonda zaryad energiyasi $\mathcal E_{\text{kin}}+e\varphi$ saqlanishini harakat tenglamasidan bevosita ko'rsating.
+\end{masala}
+\begin{yechim}
+\eqref{eq:17-energiya}: $\frac{\dd\mathcal E_{\text{kin}}}{\dd t}=e\vE\cdot\vv=-e\vv\cdot\grad\varphi=-e\frac{\dd\varphi}{\dd t}$ (o'zgarmas maydonda
+$\frac{\dd\varphi}{\dd t}=\vv\cdot\grad\varphi$). Demak $\frac{\dd}{\dd t}(\mathcal E_{\text{kin}}+e\varphi)=0$.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item O'zgarmas maydon: $\mathcal E=\gamma mc^2+e\varphi=\const$.
+  \item Bir jinsli: $\varphi=-\vE\cdot\vr$, $\vA=\frac12\vH\times\vr$.
+\end{itemize}
+\end{xulosa}

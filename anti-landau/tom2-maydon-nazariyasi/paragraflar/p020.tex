@@ -1,0 +1,64 @@
+% =====================================================================
+\section{O'zgarmas bir jinsli elektr maydondagi harakat}
+\asl{§20. Движение в постоянном однородном электрическом поле}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Bir jinsli $\vE$ da relyativistik zaryad: $p_x=eEt$, $\mathcal E_{\text{kin}}=\sqrt{\mathcal E_0^2+(ceEt)^2}$.
+  \item Traektoriya --- zanjir chizig'i $x=\frac{\mathcal E_0}{eE}\cosh\frac{eEy}{p_0c}$; klassik limitda --- parabola.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Yechim}
+
+$\vE$ --- $x$ o'qi bo'ylab; $t=0$ da impuls $p_0$ $y$ o'qi bo'ylab. \eqref{eq:17-lorents}: $\dot p_x=eE$, $\dot p_y=0$.
+
+\begin{ochib}[kvadraturalar]
+\textbf{Impuls:} $p_x=eEt$, $p_y=p_0$.
+
+\textbf{Energiya:} $\mathcal E_{\text{kin}}=\sqrt{m^2c^4+c^2p_0^2+c^2(eEt)^2}=\sqrt{\mathcal E_0^2+(ceEt)^2}$, $\mathcal E_0^2\equiv m^2c^4+c^2p_0^2$ ---
+boshlang'ich energiya.
+
+\textbf{Tezlik:} $\vv=\vp c^2/\mathcal E_{\text{kin}}$:
+\[
+  \dv xt=\frac{c^2eEt}{\sqrt{\mathcal E_0^2+(ceEt)^2}},\qquad \dv yt=\frac{c^2p_0}{\sqrt{\mathcal E_0^2+(ceEt)^2}} .
+\]
+\textbf{Integrallash:}
+\[
+  x=\frac{1}{eE}\sqrt{\mathcal E_0^2+(ceEt)^2},\qquad y=\frac{p_0c}{eE}\,\mathrm{arsinh}\frac{ceEt}{\mathcal E_0}
+\]
+(integrallash o'zgarmaslarini qulay tanladik: $t=0$ da $y=0$, $x=\mathcal E_0/eE$).
+\end{ochib}
+
+\paragraph{Traektoriya.} $y$ formulasidan $ceEt=\mathcal E_0\sinh\frac{eEy}{p_0c}$; $x$ ga qo'yib, $\sqrt{1+\sinh^2}=\cosh$:
+\begin{equation}
+  x=\frac{\mathcal E_0}{eE}\cosh\frac{eEy}{p_0c}
+  \label{eq:20-zanjir}
+\end{equation}
+--- \textbf{zanjir chizig'i} (osilib turgan zanjir shakli).
+
+\begin{ochib}[klassik limit]
+$v_0\ll c$: $p_0=mv_0$, $\mathcal E_0\approx mc^2$. $\cosh u\approx1+u^2/2$:
+$x\approx\frac{mc^2}{eE}+\frac{eE}{2mv_0^2}y^2$ --- parabola, xuddi og'irlik maydonida otilgan tosh kabi.
+\end{ochib}
+
+\begin{manosi}
+E'tibor bering: $v_y=\frac{c^2p_0}{\mathcal E_{\text{kin}}}$ vaqt o'tishi bilan \emph{kamayadi}, garchi $y$ yo'nalishida kuch yo'q bo'lsa ham!
+Ko'ndalang \emph{impuls} saqlanadi, lekin energiya (va «relyativistik massa») oshgani uchun ko'ndalang tezlik kamayadi; to'liq tezlik
+$c$ ga intiladi va asosan $x$ bo'ylab yo'naladi.
+\end{manosi}
+
+\begin{masala}
+$p_0=0$ (zaryad tinch holatdan boshlaydi) holda $x(t)$ ni toping va §7 dagi giperbolik harakat bilan solishtiring.
+\end{masala}
+\begin{yechim}
+$\mathcal E_0=mc^2$: $x-x_0=\frac{1}{eE}\bigl(\sqrt{m^2c^4+(ceEt)^2}-mc^2\bigr)=\frac{mc^2}{eE}\Bigl[\sqrt{1+\bigl(\frac{eEt}{mc}\bigr)^2}-1\Bigr]$ ---
+§7 dagi giperbolik harakat, xususiy tezlanish $a_0=eE/m$. Bir jinsli elektr maydonda zaryadning xususiy tezlanishi o'zgarmas.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $p_x=eEt$, $\mathcal E=\sqrt{\mathcal E_0^2+(ceEt)^2}$; $x=\frac{\mathcal E_0}{eE}\cosh\frac{eEy}{p_0c}$.
+\end{itemize}
+\end{xulosa}

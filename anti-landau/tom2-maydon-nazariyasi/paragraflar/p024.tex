@@ -1,0 +1,82 @@
+% =====================================================================
+\section{Maydon uchun Lorents almashtirishi}
+\asl{§24. Преобразование Лоренца для поля}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $\vE$ va $\vH$ ikkinchi rangli antisimmetrik tenzor komponentalari sifatida almashadi.
+  \item Harakat yo'nalishidagi komponentalar o'zgarmaydi; ko'ndalanglari aralashadi.
+  \item Kichik tezliklarda: $\vE=\vE'+\frac1c\vH'\times\vb V$, $\vH=\vH'-\frac1c\vE'\times\vb V$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Almashtirish formulalari}
+
+$F^{ik}$ --- antisimmetrik tenzor; §6 dagi 2-masala formulalarini qo'llaymiz ($x$ bo'ylab, $\beta=V/c$).
+
+\begin{ochib}[komponentalarni tarjima qilish]
+$F^{0\alpha}=-E_\alpha$, $F^{23}=-H_x$, $F^{13}=H_y$, $F^{12}=-H_z$.
+\begin{itemize}
+  \item $F^{01}=F'^{01}$: $E_x=E'_x$. $F^{23}=F'^{23}$: $H_x=H'_x$.
+  \item $F^{02}=\gamma(F'^{02}+\beta F'^{12})$: $-E_y=\gamma(-E'_y-\beta H'_z)$, ya'ni $E_y=\gamma(E'_y+\beta H'_z)$.
+  \item $F^{12}=\gamma(F'^{12}+\beta F'^{02})$: $-H_z=\gamma(-H'_z-\beta E'_y)$, ya'ni $H_z=\gamma(H'_z+\beta E'_y)$.
+  \item $F^{03}=\gamma(F'^{03}+\beta F'^{13})$: $E_z=\gamma(E'_z-\beta H'_y)$; $F^{13}=\gamma(F'^{13}+\beta F'^{03})$: $H_y=\gamma(H'_y-\beta E'_z)$.
+\end{itemize}
+\end{ochib}
+
+\begin{equation}
+  \begin{aligned}
+    E_x&=E'_x, & E_y&=\frac{E'_y+\frac VcH'_z}{\sqrt{1-V^2/c^2}}, & E_z&=\frac{E'_z-\frac VcH'_y}{\sqrt{1-V^2/c^2}},\\
+    H_x&=H'_x, & H_y&=\frac{H'_y-\frac VcE'_z}{\sqrt{1-V^2/c^2}}, & H_z&=\frac{H'_z+\frac VcE'_y}{\sqrt{1-V^2/c^2}} .
+  \end{aligned}
+  \label{eq:24-almash}
+\end{equation}
+Vektor ko'rinishda: $\vE_\parallel=\vE'_\parallel$, $\vH_\parallel=\vH'_\parallel$,
+$\vE_\perp=\gamma\bigl(\vE'-\frac1c\vb V\times\vH'\bigr)_\perp$, $\vH_\perp=\gamma\bigl(\vH'+\frac1c\vb V\times\vE'\bigr)_\perp$.
+
+\begin{manosi}
+Elektr va magnit maydonlar --- mustaqil narsalar emas, balki bitta elektromagnit maydonning turli sanoq sistemalaridagi «ko'rinishlari».
+Bir sistemada sof elektr maydon (tinch zaryad) boshqasida elektr va magnit maydon bo'ladi (harakatlanuvchi zaryad --- tok).
+Eynshteynning 1905 yilgi maqolasi aynan shu kuzatuvdan boshlangan: magnit va o'tkazgichning nisbiy harakatida induksiya toki faqat nisbiy
+harakatga bog'liq, kim harakatlanayotganiga emas.
+\end{manosi}
+
+\subsection{Kichik tezliklarda}
+
+$V\ll c$, $\gamma\approx1$:
+\begin{equation}
+  \vE=\vE'+\frac1c\vH'\times\vb V,\qquad \vH=\vH'-\frac1c\vE'\times\vb V .
+  \label{eq:24-kichik}
+\end{equation}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+$K'$ da faqat elektr maydon bor ($\vH'=0$). $K$ dagi magnit maydonni elektr maydon orqali ifodalang.
+\end{masala}
+\begin{yechim}
+\eqref{eq:24-almash} dan $\vH'=0$ da: $\vH_\parallel=0$, $\vH_\perp=\frac\gamma c\vb V\times\vE'_\perp$, $\vE_\perp=\gamma\vE'_\perp$. Demak
+\[
+  \vH=\frac1c\vb V\times\vE
+\]
+(aniq, istalgan tezlikda; $\vb V\times\vE_\parallel=0$). Bu harakatlanuvchi zaryadning magnit maydoni (§38).
+\end{yechim}
+
+\begin{masala}
+Laboratoriyada bir jinsli magnit maydon $\vH$ bor, elektr maydon yo'q. $\vb V\perp\vH$ tezlik bilan harakatlanuvchi kuzatuvchi nimani o'lchaydi?
+\end{masala}
+\begin{yechim}
+Teskari almashtirish ($V\to-V$): $\vE'=\gamma\frac1c\vb V\times\vH$, $\vH'=\gamma\vH$. Harakatlanuvchi kuzatuvchi elektr maydonni ham ko'radi.
+Masalan, magnit maydonda harakatlanuvchi o'tkazgichdagi zaryadlarga $e\vE'$ kuch ta'sir qiladi --- harakat EYK (elektromotor kuch) ning
+sababi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $E_\parallel,H_\parallel$ o'zgarmaydi; $\vE_\perp=\gamma(\vE'-\vb V\times\vH'/c)_\perp$, $\vH_\perp=\gamma(\vH'+\vb V\times\vE'/c)_\perp$.
+  \item $\vH'=0$ bo'lsa $\vH=\frac1c\vb V\times\vE$.
+\end{itemize}
+\end{xulosa}

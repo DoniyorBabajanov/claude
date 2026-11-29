@@ -1,0 +1,74 @@
+% =====================================================================
+\section{Maydon invariantlari}
+\asl{§25. Инварианты поля}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Ikki invariant: $F_{ik}F^{ik}=2(H^2-E^2)$ (skalyar) va $e^{iklm}F_{ik}F_{lm}\propto\vE\cdot\vH$ (psevdoskalyar).
+  \item Natijalar: $\vE\perp\vH$ barcha sistemalarda; $E^2-H^2$ ishorasiga qarab $\vE'=0$ yoki $\vH'=0$ bo'lgan sistema mavjud.
+  \item $\vE\parallel\vH$ bo'ladigan sistema tezligi: $\dfrac{V/c}{1+V^2/c^2}=\dfrac{|\vE\times\vH|}{E^2+H^2}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Invariantlarni qurish}
+
+Bitta tenzordan qurilgan skalyarlar invariant. Antisimmetrik $F_{ik}$ dan ikkita mustaqil invariant qurish mumkin:
+
+\begin{ochib}[hisoblash]
+\textbf{1.} $F_{ik}F^{ik}=\sum_{i,k}F_{ik}F^{ik}$. Vaqt--fazo komponentalari ikki marta ($0\alpha$ va $\alpha0$) qatnashadi:
+$2\sum_\alpha F_{0\alpha}F^{0\alpha}=2\sum E_\alpha(-E_\alpha)=-2E^2$. Fazoviy: $\sum_{\alpha\beta}F_{\alpha\beta}F^{\alpha\beta}=2(H_x^2+H_y^2+H_z^2)$
+(har bir $H$ komponenta ikki marta, $F^{\alpha\beta}=F_{\alpha\beta}$). Jami $2(H^2-E^2)$.
+
+\textbf{2.} $e^{iklm}F_{ik}F_{lm}$: nolmas hadlarda indekslar $0,1,2,3$ ning o'rin almashtirishlari; har birida bitta «0» indeks, ya'ni bitta $E$
+va bitta $H$. Hisoblash $e^{iklm}F_{ik}F_{lm}=-8\,\vE\cdot\vH$ ni beradi. (Ishora kelishuvga bog'liq; muhimi --- $\vE\cdot\vH$ ga proporsionallik.)
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ H^2-E^2=\text{inv},\qquad \vE\cdot\vH=\text{inv}\ }
+  \label{eq:25-inv}
+\end{equation}
+($\vE\cdot\vH$ --- psevdoskalyar: inversiyada ishorasini o'zgartiradi, chunki $\vE$ qutbiy, $\vH$ aksial vektor.) Ixtiyoriy maydon uchun boshqa mustaqil
+invariantlar yo'q. Tekshirish \eqref{eq:24-almash} bilan bevosita mumkin (mashq).
+
+\subsection{Natijalar}
+
+\begin{enumerate}
+  \item Agar biror sistemada $\vE\perp\vH$ ($\vE\cdot\vH=0$) bo'lsa, \emph{barcha} sistemalarda perpendikulyar.
+  \item $\vE\cdot\vH=0$ va $E>H$: $\vH'=0$ bo'lgan sistema bor (sof elektr maydon). $E<H$: $\vE'=0$ bo'lgan sistema bor (sof magnit maydon).
+        §22 dagi dreyf --- aynan shu sistema ($\vv_d=c\vE\times\vH/H^2$; bu yerda $E<H$ shart).
+  \item $\vE\cdot\vH=0$ va $E=H$: ikkala invariant nol; maydon har qanday sistemada $E=H$, $\vE\perp\vH$ --- elektromagnit to'lqin maydoni kabi
+        (§47). Bunday maydonni sof elektr yoki sof magnitga keltirib bo'lmaydi.
+  \item $\vE\cdot\vH\ne0$: $\vE$ va $\vH$ parallel bo'ladigan sistema bor (pastdagi masala). Unda maydon kattaliklari invariantlar orqali aniqlanadi.
+  \item Agar biror sistemada $\vE=0$ yoki $\vH=0$ bo'lmasa ham, $E^2-H^2$ va $\vE\cdot\vH$ istalgan sistemada bir xil.
+\end{enumerate}
+
+\begin{masala}
+$\vE$ va $\vH$ parallel bo'ladigan sanoq sistemasining tezligini toping.
+\end{masala}
+\begin{yechim}
+$\vb V\perp\vE,\vH$ deb olamiz ($\vb V\parallel\vE\times\vH$). Teskari almashtirish: $\vE'=\gamma\bigl(\vE+\frac1c\vb V\times\vH\bigr)$,
+$\vH'=\gamma\bigl(\vH-\frac1c\vb V\times\vE\bigr)$ (maydonlar $\vb V$ ga perpendikulyar). Shart $\vE'\times\vH'=0$:
+\[
+  \Bigl(\vE+\frac1c\vb V\times\vH\Bigr)\times\Bigl(\vH-\frac1c\vb V\times\vE\Bigr)=0 .
+\]
+Ochamiz ($\vb V\perp\vE,\vH$; $\vE\times(\vb V\times\vE)=\vb VE^2$; $(\vb V\times\vH)\times\vH=-\vb VH^2$;
+$(\vb V\times\vH)\times(\vb V\times\vE)=\vb V\,[\vb V\cdot(\vH\times\vE)]$):
+\[
+  \vE\times\vH-\frac{\vb V}{c}(E^2+H^2)-\frac{\vb V}{c^2}\,\vb V\cdot(\vH\times\vE)=0 .
+\]
+$\vb V=V\vb n$, $\vb n=\frac{\vE\times\vH}{|\vE\times\vH|}$, $\vb V\cdot(\vH\times\vE)=-V|\vE\times\vH|$:
+$|\vE\times\vH|\bigl(1+\frac{V^2}{c^2}\bigr)=\frac Vc(E^2+H^2)$, ya'ni
+\[
+  \frac{V/c}{1+V^2/c^2}=\frac{|\vE\times\vH|}{E^2+H^2} .
+\]
+O'ng tomon $\le\frac12$ ($2EH\le E^2+H^2$), shuning uchun yechim $V<c$ har doim mavjud (tenglik faqat $E=H$, $\vE\perp\vH$ da --- 3-band holati).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Invariantlar: $H^2-E^2$, $\vE\cdot\vH$.
+  \item $\vE\perp\vH$ invariant xossa; $E>H$ da $\vH'=0$, $E<H$ da $\vE'=0$ sistema bor.
+  \item $\vE'\parallel\vH'$ sistema: $\frac{V/c}{1+V^2/c^2}=\frac{|\vE\times\vH|}{E^2+H^2}$.
+\end{itemize}
+\end{xulosa}

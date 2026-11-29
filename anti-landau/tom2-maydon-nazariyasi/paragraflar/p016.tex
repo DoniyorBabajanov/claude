@@ -1,0 +1,73 @@
+% =====================================================================
+\section{Maydonning to'rt o'lchovli potensiali}
+\asl{§16. Четырехмерный потенциал поля}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Zaryadning maydondagi ta'siri: $S=\int\bigl(-mc\,\dd s-\frac ecA_i\dd x^i\bigr)$; $A^i=(\varphi,\vA)$ --- 4-potensial.
+  \item Lagranj funksiyasi $L=-mc^2\sqrt{1-v^2/c^2}+\frac ec\vA\cdot\vv-e\varphi$.
+  \item Umumlashgan impuls $\vb P=\vp+\frac ec\vA$; Gamilton funksiyasi; Gamilton--Yakobi tenglamasi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Ta'sir}
+
+Zaryad va maydon sistemasining ta'siri uch qismdan iborat: erkin zarra ta'siri $S_m$ (§8), zarra va maydon o'zaro ta'siri $S_{mf}$, va
+maydonning o'zi $S_f$ (IV bob). Bu yerda maydon berilgan, shuning uchun faqat $S_m+S_{mf}$ kerak.
+
+\begin{ochib}[$S_{mf}$ ning ko'rinishi]
+Landau tajriba faktlaridan kelib chiqib aytadi: zarraning maydon bilan ta'siri uning bitta skalyar parametri --- \textbf{zaryad} $e$ va maydonni
+tavsiflovchi 4-vektor $A_i(x)$ bilan aniqlanadi. Ta'sirga kiradigan invariant, zarra dunyo chizig'iga bog'liq va $\dd x^i$ ga chiziqli eng sodda
+had --- $A_i\dd x^i$. Demak $S_{mf}=-\frac ec\int A_i\dd x^i$ ($c$ va minus --- birliklar va ishora kelishuvi). Bu yerda nazariya «postulat»
+qiladi; tajriba tasdiqlaydi.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ S=\int_a^b\Bigl(-mc\,\dd s-\frac ecA_i\,\dd x^i\Bigr)\ }
+  \label{eq:16-S}
+\end{equation}
+$A^i=(\varphi,\vA)$: $\varphi$ --- \textbf{skalyar potensial}, $\vA$ --- \textbf{vektor potensial}. $A_i\dd x^i=\varphi c\,\dd t-\vA\cdot\dd\vr$, demak
+\begin{equation}
+  S=\int_{t_1}^{t_2}\Bigl(-mc^2\sqrt{1-\frac{v^2}{c^2}}+\frac ec\vA\cdot\vv-e\varphi\Bigr)\dd t,\qquad
+  L=-mc^2\sqrt{1-\frac{v^2}{c^2}}+\frac ec\vA\cdot\vv-e\varphi .
+  \label{eq:16-L}
+\end{equation}
+$e\varphi$ --- potensial energiyaga o'xshash; $\frac ec\vA\cdot\vv$ --- tezlikka \emph{chiziqli} bog'liq yangi had (magnit ta'sir). Klassik
+limitda: $L=\frac{mv^2}{2}+\frac ec\vA\cdot\vv-e\varphi$.
+
+\subsection{Umumlashgan impuls va Gamilton funksiyasi}
+
+\begin{ochib}[hisoblash]
+$\vb P=\pdv L\vv=\frac{m\vv}{\sqrt{1-v^2/c^2}}+\frac ec\vA=\vp+\frac ec\vA$. Gamilton funksiyasi
+$\mathcal H=\vv\cdot\vb P-L=\frac{mc^2}{\sqrt{1-v^2/c^2}}+e\varphi$ ($\vA\cdot\vv$ hadlar qisqaradi). Uni $\vb P$ orqali yozish uchun
+$\bigl(\mathcal H-e\varphi\bigr)^2/c^2=m^2c^2+p^2$ va $\vp=\vb P-\frac ec\vA$ dan foydalanamiz.
+\end{ochib}
+
+\begin{equation}
+  \vb P=\vp+\frac ec\vA,\qquad \mathcal H=\sqrt{m^2c^4+c^2\Bigl(\vb P-\frac ec\vA\Bigr)^2}+e\varphi .
+  \label{eq:16-H}
+\end{equation}
+Klassik limitda $\mathcal H=\frac{1}{2m}\bigl(\vb P-\frac ec\vA\bigr)^2+e\varphi$.
+
+\begin{diqqat}[ikki xil impuls]
+$\vb P$ --- \emph{kanonik} (umumlashgan) impuls, $\vp=m\gamma\vv$ --- \emph{kinetik} impuls. Gamilton tenglamalari va Puasson qavslarida
+$\vb P$ ishlatiladi, kuch tenglamasida va energiya ifodasida esa $\vp$. Kvant mexanikasida $\hat{\vb P}=-\iu\hbar\nabla$; bu ikki impulsni
+chalkashtirish --- ko'p tarqalgan xato.
+\end{diqqat}
+
+\subsection{Gamilton--Yakobi tenglamasi}
+
+\eqref{eq:9-GY} ni umumlashtiramiz: endi $-\partial S/\partial x^i=p_i+\frac ecA_i$ (4-ko'rinishda umumlashgan 4-impuls). $p^ip_i=m^2c^2$ dan:
+\begin{equation}
+  g^{ik}\Bigl(\pdd S{i}+\frac ecA_i\Bigr)\Bigl(\pdd S{k}+\frac ecA_k\Bigr)=m^2c^2,\quad\text{ya'ni}\quad
+  \Bigl(\nabla S-\frac ec\vA\Bigr)^2-\frac{1}{c^2}\Bigl(\pdv St+e\varphi\Bigr)^2+m^2c^2=0 .
+  \label{eq:16-GY}
+\end{equation}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $S=\int(-mc\,\dd s-\frac ecA_i\dd x^i)$, $L=-mc^2\sqrt{1-v^2/c^2}+\frac ec\vA\cdot\vv-e\varphi$.
+  \item $\vb P=\vp+\frac ec\vA$; $\mathcal H=\sqrt{m^2c^4+c^2(\vb P-e\vA/c)^2}+e\varphi$.
+\end{itemize}
+\end{xulosa}
