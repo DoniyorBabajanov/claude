@@ -1,0 +1,53 @@
+% =====================================================================
+\section{Spektral yoyilma}
+\asl{§49. Спектральное разложение}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Istalgan to'lqinni monoxromatik to'lqinlar yig'indisi (Furye qatori yoki integrali) sifatida yozish.
+  \item $f_\omega=\int f(t)\e^{\iu\omega t}\dd t$, $f(t)=\int f_\omega\e^{-\iu\omega t}\frac{\dd\omega}{2\pi}$; haqiqiy $f$ uchun $f_{-\omega}=f_\omega^*$.
+  \item Parseval tengligi: $\int f^2\dd t=\int_0^\infty2|f_\omega|^2\frac{\dd\omega}{2\pi}$ --- energiyaning chastotalar bo'yicha taqsimoti.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Furye qatori va integrali}
+
+Davriy funksiya ($T=2\pi/\omega_0$):
+$f(t)=\sum_nf_n\e^{-\iu n\omega_0t}$, $f_n=\frac1T\int_0^Tf(t)\e^{\iu n\omega_0t}\dd t$. Davriy bo'lmagan (chekli vaqt ta'sir qiladigan) funksiya uchun ---
+\textbf{Furye integrali}:
+\begin{equation}
+  f(t)=\int_{-\infty}^\infty f_\omega\e^{-\iu\omega t}\frac{\dd\omega}{2\pi},\qquad f_\omega=\int_{-\infty}^\infty f(t)\e^{\iu\omega t}\dd t .
+  \label{eq:49-furye}
+\end{equation}
+Haqiqiy $f$ uchun $f_{-\omega}=f_\omega^*$, shuning uchun faqat musbat chastotalar mustaqil.
+
+\subsection{Parseval tengligi}
+
+\begin{ochib}[keltirib chiqarish]
+$\int f^2\dd t=\int f(t)\Bigl[\int f_\omega\e^{-\iu\omega t}\frac{\dd\omega}{2\pi}\Bigr]\dd t=\int f_\omega\Bigl[\int f(t)\e^{-\iu\omega t}\dd t\Bigr]\frac{\dd\omega}{2\pi}=\int f_\omega f_{-\omega}\frac{\dd\omega}{2\pi}=\int|f_\omega|^2\frac{\dd\omega}{2\pi}$.
+Integral ostidagi funksiya juft, demak $=\int_0^\infty2|f_\omega|^2\frac{\dd\omega}{2\pi}$.
+\end{ochib}
+
+\begin{equation}
+  \int_{-\infty}^{\infty}f^2\,\dd t=\int_0^\infty2|f_\omega|^2\frac{\dd\omega}{2\pi} .
+  \label{eq:49-parseval}
+\end{equation}
+Fizik ma'nosi: agar $f$ --- maydon kuchlanganligi, $f^2$ --- energiya oqimiga proporsional. Demak $2|f_\omega|^2\frac{\dd\omega}{2\pi}$ --- $\dd\omega$ chastotalar
+oralig'iga to'g'ri keladigan energiya: \textbf{spektral taqsimot}. Bu IX bobda nurlanish spektrlarini hisoblashda asosiy vosita (I tom §22 dagi ossillyatorga
+uzatilgan energiya formulasi bilan solishtiring).
+
+\begin{masala}
+$f(t)=\e^{-\gamma|t|}\cos\omega_0t$ signalning spektrini toping.
+\end{masala}
+\begin{yechim}
+$f_\omega=\frac12\int\e^{-\gamma|t|}\bigl(\e^{\iu(\omega+\omega_0)t}+\e^{\iu(\omega-\omega_0)t}\bigr)\dd t=\frac{\gamma}{\gamma^2+(\omega-\omega_0)^2}+\frac{\gamma}{\gamma^2+(\omega+\omega_0)^2}$.
+$\omega\approx\omega_0$ da birinchi had ustun: $|f_\omega|^2\approx\frac{\gamma^2}{[\gamma^2+(\omega-\omega_0)^2]^2}$ --- kengligi $\sim\gamma$. So'nuvchi tebranish spektri ---
+chiziq, kengligi so'nish tezligi tartibida (I tom §26 dagi Lorents shakliga o'xshash).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $f_\omega=\int f\e^{\iu\omega t}\dd t$; $\int f^2\dd t=\int_0^\infty2|f_\omega|^2\frac{\dd\omega}{2\pi}$.
+\end{itemize}
+\end{xulosa}

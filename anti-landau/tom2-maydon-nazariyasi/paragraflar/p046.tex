@@ -1,0 +1,59 @@
+% =====================================================================
+\section{To'lqin tenglamasi}
+\asl{§46. Волновое уравнение}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Bo'sh fazoda potensiallarni $\varphi=0$, $\divg\vA=0$ qilib tanlash mumkin; unda $\Delta\vA-\frac{1}{c^2}\ddot\vA=0$.
+  \item $\vE$ va $\vH$ ning har bir komponentasi to'lqin tenglamasini qanoatlantiradi.
+  \item Kovariant ko'rinish: Lorents sharti $\partial_iA^i=0$ va $\partial_k\partial^kA^i=0$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Bo'sh fazodagi Maksvell tenglamalari}
+
+$\rho=0$, $\vb j=0$:
+\[
+  \rot\vE=-\frac1c\pdv\vH t,\quad \divg\vH=0,\quad \rot\vH=\frac1c\pdv\vE t,\quad \divg\vE=0 .
+\]
+
+\subsection{Potensiallarni tanlash}
+
+\begin{ochib}[$\varphi=0$, $\divg\vA=0$ ni nima uchun tanlash mumkin]
+Kalibrlash $\vA\to\vA+\grad f$, $\varphi\to\varphi-\frac1c\partial_tf$ (§18). Avval $f$ ni $\frac1c\partial_tf=\varphi$ qilib tanlaymiz --- yangi $\varphi=0$. Endi
+$\vE=-\frac1c\partial_t\vA$, va $\divg\vE=0$ dan $\partial_t\divg\vA=0$: $\divg\vA$ vaqtga bog'liq emas. Yana bir kalibrlash, vaqtga bog'liq bo'lmagan $f$ bilan
+($\varphi$ ni o'zgartirmaydi), $\Delta f=-\divg\vA$: yangi $\divg\vA=0$.
+\end{ochib}
+
+\begin{ochib}[to'lqin tenglamasini keltirib chiqarish]
+$\vH=\rot\vA$, $\vE=-\frac1c\partial_t\vA$ ni $\rot\vH=\frac1c\partial_t\vE$ ga qo'yamiz:
+$\rot\rot\vA=-\frac{1}{c^2}\partial_t^2\vA$. $\rot\rot\vA=\grad\divg\vA-\Delta\vA=-\Delta\vA$.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \Delta\vA-\frac{1}{c^2}\frac{\partial^2\vA}{\partial t^2}=0\ }
+  \label{eq:46-tolqin}
+\end{equation}
+--- \textbf{to'lqin tenglamasi} (d'Alamber tenglamasi). $\vE$ va $\vH$ $\vA$ ning hosilalari bo'lgani uchun ular ham uni qanoatlantiradi.
+
+\paragraph{Kovariant yozuv.} Umumiy holda \textbf{Lorents sharti}ni qo'yish qulay:
+\begin{equation}
+  \pdd{A^i}{i}=0\quad\Bigl(\frac1c\pdv\varphi t+\divg\vA=0\Bigr),
+  \label{eq:46-lorents}
+\end{equation}
+u invariant. Unda $\partial_kF^{ik}=-\frac{4\pi}cj^i$ (zaryadlar bilan) quyidagiga aylanadi:
+\begin{equation}
+  \frac{\partial^2A^i}{\partial x_k\partial x^k}=\frac{4\pi}{c}j^i,\qquad\text{ya'ni}\quad
+  \Delta\varphi-\frac{1}{c^2}\ddot\varphi=-4\pi\rho,\quad \Delta\vA-\frac{1}{c^2}\ddot\vA=-\frac{4\pi}{c}\vb j .
+  \label{eq:46-manbali}
+\end{equation}
+(Hisob: $\partial_kF^{ik}=\partial_k\partial^iA^k-\partial_k\partial^kA^i=\partial^i(\partial_kA^k)-\Box A^i=-\Box A^i$.) Bular VIII bobda kechikuvchi potensiallar
+uchun boshlang'ich nuqta.
+
+\begin{xulosa}
+\begin{itemize}
+  \item Bo'sh fazo: $\varphi=0$, $\divg\vA=0$; $\Delta\vA-\ddot\vA/c^2=0$.
+  \item Lorents sharti bilan: $\Box A^i=\frac{4\pi}cj^i$, $\Box=\frac{1}{c^2}\partial_t^2-\Delta$.
+\end{itemize}
+\end{xulosa}

@@ -1,0 +1,59 @@
+% =====================================================================
+\section{Qisman qutblangan yorug'lik}
+\asl{§50. Частично поляризованный свет}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Real yorug'lik «deyarli monoxromatik»: amplituda sekin, tartibsiz o'zgaradi. Qutblanish holati \emph{qutblanish tenzori} $J_{\alpha\beta}$ bilan tavsiflanadi.
+  \item Tabiiy (qutblanmagan) yorug'lik $J_{\alpha\beta}=\frac12\delta_{\alpha\beta}$; to'liq qutblangan $\det J=0$.
+  \item Qutblanish darajasi $P$; Stoks parametrlari $\xi_1,\xi_2,\xi_3$; qisman qutblangan $=$ tabiiy $+$ qutblangan.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Qutblanish tenzori}
+
+Kvazimonoxromatik to'lqin: $\vE=\vE_0(t)\e^{-\iu\omega t}$, $\vE_0(t)$ davrga nisbatan sekin o'zgaradi. To'lqin $z$ bo'ylab: $\vE_0$ ning ikki komponentasi
+$E_{0x},E_{0y}$ ($\alpha,\beta=1,2$). Intensivlik va qutblanishga oid barcha o'lchanadigan kattaliklar kvadratik o'rtachalar orqali:
+\begin{equation}
+  J_{\alpha\beta}=\frac{\avg{E_{0\alpha}E^*_{0\beta}}}{\avg{|E_{0x}|^2+|E_{0y}|^2}},\qquad J_{\alpha\alpha}=1,\qquad J_{\alpha\beta}=J^*_{\beta\alpha} .
+  \label{eq:50-J}
+\end{equation}
+$J$ --- $2\times2$ ermit matritsa, izi 1: uchta haqiqiy parametr bilan aniqlanadi.
+
+\begin{itemize}
+  \item \textbf{To'liq qutblangan} ($\vE_0=\const$): $J_{\alpha\beta}=\frac{E_{0\alpha}E^*_{0\beta}}{|\vE_0|^2}$ --- ko'paytma ko'rinishida, $\det J=0$.
+  \item \textbf{Tabiiy (qutblanmagan)} yorug'lik: barcha yo'nalishlar teng huquqli, $J_{\alpha\beta}=\frac12\delta_{\alpha\beta}$, $\det J=\frac14$ (maksimal).
+\end{itemize}
+
+\begin{ochib}[$0\le\det J\le\frac14$]
+Ermit matritsaning xos qiymatlari $\lambda_1,\lambda_2$ haqiqiy, $\lambda_1+\lambda_2=1$. Koshi--Bunyakovskiy tengsizligi
+$|\avg{E_xE_y^*}|^2\le\avg{|E_x|^2}\avg{|E_y|^2}$ dan $\det J\ge0$, ya'ni $\lambda_{1,2}\ge0$. $\lambda_1\lambda_2\le\frac14$ ($\lambda_1+\lambda_2=1$ da).
+\end{ochib}
+
+\subsection{Qutblanish darajasi va Stoks parametrlari}
+
+Har qanday qisman qutblangan yorug'likni tabiiy va to'liq qutblangan qismlarga ajratish mumkin: $J=\lambda_2\cdot1+(\lambda_1-\lambda_2)\cdot(\text{proyektor})$
+(xos bazisda $\mathrm{diag}(\lambda_1,\lambda_2)=\lambda_2\,\mathrm{diag}(1,1)+(\lambda_1-\lambda_2)\,\mathrm{diag}(1,0)$). \textbf{Qutblanish darajasi}:
+\begin{equation}
+  P=\lambda_1-\lambda_2=\sqrt{1-4\det J}\qquad(0\le P\le1) .
+  \label{eq:50-P}
+\end{equation}
+\textbf{Stoks parametrlari:}
+\begin{equation}
+  J=\frac12\begin{pmatrix}1+\xi_3&\xi_1-\iu\xi_2\\ \xi_1+\iu\xi_2&1-\xi_3\end{pmatrix},\qquad P=\sqrt{\xi_1^2+\xi_2^2+\xi_3^2} .
+  \label{eq:50-stoks}
+\end{equation}
+$\xi_3$ --- $x$ va $y$ bo'ylab chiziqli qutblanish farqi; $\xi_1$ --- $\pm45^\circ$ bo'ylab chiziqli qutblanish farqi; $\xi_2$ --- aylanma qutblanish (o'ng/chap farqi).
+$(\xi_1,\xi_2,\xi_3)$ uch o'lchovli «Puankare sferasi» ichidagi nuqta; sfera sirti --- to'liq qutblangan holatlar.
+
+\begin{manosi}
+Bu formalizm kvant mexanikasidagi spin-$\frac12$ uchun \emph{zichlik matritsasi} bilan aynan bir xil ($\xi$ --- Blox vektori). Foton spini 1, lekin ko'ndalanglik
+tufayli faqat ikki holat qoladi --- shuning uchun $2\times2$ matritsa.
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $J_{\alpha\beta}=\avg{E_\alpha E_\beta^*}/\avg{|E|^2}$; tabiiy $\frac12\delta_{\alpha\beta}$; $P=\sqrt{1-4\det J}=\sqrt{\xi_1^2+\xi_2^2+\xi_3^2}$.
+\end{itemize}
+\end{xulosa}

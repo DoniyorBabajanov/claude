@@ -1,0 +1,77 @@
+% =====================================================================
+\section{Monoxromatik yassi to'lqin}
+\asl{§48. Монохроматическая плоская волна}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $\vE=\mathrm{Re}\{\vE_0\e^{\iu(\vb k\cdot\vr-\omega t)}\}$; to'lqin 4-vektori $k^i=(\omega/c,\vb k)$, $k^ik_i=0$.
+  \item Qutblanish: umumiy holda elliptik; chiziqli va aylanma xususiy hollar.
+  \item Dopler effekti: $\omega=\omega_0\dfrac{\sqrt{1-V^2/c^2}}{1-\frac Vc\cos\theta}$; ko'ndalang Dopler effekti.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Monoxromatik to'lqin}
+
+Maydon vaqtga $\cos\omega t$ kabi bog'liq: \textbf{monoxromatik} to'lqin. $\vA=\mathrm{Re}\bigl\{\vA_0\e^{-\iu\omega(t-x/c)}\bigr\}$. Vektor ko'rinishda
+($\vb k=\frac\omega c\vb n$ --- \textbf{to'lqin vektori}):
+\begin{equation}
+  \vE=\mathrm{Re}\bigl\{\vE_0\e^{\iu(\vb k\cdot\vr-\omega t)}\bigr\},\qquad \vE=\frac{\iu\omega}{c}\vA,\quad \vH=\iu\vb k\times\vA .
+  \label{eq:48-E}
+\end{equation}
+To'lqin uzunligi $\lambda=2\pi c/\omega=2\pi/k$.
+
+\paragraph{4-to'lqin vektori.} Faza $\vb k\cdot\vr-\omega t=-k_ix^i$ --- invariant bo'lishi kerak (to'lqin «tepalari»ni sanash sistemaga bog'liq emas). Demak
+$k^i=\bigl(\frac\omega c,\vb k\bigr)$ --- 4-vektor; $k^ik_i=\frac{\omega^2}{c^2}-k^2=0$ --- nol vektor.
+
+\subsection{Qutblanish}
+
+\begin{ochib}[ellips: umumiy hol]
+$\vE_0$ --- kompleks vektor, $\vb k$ ga perpendikulyar. $\vE_0=\vb b\,\e^{-\iu\alpha}$ deb yozamiz, $\alpha$ ni shunday tanlaymizki, $\vb b^2$ haqiqiy bo'lsin
+($\vb b^2=\vE_0^2\e^{2\iu\alpha}$; $\alpha=-\frac12\arg\vE_0^2$). $\vb b=\vb b_1+\iu\vb b_2$; $\vb b^2=b_1^2-b_2^2+2\iu\vb b_1\cdot\vb b_2$ haqiqiy, demak
+$\vb b_1\perp\vb b_2$. $\vb b_1$ bo'ylab $x$, $\vb b_2$ bo'ylab $y$ (tarqalish $z$ bo'ylab bo'lsin):
+\[
+  E_x=b_1\cos(\omega t-\alpha'),\qquad E_y=\pm b_2\sin(\omega t-\alpha')\ \Rightarrow\ \frac{E_x^2}{b_1^2}+\frac{E_y^2}{b_2^2}=1 .
+\]
+\end{ochib}
+
+$\vE$ vektor uchi tekislikda ellips chizadi --- \textbf{elliptik qutblanish}. Xususiy hollar:
+\begin{itemize}
+  \item $b_2=0$ (yoki $b_1=0$): \textbf{chiziqli qutblanish} --- $\vE$ bitta chiziq bo'ylab tebranadi.
+  \item $b_1=b_2$: \textbf{aylanma qutblanish} --- $\vE$ o'zgarmas uzunlikda aylanadi; o'ng va chap.
+\end{itemize}
+Istalgan to'lqinni ikki o'zaro perpendikulyar chiziqli qutblangan, yoki ikki qarama-qarshi aylanma qutblangan to'lqinlar yig'indisi sifatida yozish mumkin.
+
+\subsection{Dopler effekti}
+
+\begin{ochib}[4-vektor almashtirishi bilan]
+Manba $K'$ da tinch, $\omega_0$ chastotali yorug'lik chiqaradi. $K$ da manba $\vb V$ tezlik bilan harakatlanadi; kuzatuvchi yorug'likni $\vb V$ bilan $\theta$ burchak
+hosil qiluvchi yo'nalishda qabul qiladi. $k^0=\omega/c$ ning almashtirishi \eqref{eq:6-almash} ($K\to K'$, teskari):
+$\frac{\omega_0}{c}=\gamma\bigl(\frac\omega c-\frac Vck_x\bigr)=\gamma\frac\omega c\bigl(1-\frac Vc\cos\theta\bigr)$.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \omega=\omega_0\frac{\sqrt{1-V^2/c^2}}{1-\frac Vc\cos\theta}\ }
+  \label{eq:48-dopler}
+\end{equation}
+\begin{itemize}
+  \item $V\ll c$: $\omega\approx\omega_0\bigl(1+\frac Vc\cos\theta\bigr)$ --- klassik Dopler effekti.
+  \item $\theta=0$ (manba yaqinlashadi): $\omega=\omega_0\sqrt{\frac{1+V/c}{1-V/c}}$; $\theta=\pi$ (uzoqlashadi): $\omega_0\sqrt{\frac{1-V/c}{1+V/c}}$ --- «qizil siljish».
+  \item $\theta=\pi/2$: $\omega=\omega_0\sqrt{1-V^2/c^2}$ --- \textbf{ko'ndalang Dopler effekti}, sof relyativistik (vaqt sekinlashishi). Uni 1938 yilda Ayvs va
+        Stilvell o'lchagan.
+\end{itemize}
+
+\begin{masala}
+Ideal ko'zgu o'z normali bo'ylab $V$ tezlik bilan harakatlanadi. Unga normal tushgan $\omega$ chastotali yorug'lik qanday chastota bilan qaytadi?
+\end{masala}
+\begin{yechim}
+Ko'zgu sistemasida tushuvchi chastota $\omega'=\omega\sqrt{\frac{1+V/c}{1-V/c}}$ (ko'zgu yorug'likka qarab harakatlansa). Qaytgan yorug'lik ko'zgu sistemasida ham
+$\omega'$; laboratoriyaga qaytishda yana shu ko'paytuvchi: $\omega_{\text{qayt}}=\omega\frac{1+V/c}{1-V/c}$. (Radar bilan tezlik o'lchash; $V\ll c$ da $\Delta\omega\approx2\omega V/c$.)
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $k^i=(\omega/c,\vb k)$, $k^ik_i=0$; qutblanish elliptik (chiziqli, aylanma).
+  \item $\omega=\omega_0\frac{\sqrt{1-V^2/c^2}}{1-(V/c)\cos\theta}$; ko'ndalang: $\omega_0\sqrt{1-V^2/c^2}$.
+\end{itemize}
+\end{xulosa}

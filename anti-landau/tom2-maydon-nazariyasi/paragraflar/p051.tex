@@ -1,0 +1,48 @@
+% =====================================================================
+\section{Elektrostatik maydonning yoyilmasi}
+\asl{§51. Разложение электростатического поля}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Maydonni fazoviy Furye komponentalariga (yassi to'lqinlarga) yoyish.
+  \item Puasson tenglamasi Furye fazosida algebraik: $\varphi_{\vb k}=\dfrac{4\pi\rho_{\vb k}}{k^2}$; nuqtaviy zaryad: $\varphi_{\vb k}=\dfrac{4\pi e}{k^2}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Fazoviy Furye yoyilmasi}
+
+\begin{equation}
+  \varphi(\vr)=\int\varphi_{\vb k}\e^{\iu\vb k\cdot\vr}\frac{\dd^3k}{(2\pi)^3},\qquad \varphi_{\vb k}=\int\varphi(\vr)\e^{-\iu\vb k\cdot\vr}\dd V .
+  \label{eq:51-furye}
+\end{equation}
+Har bir $\e^{\iu\vb k\cdot\vr}$ uchun $\Delta\to-k^2$. Demak $\Delta\varphi=-4\pi\rho$ quyidagiga aylanadi:
+\begin{equation}
+  k^2\varphi_{\vb k}=4\pi\rho_{\vb k},\qquad \varphi_{\vb k}=\frac{4\pi\rho_{\vb k}}{k^2},\qquad \vE_{\vb k}=-\iu\vb k\varphi_{\vb k} .
+  \label{eq:51-puasson}
+\end{equation}
+Nuqtaviy zaryad uchun $\rho_{\vb k}=e$ (delta-funksiya Furye obrazi 1):
+\begin{equation}
+  \Bigl(\frac er\Bigr)_{\vb k}=\frac{4\pi e}{k^2} .
+  \label{eq:51-kulon}
+\end{equation}
+
+\begin{ochib}[$1/r$ ning Furye obrazini bevosita hisoblash]
+Integral $\int\frac{\e^{-\iu\vb k\cdot\vr}}{r}\dd V$ cheksizlikda yaqinlashmaydi; $\e^{-\lambda r}$ ko'paytuvchi qo'shib, oxirida $\lambda\to0$.
+Sferik koordinatalarda ($\vb k$ o'qi bo'ylab):
+\[
+  \int_0^\infty\!\!\int_0^\pi\frac{\e^{-\lambda r}\e^{-\iu kr\cos\theta}}{r}2\pi r^2\sin\theta\,\dd\theta\,\dd r
+  =2\pi\int_0^\infty\e^{-\lambda r}\frac{2\sin kr}{k}\dd r=\frac{4\pi}{k}\cdot\frac{k}{k^2+\lambda^2}\ \to\ \frac{4\pi}{k^2}.
+\]
+\end{ochib}
+
+\begin{manosi}
+Kvant mexanikasida \eqref{eq:51-kulon} Kulon sochilishining Born amplitudasini beradi ($\propto1/q^2$, $q$ --- impuls uzatish) va §19 dagi Rezerford formulasini
+qayta tiklaydi. Ekranlangan potensial $\frac{e}{r}\e^{-r/a}$ uchun $\frac{4\pi e}{k^2+a^{-2}}$ --- yuqoridagi hisobning o'zi ($\lambda=1/a$).
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\varphi_{\vb k}=4\pi\rho_{\vb k}/k^2$; $(e/r)_{\vb k}=4\pi e/k^2$.
+\end{itemize}
+\end{xulosa}

@@ -1,0 +1,62 @@
+% =====================================================================
+\section{Maydonning xususiy tebranishlari}
+\asl{§52. Собственные колебания поля}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Chekli hajmdagi (davriy chegaraviy shartli) maydonni yassi to'lqinlarga yoyish.
+  \item Har bir to'lqin moda (va qutblanish) --- mustaqil garmonik ossillyator: $\mathcal H=\sum_{\vb k\alpha}\frac12\bigl(P_{\vb k\alpha}^2+\omega_k^2Q_{\vb k\alpha}^2\bigr)$.
+  \item Modalar soni: $\dd^3k$ oraliqda $2\cdot\frac{V\dd^3k}{(2\pi)^3}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Diskret yoyilma}
+
+Maydonni qirralari $A,B,C$ bo'lgan quti ichida qaraymiz va davriy chegaraviy shartlar qo'yamiz (qutidan tashqarida maydon davriy takrorlanadi). Unda
+\begin{equation}
+  \vA=\sum_{\vb k}\bigl(\vb a_{\vb k}\e^{\iu\vb k\cdot\vr}+\vb a_{\vb k}^*\e^{-\iu\vb k\cdot\vr}\bigr),\qquad
+  k_x=\frac{2\pi n_x}{A},\ \ k_y=\frac{2\pi n_y}{B},\ \ k_z=\frac{2\pi n_z}{C} .
+  \label{eq:52-yoyilma}
+\end{equation}
+$\divg\vA=0$ $\Rightarrow$ $\vb a_{\vb k}\perp\vb k$ --- har bir $\vb k$ uchun ikkita mustaqil qutblanish. To'lqin tenglamasi $\Rightarrow$
+$\ddot{\vb a}_{\vb k}+\omega_k^2\vb a_{\vb k}=0$, $\omega_k=ck$: har bir amplituda garmonik ossillyator kabi tebranadi; $\vb a_{\vb k}\propto\e^{-\iu\omega_kt}$ (yuguruvchi to'lqin).
+
+\paragraph{Modalar soni.} $\vb k$-fazoda har bir moda $\frac{(2\pi)^3}{V}$ hajmni egallaydi ($V=ABC$). Demak $\dd^3k$ da $\frac{V\dd^3k}{(2\pi)^3}$ ta $\vb k$, va ikki qutblanish bilan
+\begin{equation}
+  \dd N=2\frac{V\,\dd^3k}{(2\pi)^3}=\frac{V\omega^2\,\dd\omega\,\dd o}{(2\pi c)^3}\cdot2,\qquad \text{barcha yo'nalishlar: }\ \dd N=\frac{V\omega^2\dd\omega}{\pi^2c^3} .
+  \label{eq:52-modalar}
+\end{equation}
+(Plank nurlanish qonunining «ossillyatorlar sanog'i» qismi.)
+
+\subsection{Maydon energiyasi --- ossillyatorlar yig'indisi}
+
+\begin{ochib}[energiyani hisoblash]
+$\vE=-\frac1c\dot\vA=\sum\frac{\iu\omega_k}{c}\bigl(\vb a_{\vb k}\e^{\iu\vb k\cdot\vr}-\text{k.q.}\bigr)$, $\vH=\rot\vA=\sum\iu\bigl(\vb k\times\vb a_{\vb k}\e^{\iu\vb k\cdot\vr}-\text{k.q.}\bigr)$.
+$\int\frac{E^2+H^2}{8\pi}\dd V$ da turli $\vb k$ li hadlar ko'paytmalari hajm bo'yicha nol beradi ($\int\e^{\iu(\vb k-\vb k')\cdot\vr}\dd V=V\delta_{\vb k\vb k'}$).
+$\e^{\pm2\iu\omega t}$ kabi o'zgaruvchi hadlar $E^2$ va $H^2$ da qarama-qarshi ishora bilan qatnashib qisqaradi ($|\vb k\times\vb a|=ka$, $\omega=ck$). Qoladi:
+\[
+  \mathcal E=\sum_{\vb k}\frac{k^2V}{2\pi}\,\vb a_{\vb k}\cdot\vb a_{\vb k}^* .
+\]
+\textbf{Kanonik o'zgaruvchilar:} $\vb Q_{\vb k}=\sqrt{\frac{V}{4\pi c^2}}(\vb a_{\vb k}+\vb a_{\vb k}^*)$, $\vb P_{\vb k}=-\iu\omega_k\sqrt{\frac{V}{4\pi c^2}}(\vb a_{\vb k}-\vb a_{\vb k}^*)=\dot{\vb Q}_{\vb k}$.
+Tekshirish: $P^2+\omega^2Q^2=\frac{V\omega^2}{4\pi c^2}\cdot4|a|^2=\frac{k^2V}{\pi}|a|^2$, yarmi --- yuqoridagi had.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \mathcal H=\sum_{\vb k}\sum_{\alpha=1,2}\frac12\bigl(P_{\vb k\alpha}^2+\omega_k^2Q_{\vb k\alpha}^2\bigr)\ }
+  \label{eq:52-H}
+\end{equation}
+Bu I tom §23 dagi normal koordinatalar ko'rinishi --- elektromagnit maydon cheksiz ko'p mustaqil ossillyatorlar sistemasi. Maydon impulsi:
+$\vb P=\sum\frac{\vb k}{\omega_k}\cdot\frac12(P^2+\omega^2Q^2)$ --- har bir moda energiyasi$\times\vb k/\omega$.
+
+\begin{manosi}
+Kvant mexanikasida har bir ossillyator energiyasi $\hbar\omega_k(n+\frac12)$, impulsi $\hbar\vb k\,n$. $n$ --- shu modadagi \textbf{fotonlar} soni. Shunday qilib,
+foton tushunchasi aynan shu klassik yoyilmadan kelib chiqadi. \eqref{eq:52-modalar} esa termodinamika bilan birga Plank formulasini beradi (V tom).
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\vA=\sum(\vb a_{\vb k}\e^{\iu\vb k\vr}+\text{k.q.})$; $\dd N=\frac{V\omega^2\dd\omega}{\pi^2c^3}$ (ikki qutblanish).
+  \item $\mathcal H=\sum\frac12(P^2+\omega^2Q^2)$ --- ossillyatorlar; $\vb P_{\text{maydon}}=\sum\mathcal E_{\vb k}\vb k/\omega_k$.
+\end{itemize}
+\end{xulosa}

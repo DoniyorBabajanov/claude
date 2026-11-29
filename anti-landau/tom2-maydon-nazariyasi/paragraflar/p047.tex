@@ -1,0 +1,66 @@
+% =====================================================================
+\section{Yassi to'lqinlar}
+\asl{§47. Плоские волны}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Maydon faqat $x$ va $t$ ga bog'liq: yechim $f(t-x/c)+g(t+x/c)$ --- $c$ tezlikda yuguruvchi to'lqinlar.
+  \item Yassi to'lqinda: $\vH=\vb n\times\vE$, $\vE\perp\vH\perp\vb n$, $E=H$ --- ko'ndalang to'lqin.
+  \item Energiya oqimi $\vb S=cW\vb n$; impuls $=$ energiya$/c$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Bir o'lchovli to'lqin tenglamasi}
+
+Maydon faqat bitta koordinata ($x$) va vaqtga bog'liq bo'lsin:
+$\frac{\partial^2f}{\partial t^2}-c^2\frac{\partial^2f}{\partial x^2}=0$.
+
+\begin{ochib}[d'Alamber yechimi]
+O'zgaruvchilar $\xi=t-\frac xc$, $\eta=t+\frac xc$. Zanjir qoidasi: $\partial_t=\partial_\xi+\partial_\eta$, $c\partial_x=-\partial_\xi+\partial_\eta$. Demak
+$\partial_t^2-c^2\partial_x^2=(\partial_t-c\partial_x)(\partial_t+c\partial_x)=4\partial_\xi\partial_\eta$, tenglama $\frac{\partial^2f}{\partial\xi\partial\eta}=0$:
+\[
+  f=f_1\Bigl(t-\frac xc\Bigr)+f_2\Bigl(t+\frac xc\Bigr).
+\]
+\end{ochib}
+$f_1$ --- $x$ ning musbat yo'nalishida $c$ tezlik bilan siljiydigan to'lqin (shakli o'zgarmaydi): $f_1$ ning qiymati $t-x/c=\const$ da, ya'ni $x=ct+\const$ da
+bir xil. $f_2$ --- teskari yo'nalishda. \textbf{Yassi to'lqin}: maydon to'lqin tarqalish yo'nalishiga perpendikulyar tekisliklarda bir xil.
+
+\subsection{Yassi to'lqin maydonlari}
+
+$\vA=\vA(t-x/c)$; $\divg\vA=\partial_xA_x=0$ dan $A_x'=0$ --- $A_x$ o'zgarmas, uni nol olamiz. Shtrix --- argument $t-x/c$ bo'yicha hosila.
+
+\begin{ochib}[$\vE$ va $\vH$]
+$\vE=-\frac1c\dot\vA=-\frac1c\vA'$. $\vH=\rot\vA=\nabla\times\vA$; $\nabla=\vb n\partial_x$ ($\vb n$ --- $x$ bo'ylab ort), $\partial_x\vA=-\frac1c\vA'$:
+$\vH=-\frac1c\vb n\times\vA'=\vb n\times\vE$.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \vH=\vb n\times\vE\ },\qquad \vE\perp\vb n,\quad \vH\perp\vb n,\quad \vE\perp\vH,\quad E=H .
+  \label{eq:47-H}
+\end{equation}
+Elektromagnit to'lqin --- \textbf{ko'ndalang}. $E=H$ va $\vE\perp\vH$ --- ikkala invariant nol (§25): bu xossa barcha sistemalarda saqlanadi.
+
+\subsection{Energiya va impuls}
+
+\begin{equation}
+  W=\frac{E^2+H^2}{8\pi}=\frac{E^2}{4\pi},\qquad \vb S=\frac{c}{4\pi}\vE\times(\vb n\times\vE)=\frac{c}{4\pi}E^2\vb n=cW\vb n .
+  \label{eq:47-WS}
+\end{equation}
+Energiya $c$ tezlik bilan $\vb n$ bo'ylab oqadi. Impuls zichligi $\vb S/c^2=\frac Wc\vb n$ --- impuls $=$ energiya$/c$ (massasiz zarra, \eqref{eq:9-Ep}).
+Energiya-impuls tenzori (§33 bilan hisoblash): $T^{ik}=\frac{c^2W}{\omega^2}k^ik^k$ --- monoxromatik to'lqin uchun (§48 dagi $k^i$ bilan), yoki umumiy holda
+$T^{ik}=W\,n^in^k$, $n^i=(1,\vb n)$.
+
+\begin{masala}
+Yassi to'lqin ideal ko'zguga $\theta$ burchak ostida tushadi. Yorug'lik bosimini toping.
+\end{masala}
+\begin{yechim}
+Tushuvchi to'lqin impulsi oqimining normal tashkil etuvchisi: birlik yuzaga vaqt birligida $W\cos\theta\cdot c$ energiya, demak $W\cos\theta$ impuls, normalga proyeksiyasi
+$W\cos^2\theta$. Qaytgan to'lqin ham shuncha qaytaradi: $p=2W\cos^2\theta$.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $f(t-x/c)$; $\vH=\vb n\times\vE$, $E=H$, ko'ndalang; $\vb S=cW\vb n$, $W=E^2/4\pi$.
+\end{itemize}
+\end{xulosa}
