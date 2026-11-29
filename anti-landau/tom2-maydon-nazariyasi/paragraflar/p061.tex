@@ -1,0 +1,62 @@
+% =====================================================================
+\section{Fraungofer difraksiyasi}
+\asl{§61. Дифракция Фраунгофера}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Kuzatish uzoqda ($R\gg a^2/\lambda$): faza teshik koordinatalariga \emph{chiziqli} bog'liq; difraksion amplituda --- teshik shaklining Furye obrazi.
+  \item Tirqish: $I\propto\frac{\sin^2(ka\theta/2)}{(ka\theta/2)^2}$; doiraviy teshik: Eyri manzarasi, birinchi qorong'i halqa $\theta=1{,}22\lambda/D$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Fraungofer yaqinlashishi}
+
+Parallel nurlar dastasi teshikka tushadi va difraksiya natijasida turli yo'nalishlarga og'gan nurlar (cheksizlikda yoki linzaning fokal tekisligida) kuzatiladi.
+
+\begin{ochib}[amplituda Furye obrazi sifatida]
+Tushuvchi to'lqin vektori $\vb k$, og'gan --- $\vb k'$, $|\vb k'|=k$. Teshik tekisligidagi $\vr$ nuqtadan chiqqan nurlarning yo'l farqi --- faza $(\vb k-\vb k')\cdot\vr$
+(uzoq masofada sferik to'lqin yassi to'lqinga aylanadi). Demak \eqref{eq:59-kirxgof}:
+\[
+  u_{\vb q}\propto\int\e^{-\iu\vb q\cdot\vr}\dd f,\qquad \vb q=\vb k'-\vb k ,
+\]
+integral teshik bo'yicha. Difraksiyalangan to'lqin amplitudasi --- teshik «shakl funksiyasi»ning (teshikda 1, ekranda 0) Furye obrazi.
+\end{ochib}
+
+\paragraph{Intensivlik normallashuvi.} Parseval tengligi bo'yicha barcha yo'nalishlarga sochilgan to'liq energiya teshikka tushgan energiyaga teng.
+
+\subsection{Misollar}
+
+\paragraph{Tirqish} (kengligi $a$). $\int_{-a/2}^{a/2}\e^{-\iu q_yy}\dd y=\frac{2\sin(q_ya/2)}{q_y}$, $q_y\approx k\theta$:
+\begin{equation}
+  I(\theta)=I(0)\,\frac{\sin^2(ka\theta/2)}{(ka\theta/2)^2} .
+  \label{eq:61-tirqish}
+\end{equation}
+Minimumlar $ka\theta/2=\pi n$, ya'ni $\theta=n\lambda/a$. Markaziy maksimum kengligi $\sim\lambda/a$ (§58).
+
+\begin{center}
+\begin{tikzpicture}
+  \begin{axis}[width=10cm,height=4.5cm,axis lines=left,xlabel={$ka\theta/2\pi$},ylabel={$I/I(0)$},xmin=-3.2,xmax=3.2,ymin=0,ymax=1.08,
+     xtick={-3,-2,-1,0,1,2,3},ytick={0,0.5,1}]
+    \addplot[bobrang,thick,samples=400,domain=-3.2:3.2] {x==0 ? 1 : (sin(deg(pi*x))/(pi*x))^2};
+  \end{axis}
+\end{tikzpicture}
+\captionof{figure}{Tirqishdan Fraungofer difraksiyasi.}
+\end{center}
+
+\paragraph{Doiraviy teshik} (diametri $D$). Furye obrazi Bessel funksiyasi orqali:
+\begin{equation}
+  I(\theta)=I(0)\Bigl[\frac{2J_1(x)}{x}\Bigr]^2,\qquad x=\frac{kD}{2}\theta .
+  \label{eq:61-eyri}
+\end{equation}
+Birinchi nol $x=3{,}83$, ya'ni $\theta=1{,}22\frac{\lambda}{D}$ --- \textbf{Reley mezoni}: teleskop yoki ko'zning ajrata olish chegarasi.
+
+\paragraph{Difraksion panjara} ($N$ ta tirqish, davri $d$). Tirqishlardan kelgan to'lqinlar yig'indisi ko'paytuvchi beradi:
+$I\propto\frac{\sin^2(Nkd\theta/2)}{\sin^2(kd\theta/2)}$ --- $d\sin\theta=n\lambda$ da keskin bosh maksimumlar, kengligi $\sim\frac{\lambda}{Nd}$. Spektral ajrata olish
+qobiliyati $\frac{\lambda}{\Delta\lambda}=nN$.
+
+\begin{xulosa}
+\begin{itemize}
+  \item $u_{\vb q}\propto\int\e^{-\iu\vb q\vr}\dd f$; tirqish: $\frac{\sin^2(ka\theta/2)}{(ka\theta/2)^2}$; doira: $\bigl[\frac{2J_1(x)}{x}\bigr]^2$, $\theta_1=1{,}22\lambda/D$.
+\end{itemize}
+\end{xulosa}

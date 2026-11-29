@@ -1,0 +1,51 @@
+% =====================================================================
+\section{Frenel difraksiyasi}
+\asl{§60. Дифракция Френеля}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Manba va kuzatish nuqtasi ekrandan chekli masofada: faza teshik koordinatalariga \emph{kvadratik} bog'liq.
+  \item Yarim tekislik chegarasidagi difraksiya: Frenel integrallari; geometrik soya chegarasida intensivlik $\frac14I_0$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Frenel yaqinlashishi}
+
+\begin{ochib}[fazani yoyish]
+Manba $Q$ (ekrandan $R_0$ masofada), kuzatish nuqtasi $P$ (ekrandan $R$ masofada), teshik tekisligida koordinatalar $(y,z)$, geometrik nur $QP$ ekranni
+$(0,0)$ da kesadi. Faza $k(R_0'+R')$, $R_0'=\sqrt{R_0^2+y^2+z^2}\approx R_0+\frac{y^2+z^2}{2R_0}$, xuddi shunday $R'$. Demak faza
+\[
+  k(R_0+R)+\frac k2\Bigl(\frac1{R_0}+\frac1R\Bigr)(y^2+z^2).
+\]
+Kvadratik had muhim, agar $y^2\frac{k}{R}\sim1$, ya'ni teshik o'lchami $\sim\sqrt{\lambda R}$ (Frenel zonasi o'lchami) bo'lsa --- \textbf{Frenel difraksiyasi}.
+\end{ochib}
+
+\subsection{Yarim tekislik chegarasi}
+
+Yassi to'lqin ($R_0\to\infty$) $z<0$ sohani to'suvchi yarim tekislikka tushadi. $P$ nuqta ekrandan $R$ masofada, chegaradan $x$ balandlikda (geometrik soya --- $x<0$).
+
+\begin{ochib}[Frenel integrallari]
+$y$ bo'yicha integral cheksiz, $\int\e^{\iu ky^2/2R}\dd y=\sqrt{2\pi R/k}\,\e^{\iu\pi/4}$. $z$ bo'yicha integral $-x$ dan $\infty$ gacha (faza markazini $P$ qarshisiga
+olsak). O'zgaruvchi $\eta=z\sqrt{k/\pi R}$:
+\[
+  u_P=\frac{u_0\e^{-\iu\pi/4}}{\sqrt2}\int_{-w}^\infty\e^{\iu\pi\eta^2/2}\dd\eta,\qquad w=x\sqrt{\frac{k}{\pi R}} .
+\]
+$\int_0^\infty\e^{\iu\pi\eta^2/2}\dd\eta=\frac{1+\iu}{2}$. Frenel integrallari $C(w)=\int_0^w\cos\frac{\pi\eta^2}{2}\dd\eta$, $S(w)=\int_0^w\sin\frac{\pi\eta^2}{2}\dd\eta$ bilan:
+\[
+  \frac{I}{I_0}=\frac12\Bigl[\Bigl(\frac12+C(w)\Bigr)^2+\Bigl(\frac12+S(w)\Bigr)^2\Bigr].
+\]
+\end{ochib}
+
+\begin{itemize}
+  \item Geometrik soya chegarasida ($w=0$): $I=\frac14I_0$ --- amplituda yarmi.
+  \item Soyada ($w\to-\infty$): $I\approx\frac{I_0}{2\pi^2w^2}$ --- monoton kamayadi.
+  \item Yoritilgan sohada ($w>0$): intensivlik $I_0$ atrofida tebranadi, birinchi maksimum $\approx1{,}37I_0$ ($w\approx1{,}22$); polosalar kengligi $\sim\sqrt{\lambda R}$.
+\end{itemize}
+Grafik usul: $\bigl(C(w),S(w)\bigr)$ nuqtalar \textbf{Kornyu spirali}ni chizadi; amplituda --- spiral nuqtalarini tutashtiruvchi vatar uzunligi.
+
+\begin{xulosa}
+\begin{itemize}
+  \item Frenel zonasi $\sqrt{\lambda R}$; yarim tekislik: $I/I_0=\frac12[(\frac12+C)^2+(\frac12+S)^2]$, chegarada $\frac14$.
+\end{itemize}
+\end{xulosa}

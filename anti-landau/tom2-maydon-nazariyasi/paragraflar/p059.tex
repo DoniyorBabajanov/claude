@@ -1,0 +1,51 @@
+% =====================================================================
+\section{Difraksiya}
+\asl{§59. Дифракция}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Geometrik optikadan chetlanishlar --- \emph{difraksiya}; asosiy vosita --- Gyuygens prinsipi.
+  \item Kirxgof formulasi (kichik burchaklarda): $u_P=\displaystyle\int\frac{ku}{2\pi\iu R}\e^{\iu kR}\dd f_n$.
+  \item Babine prinsipi: to'ldiruvchi ekranlar difraksiyasi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Masalaning qo'yilishi}
+
+Yorug'lik tirqishli yoki to'siqli ekrandan o'tadi. Geometrik optika ekran orqasida keskin soya beradi; aslida soya chegarasi yoyilgan va yorug'lik soyaga ham
+kiradi. Biz ekran o'lchamlari $\lambda$ dan katta va burchaklar kichik bo'lgan holni qaraymiz. $u$ --- maydonning istalgan komponentasi (skalyar yaqinlashish:
+qutblanish o'zgarmaydi).
+
+\subsection{Gyuygens prinsipi}
+
+\begin{ochib}[Kirxgof formulasini mulohaza orqali keltirib chiqarish]
+Ekran tekisligidagi teshikning har bir $\dd f$ elementini ikkilamchi to'lqinlar manbai deb qaraymiz (\emph{Gyuygens prinsipi}). Ekrandagi maydon --- tushuvchi
+to'lqinning u yerdagi qiymati $u$ (teshik ichida) yoki nol (ekran orqasida) --- geometrik optika yaqinlashishi (ekran o'lchamlari $\gg\lambda$).
+Element sferik to'lqin chiqaradi: $P$ nuqtada hissasi $a\,u\,\dd f_n\frac{\e^{\iu kR}}{R}$, $\dd f_n$ --- elementning nur yo'nalishiga perpendikulyar proyeksiyasi.
+
+\textbf{$a$ ni topish.} Ekran yo'q bo'lganda (cheksiz teshik), yassi to'lqin ($u=\e^{\iu kx}$) $P$ ga yetishi kerak. $x=0$ tekislik bo'yicha integral
+$a\int\frac{\e^{\iu kR}}{R}\dd y\,\dd z$, $R^2=x_P^2+\rho^2$, $\dd y\,\dd z=2\pi\rho\,\dd\rho=2\pi R\,\dd R$:
+$a\cdot2\pi\int_{x_P}^\infty\e^{\iu kR}\dd R$. Bu integral yuqori chegarada aniq qiymatga ega emas; konvergentsiya ko'paytuvchisi ($\e^{-\epsilon R}$) bilan
+$\int_{x_P}^\infty\e^{\iu kR}\dd R=-\frac{\e^{\iu kx_P}}{\iu k}$. Natija $\e^{\iu kx_P}$ ga teng bo'lishi uchun $-\frac{2\pi a}{\iu k}=1$, ya'ni
+$a=-\frac{\iu k}{2\pi}=\frac{k}{2\pi\iu}$.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ u_P=\int\frac{ku}{2\pi\iu R}\e^{\iu kR}\,\dd f_n\ }
+  \label{eq:59-kirxgof}
+\end{equation}
+(integral teshik bo'yicha). Bu --- \textbf{Gyuygens--Kirxgof formulasi} (kichik burchaklar uchun). $\frac{1}{\iu}$ ko'paytuvchi: ikkilamchi to'lqinlar faza bo'yicha
+$\frac\pi2$ ga oldinda.
+
+\subsection{Babine prinsipi}
+
+Ikki «to'ldiruvchi» ekran: birining teshiklari ikkinchisining shaffof bo'lmagan qismlariga to'g'ri keladi. \eqref{eq:59-kirxgof} chiziqli, va ikkala teshik bo'yicha
+integrallar yig'indisi --- ekransiz maydon: $u_1+u_2=u_0$. Geometrik nur yo'nalishidan tashqarida $u_0=0$, demak $u_1=-u_2$: \textbf{to'ldiruvchi ekranlar bir xil
+difraksion manzara beradi} (intensivlik $|u|^2$ bir xil). Masalan, tor tirqish va ingichka sim bir xil difraksion manzara beradi.
+
+\begin{xulosa}
+\begin{itemize}
+  \item $u_P=\int\frac{ku}{2\pi\iu R}\e^{\iu kR}\dd f_n$; Babine: $u_1+u_2=u_0$.
+\end{itemize}
+\end{xulosa}

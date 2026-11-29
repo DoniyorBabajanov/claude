@@ -1,0 +1,69 @@
+% =====================================================================
+\section{Geometrik optika}
+\asl{§53. Геометрическая оптика}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Deyarli yassi to'lqin: maydon $a\,\e^{\iu\psi}$, $\psi$ --- katta, tez o'zgaruvchi \emph{eykonal}; $\vb k=\nabla\psi$, $\omega=-\partial\psi/\partial t$.
+  \item Eykonal tenglamasi $\pdd{\psi}{i}\pddl{\psi}{i}=0$ --- massasiz zarra uchun Gamilton--Yakobi tenglamasi.
+  \item Nur tenglamalari $\dot{\vr}=\partial\omega/\partial\vb k$, $\dot{\vb k}=-\partial\omega/\partial\vr$; Ferma prinsipi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Eykonal}
+
+Monoxromatik yassi to'lqinda faza $\psi=\vb k\cdot\vr-\omega t+\alpha$ --- chiziqli funksiya. Umumiy to'lqin yassi emas, lekin agar to'lqin uzunligi maydon amplitudasi
+va yo'nalishi sezilarli o'zgaradigan masofalardan ancha kichik bo'lsa, har bir kichik sohada to'lqinni yassi deb hisoblash mumkin. Shunday to'lqin uchun
+maydon (har qanday komponenta) $f=a\e^{\iu\psi}$, $a$ sekin, $\psi$ esa tez o'zgaradi. $\psi$ --- \textbf{eykonal}.
+
+\begin{ochib}[eykonal tenglamasi]
+Yassi to'lqin bilan solishtirsak, lokal to'lqin vektori va chastota:
+\begin{equation}
+  \vb k=\nabla\psi,\qquad \omega=-\pdv\psi t,\qquad\text{ya'ni}\quad k_i=-\pdd{\psi}{i} .
+  \label{eq:53-k}
+\end{equation}
+$f$ to'lqin tenglamasiga qo'yamiz: $\partial_i\partial^i(a\e^{\iu\psi})=\e^{\iu\psi}\bigl[\partial_i\partial^ia+2\iu\partial_ia\partial^i\psi+\iu a\partial_i\partial^i\psi-a\,\partial_i\psi\partial^i\psi\bigr]$.
+$\psi$ katta (to'lqin uzunligi kichik), shuning uchun eng katta had --- $\psi$ ning hosilalari kvadrati. Bosh yaqinlashishda:
+\begin{equation}
+  \pdd{\psi}{i}\pddl{\psi}{i}=0,\qquad\text{ya'ni}\quad (\nabla\psi)^2-\frac{1}{c^2}\Bigl(\pdv\psi t\Bigr)^2=0 .
+  \label{eq:53-eykonal}
+\end{equation}
+\end{ochib}
+
+\subsection{Mexanika bilan o'xshashlik}
+
+\eqref{eq:53-eykonal} --- \eqref{eq:9-GY} ning $m=0$ holi: massasiz zarra uchun Gamilton--Yakobi tenglamasi, bunda $\psi\leftrightarrow S$, $\vb k\leftrightarrow\vp$,
+$\omega\leftrightarrow\mathcal H$. Demak nurlar --- «zarralar» trayektoriyalari, va ular uchun Gamilton tenglamalari:
+\begin{equation}
+  \dot\vr=\pdv{\omega}{\vb k},\qquad \dot{\vb k}=-\pdv\omega\vr .
+  \label{eq:53-nur}
+\end{equation}
+Bo'sh fazoda $\omega=ck$: $\dot\vr=c\vb n$, $\dot{\vb k}=0$ --- nurlar to'g'ri chiziq, tezlik $c$. Bir jinsli bo'lmagan muhitda ($\omega=ck/n(\vr)$) nurlar egiladi.
+
+\paragraph{Ferma prinsipi.} Mopertyui prinsipining analogi (I tom §44): $\omega=\const$ da $\delta\int\vb k\cdot\dd\vr=0$. Muhitda $k=n\omega/c$, demak
+\begin{equation}
+  \delta\int n\,\dd l=0
+  \label{eq:53-ferma}
+\end{equation}
+--- \textbf{Ferma prinsipi}: nur ikki nuqta orasida optik yo'l uzunligi ekstremal bo'lgan yo'l bo'ylab tarqaladi. Bo'shliqda --- to'g'ri chiziq.
+
+\begin{manosi}
+Tarixan o'xshashlik teskari yo'nalishda ishlatilgan: Gamilton (1830-yillar) mexanikani optika tiliga o'tkazgan. 1926 yilda Shryodinger buni ko'rib, «mexanika ---
+to'lqin harakatining geometrik optikasi bo'lsa, uning to'lqin optikasi qanday?» deb so'radi va to'lqin tenglamasiga keldi: $\psi\to S/\hbar$, $\vb k\to\vp/\hbar$.
+\end{manosi}
+
+\begin{masala}
+Sindirish ko'rsatkichi sekin o'zgaradigan muhitda nur egriligini toping.
+\end{masala}
+\begin{yechim}
+I tom §44 dagi masala kabi, $\delta\int n\,\dd l=0$ dan $\frac{\dd}{\dd l}(n\vb t)=\nabla n$, va egrilik vektori
+$\frac{\dd\vb t}{\dd l}=\frac{\nabla n-\vb t(\vb t\cdot\nabla n)}{n}$. Ya'ni $\frac{1}{R}=\vb N\cdot\nabla\ln n$ ($\vb N$ --- bosh normal): nur sindirish ko'rsatkichi
+ortadigan tomonga egiladi. (Sarob, atmosferada yulduzlar nurining egilishi.)
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\vb k=\nabla\psi$, $\omega=-\partial_t\psi$; $\partial_i\psi\partial^i\psi=0$; $\dot\vr=\partial\omega/\partial\vb k$, $\dot{\vb k}=-\partial\omega/\partial\vr$; $\delta\int n\dd l=0$.
+\end{itemize}
+\end{xulosa}
