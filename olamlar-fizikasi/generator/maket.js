@@ -15,7 +15,9 @@ const files = fs.readdirSync(path.join(ROOT, 'svg')).filter(f => f.endsWith('.sv
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 let pages = files.map(f => {
   const num = f.match(/rasm_(\d)-(\d)/).slice(1).join('.');
-  const src = blender && fs.existsSync(path.join(BL, f)) ? path.join(BL, f) : path.join(ROOT, 'svg', f);
+  // 2.1 — muallif qarori bilan fotorealistik (ChatGPT varianti) hamma maketlarda
+  const GPT = path.join(ROOT, 'chatgpt', 'svg', f);
+  const src = fs.existsSync(GPT) ? GPT : (blender && fs.existsSync(path.join(BL, f)) ? path.join(BL, f) : path.join(ROOT, 'svg', f));
   let svg = fs.readFileSync(src, 'utf8').replace(/^<\?xml[^>]*>\s*/, '');
   // har bir SVG ichidagi id lar to'qnashmasligi uchun prefiks
   const p = 'r' + num.replace('.', '_') + '_';
@@ -27,7 +29,7 @@ let pages = files.map(f => {
   <figure>${svg}
     <figcaption><b>Rasm ${num}.</b> ${esc(caps[num] || '')}</figcaption>
   </figure>
-  <div class="file">${src.includes('blender') ? 'Blender · ' : ''}${f} · ${(svg.match(/width="([\d.]+mm)"/) || [])[1]} × ${(svg.match(/height="([\d.]+mm)"/) || [])[1]}</div>
+  <div class="file">${src.includes('chatgpt') ? 'ChatGPT · ' : src.includes('blender') ? 'Blender · ' : ''}${f} · ${(svg.match(/width="([\d.]+mm)"/) || [])[1]} × ${(svg.match(/height="([\d.]+mm)"/) || [])[1]}</div>
 </section>`;
 }).join('\n');
 

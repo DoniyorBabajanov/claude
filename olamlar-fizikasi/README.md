@@ -35,7 +35,7 @@ Topshiriqdagi 19 ta rasm, kitobdagi raqamlanish bo‘yicha.
 
 ## Topshiriqdan farqlar va izohlar
 
-- **2.1** — asosiy 6 siluet orasida xira oraliq siluetlar bor: ular vaqt bo‘ylab uzluksiz «lenta» hosil qiladi.
+- **2.1** — muallif qarori bilan fotorealistik; asosiy variant `chatgpt/` papkasida (pastga qarang). Vektor variantida 6 siluet orasida xira oraliq siluetlar bor.
 - **2.3** — EHT suratidan nusxa ko‘chirilmagan, o‘z chizmamiz. Asl EHT suratini ishlatsangiz:
   CC BY 4.0, manba — «EHT Collaboration».
 - **3.4** — «bir atom qalinlikda» yozuvini aniq ko‘rsatish uchun pastga varaqning yon tomondan
@@ -79,13 +79,21 @@ E’tiborga oling:
 Qayta yaratish: `pip install bpy` (Blender 5.3, Python 3.13), so‘ng
 `cd blender && python3 bl_rasmlar.py 2-2 2-4 3-2 3-4 4-1 4-3 4-4 6-3 6-4 && python3 bl_rasmlar2.py 2-1 2-3 3-1 3-3 4-2 5-1 5-2 5-3 6-1 6-2`.
 
-## ChatGPT varianti (rasm 2.1)
+## Rasm 2.1 — fotorealistik (ChatGPT varianti)
 
-Muallif ChatGPT’da (GPT Image) yaratgan «to‘rt o‘lchamli odam» rasmi kitob formatiga moslandi:
-`chatgpt/svg/rasm_2-1.svg` (rasm + alohida «yozuvlar» qatlami), `chatgpt/png/rasm_2-1.png` (300 dpi),
-`chatgpt/render/rasm_2-1.png` (yozuvsiz, ~400 dpi). Rastrdagi «vaqt (t)» yozuvi va strelka olib tashlanib,
-vektor strelka va tahrirlanadigan matn bilan almashtirildi; fon toza oq qilindi; o‘lcham 112 × 50 mm.
+Muallif qarori: «to‘rt o‘lchamli odam» rasmi (2.1) **fotorealistik** bo‘ladi — topshiriqdagi umumiy
+«tekis vektor uslubi» talabi bu rasmga tegishli emas. Asosiy variant — muallif ChatGPT’da (GPT Image)
+yaratgan rasm, kitob formatiga moslangan:
 
+| Fayl | Nima bor |
+|---|---|
+| `chatgpt/svg/rasm_2-1.svg` | Rasm + alohida «yozuvlar» qatlami («vaqt (t)» — tahrirlanadigan matn). |
+| `chatgpt/png/rasm_2-1.png` | 300 dpi, 112 × 50 mm. |
+| `chatgpt/render/rasm_2-1.png` | Yozuvsiz, ~400 dpi. |
+
+Rastrdagi yozuv va strelka olib tashlanib, vektor strelka va tahrirlanadigan matn bilan almashtirildi;
+fon toza oq qilindi. Hamma maket PDF’larida 2.1 o‘rnida shu rasm turadi. Vektor (`svg/rasm_2-1.svg`)
+va Blender (`blender/svg/rasm_2-1.svg`) variantlari zaxira sifatida qoldi.
 
 ## Qayta yaratish
 
