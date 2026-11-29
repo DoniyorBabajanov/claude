@@ -1,0 +1,97 @@
+% =====================================================================
+\section{To'rt o'lchovli tezlik}
+\asl{§7. Четырехмерная скорость}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item 4-tezlik $u^i=\dd x^i/\dd s=\Bigl(\dfrac{1}{\sqrt{1-v^2/c^2}},\ \dfrac{\vv/c}{\sqrt{1-v^2/c^2}}\Bigr)$, $u^iu_i=1$.
+  \item 4-tezlanish $w^i=\dd u^i/\dd s$, $u^iw_i=0$.
+  \item Masala: relyativistik tekis tezlanuvchan («giperbolik») harakat.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{4-tezlik}
+
+Oddiy tezlik $\vv=\dd\vr/\dd t$ 4-vektorning qismi emas ($\dd t$ invariant emas). To'g'ri yo'l: $\dd x^i$ (4-vektor) ni invariant $\dd s$ ga
+bo'lish.
+
+\begin{ochib}[komponentalarni hisoblash]
+§3 dan $\dd s=c\,\dd t\sqrt{1-v^2/c^2}$. Demak,
+\[
+  u^0=\frac{\dd x^0}{\dd s}=\frac{c\,\dd t}{c\,\dd t\sqrt{1-v^2/c^2}}=\frac{1}{\sqrt{1-v^2/c^2}},\qquad
+  u^\alpha=\frac{\dd x^\alpha}{c\,\dd t\sqrt{1-v^2/c^2}}=\frac{v^\alpha}{c\sqrt{1-v^2/c^2}} .
+\]
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ u^i=\frac{\dd x^i}{\dd s}=\Bigl(\frac{1}{\sqrt{1-\frac{v^2}{c^2}}},\ \frac{\vv}{c\sqrt{1-\frac{v^2}{c^2}}}\Bigr),\qquad u^iu_i=1\ }
+  \label{eq:7-u}
+\end{equation}
+(Tekshirish: $u^iu_i=\frac{1-v^2/c^2}{1-v^2/c^2}=1$; yoki to'g'ridan-to'g'ri: $u^iu_i=\frac{\dd x^i\dd x_i}{\dd s^2}=1$.) 4-tezlik ---
+o'lchamsiz \emph{birlik} vaqtsimon vektor, dunyo chizig'iga urinma.
+
+\subsection{4-tezlanish}
+
+\begin{equation}
+  w^i=\frac{\dd u^i}{\dd s}=\frac{\dd^2x^i}{\dd s^2},\qquad u^iw_i=0 .
+  \label{eq:7-w}
+\end{equation}
+Ortogonallik $u^iu_i=1$ ni differensiallashdan: $\frac{\dd}{\dd s}(u^iu_i)=2u^iw_i=0$. Demak $w^i$ --- fazosimon vektor (vaqtsimon vektorga
+ortogonal).
+
+\begin{ochib}[$w^i$ ning uch o'lchovli tezlanish orqali ifodasi]
+$\gamma=(1-v^2/c^2)^{-1/2}$, $\vb a=\dd\vv/\dd t$. $\dd\gamma/\dd t=\gamma^3\frac{\vv\cdot\vb a}{c^2}$. $\frac{\dd}{\dd s}=\frac{\gamma}{c}\frac{\dd}{\dd t}$:
+\[
+  w^0=\frac\gamma c\dv\gamma t=\frac{\gamma^4(\vv\cdot\vb a)}{c^3},\qquad
+  \vb w=\frac\gamma c\dv{}{t}\Bigl(\frac{\gamma\vv}{c}\Bigr)=\frac{\gamma^2\vb a}{c^2}+\frac{\gamma^4\vv(\vv\cdot\vb a)}{c^4}.
+\]
+Tinch sistemada ($\vv=0$): $w^i=(0,\vb a/c^2)$, va $w^iw_i=-a_0^2/c^4$, $a_0$ --- \emph{xususiy} tezlanish (zarra bilan birga harakatlanuvchi
+inersial sistemadagi tezlanish). Invariantlik tufayli istalgan sistemada $w^iw_i=-a_0^2/c^4$.
+\end{ochib}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}[giperbolik harakat]
+Zarra to'g'ri chiziq bo'ylab shunday harakatlanadiki, uning xususiy tezlanishi $a_0$ o'zgarmas. $t=0$ da $v=0$, $x=0$. $v(t)$, $x(t)$
+va xususiy vaqt $\tau(t)$ ni toping.
+\end{masala}
+\begin{yechim}
+\emph{Tezlik parametri orqali.} Har bir paytda zarra bilan birga harakatlanuvchi inersial sistemada $\dd\tau$ vaqtda tezlik $a_0\dd\tau$
+ga oshadi; kichik tezlik orttirmasi tezlik parametrining orttirmasi: $\dd\psi=a_0\dd\tau/c$. Tezlik parametrlari qo'shilgani uchun (§4)
+\[
+  \psi=\frac{a_0\tau}{c},\qquad v=c\tanh\frac{a_0\tau}{c} .
+\]
+$\dd t=\gamma\,\dd\tau=\cosh\psi\,\dd\tau$, $\dd x=v\,\dd t=c\sinh\psi\,\dd\tau$. Integrallab:
+\[
+  t=\frac c{a_0}\sinh\frac{a_0\tau}{c},\qquad x=\frac{c^2}{a_0}\Bigl(\cosh\frac{a_0\tau}{c}-1\Bigr).
+\]
+$\tau$ ni chiqarib:
+\[
+  x=\frac{c^2}{a_0}\Bigl[\sqrt{1+\frac{a_0^2t^2}{c^2}}-1\Bigr],\qquad v=\frac{a_0t}{\sqrt{1+a_0^2t^2/c^2}},\qquad
+  \tau=\frac{c}{a_0}\mathrm{arsinh}\frac{a_0t}{c}.
+\]
+$(x+c^2/a_0)^2-c^2t^2=c^4/a_0^2$ --- giperbola (shuning uchun «giperbolik harakat»). $t\ll c/a_0$ da $x\approx a_0t^2/2$ (Nyuton);
+$t\to\infty$ da $v\to c$. Misol: $a_0=g$ bilan uchgan kema uchun 1 yil kema vaqti ($\tau$) Yerda $\frac{c}{g}\sinh\frac{g\tau}{c}\approx1{,}19$ yilga
+mos keladi; 10 yil kema vaqti --- $\approx15\,000$ Yer yili.
+\end{yechim}
+
+\begin{masala}
+$w^iw_i$ ni $\vv$ va $\vb a$ orqali ifodalang.
+\end{masala}
+\begin{yechim}
+Yuqoridagi komponentalardan:
+\[
+  w^iw_i=-\frac{\gamma^4}{c^4}\Bigl[a^2+\gamma^2\frac{(\vv\cdot\vb a)^2}{c^2}\Bigr]=-\frac{\gamma^6}{c^4}\Bigl[a^2-\frac{(\vv\times\vb a)^2}{c^2}\Bigr].
+\]
+(Ikkinchi ko'rinish $(\vv\times\vb a)^2=v^2a^2-(\vv\cdot\vb a)^2$ ayniyatidan.) Bu formula §73 da harakatlanuvchi zaryad nurlanishida kerak bo'ladi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $u^i=(\gamma,\gamma\vv/c)$, $u^iu_i=1$; $w^i=\dd u^i/\dd s$, $u^iw_i=0$.
+  \item Xususiy tezlanish o'zgarmas: $x=\frac{c^2}{a_0}\bigl[\sqrt{1+a_0^2t^2/c^2}-1\bigr]$.
+\end{itemize}
+\end{xulosa}

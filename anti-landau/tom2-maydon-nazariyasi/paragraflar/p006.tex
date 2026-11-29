@@ -1,0 +1,191 @@
+% =====================================================================
+\section{To'rt o'lchovli vektorlar}
+\asl{§6. Четырехмерные векторы}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item 4-vektor --- Lorents almashtirishida $x^i=(ct,\vr)$ kabi almashadigan to'rtta kattalik.
+  \item Kontravariant $A^i$ va kovariant $A_i$ komponentalar; skalyar ko'paytma $A^iB_i$ --- invariant.
+  \item 4-tenzorlar; metrik tenzor $g_{ik}$; to'liq antisimmetrik birlik tenzor $e^{iklm}$; dual tenzorlar.
+  \item 4-gradient, 4-divergensiya, to'rt o'lchovli integrallash va Gauss teoremasi.
+\end{itemize}
+\end{qisqacha}
+
+Bu paragraf matematik: unda butun kitob davomida ishlatiladigan til quriladi. Uni puxta o'zlashtirish keyingi hamma narsani
+ancha osonlashtiradi.
+
+\subsection{4-vektorlar}
+
+Hodisaning koordinatalari $(ct,x,y,z)$ ni to'rt o'lchovli \emph{radius-vektor}ning komponentalari deb qaraymiz:
+\[
+  x^0=ct,\quad x^1=x,\quad x^2=y,\quad x^3=z .
+\]
+(Indekslar \emph{yuqorida} yoziladi --- sababi tez orada ayon bo'ladi.) Interval: $s^2=(x^0)^2-(x^1)^2-(x^2)^2-(x^3)^2$.
+
+\begin{tarif}
+\textbf{4-vektor} $A^i$ --- to'rtta kattalik $(A^0,A^1,A^2,A^3)$, ular Lorents almashtirishida $x^i$ kabi almashadi:
+\begin{equation}
+  A^0=\frac{A'^0+\frac VcA'^1}{\sqrt{1-V^2/c^2}},\qquad A^1=\frac{A'^1+\frac VcA'^0}{\sqrt{1-V^2/c^2}},\qquad A^2=A'^2,\quad A^3=A'^3 .
+  \label{eq:6-almash}
+\end{equation}
+\end{tarif}
+($x^0=ct$ uchun \eqref{eq:4-lorents} ni $c$ ga ko'paytirsak aynan shu chiqadi.) Har qanday 4-vektorning «kvadrati»
+\[
+  (A^0)^2-(A^1)^2-(A^2)^2-(A^3)^2
+\]
+invariant (interval kabi). Uni ixcham yozish uchun ikki xil komponenta kiritamiz.
+
+\subsection{Kontravariant va kovariant komponentalar}
+
+\begin{equation}
+  A^i=(A^0,A^1,A^2,A^3)\ \text{--- kontravariant},\qquad A_i=(A^0,-A^1,-A^2,-A^3)\ \text{--- kovariant}.
+  \label{eq:6-kovariant}
+\end{equation}
+Fazoviy komponentalarni uch o'lchovli vektor $\vA$ bilan belgilasak: $A^i=(A^0,\vA)$, $A_i=(A^0,-\vA)$. U holda
+\begin{equation}
+  A^iA_i\equiv\sum_{i=0}^3A^iA_i=(A^0)^2-\vA^2 ,\qquad A^iB_i=A^0B^0-\vA\cdot\vb B .
+  \label{eq:6-skalyar}
+\end{equation}
+
+\begin{diqqat}[yig'indi qoidasi]
+Bir hadda takrorlangan \emph{bir yuqori va bir pastki} indeks bo'yicha 0 dan 3 gacha yig'indi nazarda tutiladi (bunday indeks
+\emph{«soqov»} indeks deyiladi va uni istalgan harf bilan almashtirish mumkin: $A^iB_i=A^kB_k$). Ikkita yuqori yoki ikkita pastki
+indeks bo'yicha yig'ish \emph{ma'nosiz} --- natija invariant bo'lmaydi. Bu qoida --- avtomatik tekshiruv.
+\end{diqqat}
+
+\begin{ochib}[$A^iB_i$ nima uchun invariant]
+$(A^i+B^i)$ ham 4-vektor, uning kvadrati invariant:
+$(A+B)^i(A+B)_i=A^iA_i+2A^iB_i+B^iB_i$. Birinchi va oxirgi hadlar invariant, demak $A^iB_i$ ham invariant.
+\end{ochib}
+
+\paragraph{Tasnif} (interval kabi): $A^iA_i>0$ --- vaqtsimon, $<0$ --- fazosimon, $=0$ --- nol (izotrop) 4-vektor.
+
+\subsection{4-tenzorlar va metrik tenzor}
+
+\textbf{Ikkinchi rangli 4-tenzor} $A^{ik}$ --- 16 ta kattalik, ular ikki 4-vektor komponentalarining ko'paytmasi $A^iB^k$ kabi
+almashadi. Indekslarni tushirish qoidasi o'sha: har bir fazoviy indeksni tushirish ishorani o'zgartiradi, vaqt indeksini tushirish
+o'zgartirmaydi. Masalan, $A^{01}=-A^0{}_1=-A_0{}^1=A_{01}$, $A^{00}=A_{00}$, $A^{11}=A_{11}$, $A^{12}=-A^1{}_2$.
+
+\paragraph{Metrik tenzor.} Indekslarni ko'tarish-tushirishni tenzor yordamida yozish mumkin:
+\begin{equation}
+  A_i=g_{ik}A^k,\qquad A^i=g^{ik}A_k,\qquad g_{ik}=g^{ik}=\begin{pmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{pmatrix}.
+  \label{eq:6-g}
+\end{equation}
+Skalyar ko'paytma: $A^iB_i=g_{ik}A^iB^k$; interval: $\dd s^2=g_{ik}\dd x^i\dd x^k$. $g^i{}_k=\delta^i_k$ --- birlik tenzor
+(Kroneker belgisi). $g_{ik}$ --- barcha sistemalarda bir xil (invariant tenzor). Egri fazoda (X bob) $g_{ik}$ koordinatalarga bog'liq bo'ladi.
+
+\paragraph{Simmetriya.} $A^{ik}=A^{ki}$ --- simmetrik, $A^{ik}=-A^{ki}$ --- antisimmetrik (diagonal elementlari nol). Bu xossalar
+almashtirishlarda saqlanadi. Tenzor \textbf{izi} $A^i{}_i$ --- skalyar.
+
+\subsection{Antisimmetrik tenzorning tuzilishi}
+
+Antisimmetrik $A^{ik}$ ning 6 ta mustaqil komponentasi bor: $A^{01},A^{02},A^{03}$ va $A^{23},A^{31},A^{12}$. Fazoviy burilishlarda
+ular ikki uch o'lchovli vektor kabi almashadi. Landau belgilashi:
+\begin{equation}
+  A^{ik}=(\vb p,\vb a)=\begin{pmatrix}0&p_x&p_y&p_z\\-p_x&0&-a_z&a_y\\-p_y&a_z&0&-a_x\\-p_z&-a_y&a_x&0\end{pmatrix},
+  \qquad A_{ik}=(-\vb p,\vb a).
+  \label{eq:6-pa}
+\end{equation}
+Fazoviy inversiyada ($\vr\to-\vr$) $\vb p$ ishorasini o'zgartiradi (\emph{qutbiy} vektor), $\vb a$ esa o'zgartirmaydi
+(\emph{aksial} vektor: $a_z=-A^{12}$ --- ikki fazoviy indeksli komponenta, ikkala indeks ishora o'zgartiradi). III bobda elektromagnit
+maydon tenzori aynan shu ko'rinishda bo'ladi: $\vb p\to\vE$, $\vb a\to\vH$.
+
+\subsection{To'liq antisimmetrik birlik tenzor}
+
+$e^{iklm}$: istalgan ikki indeks o'rni almashganda ishorasini o'zgartiradi; $e^{0123}=+1$. Demak, nolga teng bo'lmagan komponentalari
+$\pm1$, ular $0123$ ning juft yoki toq o'rin almashtirishlariga mos. Indekslar tushirilganda $e_{0123}=-1$ (uchta fazoviy indeks).
+Foydali ayniyatlar:
+\begin{equation}
+  e^{iklm}e_{iklm}=-24,\qquad e^{iklm}e_{prlm}=-2\bigl(\delta^i_p\delta^k_r-\delta^i_r\delta^k_p\bigr).
+  \label{eq:6-ee}
+\end{equation}
+($-24$: $4!=24$ ta nolmas komponenta, har biri uchun $e^{iklm}e_{iklm}=-1$.) $e^{iklm}$ burilishlarda tenzor, lekin inversiyalarda
+ishorasini o'zgartirmaydi --- \textbf{psevdotenzor}.
+
+\paragraph{Dual tenzor.} Antisimmetrik $A_{ik}$ ga dual:
+\begin{equation}
+  A^{*ik}=\frac12e^{iklm}A_{lm} .
+  \label{eq:6-dual}
+\end{equation}
+\eqref{eq:6-pa} belgilashida dual tenzorning «vaqt--fazo» komponentalari $\vb a$ orqali, fazoviy komponentalari esa $\vb p$ orqali
+ifodalanadi. Masalan ($A_{23}=A^{23}=-a_x$, $A_{01}=-A^{01}=-p_x$, $e^{2301}=+1$ --- juft o'rin almashtirish):
+\[
+  A^{*01}=\tfrac12\bigl(e^{0123}A_{23}+e^{0132}A_{32}\bigr)=A_{23}=-a_x,\qquad A^{*23}=e^{2301}A_{01}=-p_x .
+\]
+Ya'ni dual tenzorda $\vb p$ va $\vb a$ o'rin almashadi (ishoralar aniqligida). Invariant $A^{ik}A^*_{ik}$ psevdoskalyar: $\propto\vb p\cdot\vb a$.
+
+\subsection{4-gradient}
+
+\begin{ochib}[skalyar gradiyenti nima uchun kovariant vektor]
+$\varphi(x)$ --- skalyar funksiya. Uning differensiali
+\[
+  \dd\varphi=\pdd{\varphi}{i}\dd x^i
+\]
+ham skalyar (invariant). $\dd x^i$ --- kontravariant vektor. Invariant skalyar ko'paytma «yuqori × pastki» bo'lishi kerak, demak
+$\partial\varphi/\partial x^i$ --- \emph{kovariant} vektor. Shuning uchun uni $\partial_i\varphi$ deb ham yozamiz.
+\end{ochib}
+
+\begin{equation}
+  \pdd{\varphi}{i}=\Bigl(\frac1c\pdv\varphi t,\ \nabla\varphi\Bigr),\qquad
+  \pddl{\varphi}{i}=\Bigl(\frac1c\pdv\varphi t,\ -\nabla\varphi\Bigr).
+  \label{eq:6-grad}
+\end{equation}
+\textbf{4-divergensiya}: $\pdd{A^i}{i}=\frac1c\pdv{A^0}{t}+\divg\vA$ --- skalyar. \textbf{D'Alamber operatori}:
+$\pddl{}{i}\pdd{}{i}=\frac{1}{c^2}\frac{\partial^2}{\partial t^2}-\Delta$.
+
+\subsection{To'rt o'lchovli integrallash}
+
+\begin{itemize}
+  \item \textbf{4-hajm elementi} $\dd\Omega=\dd x^0\dd x^1\dd x^2\dd x^3=c\,\dd t\,\dd V$ --- skalyar (Lorents almashtirishining yakobiani 1 ga teng:
+        $\cosh^2\psi-\sinh^2\psi=1$).
+  \item \textbf{Gipersirt elementi} $\dd S^i$ --- 4-vektor, uzunligi gipersirt «yuzi»ga teng, yo'nalishi unga normal. Xususan $x^0=\const$
+        gipertekislik uchun $\dd S^0=\dd x^1\dd x^2\dd x^3=\dd V$, qolganlari nol.
+  \item \textbf{Gauss teoremasi} (to'rt o'lchovli):
+        \begin{equation}
+          \oint A^i\,\dd S_i=\int\pdd{A^i}{i}\,\dd\Omega .
+          \label{eq:6-gauss}
+        \end{equation}
+        (Yopiq gipersirt bo'yicha integral uning ichidagi 4-hajm bo'yicha divergensiya integraliga teng.) Shuningdek, Stoks
+        teoremasining analoglari ham bor.
+\end{itemize}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Simmetrik 4-tenzor $A^{ik}$ komponentalarining Lorents almashtirishini toping ($x$ o'qi bo'ylab, $\beta=V/c$, $\gamma=1/\sqrt{1-\beta^2}$).
+\end{masala}
+\begin{yechim}
+$A^{ik}$ ko'paytma $A^iB^k$ kabi almashadi; \eqref{eq:6-almash} ni har bir indeksga qo'llaymiz:
+\begin{align*}
+  A^{00}&=\gamma^2\bigl(A'^{00}+2\beta A'^{01}+\beta^2A'^{11}\bigr),\qquad
+  A^{11}=\gamma^2\bigl(A'^{11}+2\beta A'^{01}+\beta^2A'^{00}\bigr),\\
+  A^{01}&=\gamma^2\bigl[(1+\beta^2)A'^{01}+\beta(A'^{00}+A'^{11})\bigr],\qquad
+  A^{22}=A'^{22},\quad A^{23}=A'^{23},\quad A^{33}=A'^{33},\\
+  A^{02}&=\gamma\bigl(A'^{02}+\beta A'^{12}\bigr),\quad A^{12}=\gamma\bigl(A'^{12}+\beta A'^{02}\bigr)
+  \quad(\text{va }2\to3\text{ uchun xuddi shunday}).
+\end{align*}
+\end{yechim}
+
+\begin{masala}
+Xuddi shuni antisimmetrik tenzor uchun bajaring.
+\end{masala}
+\begin{yechim}
+Endi $A^{00}=A^{11}=0$ va $A'^{10}=-A'^{01}$:
+$A^{01}=\gamma^2(A'^{01}+\beta^2A'^{10})=\gamma^2(1-\beta^2)A'^{01}=A'^{01}$;
+\[
+  A^{01}=A'^{01},\quad A^{23}=A'^{23},\quad A^{02}=\gamma(A'^{02}+\beta A'^{12}),\quad A^{12}=\gamma(A'^{12}+\beta A'^{02}),
+\]
+$A^{03}$, $A^{13}$ uchun xuddi shunday. Harakat yo'nalishidagi komponentalar ($A^{01}$, $A^{23}$) o'zgarmaydi. §24 da bu maydonlarning
+almashtirish qonuni bo'ladi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $A^i=(A^0,\vA)$, $A_i=(A^0,-\vA)$; $A^iB_i=A^0B^0-\vA\cdot\vb B$ --- invariant.
+  \item $g_{ik}=\mathrm{diag}(1,-1,-1,-1)$; $e^{0123}=1$, $e_{0123}=-1$; dual $A^{*ik}=\frac12e^{iklm}A_{lm}$.
+  \item $\partial_i\varphi=(\frac1c\partial_t\varphi,\nabla\varphi)$ --- kovariant; $\dd\Omega=c\,\dd t\,\dd V$ --- invariant; $\oint A^i\dd S_i=\int\partial_iA^i\dd\Omega$.
+\end{itemize}
+\end{xulosa}

@@ -1,0 +1,111 @@
+% =====================================================================
+\section{Tezlikning almashtirilishi}
+\asl{§5. Преобразование скорости}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Relyativistik tezliklarni qo'shish qoidasi: $v_x=\dfrac{v'_x+V}{1+v'_xV/c^2}$, $v_y=\dfrac{v'_y\sqrt{1-V^2/c^2}}{1+v'_xV/c^2}$.
+  \item Harakat yo'nalishining o'zgarishi; yorug'lik aberratsiyasi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Tezliklarni qo'shish qoidasi}
+
+\begin{ochib}[keltirib chiqarish]
+\eqref{eq:4-lorents} ni differensiallaymiz:
+\[
+  \dd x=\gamma(\dd x'+V\dd t'),\qquad \dd y=\dd y',\qquad \dd z=\dd z',\qquad \dd t=\gamma\Bigl(\dd t'+\frac{V}{c^2}\dd x'\Bigr).
+\]
+Tezliklar: $v_x=\frac{\dd x}{\dd t}$ va $v'_x=\frac{\dd x'}{\dd t'}$. Birinchisini to'rtinchisiga bo'lib, surat va maxrajni $\dd t'$ ga
+qisqartiramiz:
+\[
+  v_x=\frac{\dd x'/\dd t'+V}{1+\frac{V}{c^2}\dd x'/\dd t'}=\frac{v'_x+V}{1+\frac{v'_xV}{c^2}},\qquad
+  v_y=\frac{\dd y'/\dd t'}{\gamma\bigl(1+\frac{V}{c^2}v'_x\bigr)} .
+\]
+\end{ochib}
+
+\begin{equation}
+  v_x=\frac{v'_x+V}{1+\frac{v'_xV}{c^2}},\qquad
+  v_y=\frac{v'_y\sqrt{1-\frac{V^2}{c^2}}}{1+\frac{v'_xV}{c^2}},\qquad
+  v_z=\frac{v'_z\sqrt{1-\frac{V^2}{c^2}}}{1+\frac{v'_xV}{c^2}} .
+  \label{eq:5-qoshish}
+\end{equation}
+
+\begin{manosi}
+\begin{itemize}
+  \item $v'_x=c$ bo'lsa, $v_x=\frac{c+V}{1+V/c}=c$: yorug'lik tezligi barcha sistemalarda $c$ --- §1 ga mos.
+  \item $v'_x,V<c$ bo'lsa, $v_x<c$: ikki «yorug'likdan sekin» tezlikni qo'shib, $c$ dan oshib bo'lmaydi.
+  \item $c\to\infty$ da $\vb v=\vb v'+\vb V$ --- Galiley qoidasi.
+\end{itemize}
+\end{manosi}
+
+\subsection{Yo'nalishning o'zgarishi va aberratsiya}
+
+Tezlik $xy$ tekisligida bo'lsin: $K$ da $v_x=v\cos\theta$, $v_y=v\sin\theta$; $K'$ da xuddi shunday $v',\theta'$. \eqref{eq:5-qoshish}
+dan:
+\begin{equation}
+  \tan\theta=\frac{v'\sqrt{1-V^2/c^2}\,\sin\theta'}{v'\cos\theta'+V} .
+  \label{eq:5-tan}
+\end{equation}
+Yorug'lik uchun ($v=v'=c$) $v_x=c\cos\theta$, $v_y=c\sin\theta$ ni to'g'ridan-to'g'ri qo'yib:
+\begin{equation}
+  \cos\theta=\frac{\cos\theta'+V/c}{1+\frac Vc\cos\theta'},\qquad
+  \sin\theta=\frac{\sqrt{1-V^2/c^2}\,\sin\theta'}{1+\frac Vc\cos\theta'} .
+  \label{eq:5-aberratsiya}
+\end{equation}
+
+\begin{ochib}[kichik tezliklarda aberratsiya]
+$V\ll c$, $\Delta\theta=\theta'-\theta$. Birinchi tartibda $V/c$ bo'yicha: $\sin\theta\approx\sin\theta'\bigl(1-\frac Vc\cos\theta'\bigr)$.
+Boshqa tomondan, $\sin\theta=\sin(\theta'-\Delta\theta)\approx\sin\theta'-\cos\theta'\,\Delta\theta$. Taqqoslab:
+\begin{equation}
+  \Delta\theta=\frac Vc\sin\theta' .
+  \label{eq:5-kichik}
+\end{equation}
+\end{ochib}
+
+Bu --- \textbf{yorug'lik aberratsiyasi}: Yer orbita bo'ylab harakatlangani uchun yulduzlarning ko'rinadigan yo'nalishi yil davomida
+$V/c\approx10^{-4}$ radian ($\approx20''$) amplituda bilan o'zgaradi (J.~Bredli, 1727). Katta tezliklarda aberratsiya kuchli: yorug'lik
+manbasi yo'nalishiga «to'planadi» --- ultrarelyativistik zarralar nurlanishining asosiy xossasi (IX bob).
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Ikki zarra $\vb v_1$ va $\vb v_2$ tezliklar bilan harakatlanadi. Ularning nisbiy tezligini (birining sistemasida ikkinchisining tezligini) toping.
+\end{masala}
+\begin{yechim}
+Javobni invariant ko'rinishda yozish qulay (§7 dagi 4-tezliklar bilan isbotlanadi):
+\[
+  v_{\text{nis}}^2=\frac{(\vb v_1-\vb v_2)^2-\frac{(\vb v_1\times\vb v_2)^2}{c^2}}{\bigl(1-\frac{\vb v_1\cdot\vb v_2}{c^2}\bigr)^2} .
+\]
+Tekshirish: $\vb v_1\parallel\vb v_2$ bo'lsa, $v_{\text{nis}}=\frac{|v_1-v_2|}{1-v_1v_2/c^2}$ --- \eqref{eq:5-qoshish} ning teskarisi.
+\end{yechim}
+
+\begin{masala}[Fizo tajribasi]
+Sindirish ko'rsatkichi $n$ bo'lgan suyuqlik $V$ tezlik bilan oqadi. Oqim bo'ylab yorug'lik tezligini $V/c$ ning birinchi tartibida toping.
+\end{masala}
+\begin{yechim}
+Suyuqlik sistemasida yorug'lik tezligi $c/n$. \eqref{eq:5-qoshish}:
+$v=\frac{c/n+V}{1+V/(cn)}\approx\Bigl(\frac cn+V\Bigr)\Bigl(1-\frac{V}{cn}\Bigr)\approx\frac cn+V\Bigl(1-\frac{1}{n^2}\Bigr)$.
+$\bigl(1-\frac{1}{n^2}\bigr)$ --- Frenel «efir ergashtirish koeffitsiyenti»; I.~Fizo uni 1851 yilda o'lchagan. Nisbiylik nazariyasi uni
+hech qanday «efir»siz tushuntiradi.
+\end{yechim}
+
+\begin{masala}
+Laboratoriya sistemasida $V$ tezlik bilan harakatlanuvchi manba o'z sistemasida yorug'likni izotrop nurlaydi. Laboratoriyada
+nurlarning yarmi qanday konus ichida tarqaladi?
+\end{masala}
+\begin{yechim}
+Manba sistemasida nurlarning yarmi oldingi yarim sferaga ($\theta'<\pi/2$) ketadi. $\theta'=\pi/2$ ga \eqref{eq:5-aberratsiya} da
+$\cos\theta=V/c$ mos keladi. Demak, laboratoriyada yarim nurlar ochilish burchagi $\theta_{1/2}=\arccos(V/c)$ bo'lgan konus ichida;
+$V\to c$ da $\theta_{1/2}\approx\sqrt{1-V^2/c^2}$ --- juda tor («projektor effekti»).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $v_x=\frac{v'_x+V}{1+v'_xV/c^2}$, $v_{y,z}=\frac{v'_{y,z}\sqrt{1-V^2/c^2}}{1+v'_xV/c^2}$.
+  \item Aberratsiya: $\cos\theta=\frac{\cos\theta'+V/c}{1+(V/c)\cos\theta'}$; kichik $V$ da $\Delta\theta=\frac Vc\sin\theta'$.
+\end{itemize}
+\end{xulosa}

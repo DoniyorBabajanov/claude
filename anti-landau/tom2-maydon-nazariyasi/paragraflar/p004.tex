@@ -1,0 +1,131 @@
+% =====================================================================
+\section{Lorents almashtirishi}
+\asl{§4. Преобразование Лоренца}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Intervalni saqlovchi almashtirish --- $(x,ct)$ tekisligidagi «giperbolik burilish».
+  \item Lorents almashtirishi: $x=\dfrac{x'+Vt'}{\sqrt{1-V^2/c^2}}$, $t=\dfrac{t'+Vx'/c^2}{\sqrt{1-V^2/c^2}}$.
+  \item Natijalar: uzunlikning qisqarishi (Lorents qisqarishi), vaqtning sekinlashishi; $c\to\infty$ da Galiley almashtirishi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Masalaning qo'yilishi}
+
+$K'$ sistema $K$ ga nisbatan $x$ o'qi bo'ylab $V$ tezlik bilan harakatlansin, o'qlar parallel, $t=t'=0$ da boshlari ustma-ust. Bir
+hodisaning ikki sistemadagi koordinatalari $(t,x,y,z)$ va $(t',x',y',z')$ qanday bog'langan? Klassik mexanikada --- Galiley
+almashtirishi; endi esa almashtirish intervalni saqlashi kerak.
+
+\subsection{Giperbolik burilish sifatida}
+
+Landau eng qisqa yo'lni tanlaydi: masofani saqlovchi almashtirishlar --- burilishlar va siljishlar. Intervalni saqlovchi
+almashtirish ham to'rt o'lchovli fazodagi «burilish» bo'lishi kerak. $y,z$ o'zgarmaydi (harakat $x$ bo'ylab), shuning uchun burilish
+$(x,ct)$ tekisligida; $c^2t^2-x^2$ saqlanishi kerak.
+
+\begin{ochib}[giperbolik funksiyalar orqali]
+Oddiy burilish $x^2+y^2$ ni saqlaydi va $\cos$, $\sin$ orqali yoziladi. $c^2t^2-x^2$ ni esa giperbolik funksiyalar saqlaydi:
+\begin{equation}
+  x=x'\cosh\psi+ct'\sinh\psi,\qquad ct=x'\sinh\psi+ct'\cosh\psi .
+  \label{eq:4-psi}
+\end{equation}
+Tekshirish: $c^2t^2-x^2=(x'^2\sinh^2\psi+2x'ct'\sinh\psi\cosh\psi+c^2t'^2\cosh^2\psi)-(x'^2\cosh^2\psi+2x'ct'\sinh\psi\cosh\psi+c^2t'^2\sinh^2\psi)
+=(c^2t'^2-x'^2)(\cosh^2\psi-\sinh^2\psi)=c^2t'^2-x'^2$.
+
+\textbf{$\psi$ ni topish.} $K'$ ning boshi ($x'=0$) $K$ da $x=Vt$ qonun bilan harakatlanadi. \eqref{eq:4-psi} da $x'=0$:
+$x=ct'\sinh\psi$, $ct=ct'\cosh\psi$. Bo'lsak: $\frac xt=c\tanh\psi=V$, ya'ni
+\[
+  \tanh\psi=\frac Vc,\qquad \cosh\psi=\frac{1}{\sqrt{1-V^2/c^2}},\qquad \sinh\psi=\frac{V/c}{\sqrt{1-V^2/c^2}}
+\]
+($\cosh\psi=1/\sqrt{1-\tanh^2\psi}$).
+\end{ochib}
+
+\eqref{eq:4-psi} ga qo'yib:
+\begin{equation}
+  \boxed{\ x=\frac{x'+Vt'}{\sqrt{1-\frac{V^2}{c^2}}},\qquad y=y',\qquad z=z',\qquad t=\frac{t'+\frac{V}{c^2}x'}{\sqrt{1-\frac{V^2}{c^2}}}\ }
+  \label{eq:4-lorents}
+\end{equation}
+Bu --- \textbf{Lorents almashtirishi}. Teskari almashtirish $V\to-V$ bilan olinadi (nisbiylik prinsipi: $K$ $K'$ ga nisbatan $-V$
+bilan harakatlanadi).
+
+$\psi$ --- \textbf{tezlik parametri} (rapidity). Uning qulay xossasi: bir yo'nalishdagi ketma-ket almashtirishlarda $\psi$ lar
+\emph{qo'shiladi} (giperbolik burilishlar, oddiy burilishlar kabi, burchaklari bo'yicha qo'shiladi), tezliklar esa yo'q (§5).
+
+\begin{manosi}[$c\to\infty$ limit]
+$V/c\to0$ da $\sqrt{1-V^2/c^2}\to1$ va $\frac{V}{c^2}x'\to0$: $x=x'+Vt'$, $t=t'$ --- Galiley almashtirishi (I tom, §3). Demak,
+Galiley almashtirishi --- Lorents almashtirishining kichik tezliklardagi limiti. $V>c$ da ildiz mavhum bo'lib qoladi: sanoq sistemasi
+yorug'likdan tez harakatlana olmaydi.
+\end{manosi}
+
+\begin{diqqat}[vaqt almashtirishidagi $Vx'/c^2$ had]
+$t$ uchun formulada $\frac{V}{c^2}x'$ had juda kichik ko'rinadi, lekin aynan u bir vaqtlilikning nisbiyligini beradi: $K'$ da bir vaqtda
+($t'_1=t'_2$), lekin turli joylarda ($x'_1\ne x'_2$) sodir bo'lgan hodisalar $K$ da
+$\Delta t=\frac{V\Delta x'/c^2}{\sqrt{1-V^2/c^2}}\ne0$ vaqt farqi bilan bo'ladi. Bu §1 dagi poyezd misolining miqdoriy ifodasi.
+\end{diqqat}
+
+\subsection{Lorents qisqarishi}
+
+$K'$ da tinch turgan, $x$ o'qi bo'ylab joylashgan sterjen; uchlari koordinatalari $x'_1,x'_2$, uzunligi
+$l_0=x'_2-x'_1$ (\textbf{xususiy uzunlik}). $K$ da uzunlikni o'lchash uchun uchlarning koordinatalarini \emph{bir paytda} ($t_1=t_2=t$)
+aniqlash kerak.
+
+\begin{ochib}[qisqarish formulasi]
+\eqref{eq:4-lorents} ning teskarisi: $x'=\frac{x-Vt}{\sqrt{1-V^2/c^2}}$. Bir xil $t$ da
+$x'_2-x'_1=\frac{x_2-x_1}{\sqrt{1-V^2/c^2}}$, ya'ni
+\begin{equation}
+  l=l_0\sqrt{1-\frac{V^2}{c^2}} .
+  \label{eq:4-qisqarish}
+\end{equation}
+\end{ochib}
+
+Harakatlanuvchi jism harakat yo'nalishida qisqaradi (ko'ndalang o'lchamlari o'zgarmaydi). Hajm ham qisqaradi:
+$\mathcal V=\mathcal V_0\sqrt{1-V^2/c^2}$.
+
+\subsection{Vaqt sekinlashishi --- yana bir bor}
+
+$K'$ da bir nuqtada ($x'=\const$) tinch turgan soat $\Delta t'$ vaqt ko'rsatsa, \eqref{eq:4-lorents} dan $\Delta t=\frac{\Delta t'}{\sqrt{1-V^2/c^2}}$ ---
+§3 natijasi.
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Tezligi ixtiyoriy yo'nalishdagi $\vb V$ bo'lgan Lorents almashtirishini vektor ko'rinishda yozing.
+\end{masala}
+\begin{yechim}
+$\vr$ ni $\vb V$ ga parallel va perpendikulyar qismlarga ajratamiz. Perpendikulyar qism o'zgarmaydi, parallel qism va vaqt
+\eqref{eq:4-lorents} bo'yicha almashadi. $\gamma=1/\sqrt{1-V^2/c^2}$:
+\[
+  \vr=\vr'+(\gamma-1)\frac{(\vr'\cdot\vb V)\vb V}{V^2}+\gamma\vb Vt',\qquad t=\gamma\Bigl(t'+\frac{\vr'\cdot\vb V}{c^2}\Bigr).
+\]
+(Tekshirish: $\vr'\parallel\vb V$ bo'lsa $\vr=\gamma(\vr'+\vb Vt')$; $\vr'\perp\vb V$ bo'lsa $\vr=\vr'+\gamma\vb Vt'$.)
+\end{yechim}
+
+\begin{masala}
+Ikki bir xil yo'nalishdagi Lorents almashtirishi ($V_1$ va $V_2$) ketma-ket bajarilganda natija qanday tezlikli almashtirish bo'ladi?
+\end{masala}
+\begin{yechim}
+Tezlik parametrlari qo'shiladi: $\psi=\psi_1+\psi_2$. $\tanh(\psi_1+\psi_2)=\frac{\tanh\psi_1+\tanh\psi_2}{1+\tanh\psi_1\tanh\psi_2}$, ya'ni
+\[
+  V=\frac{V_1+V_2}{1+V_1V_2/c^2} .
+\]
+$V_1,V_2<c$ bo'lsa $V<c$ (masalan $V_1=V_2=0{,}9c$: $V\approx0{,}994c$). Bu §5 dagi tezliklarni qo'shish qoidasining xususiy holi.
+\end{yechim}
+
+\begin{masala}
+Uzunligi $l_0$ bo'lgan sterjen o'z uzunligi bo'ylab $V$ tezlik bilan harakatlanadi. Uning orqa uchidan oldingi uchiga yuborilgan
+yorug'lik signali $K$ sistemada qancha vaqtda yetadi?
+\end{masala}
+\begin{yechim}
+$K$ da sterjen uzunligi $l=l_0\sqrt{1-V^2/c^2}$, signal oldingi uchni $c-V$ nisbiy tezlik bilan quvadi:
+$t=\frac{l}{c-V}=\frac{l_0}{c}\sqrt{\frac{c+V}{c-V}}$. (Lorents almashtirishi orqali tekshiring: $K'$ da $t'=l_0/c$, $x'=l_0$,
+$t=\gamma(t'+Vx'/c^2)=\gamma\frac{l_0}{c}(1+V/c)$ --- bir xil.)
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $x=\gamma(x'+Vt')$, $t=\gamma(t'+Vx'/c^2)$, $\gamma=(1-V^2/c^2)^{-1/2}$; $\tanh\psi=V/c$, $\psi$ lar qo'shiladi.
+  \item $l=l_0\sqrt{1-V^2/c^2}$; $\Delta t=\gamma\Delta t'$.
+\end{itemize}
+\end{xulosa}

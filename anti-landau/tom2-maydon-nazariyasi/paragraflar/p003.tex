@@ -1,0 +1,79 @@
+% =====================================================================
+\section{Xususiy vaqt}
+\asl{§3. Собственное время}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Harakatlanuvchi soat bilan o'lchangan vaqt --- \emph{xususiy vaqt}: $\dd t'=\dd t\sqrt{1-v^2/c^2}=\dd s/c$.
+  \item Harakatlanuvchi soat sekinroq yuradi (vaqt sekinlashishi).
+  \item «Egizaklar paradoksi»: inersial soat eng katta xususiy vaqtni ko'rsatadi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Harakatlanuvchi soat}
+
+Inersial sistema $K$ da soat $\vb v(t)$ tezlik bilan harakatlansin (umuman olganda, tekis emas). Har bir cheksiz kichik vaqt oralig'ida
+harakatni tekis deb hisoblash mumkin, va shu ondagi soat bilan birga harakatlanuvchi inersial sistema $K'$ ni kiritamiz.
+
+\begin{ochib}[xususiy vaqtni keltirib chiqarish]
+$\dd t$ vaqtda (qo'zg'almas soat bo'yicha) harakatlanuvchi soat $\dd x,\dd y,\dd z$ masofaga siljiydi. $K'$ da (soat bilan birga)
+soat tinch: $\dd x'=\dd y'=\dd z'=0$. Intervalning invariantligi \eqref{eq:2-invariant}:
+\[
+  \dd s^2=c^2\dd t^2-\dd x^2-\dd y^2-\dd z^2=c^2\dd t'^2 .
+\]
+$\dd x^2+\dd y^2+\dd z^2=v^2\dd t^2$, demak
+\[
+  \dd t'=\frac{\dd s}{c}=\dd t\sqrt{1-\frac{v^2}{c^2}} .
+\]
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ t'_2-t'_1=\int_{t_1}^{t_2}\sqrt{1-\frac{v^2}{c^2}}\,\dd t=\frac1c\int\dd s\ }
+  \label{eq:3-tau}
+\end{equation}
+$t'$ (ko'pincha $\tau$ bilan belgilanadi) --- \textbf{xususiy vaqt}: jism bilan birga harakatlanuvchi soat ko'rsatgan vaqt. U
+dunyo chizig'i bo'ylab interval uzunligining $1/c$ qismi, shuning uchun \emph{invariant}. Doim $t'_2-t'_1<t_2-t_1$:
+\textbf{harakatlanuvchi soat sekin yuradi}.
+
+\begin{diqqat}[«ikkala soat ham sekin yuradi» --- paradoks emas]
+$K'$ dagi kuzatuvchi uchun esa $K$ dagi soat sekin yuradi! Ziddiyat yo'q, chunki soatlarni solishtirish usuli bir xil emas: $K$
+dagi kuzatuvchi bitta harakatlanuvchi soatni o'zining \emph{turli joylarda} turgan (va $K$ da sinxronlangan) soatlari bilan
+solishtiradi. $K'$ dagi kuzatuvchi esa aksincha. §1 ga ko'ra sinxronlash sistemaga bog'liq, shuning uchun ikkala xulosa ham to'g'ri.
+\end{diqqat}
+
+\subsection{Egizaklar paradoksi}
+
+Endi soatlardan biri yopiq yo'l bo'ylab harakatlanib, boshlang'ich nuqtaga qaytsin (uni qo'zg'almas soat bilan \emph{bir joyda}
+solishtirish mumkin). Bu holda javob bir qiymatli: harakatlangan soat \emph{orqada} qoladi. Teskari mulohaza («harakatlangan soat
+nuqtai nazaridan qo'zg'almas soat harakatlangan») noto'g'ri, chunki yopiq yo'l bo'ylab harakatlanuvchi soat \emph{inersial emas}
+(u tezlanadi), va unga bog'langan sistemaga inersial sistemalar uchun formulalarni qo'llab bo'lmaydi.
+
+\begin{manosi}
+\eqref{eq:3-tau} dan kelib chiqadi: ikki berilgan dunyo nuqtasi orasidagi barcha dunyo chiziqlari ichida \emph{to'g'ri} chiziq (inersial
+harakat) xususiy vaqtning \textbf{eng katta} qiymatini beradi. Bu odatdagi geometriyaga teskari («to'g'ri chiziq --- eng qisqa»):
+psevdoyevklid geometriyada vaqtsimon to'g'ri chiziq --- eng «uzun». Shu sababli §8 da erkin zarra ta'siri $-mc\int\dd s$ --- uning
+\emph{minimumi} to'g'ri chiziqqa mos keladi.
+\end{manosi}
+
+\begin{tarix}[myuonlar]
+Kosmik nurlar atmosferaning yuqori qatlamlarida ($\sim15$~km) myuonlar hosil qiladi. Myuonning xususiy yashash vaqti
+$\tau_0\approx2{,}2\cdot10^{-6}$~s; klassik hisob bo'yicha $c\tau_0\approx660$~m ham ucha olmas edi. Lekin $v\approx0{,}999c$
+tezlikda Yer sistemasidagi yashash vaqti $\tau_0/\sqrt{1-v^2/c^2}\approx22\,\tau_0$ ga cho'ziladi va ular Yer sirtiga yetib keladi.
+Bu vaqt sekinlashishining bevosita kuzatilishi (B.~Rossi va D.~Hall, 1941).
+\end{tarix}
+
+\begin{masala}
+Kosmik kema Yerdan $V=0{,}8c$ tezlik bilan $4$ yorug'lik yili uzoqlikdagi yulduzga borib, qaytdi (burilishlar qisqa). Yerda va
+kemada qancha vaqt o'tadi?
+\end{masala}
+\begin{yechim}
+Yerda: $t=2\cdot\frac{4}{0{,}8}=10$ yil. Kemada: $\tau=t\sqrt{1-0{,}64}=10\cdot0{,}6=6$ yil. Kemadagi egizak 4 yilga yoshroq qaytadi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\dd\tau=\dd t\sqrt{1-v^2/c^2}=\dd s/c$ --- invariant; harakatlanuvchi soat sekin yuradi.
+  \item Ikki dunyo nuqtasi orasida inersial harakat eng katta xususiy vaqtni beradi.
+\end{itemize}
+\end{xulosa}

@@ -1,0 +1,159 @@
+% =====================================================================
+\section{Interval}
+\asl{§2. Интервал}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Ikki hodisa orasidagi \emph{interval} $s_{12}^2=c^2(t_2-t_1)^2-(x_2-x_1)^2-(y_2-y_1)^2-(z_2-z_1)^2$.
+  \item Asosiy teorema: interval barcha inersial sistemalarda bir xil (\emph{invariant}).
+  \item Vaqtsimon, fazosimon va yorug'liksimon intervallar; yorug'lik konusi, absolyut kelajak va o'tmish, sababiyat.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Ta'rif}
+
+Ikki hodisa: birinchisi $(t_1,x_1,y_1,z_1)$, ikkinchisi $(t_2,x_2,y_2,z_2)$. Faraz qilaylik, birinchi hodisa --- yorug'lik signalini
+yuborish, ikkinchisi --- uni qabul qilish. Signal $c$ tezlik bilan tarqalgani uchun bosib o'tilgan masofa $c(t_2-t_1)$, ya'ni
+\[
+  c^2(t_2-t_1)^2-(x_2-x_1)^2-(y_2-y_1)^2-(z_2-z_1)^2=0 .
+\]
+Boshqa sistema $K'$ da ham signal tezligi $c$ (§1), shuning uchun u yerda ham xuddi shunday ifoda nolga teng.
+
+\begin{tarif}
+Ikki hodisa orasidagi \textbf{interval}:
+\begin{equation}
+  s_{12}=\Bigl[c^2(t_2-t_1)^2-(x_2-x_1)^2-(y_2-y_1)^2-(z_2-z_1)^2\Bigr]^{1/2} .
+  \label{eq:2-s12}
+\end{equation}
+Cheksiz yaqin hodisalar uchun
+\begin{equation}
+  \dd s^2=c^2\dd t^2-\dd x^2-\dd y^2-\dd z^2 .
+  \label{eq:2-ds}
+\end{equation}
+\end{tarif}
+
+\subsection{Intervalning invariantligi}
+
+Biz bildikki: agar bir sistemada $\dd s=0$ bo'lsa, istalgan boshqa inersial sistemada ham $\dd s'=0$. Landau bundan
+$\dd s=\dd s'$ ekanini keltirib chiqaradi. Bu --- butun nisbiylik nazariyasining poydevori; mulohazani to'liq ochamiz.
+
+\begin{ochib}[$\dd s=\dd s'$ ning isboti]
+\textbf{1-qadam: proporsionallik.} $\dd s^2$ va $\dd s'^2$ --- bir xil tartibdagi cheksiz kichik kattaliklar ($K'$ ga o'tish koordinata va
+vaqt differensiallarini chiziqli almashtiradi --- buni fazo va vaqtning bir jinsliligi talab qiladi, aks holda fazoning turli nuqtalari
+teng huquqli bo'lmas edi). Demak, $\dd s'^2$ --- $\dd t,\dd x,\dd y,\dd z$ ning kvadratik formasi. U $\dd s^2=0$ konusda nolga aylanadi.
+Bitta kvadratik forma ikkinchisi nolga aylangan joyda doim nolga aylansa, ular proporsional (kvadratik forma nollar konusi
+bilan to'liq aniqlanadi, ko'paytuvchi aniqligida). Demak,
+\[
+  \dd s^2=a\,\dd s'^2 .
+\]
+\textbf{2-qadam: $a$ nimaga bog'liq?} $a$ vaqtga va koordinatalarga bog'liq bo'la olmaydi (fazo va vaqt bir jinsli: aks holda
+fazoning turli nuqtalari teng huquqli bo'lmas edi). U $\vb V$ ning yo'nalishiga ham bog'liq emas (fazo izotrop). Demak, $a=a(V)$ ---
+faqat ikki sistemaning nisbiy tezligi \emph{kattaligi}ga bog'liq.
+
+\textbf{3-qadam: $a=1$.} Uchta sistema $K$, $K_1$, $K_2$ ni olamiz; $K_1$ va $K_2$ $K$ ga nisbatan $\vb V_1$ va $\vb V_2$ tezliklar bilan
+harakatlanadi. Unda
+\[
+  \dd s^2=a(V_1)\,\dd s_1^2,\qquad \dd s^2=a(V_2)\,\dd s_2^2,\qquad \dd s_1^2=a(V_{12})\,\dd s_2^2 ,
+\]
+$V_{12}$ --- $K_1$ va $K_2$ nisbiy tezligi kattaligi. Birinchi ikkitasidan $\dd s_1^2=\frac{a(V_2)}{a(V_1)}\dd s_2^2$, uchinchisi bilan
+solishtirsak:
+\[
+  \frac{a(V_2)}{a(V_1)}=a(V_{12}) .
+\]
+$V_{12}$ faqat $\vb V_1$, $\vb V_2$ kattaliklariga emas, balki ular orasidagi \emph{burchakka} ham bog'liq. Chap tomon esa burchakka bog'liq
+emas! Tenglik barcha burchaklarda bajarilishi uchun $a$ o'zgarmas bo'lishi kerak; unda tenglikdan $a=a/a=1$.
+\end{ochib}
+
+Natija:
+\begin{equation}
+  \boxed{\ \dd s=\dd s'\ },\qquad s_{12}=s'_{12}
+  \label{eq:2-invariant}
+\end{equation}
+(chekli intervallar uchun --- cheksiz kichiklarni yig'ib). \textbf{Interval --- invariant}: u barcha inersial sistemalarda bir xil.
+Bu kitobning eng muhim matematik faktlaridan biri.
+
+\begin{manosi}
+Oddiy uch o'lchovli fazoda ikki nuqta orasidagi masofa $\dd l^2=\dd x^2+\dd y^2+\dd z^2$ o'qlarni burganda o'zgarmaydi. Interval ---
+uning to'rt o'lchovli analogi, faqat «masofa» formulasida vaqt hadi \emph{boshqa ishora} bilan qatnashadi. Bunday geometriya
+\textbf{psevdoyevklid} (Minkovski) geometriyasi deyiladi. Inersial sistemalar orasidagi o'tish --- to'rt o'lchovli fazodagi
+«burilish» (§4).
+\end{manosi}
+
+\subsection{Intervallar tasnifi}
+
+Ikki hodisa orasidagi vaqt oralig'i $t_{12}$, masofa $l_{12}$: $s_{12}^2=c^2t_{12}^2-l_{12}^2$.
+
+\paragraph{Vaqtsimon interval} ($s_{12}^2>0$). Shunday sistema topish mumkinki, unda ikkala hodisa \emph{bir joyda} sodir bo'ladi
+($l'_{12}=0$). Haqiqatan, $c^2t_{12}^2-l_{12}^2=c^2t'^2_{12}-l'^2_{12}$, va $l'_{12}=0$ bo'lishi uchun $s_{12}^2=c^2t'^2_{12}>0$ kerak.
+Bunday sistema --- $l_{12}/t_{12}<c$ tezlik bilan harakatlanuvchi sistema. Bu sistemada hodisalar orasidagi vaqt
+$t'_{12}=s_{12}/c$. Lekin ikki hodisani \emph{bir vaqtli} qiladigan sistema yo'q ($c^2t'^2-l'^2>0$ da $t'=0$ bo'la olmaydi).
+
+\paragraph{Fazosimon interval} ($s_{12}^2<0$). Hodisalar bir vaqtda bo'ladigan sistema bor ($t'_{12}=0$, $l'_{12}=\sqrt{-s_{12}^2}$),
+lekin ular bir joyda bo'ladigan sistema yo'q.
+
+\paragraph{Yorug'liksimon (nol) interval} ($s_{12}=0$): hodisalarni yorug'lik signali bog'lay oladi.
+
+\subsection{Yorug'lik konusi va sababiyat}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.15]
+  \fill[bobrang!12] (0,0) -- (2,2) -- (-2,2) -- cycle;
+  \fill[ochrang!14] (0,0) -- (2,-2) -- (-2,-2) -- cycle;
+  \draw[thick,bobrang] (-2,-2) -- (2,2); \draw[thick,bobrang] (2,-2) -- (-2,2);
+  \draw[-{Stealth}] (0,-2.3) -- (0,2.4) node[above] {$ct$};
+  \draw[-{Stealth}] (-2.5,0) -- (2.6,0) node[right] {$x$};
+  \fill (0,0) circle (1.8pt) node[below right] {$O$};
+  \node[bobrang!80!black,font=\small] at (0,1.35) {absolyut kelajak};
+  \node[ochrang!80!black,font=\small] at (0,-1.35) {absolyut o'tmish};
+  \node[font=\small,align=center] at (1.75,0.45) {absolyut\\uzoq};
+  \node[font=\small,align=center] at (-1.75,0.45) {absolyut\\uzoq};
+  \node[bobrang,font=\scriptsize,rotate=45] at (1.3,1.48) {$x=ct$};
+\end{tikzpicture}
+\captionof{figure}{$O$ hodisaning yorug'lik konusi ($x,ct$ kesimi). Konus ichidagi hodisalar $O$ bilan vaqtsimon intervalda.}
+\end{center}
+
+$O$ hodisani koordinata boshi deb olaylik. $x^2+y^2+z^2=c^2t^2$ sirt --- \textbf{yorug'lik konusi}. U to'rt o'lchovli fazoni uch sohaga
+bo'ladi:
+\begin{itemize}
+  \item \textbf{Absolyut kelajak} (yuqori konus ichi, $s^2>0$, $t>0$): barcha sistemalarda $O$ dan \emph{keyin} sodir bo'ladigan hodisalar.
+        (Vaqtsimon intervalda $t$ ishorasi saqlanadi: $t$ nolga aylanishi uchun $s^2<0$ bo'lishi kerak edi.)
+  \item \textbf{Absolyut o'tmish} (pastki konus ichi): barcha sistemalarda $O$ dan oldin.
+  \item \textbf{Absolyut uzoq soha} (konus tashqarisi, $s^2<0$): bu hodisalar sistemaga qarab $O$ dan oldin, keyin yoki u bilan
+        bir vaqtda bo'lishi mumkin. Lekin ular $O$ bilan \emph{sabab-oqibat} bog'lanishiga ega bo'la olmaydi --- buning uchun signal $c$
+        dan tez tarqalishi kerak edi.
+\end{itemize}
+
+\begin{manosi}
+Sababiyat (sabab oqibatdan oldin) relyativistik nazariyada saqlanadi, chunki sabab-oqibat bog'lanishi faqat vaqtsimon yoki
+yorug'liksimon intervaldagi hodisalar orasida mumkin, ular uchun esa vaqt tartibi barcha sistemalarda bir xil. Agar $c$ dan tez
+signal mavjud bo'lganida, ba'zi sistemalarda oqibat sababdan oldin kelar edi.
+\end{manosi}
+
+% ---------------------------------------------------------------
+\subsection*{Masalalar}
+\addcontentsline{toc}{subsection}{Masalalar}
+
+\begin{masala}
+Ikki hodisa $K$ sistemada bir nuqtada $\Delta t=3$~s farq bilan sodir bo'ldi. Boshqa sistemada ular orasidagi vaqt $\Delta t'=5$~s.
+Bu sistemada hodisalar orasidagi masofa qancha?
+\end{masala}
+\begin{yechim}
+Interval invariant: $c^2\cdot3^2-0=c^2\cdot5^2-l'^2$, $l'=4c\cdot1\text{ s}\approx1{,}2\cdot10^6$~km.
+\end{yechim}
+
+\begin{masala}
+Ikki hodisa orasidagi masofa $l$, vaqt $t$, va $l>ct$. Hodisalar bir vaqtda bo'ladigan sistemada ular orasidagi masofa qancha?
+\end{masala}
+\begin{yechim}
+Fazosimon interval: $l'=\sqrt{l^2-c^2t^2}$. Bu --- barcha sistemalardagi eng kichik masofa ($l^2=l'^2+c^2t^2\ge l'^2$).
+Xuddi shunday, vaqtsimon intervalda hodisalar bir joyda bo'ladigan sistemadagi vaqt $s/c$ --- barcha sistemalardagi eng kichik vaqt.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\dd s^2=c^2\dd t^2-\dd x^2-\dd y^2-\dd z^2$; $\dd s=\dd s'$ --- interval invariant.
+  \item Vaqtsimon ($s^2>0$): hodisalarni bir joyga keltirish mumkin; fazosimon ($s^2<0$): bir vaqtga keltirish mumkin.
+  \item Yorug'lik konusi: absolyut kelajak, absolyut o'tmish, absolyut uzoq soha.
+\end{itemize}
+\end{xulosa}
