@@ -1,0 +1,51 @@
+% =====================================================================
+\section{To'rt o'lchovli tok vektori}
+\asl{§28. Четырехмерный вектор тока}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Zaryad zichligi $\rho$, nuqtaviy zaryadlar uchun $\rho=\sum e_a\delta(\vr-\vr_a)$.
+  \item 4-tok $j^i=\rho\,\dd x^i/\dd t=(c\rho,\rho\vv)$; zaryad --- invariant.
+  \item O'zaro ta'sir hadi: $-\frac1{c^2}\int A_ij^i\,\dd\Omega$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Zaryad zichligi}
+
+Ko'p zaryadlarni uzluksiz taqsimot sifatida tavsiflash qulay: $\dd e=\rho\,\dd V$. Nuqtaviy zaryadlar uchun Dirak delta-funksiyasi orqali:
+\begin{equation}
+  \rho=\sum_ae_a\,\delta(\vr-\vr_a),\qquad \int\delta(\vr)\,\dd V=1 .
+  \label{eq:28-rho}
+\end{equation}
+
+\subsection{4-tok}
+
+\begin{ochib}[$j^i$ nima uchun 4-vektor]
+Zaryad --- invariant (tajriba fakti: zaryad tezlikka bog'liq emas). $\dd e=\rho\,\dd V$ ni $\dd x^i$ ga ko'paytiramiz:
+\[
+  \dd e\,\dd x^i=\rho\,\dd V\,\dd x^i=\rho\,\dd V\dd t\,\dv{x^i}{t} .
+\]
+Chapda --- 4-vektor (invariant $\times$ 4-vektor). $\dd V\dd t$ --- invariant. Demak $\rho\,\frac{\dd x^i}{\dd t}$ --- 4-vektor.
+\end{ochib}
+
+\begin{equation}
+  j^i=\rho\dv{x^i}{t}=(c\rho,\ \vb j),\qquad \vb j=\rho\vv .
+  \label{eq:28-j}
+\end{equation}
+$\vb j$ --- tok zichligi. $c\rho=j^0$ --- 4-vektorning vaqt komponentasi: zaryad zichligi Lorents almashtirishida energiya kabi o'zgaradi
+(Lorents qisqarishi tufayli zichlik ortadi: $\rho=\rho_0\gamma$).
+
+\subsection{O'zaro ta'sir hadi 4-tok orqali}
+
+$\sum e\int A_k\dd x^k=\int\rho A_k\frac{\dd x^k}{\dd t}\dd V\dd t=\frac1c\int A_kj^k\,\dd\Omega$. To'liq ta'sir:
+\begin{equation}
+  S=-\sum\int mc\,\dd s-\frac{1}{c^2}\int A_kj^k\,\dd\Omega-\frac{1}{16\pi c}\int F_{ik}F^{ik}\,\dd\Omega .
+  \label{eq:28-S}
+\end{equation}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $j^i=(c\rho,\rho\vv)$ --- 4-vektor; $S_{mf}=-\frac{1}{c^2}\int A_kj^k\dd\Omega$.
+\end{itemize}
+\end{xulosa}

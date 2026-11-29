@@ -1,0 +1,65 @@
+% =====================================================================
+\section{Energiya zichligi va oqimi}
+\asl{§31. Плотность и поток энергии}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Maksvell tenglamalaridan: $\dfrac{\partial}{\partial t}\dfrac{E^2+H^2}{8\pi}=-\vb j\cdot\vE-\divg\vb S$.
+  \item Maydon energiyasi zichligi $W=\dfrac{E^2+H^2}{8\pi}$; Poyting vektori $\vb S=\dfrac{c}{4\pi}\vE\times\vH$.
+  \item Zaryadlar bilan birga: (maydon + zarralar) energiyasi faqat sirt orqali oqim tufayli o'zgaradi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Poyting teoremasi}
+
+\begin{ochib}[keltirib chiqarish]
+Ikkinchi juftdan $\rot\vH$ tenglamasini $\vE$ ga, birinchi juftdan $\rot\vE$ tenglamasini $\vH$ ga skalyar ko'paytirib, ayiramiz:
+\[
+  \frac1c\vE\cdot\pdv\vE t+\frac1c\vH\cdot\pdv\vH t=-\frac{4\pi}{c}\vb j\cdot\vE-\bigl(\vH\cdot\rot\vE-\vE\cdot\rot\vH\bigr).
+\]
+Vektor analizi: $\vH\cdot\rot\vE-\vE\cdot\rot\vH=\divg(\vE\times\vH)$. Chap tomon $\frac{1}{2c}\pdv{}{t}(E^2+H^2)$. $\frac{c}{4\pi}$ ga ko'paytiramiz:
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \pdv{}{t}\frac{E^2+H^2}{8\pi}=-\vb j\cdot\vE-\divg\vb S,\qquad \vb S=\frac{c}{4\pi}\vE\times\vH\ }
+  \label{eq:31-poynting}
+\end{equation}
+
+\subsection{Ma'nosi}
+
+Hajm bo'yicha integrallaymiz va $\vb j\cdot\vE$ ni zaryadlar orqali yozamiz: $\int\vb j\cdot\vE\,\dd V=\sum e\vv\cdot\vE=\sum\dv{\mathcal E_{\text{kin}}}{t}$ (\eqref{eq:17-energiya}):
+\begin{equation}
+  \dv{}{t}\Bigl(\int\frac{E^2+H^2}{8\pi}\dd V+\sum\mathcal E_{\text{kin}}\Bigr)=-\oint\vb S\cdot\dd\vb f .
+  \label{eq:31-integral}
+\end{equation}
+Qavsdagi kattalik --- maydon va zarralarning to'liq energiyasi; u faqat sirt orqali $\vb S$ oqim bilan chiqib ketishi tufayli kamayadi.
+Shuning uchun:
+\begin{itemize}
+  \item $W=\frac{E^2+H^2}{8\pi}$ --- \textbf{maydon energiyasining zichligi};
+  \item $\vb S=\frac{c}{4\pi}\vE\times\vH$ --- \textbf{energiya oqimi zichligi} (Poyting vektori): vaqt birligida birlik yuzadan o'tuvchi energiya.
+\end{itemize}
+Butun fazo bo'yicha integrallasak (cheksizlikda maydon yo'q), to'liq energiya saqlanadi.
+
+\begin{diqqat}[Poyting vektorining bir qiymatli emasligi]
+$\vb S$ ga istalgan $\rot\vb b$ ni qo'shish mumkin --- $\divg$ o'zgarmaydi. Shuning uchun lokal energiya oqimi to'liq aniqlanmagan. Odatda
+$\frac{c}{4\pi}\vE\times\vH$ tanlanadi; bu tanlov energiya-impuls tenzorining simmetrikligi va $\vb S/c^2$ ning impuls zichligi bo'lishi bilan
+mustahkamlanadi (§32--§33). Ba'zi g'alati holatlarda (o'zgarmas zaryad va doimiy magnit yonma-yon) $\vb S\ne0$, garchi hech narsa harakatlanmasa ham ---
+lekin bu energiya yopiq aylanadi va hech qayerga ketmaydi.
+\end{diqqat}
+
+\begin{masala}
+Radiusi $a$, uzunligi $l$ bo'lgan silindrik o'tkazgichdan $J$ tok o'tadi; o'tkazgich ichida bo'ylama elektr maydon $E$ (Om qonuni). O'tkazgichga
+yon sirtidan kiruvchi energiya oqimini hisoblang va Joul issiqligi bilan solishtiring.
+\end{masala}
+\begin{yechim}
+Sirtda magnit maydon aylanma: $H=\frac{2J}{ca}$ (Amper qonuni, §43). $\vb S=\frac c{4\pi}\vE\times\vH$ --- o'qqa qarab, kattaligi
+$\frac{c}{4\pi}E\frac{2J}{ca}$. Yon sirt $2\pi al$ orqali oqim: $\frac{c}{4\pi}\frac{2EJ}{ca}2\pi al=EJl=JU$ ($U=El$ --- kuchlanish) --- Joul
+issiqligi aynan shu. Energiya simdan «ichida» emas, balki atrofdagi maydon orqali kirib keladi!
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $W=\frac{E^2+H^2}{8\pi}$, $\vb S=\frac c{4\pi}\vE\times\vH$; $\partial_tW+\divg\vb S=-\vb j\cdot\vE$.
+\end{itemize}
+\end{xulosa}

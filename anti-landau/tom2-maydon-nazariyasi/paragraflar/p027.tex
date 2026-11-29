@@ -1,0 +1,61 @@
+% =====================================================================
+\section{Elektromagnit maydon ta'siri}
+\asl{§27. Действие для электромагнитного поля}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Superpozitsiya prinsipi $\Rightarrow$ maydon tenglamalari chiziqli $\Rightarrow$ ta'sir maydonga kvadratik.
+  \item Yagona mos invariant: $S_f=-\dfrac{1}{16\pi c}\displaystyle\int F_{ik}F^{ik}\,\dd\Omega=\frac{1}{8\pi}\int(E^2-H^2)\,\dd V\dd t$.
+  \item To'liq ta'sir: zarralar + o'zaro ta'sir + maydon.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Talablar}
+
+Maydon ta'siri $S_f=\int\Lambda\,\dd V\dd t$ ko'rinishida (lokal): $\Lambda$ --- Lagranj funksiyasining zichligi. Talablar:
+\begin{enumerate}
+  \item \textbf{Invariantlik:} $S_f$ skalyar, demak $\Lambda$ ham skalyar ($\dd V\dd t$ --- invariant, §6).
+  \item \textbf{Superpozitsiya:} tajriba ko'rsatadiki, bir necha zaryad hosil qilgan maydon ularning har biri alohida hosil qilgan maydonlar
+        yig'indisi. Demak maydon tenglamalari \emph{chiziqli}. Chiziqli tenglamalar faqat \emph{kvadratik} ta'sirdan kelib chiqadi
+        (variatsiya bir darajaga pasaytiradi).
+  \item \textbf{Kalibrlash invariantligi:} $\Lambda$ potensiallarga emas, maydonlarga (ya'ni $F_{ik}$ ga) bog'liq bo'lishi kerak.
+\end{enumerate}
+
+\begin{ochib}[mos invariantni tanlash]
+$F_{ik}$ dan kvadratik invariantlar faqat ikkita (§25): $F_{ik}F^{ik}$ va $e^{iklm}F_{ik}F_{lm}$. Ikkinchisi psevdoskalyar (inversiyada ishorasini
+o'zgartiradi) --- elektrodinamika esa inversiyaga simmetrik. Bundan tashqari, u to'liq divergensiya:
+$e^{iklm}F_{ik}F_{lm}=4\,\partial_i\bigl(e^{iklm}A_k\partial_lA_m\bigr)$ --- tenglamalarga hissa qo'shmaydi. Demak
+\[
+  S_f=a\int F_{ik}F^{ik}\,\dd\Omega .
+\]
+\textbf{Koeffitsiyent.} $a$ ning qiymati birliklarni tanlashga bog'liq (Gauss sistemasida $a=-\frac{1}{16\pi c}$). Ishorasi esa fizika bilan
+aniqlanadi: $F_{ik}F^{ik}=2(H^2-E^2)$, $\vE$ esa $\partial_t\vA$ ni o'z ichiga oladi --- «tezlik»ka o'xshash had. Klassik mexanikadagi kabi
+kinetik had musbat bo'lishi kerak (aks holda ta'sir minimumga ega bo'lmaydi: $\vE$ ni tez o'zgartirib, $S$ ni istalgancha kamaytirish mumkin).
+Demak $E^2$ musbat ishora bilan, ya'ni $a<0$.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ S_f=-\frac{1}{16\pi c}\int F_{ik}F^{ik}\,\dd\Omega=\frac{1}{8\pi}\int\bigl(E^2-H^2\bigr)\,\dd V\,\dd t\ }
+  \label{eq:27-Sf}
+\end{equation}
+
+\subsection{To'liq ta'sir}
+
+\begin{equation}
+  S=-\sum\int mc\,\dd s-\sum\int\frac ecA_k\,\dd x^k-\frac{1}{16\pi c}\int F_{ik}F^{ik}\,\dd\Omega .
+  \label{eq:27-S}
+\end{equation}
+Zarralar harakatini topish uchun $A_k$ ni qayd qilib zarralar dunyo chiziqlarini variatsiyalaymiz (III bob); maydon tenglamalari uchun ---
+aksincha, zarralar harakatini qayd qilib potensiallarni variatsiyalaymiz (§30).
+
+\begin{diqqat}[birliklar]
+SI sistemasida xuddi shu ta'sir $\frac{\varepsilon_0}{2}\int(E^2-c^2B^2)\dd V\dd t$ ko'rinishida yoziladi; $4\pi$ ko'paytuvchilar Maksvell tenglamalaridan
+Kulon qonuniga «ko'chadi». Fizika bir xil, faqat birliklar boshqacha.
+\end{diqqat}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $S_f=-\frac{1}{16\pi c}\int F_{ik}F^{ik}\dd\Omega=\frac{1}{8\pi}\int(E^2-H^2)\dd V\dd t$; Lagranj zichligi $\frac{E^2-H^2}{8\pi}$.
+\end{itemize}
+\end{xulosa}

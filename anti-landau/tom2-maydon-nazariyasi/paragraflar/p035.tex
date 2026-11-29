@@ -1,0 +1,59 @@
+% =====================================================================
+\section{Makroskopik jismlarning energiya-impuls tenzori}
+\asl{§35. Тензор энергии-импульса макроскопических тел}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Tinch makroskopik jismda $T^{ik}=\mathrm{diag}(\varepsilon,p,p,p)$; istalgan sistemada $T^{ik}=(p+\varepsilon)u^iu^k-pg^{ik}$.
+  \item Iz $\varepsilon-3p\ge0$, ya'ni $p\le\varepsilon/3$; tenglik --- nurlanish (ultrarelyativistik gaz).
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Tinch sistemada}
+
+Makroskopik jism (suyuqlik, gaz) elementi o'z tinch sistemasida: energiya oqimi yo'q ($T^{0\alpha}=0$), impuls oqimi --- izotrop bosim
+($\sigma_{\alpha\beta}=-p\delta_{\alpha\beta}$, Paskal qonuni). Demak
+\begin{equation}
+  T^{ik}_0=\begin{pmatrix}\varepsilon&0&0&0\\0&p&0&0\\0&0&p&0\\0&0&0&p\end{pmatrix},
+  \label{eq:35-tinch}
+\end{equation}
+$\varepsilon$ --- energiya zichligi (tinchlikdagi energiyani ham o'z ichiga oladi), $p$ --- bosim.
+
+\subsection{Istalgan sistemada}
+
+\begin{ochib}[kovariant yozuv]
+Tinch sistemada 4-tezlik $u^i=(1,0,0,0)$. \eqref{eq:35-tinch} ni $u^i$ va $g^{ik}$ orqali yozish mumkin: $T^{ik}=(p+\varepsilon)u^iu^k-pg^{ik}$.
+Tekshirish: $T^{00}=(p+\varepsilon)-p=\varepsilon$; $T^{11}=0-p(-1)=p$. Bu tenzor tenglama, demak u istalgan sistemada to'g'ri.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ T^{ik}=(p+\varepsilon)\,u^iu^k-p\,g^{ik}\ }
+  \label{eq:35-T}
+\end{equation}
+Harakatlanuvchi jismda: $T^{00}=\frac{\varepsilon+pv^2/c^2}{1-v^2/c^2}$, $T^{0\alpha}=\frac{(p+\varepsilon)v_\alpha}{c(1-v^2/c^2)}$ --- impuls zichligi
+$\frac{(\varepsilon+p)\vv}{c^2(1-v^2/c^2)}$. E'tibor bering: inersiyani $\varepsilon$ emas, $\varepsilon+p$ (entalpiya) beradi.
+
+\subsection{Iz va bosimga cheklov}
+
+\begin{ochib}[$p\le\varepsilon/3$]
+$T^i{}_i=\varepsilon-3p$. Jism zarralar va maydondan iborat. Maydon izi nol (§33), zarralar izi \eqref{eq:34-Tzarra} musbat. O'rtachalasak,
+$T^i{}_i=\sum mc^2\sqrt{1-v^2/c^2}\,n\ge0$. Demak
+\[
+  p\le\frac\varepsilon3 .
+\]
+Tenglik faqat barcha zarralar massasiz yoki ultrarelyativistik ($v\to c$) bo'lganda: $p=\varepsilon/3$ --- \emph{nurlanish tenglamasi} (fotonlar gazi,
+§50 da muvozanat nurlanish).
+\end{ochib}
+
+\begin{manosi}
+Bu cheklov astrofizikada muhim: neytron yulduzlar moddasining holat tenglamasi $p\le\varepsilon/3$ ni (va undan ham qattiqroq --- tovush tezligi $c$ dan
+oshmasligi sharti $\dd p/\dd\varepsilon\le1$ ni) qanoatlantirishi kerak. Kosmologiyada (XIV bob) $p=\varepsilon/3$ --- erta olamning «nurlanish
+davri», $p=0$ --- «chang» (materiya davri).
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $T^{ik}=(p+\varepsilon)u^iu^k-pg^{ik}$; $T^i{}_i=\varepsilon-3p\ge0$; nurlanish $p=\varepsilon/3$.
+\end{itemize}
+\end{xulosa}

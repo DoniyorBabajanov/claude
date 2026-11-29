@@ -1,0 +1,75 @@
+% =====================================================================
+\section{Maksvell tenglamalarining ikkinchi jufti}
+\asl{§30. Вторая пара уравнений Максвелла}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Ta'sirni potensiallar bo'yicha variatsiyalash: $\dfrac{\partial F^{ik}}{\partial x^k}=-\dfrac{4\pi}{c}j^i$.
+  \item Uch o'lchovli ko'rinish: $\divg\vE=4\pi\rho$, $\rot\vH=\dfrac1c\pdv\vE t+\dfrac{4\pi}{c}\vb j$.
+  \item Integral ko'rinish: Gauss teoremasi, siljish toki bilan Amper qonuni.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Variatsiya}
+
+Zarralar harakati berilgan, potensiallar variatsiyalanadi: \eqref{eq:28-S} da birinchi had o'zgarmaydi.
+
+\begin{ochib}[$\delta(F_{ik}F^{ik})$ ni hisoblash]
+$\delta(F_{ik}F^{ik})=2F^{ik}\delta F_{ik}$ (chunki $F_{ik}\delta F^{ik}=F^{ik}\delta F_{ik}$). $\delta F_{ik}=\partial_i\delta A_k-\partial_k\delta A_i$:
+\[
+  F^{ik}\delta F_{ik}=F^{ik}\partial_i\delta A_k-F^{ik}\partial_k\delta A_i=2F^{ik}\partial_i\delta A_k
+\]
+(ikkinchi hadda $i\leftrightarrow k$ va $F^{ki}=-F^{ik}$). Demak
+\[
+  \delta S=-\frac1c\int\Bigl[\frac1cj^k\delta A_k+\frac{1}{4\pi}F^{ik}\partial_i\delta A_k\Bigr]\dd\Omega .
+\]
+Ikkinchi hadni bo'laklab integrallaymiz (cheksizlikda va chegaraviy vaqtlarda $\delta A=0$):
+$\int F^{ik}\partial_i\delta A_k\,\dd\Omega=-\int\partial_iF^{ik}\,\delta A_k\,\dd\Omega$.
+\[
+  \delta S=-\frac1c\int\Bigl[\frac1cj^k-\frac{1}{4\pi}\partial_iF^{ik}\Bigr]\delta A_k\,\dd\Omega=0 .
+\]
+$\delta A_k$ ixtiyoriy: $\partial_iF^{ik}=\frac{4\pi}{c}j^k$. Antisimmetriya ($F^{ik}=-F^{ki}$) bilan $\partial_kF^{ik}=-\frac{4\pi}cj^i$.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \pdd{F^{ik}}{k}=-\frac{4\pi}{c}j^i\ }
+  \label{eq:30-4}
+\end{equation}
+
+\begin{ochib}[uch o'lchovli ko'rinishga o'tish]
+$F^{ik}=(-\vE,\vH)$ (\eqref{eq:23-matritsa}).
+$i=0$: $\partial_kF^{0k}=\sum_\alpha\partial_\alpha(-E_\alpha)=-\divg\vE=-\frac{4\pi}cc\rho$, ya'ni $\divg\vE=4\pi\rho$.
+$i=1$: $\partial_0F^{10}+\partial_2F^{12}+\partial_3F^{13}=\frac1c\pdv{E_x}{t}-\pdv{H_z}{y}+\pdv{H_y}{z}=-\frac{4\pi}{c}j_x$, ya'ni
+$(\rot\vH)_x=\frac1c\pdv{E_x}t+\frac{4\pi}cj_x$.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \divg\vE=4\pi\rho,\qquad \rot\vH=\frac1c\pdv\vE t+\frac{4\pi}c\vb j\ }
+  \label{eq:30-3}
+\end{equation}
+
+\begin{manosi}
+\begin{itemize}
+  \item $\frac1c\pdv\vE t$ --- Maksvell qo'shgan \emph{siljish toki}. Usiz tenglamalar uzluksizlik tenglamasiga zid bo'lar edi: $\divg\rot\vH=0$, demak
+        $\divg\vb j$ nol bo'lishi kerak edi. Siljish toki bilan: $0=\frac1c\partial_t\divg\vE+\frac{4\pi}c\divg\vb j=\frac{4\pi}{c}(\partial_t\rho+\divg\vb j)$ ---
+        uzluksizlik tenglamasi \emph{kelib chiqadi}. 4-ko'rinishda: $\partial_i\partial_kF^{ik}=0$ (antisimmetrik tenzor) $\Rightarrow$ $\partial_ij^i=0$.
+  \item Aynan siljish toki elektromagnit to'lqinlarning mavjudligini ta'minlaydi (VI bob): o'zgaruvchan elektr maydon magnit maydon hosil qiladi va aksincha.
+\end{itemize}
+\end{manosi}
+
+\subsection{Integral ko'rinish}
+
+\begin{equation}
+  \oint\vE\cdot\dd\vb f=4\pi\int\rho\,\dd V,\qquad \oint\vH\cdot\dd\vb l=\frac1c\dv{}{t}\int\vE\cdot\dd\vb f+\frac{4\pi}{c}\int\vb j\cdot\dd\vb f .
+  \label{eq:30-integral}
+\end{equation}
+Birinchisi --- Gauss teoremasi (elektr oqimi yopiq sirt ichidagi zaryadning $4\pi$ ga ko'paytmasiga teng). Ikkinchisi --- siljish toki bilan
+Amper qonuni.
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\partial_kF^{ik}=-\frac{4\pi}cj^i$: $\divg\vE=4\pi\rho$, $\rot\vH=\frac1c\partial_t\vE+\frac{4\pi}c\vb j$.
+  \item Siljish toki uzluksizlik tenglamasini ta'minlaydi va to'lqinlarga olib keladi.
+\end{itemize}
+\end{xulosa}

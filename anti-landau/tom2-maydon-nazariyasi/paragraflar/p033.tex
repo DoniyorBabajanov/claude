@@ -1,0 +1,95 @@
+% =====================================================================
+\section{Elektromagnit maydonning energiya-impuls tenzori}
+\asl{§33. Тензор энергии-импульса электромагнитного поля}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $T^{ik}=\dfrac{1}{4\pi}\Bigl(-F^{il}F^k{}_l+\dfrac14g^{ik}F_{lm}F^{lm}\Bigr)$ --- simmetrik, izi nol.
+  \item $T^{00}=\frac{E^2+H^2}{8\pi}$, $T^{0\alpha}=\frac{S_\alpha}{c}$; Maksvell kuchlanishlar tenzori
+        $\sigma_{\alpha\beta}=\frac{1}{4\pi}\bigl[E_\alpha E_\beta+H_\alpha H_\beta-\frac12\delta_{\alpha\beta}(E^2+H^2)\bigr]$.
+  \item Zaryadlar bilan: $\partial_kT^{ik}=-\frac1cF^{il}j_l$ (Lorents kuchi zichligi).
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Umumiy formuladan}
+
+Bu yerda $q\to A_l$ (to'rtta maydon), $\Lambda=-\frac{1}{16\pi}F_{lm}F^{lm}$.
+
+\begin{ochib}[hisoblash va simmetrizatsiya]
+$\frac{\partial\Lambda}{\partial(\partial_kA_l)}=-\frac{1}{4\pi}F^{kl}$ (\S30 dagi hisob: $\delta\Lambda=-\frac{1}{4\pi}F^{kl}\partial_k\delta A_l$). \eqref{eq:32-T}:
+\[
+  T_i{}^k=-\frac{1}{4\pi}\pdd{A_l}{i}F^{kl}+\frac{1}{16\pi}\delta_i^kF_{lm}F^{lm} .
+\]
+Bu simmetrik emas va kalibrlash invariant emas ($A_l$ ning o'zi qatnashadi). $\partial_iA_l=F_{il}+\partial_lA_i$ deb yozamiz. $\partial_lA_i\,F^{kl}$ had
+$\partial_l(A_iF^{kl})-A_i\partial_lF^{kl}$ ga teng; bo'sh fazoda $\partial_lF^{kl}=0$, demak bu had $\partial_l\psi_i{}^{kl}$ ko'rinishida, $\psi$ ---
+$k,l$ bo'yicha antisimmetrik. §32 ga ko'ra uni tashlash mumkin. Qoladi:
+\[
+  T_i{}^k=-\frac{1}{4\pi}F_{il}F^{kl}+\frac{1}{16\pi}\delta_i^kF_{lm}F^{lm} .
+\]
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ T^{ik}=\frac{1}{4\pi}\Bigl(-F^{il}F^k{}_l+\frac14g^{ik}F_{lm}F^{lm}\Bigr)\ }
+  \label{eq:33-T}
+\end{equation}
+Simmetrik, kalibrlash invariant. \textbf{Izi nol:} $T^i{}_i=\frac{1}{4\pi}\bigl(-F^{il}F_{il}+\frac14\cdot4F_{lm}F^{lm}\bigr)=0$ ($g^i{}_i=4$).
+Bu --- elektromagnit maydon kvantlari (fotonlar) massasizligining ifodasi (§35 ga qarang).
+
+\subsection{Komponentalar}
+
+\begin{ochib}[$T^{00}$ va $T^{0\alpha}$]
+$F_{lm}F^{lm}=2(H^2-E^2)$. $T^{00}=\frac{1}{4\pi}\bigl(-F^{0l}F^0{}_l+\frac14\cdot2(H^2-E^2)\bigr)$. $F^{0l}F^0{}_l=\sum_\alpha F^{0\alpha}F^0{}_\alpha=-\sum E_\alpha^2$
+(indeks tushirilganda ishora o'zgaradi: $F^0{}_\alpha=-F^{0\alpha}=E_\alpha$, $F^{0\alpha}=-E_\alpha$; ko'paytma $-E^2$). Demak
+$T^{00}=\frac{1}{4\pi}\bigl(E^2+\frac12H^2-\frac12E^2\bigr)=\frac{E^2+H^2}{8\pi}$.
+Xuddi shunday $T^{0\alpha}=\frac{1}{4\pi}(\vE\times\vH)_\alpha=\frac{S_\alpha}{c}$.
+\end{ochib}
+
+\begin{equation}
+  \sigma_{\alpha\beta}=-T_{\alpha\beta}=\frac{1}{4\pi}\Bigl[E_\alpha E_\beta+H_\alpha H_\beta-\frac12\delta_{\alpha\beta}\bigl(E^2+H^2\bigr)\Bigr] .
+  \label{eq:33-maxwell}
+\end{equation}
+Bu --- \textbf{Maksvell kuchlanishlar tenzori}.
+
+\begin{manosi}
+Maksvell tenzoriga ko'ra maydon chiziqlari bo'ylab \emph{tortilish} (bosim manfiy, $\frac{E^2}{8\pi}$), ko'ndalang yo'nalishda esa \emph{bosim} ($\frac{E^2}{8\pi}$)
+bor. Faradey tasavvuridagi «tortilgan rezina iplar» shu. Masalan, kondensator plastinkalari maydon chiziqlarining tortilishi tufayli bir-biriga
+tortiladi; ikki bir xil zaryad orasidagi itarish esa chiziqlarning ko'ndalang bosimi bilan.
+\end{manosi}
+
+\subsection{Zaryadlar bo'lganda}
+
+Zaryadlar bo'lsa, \eqref{eq:33-T} ning divergensiyasi nol emas.
+
+\begin{ochib}[hisoblash]
+\[
+  \partial_kT_i{}^k=\frac{1}{4\pi}\Bigl[-F_{il}\,\partial_kF^{kl}-F^{kl}\,\partial_kF_{il}+\frac12F^{lm}\,\partial_iF_{lm}\Bigr].
+\]
+\textbf{Oxirgi ikki had qisqaradi.} Birinchi juft \eqref{eq:26-4}: $\partial_iF_{lm}=-\partial_lF_{mi}-\partial_mF_{il}$. Unda
+$\frac12F^{lm}\partial_iF_{lm}=-\frac12F^{lm}\partial_lF_{mi}-\frac12F^{lm}\partial_mF_{il}$; ikkinchi hadda $l\leftrightarrow m$ almashtirib va
+antisimmetriyadan foydalanib, u birinchisiga teng bo'ladi: jami $-F^{lm}\partial_lF_{mi}=F^{lm}\partial_lF_{im}$. Ikkinchi had
+$-F^{kl}\partial_kF_{il}$ esa (soqov indekslarni qayta nomlasak) aynan $-F^{lm}\partial_lF_{im}$. Yig'indi nol.
+
+\textbf{Birinchi had.} Ikkinchi juft: $\partial_kF^{kl}=-\partial_kF^{lk}=\frac{4\pi}{c}j^l$. Demak $\partial_kT_i{}^k=-\frac1cF_{il}j^l$.
+\end{ochib}
+\begin{equation}
+  \pdd{T_i{}^k}{k}=-\frac1cF_{il}j^l .
+  \label{eq:33-div}
+\end{equation}
+O'ng tomon --- Lorents kuchi zichligi ($i=\alpha$ uchun $\rho\vE+\frac1c\vb j\times\vH$; $i=0$ uchun $\vb j\cdot\vE/c$). Maydon impulsi va energiyasi zaryadlarga
+uzatiladi; zarralarning energiya-impuls tenzori bilan yig'indi saqlanadi.
+
+\begin{masala}
+Elektromagnit to'lqin ($\vE\perp\vH$, $E=H$) mutlaq yutuvchi devorga perpendikulyar tushadi. Yorug'lik bosimini toping.
+\end{masala}
+\begin{yechim}
+$x$ --- tushish yo'nalishi, $\vE,\vH\perp x$. \eqref{eq:33-maxwell}: $\sigma_{xx}=\frac{1}{4\pi}\bigl[0+0-\frac12(E^2+H^2)\bigr]=-W$. Impuls oqimi $T^{xx}=W$
+devorga yutiladi; bosim $p=W$ (energiya zichligiga teng). Qaytaruvchi devor uchun $2W$. (P.~N.~Lebedev, 1900 --- yorug'lik bosimini birinchi o'lchagan.)
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $T^{ik}=\frac1{4\pi}(-F^{il}F^k{}_l+\frac14g^{ik}F_{lm}F^{lm})$, $T^i{}_i=0$.
+  \item $\sigma_{\alpha\beta}=\frac1{4\pi}[E_\alpha E_\beta+H_\alpha H_\beta-\frac12\delta_{\alpha\beta}(E^2+H^2)]$; $\partial_kT_i{}^k=-\frac1cF_{il}j^l$.
+\end{itemize}
+\end{xulosa}

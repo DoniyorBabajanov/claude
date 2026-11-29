@@ -1,0 +1,59 @@
+% =====================================================================
+\section{Maksvell tenglamalarining birinchi jufti}
+\asl{§26. Первая пара уравнений Максвелла}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $\vE$ va $\vH$ potensiallar orqali ta'riflangani uchun ular avtomatik ravishda bajaradi:
+        $\rot\vE=-\dfrac1c\pdv\vH t$, $\divg\vH=0$.
+  \item 4-ko'rinish: $\partial_lF_{ik}+\partial_iF_{kl}+\partial_kF_{li}=0$; integral ko'rinish: Faradey qonuni, magnit oqimining yopiq sirt orqali nolligi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Keltirib chiqarish}
+
+\begin{ochib}[potensiallardan tenglamalarga]
+$\vH=\rot\vA$ $\Rightarrow$ $\divg\vH=\divg\rot\vA=0$ (har qanday vektor uchun ayniyat).
+
+$\vE=-\frac1c\pdv\vA t-\grad\varphi$. $\rot$ olamiz: $\rot\grad\varphi=0$ va $\rot$ vaqt hosilasi bilan o'rin almashadi:
+$\rot\vE=-\frac1c\pdv{}{t}\rot\vA=-\frac1c\pdv\vH t$.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \rot\vE=-\frac1c\pdv\vH t,\qquad \divg\vH=0\ }
+  \label{eq:26-birinchi}
+\end{equation}
+
+\paragraph{4-ko'rinish.} $F_{ik}=\partial_iA_k-\partial_kA_i$ dan siklik yig'indi:
+\begin{equation}
+  \pdd{F_{ik}}{l}+\pdd{F_{li}}{k}+\pdd{F_{kl}}{i}=0
+  \label{eq:26-4}
+\end{equation}
+(har bir $A$ ning ikkinchi hosilasi ikki marta, qarama-qarshi ishora bilan qatnashadi). $i,k,l$ ning barcha turli qiymatlari uchun bu 4 ta
+tenglama: $(1,2,3)$ --- $\divg\vH=0$; $(0,1,2)$ va boshqalar --- $\rot\vE$ ning komponentalari. Dual tenzor bilan ixcham:
+$\partial F^{*ik}/\partial x^k=0$.
+
+\subsection{Integral ko'rinish}
+
+\begin{ochib}[Stoks va Gauss teoremalari bilan]
+$\rot\vE$ tenglamani biror sirt bo'yicha integrallaymiz va Stoks teoremasi $\int\rot\vE\cdot\dd\vb f=\oint\vE\cdot\dd\vb l$ ni qo'llaymiz:
+\[
+  \oint\vE\cdot\dd\vb l=-\frac1c\dv{}{t}\int\vH\cdot\dd\vb f .
+\]
+$\divg\vH=0$ ni hajm bo'yicha integrallab, Gauss teoremasi: $\oint\vH\cdot\dd\vb f=0$.
+\end{ochib}
+
+\begin{equation}
+  \oint\vE\cdot\dd\vb l=-\frac1c\dv{}{t}\int\vH\cdot\dd\vb f,\qquad \oint\vH\cdot\dd\vb f=0 .
+  \label{eq:26-integral}
+\end{equation}
+Birinchisi --- \textbf{Faradey induksiya qonuni}: yopiq kontur bo'yicha elektr maydon sirkulyatsiyasi (elektr yurituvchi kuch) kontur
+orqali o'tuvchi magnit oqimining o'zgarish tezligiga teng. Ikkinchisi: yopiq sirt orqali magnit oqim nol --- magnit zaryadlari yo'q.
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\rot\vE=-\frac1c\partial_t\vH$, $\divg\vH=0$ --- potensiallar ta'rifining natijasi.
+  \item $\partial_lF_{ik}+\partial_iF_{kl}+\partial_kF_{li}=0$; Faradey qonuni.
+\end{itemize}
+\end{xulosa}

@@ -1,0 +1,60 @@
+% =====================================================================
+\section{Virial teoremasi}
+\asl{§34. Теорема вириала}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Chekli harakatdagi zaryadlar va ularning maydonidan iborat yopiq sistemaning to'liq energiyasi:
+        $\mathcal E=\sum\avg{mc^2\sqrt{1-v^2/c^2}}$.
+  \item Klassik limitda Kulon o'zaro ta'siri uchun $\avg U=-2\avg T$ (I tom §10).
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Zarralarning energiya-impuls tenzori}
+
+Nuqtaviy zarralar uchun ham energiya-impuls tenzori kiritish mumkin. Massa zichligi $\mu=\sum m\delta(\vr-\vr_a)$; 4-impuls zichligi $\mu cu^i\frac{\dd s}{\dd t}$
+(\S28 dagi kabi). Unda
+\begin{equation}
+  T^{ik}=\mu c\,u^iu^k\frac{\dd s}{\dd t},\qquad T^i{}_i=\mu c\frac{\dd s}{\dd t}=\sum mc^2\sqrt{1-\frac{v^2}{c^2}}\,\delta(\vr-\vr_a) .
+  \label{eq:34-Tzarra}
+\end{equation}
+($u^iu_i=1$, $\frac{\dd s}{\dd t}=c\sqrt{1-v^2/c^2}$; $T^{00}=\mu c^2\gamma$ --- energiya zichligi, to'g'ri.)
+
+\subsection{Teoremani keltirib chiqarish}
+
+\begin{ochib}[fazoviy iz o'rtachasi nol]
+Sistemaning (zarralar + maydon) to'liq tenzori uchun $\partial_kT^{\alpha k}=0$:
+$\frac1c\pdv{T^{\alpha0}}{t}+\pdv{T^{\alpha\beta}}{x^\beta}=0$. $x^\alpha$ ga ko'paytirib, butun fazo bo'yicha integrallaymiz va $\alpha$ bo'yicha yig'amiz.
+Ikkinchi hadni bo'laklab ($x^\alpha\partial_\beta T^{\alpha\beta}=\partial_\beta(x^\alpha T^{\alpha\beta})-T^{\alpha\alpha}$, chegaraviy had nol):
+\[
+  \frac1c\dv{}{t}\int x^\alpha T^{\alpha0}\dd V=\int T^{\alpha\alpha}\dd V .
+\]
+Chekli harakatda chap tomondagi integral chegaralangan, va uning hosilasining vaqt bo'yicha o'rtachasi nol (I tom, §10 dagi lemma). Demak
+$\avg{\int\sum_\alpha T^{\alpha\alpha}\dd V}=0$.
+\end{ochib}
+
+Izi: $T^i{}_i=T^{00}-\sum_\alpha T^{\alpha\alpha}$. O'rtachalab va integrallab:
+$\avg{\int T^i{}_i\dd V}=\avg{\int T^{00}\dd V}=\mathcal E$ (to'liq energiya, o'zgarmas). Elektromagnit maydon izi nol (§33), demak faqat zarralar hissa
+qo'shadi \eqref{eq:34-Tzarra}:
+\begin{equation}
+  \boxed{\ \mathcal E=\sum\avg{mc^2\sqrt{1-\frac{v^2}{c^2}}}\ }
+  \label{eq:34-virial}
+\end{equation}
+
+\begin{ochib}[klassik limit]
+$\sqrt{1-v^2/c^2}\approx1-\frac{v^2}{2c^2}$: $\mathcal E=\sum mc^2-\avg T$. Boshqa tomondan $\mathcal E=\sum mc^2+\avg T+\avg U$. Taqqoslab:
+$\avg U=-2\avg T$ --- I tom \eqref{eq:10-virial} ning $k=-1$ (Kulon) holi. Endi u relyativistik umumlashmaga ega.
+\end{ochib}
+
+\begin{manosi}
+\eqref{eq:34-virial} dan bog'langan sistema energiyasi $\mathcal E<\sum mc^2$ --- massa defekti ijobiy. Shuningdek, energiya-impuls tenzori izining
+musbatligi (zarralar) va nolligi (maydon) relyativistik termodinamikada asosiy rol o'ynaydi (§35).
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Zarralar: $T^{ik}=\mu cu^iu^k\frac{\dd s}{\dd t}$, $T^i{}_i=\sum mc^2\sqrt{1-v^2/c^2}\delta$.
+  \item Bog'langan sistema: $\mathcal E=\sum\avg{mc^2\sqrt{1-v^2/c^2}}$; klassikda $\avg U=-2\avg T$.
+\end{itemize}
+\end{xulosa}

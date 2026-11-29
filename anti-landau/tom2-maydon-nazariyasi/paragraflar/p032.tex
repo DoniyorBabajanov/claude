@@ -1,0 +1,83 @@
+% =====================================================================
+\section{Energiya-impuls tenzori}
+\asl{§32. Тензор энергии-импульса}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Istalgan maydon uchun (Lagranj zichligi $\Lambda(q,\partial_iq)$): $T_i{}^k=\pdd qi\dfrac{\partial\Lambda}{\partial(\partial_kq)}-\delta_i^k\Lambda$, $\partial_kT_i{}^k=0$.
+  \item 4-impuls $P^i=\frac1c\int T^{i0}\dd V$; komponentalar ma'nosi: energiya zichligi, energiya oqimi, impuls oqimi (kuchlanishlar tenzori).
+  \item $T^{ik}$ bir qiymatli emas; simmetrik bo'lishi kerak (impuls momenti saqlanishi uchun).
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Umumiy formula}
+
+I tomda (§6--§7) energiya va impuls vaqt va fazo bir jinsliligidan kelib chiqdi. Maydon uchun xuddi shuni lokal ko'rinishda bajaramiz.
+
+Maydon $q(x)$ (yoki bir nechta $q^{(l)}$) bilan tavsiflansin, ta'sir $S=\frac1c\int\Lambda\bigl(q,\pdd qi\bigr)\dd\Omega$, $\Lambda$ koordinatalarga oshkor bog'liq
+emas. Harakat (Eyler--Lagranj) tenglamalari:
+\begin{equation}
+  \pdd{}{i}\frac{\partial\Lambda}{\partial(\partial q/\partial x^i)}-\pdv\Lambda q=0 .
+  \label{eq:32-EL}
+\end{equation}
+
+\begin{ochib}[saqlanish qonunini keltirib chiqarish]
+$\Lambda$ ning koordinata bo'yicha to'liq hosilasi (oshkor bog'liqlik yo'q):
+\[
+  \pdd\Lambda i=\pdv\Lambda q\pdd qi+\frac{\partial\Lambda}{\partial(\partial_kq)}\frac{\partial^2q}{\partial x^i\partial x^k} .
+\]
+Birinchi hadda \eqref{eq:32-EL} dan $\pdv\Lambda q=\partial_k\frac{\partial\Lambda}{\partial(\partial_kq)}$:
+\[
+  \pdd\Lambda i=\pdd qi\,\partial_k\frac{\partial\Lambda}{\partial(\partial_kq)}+\frac{\partial\Lambda}{\partial(\partial_kq)}\partial_k\pdd qi
+  =\partial_k\Bigl(\pdd qi\frac{\partial\Lambda}{\partial(\partial_kq)}\Bigr) .
+\]
+$\pdd\Lambda i=\delta_i^k\partial_k\Lambda$ deb yozib, hammasini bir tomonga o'tkazamiz.
+\end{ochib}
+
+\begin{equation}
+  \pdd{T_i{}^k}{k}=0,\qquad T_i{}^k=\pdd qi\,\frac{\partial\Lambda}{\partial(\partial q/\partial x^k)}-\delta_i^k\Lambda .
+  \label{eq:32-T}
+\end{equation}
+Bu --- I tom §6 dagi energiya ifodasi $\sum\dot q\partial L/\partial\dot q-L$ ning to'rt o'lchovli umumlashmasi. $T^{ik}$ --- \textbf{energiya-impuls tenzori}.
+
+\subsection{Saqlanuvchi 4-impuls}
+
+$\partial_kT^{ik}=0$ ni butun fazo bo'yicha integrallaymiz: $\frac1c\pdv{}{t}\int T^{i0}\dd V+\int\partial_\alpha T^{i\alpha}\dd V=0$. Ikkinchi had Gauss teoremasi
+bilan cheksiz uzoq sirt bo'yicha integralga aylanadi va nolga teng (u yerda maydon yo'q). Demak
+\begin{equation}
+  P^i=\frac1c\int T^{i0}\,\dd V=\frac1c\int T^{ik}\dd S_k=\const .
+  \label{eq:32-P}
+\end{equation}
+Bu --- maydonning 4-impulsi: $P^0=\mathcal E/c$, demak $T^{00}=W$ --- \textbf{energiya zichligi}.
+
+\subsection{Komponentalar ma'nosi}
+
+\begin{ochib}[$T^{0\alpha}$ va $T^{\alpha\beta}$]
+\textbf{$i=0$:} $\frac1c\pdv{T^{00}}{t}+\pdv{T^{0\alpha}}{x^\alpha}=0$. Bu $\partial_tW+\divg\vb S=0$ bilan solishtirsak: $T^{0\alpha}=S_\alpha/c$ --- energiya oqimi.
+
+\textbf{$i=\alpha$:} $P^\alpha=\frac1c\int T^{\alpha0}\dd V$ --- impuls; $T^{\alpha0}/c$ --- impuls zichligi. $\frac1c\pdv{T^{\alpha0}}{t}+\pdv{T^{\alpha\beta}}{x^\beta}=0$, ya'ni
+$\pdv{}{t}\frac{T^{\alpha0}}{c}=-\pdv{T^{\alpha\beta}}{x^\beta}$: $T^{\alpha\beta}$ --- \textbf{impuls oqimi} tenzori. Belgilash $\sigma_{\alpha\beta}=-T^{\alpha\beta}$
+(\emph{kuchlanishlar tenzori}): sirt orqali impuls oqimi --- sirtga ta'sir qiluvchi kuch.
+\end{ochib}
+
+\begin{equation}
+  T^{ik}=\begin{pmatrix}W&S_x/c&S_y/c&S_z/c\\ S_x/c&-\sigma_{xx}&-\sigma_{xy}&-\sigma_{xz}\\ S_y/c&-\sigma_{yx}&-\sigma_{yy}&-\sigma_{yz}\\ S_z/c&-\sigma_{zx}&-\sigma_{zy}&-\sigma_{zz}\end{pmatrix}.
+  \label{eq:32-komponentalar}
+\end{equation}
+\textbf{Simmetriya} $T^{0\alpha}=T^{\alpha0}$: impuls zichligi = energiya oqimi$/c^2$. Bu relyativistik nazariyaning muhim natijasi: energiya ko'chishi
+impuls ko'chishi bilan birga keladi («energiyaning inersiyasi»).
+
+\subsection{Bir qiymatli emaslik va simmetrizatsiya}
+
+\eqref{eq:32-T} bilan aniqlangan $T_{ik}$, umuman olganda, simmetrik emas. Lekin $T^{ik}$ ga $\pdd{\psi^{ikl}}{l}$ ($\psi^{ikl}=-\psi^{ilk}$) qo'shish
+saqlanish qonunini ham, 4-impulsni ham o'zgartirmaydi ($\partial_k\partial_l\psi^{ikl}=0$ antisimmetriya tufayli; integral esa chegaraviy hadga aylanadi).
+Bu erkinlikdan foydalanib, $T^{ik}$ ni simmetrik qilish mumkin va kerak: impuls momenti saqlanishi (§14 ning maydon uchun analogi)
+$\partial_l(x^iT^{kl}-x^kT^{il})=T^{ki}-T^{ik}=0$ ni talab qiladi.
+
+\begin{xulosa}
+\begin{itemize}
+  \item $T_i{}^k=\partial_iq\,\frac{\partial\Lambda}{\partial(\partial_kq)}-\delta_i^k\Lambda$, $\partial_kT^{ik}=0$, $P^i=\frac1c\int T^{i0}\dd V$.
+  \item $T^{00}=W$, $T^{0\alpha}=S_\alpha/c$, $T^{\alpha\beta}=-\sigma_{\alpha\beta}$; $T^{ik}$ simmetrik.
+\end{itemize}
+\end{xulosa}

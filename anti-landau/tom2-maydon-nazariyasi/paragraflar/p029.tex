@@ -1,0 +1,47 @@
+% =====================================================================
+\section{Uzluksizlik tenglamasi}
+\asl{§29. Уравнение непрерывности}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Zaryadning saqlanishi: $\dfrac{\partial\rho}{\partial t}+\divg\vb j=0$, ya'ni $\dfrac{\partial j^i}{\partial x^i}=0$.
+  \item Uzluksizlik tenglamasi kalibrlash invariantligi uchun zarur.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Keltirib chiqarish}
+
+\begin{ochib}[zaryad balansidan]
+$V$ hajmdagi zaryad $\int\rho\,\dd V$ faqat sirtdan oqib o'tishi tufayli kamayadi (zaryad yo'qolmaydi va yaratilmaydi). Sirt orqali vaqt birligida
+chiqadigan zaryad $\oint\rho\vv\cdot\dd\vb f=\oint\vb j\cdot\dd\vb f$:
+\[
+  -\dv{}{t}\int\rho\,\dd V=\oint\vb j\cdot\dd\vb f=\int\divg\vb j\,\dd V .
+\]
+Hajm ixtiyoriy bo'lgani uchun integral ostidagi ifodalar teng.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \pdv\rho t+\divg\vb j=0,\qquad \pdd{j^i}{i}=0\ }
+  \label{eq:29-uzluksizlik}
+\end{equation}
+
+\begin{ochib}[nuqtaviy zaryadlar uchun bevosita tekshirish]
+$\rho=e\,\delta(\vr-\vr_a(t))$. $\pdv\rho t=-e\,\vv_a\cdot\nabla\delta(\vr-\vr_a)$ (zanjir qoidasi). $\vb j=e\vv_a\delta(\vr-\vr_a)$, $\vv_a$ --- $\vr$ ga
+bog'liq emas: $\divg\vb j=e\vv_a\cdot\nabla\delta(\vr-\vr_a)$. Yig'indi nol.
+\end{ochib}
+
+\subsection{Kalibrlash invariantligi bilan bog'liqlik}
+
+\begin{ochib}[nima uchun zaryad saqlanishi shart]
+$A_k\to A_k-\partial_kf$ almashtirishda o'zaro ta'sir hadi o'zgaradi:
+$\delta S=\frac{1}{c^2}\int j^k\partial_kf\,\dd\Omega=-\frac{1}{c^2}\int f\,\partial_kj^k\,\dd\Omega$ (bo'laklab, chegaradagi had nol). Nazariya kalibrlash
+invariant bo'lishi uchun bu \emph{har qanday} $f$ da nol bo'lishi kerak, ya'ni $\partial_kj^k=0$. Shunday qilib, zaryadning saqlanishi va
+kalibrlash invariantligi bir-biri bilan chambarchas bog'liq (Nyoter teoremasining yana bir ko'rinishi).
+\end{ochib}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\partial_t\rho+\divg\vb j=0$, $\partial_ij^i=0$; zaryad saqlanishi $\Leftrightarrow$ kalibrlash invariantligi.
+\end{itemize}
+\end{xulosa}
