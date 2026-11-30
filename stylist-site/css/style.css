@@ -106,3 +106,4 @@ footer { text-align: center; padding: 20px 16px 30px; }
   .viewer { height: 62vh; }
   .grid2 { grid-template-columns: 1fr 1fr; }
 }
+.code { display: grid; gap: 4px; font-size: 13px; color: var(--muted); margin-top: 12px; }

@@ -1,12 +1,19 @@
 #!/usr/bin/env python3
 """Сервер сайта «Персональный имидж».
 
-Раздаёт статические файлы и проксирует генерацию 3D-модели по фото в Meshy
-(через meshy-cli). Ключ Meshy в коде не хранится: CLI берёт его из
-переменной MESHY_API_KEY или из сохранённого входа (`meshy auth login`).
+Раздаёт статические файлы и строит 3D-модель по фото через Meshy.
 
-Запуск:  python3 server.py            (порт 8765)
-         PORT=9000 python3 server.py
+Ключ Meshy в коде не хранится. Сервер ищет его так:
+  1. переменная окружения MESHY_API_KEY — прямые запросы к API Meshy
+     (так работает хостинг, например Render);
+  2. иначе meshy-cli с сохранённым входом (`npx meshy-cli@0.4.0 auth login`) —
+     удобно на своём компьютере.
+
+Настройки (переменные окружения):
+  PORT            порт (по умолчанию 8765; Render задаёт сам)
+  MESHY_API_KEY   ключ Meshy (msy_...)
+  DAILY_LIMIT     сколько моделей можно построить за сутки (по умолчанию 5)
+  ACCESS_CODE     если задан, кнопка «Построить 3D» просит этот код
 """
 import base64
 import json
@@ -15,6 +22,8 @@ import re
 import subprocess
 import threading
 import time
+import urllib.error
+import urllib.request
 import uuid
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -26,122 +35,181 @@ UPLOADS.mkdir(exist_ok=True)
 MODELS.mkdir(exist_ok=True)
 
 PORT = int(os.environ.get("PORT", "8765"))
-# Защита от случайных трат: сколько генераций сервер запустит за один запуск.
-MAX_GENERATIONS = int(os.environ.get("MAX_GENERATIONS", "3"))
+API_KEY = os.environ.get("MESHY_API_KEY", "").strip()
+DAILY_LIMIT = int(os.environ.get("DAILY_LIMIT", "5"))
+ACCESS_CODE = os.environ.get("ACCESS_CODE", "").strip()
 MAX_UPLOAD = 12 * 1024 * 1024
+API = "https://api.meshy.ai/openapi/v1/image-to-3d"
+DONE = ("SUCCEEDED", "FAILED", "CANCELED", "ERROR")
 
-MESHY = os.environ.get("MESHY_CMD", "npm exec --yes --package=meshy-cli@0.4.0 -- meshy").split()
-COMMON = ["--output-schema", "v1", "--format", "json", "--no-update-check"]
-
+MESHY_CLI = os.environ.get("MESHY_CMD", "npm exec --yes --package=meshy-cli@0.4.0 -- meshy").split()
+CLI_COMMON = ["--output-schema", "v1", "--format", "json", "--no-update-check"]
 _env = dict(os.environ)
 _env.setdefault("NODE_USE_ENV_PROXY", "1")
 if Path("/root/.ccr/ca-bundle.crt").exists():
     _env.setdefault("NODE_EXTRA_CA_CERTS", "/root/.ccr/ca-bundle.crt")
 
 _lock = threading.Lock()
-_generations = 0
-# job_id -> {"task": meshy task id, "status": ..., "progress": int, "model": url, "error": str}
-JOBS: dict[str, dict] = {}
-JOBS_FILE = MODELS / "jobs.json"
-if JOBS_FILE.exists():
+STATE_FILE = MODELS / "state.json"
+STATE = {"jobs": {}, "day": "", "used": 0}
+if STATE_FILE.exists():
     try:
-        JOBS.update(json.loads(JOBS_FILE.read_text("utf-8")))
+        STATE.update(json.loads(STATE_FILE.read_text("utf-8")))
     except Exception:
         pass
+JOBS = STATE["jobs"]
 
 
-def _save_jobs():
-    JOBS_FILE.write_text(json.dumps(JOBS, ensure_ascii=False, indent=1), "utf-8")
+def save_state():
+    with _lock:
+        STATE_FILE.write_text(json.dumps(STATE, ensure_ascii=False, indent=1), "utf-8")
 
 
-def meshy(*args, timeout=120):
-    """Запускает meshy-cli и возвращает разобранный JSON-ответ."""
-    p = subprocess.run(MESHY + list(args) + COMMON, capture_output=True, text=True,
-                       timeout=timeout, env=_env, cwd=str(ROOT))
-    out = p.stdout.strip()
-    start = out.find("{")
+def left_today():
+    today = time.strftime("%Y-%m-%d")
+    if STATE["day"] != today:
+        STATE["day"], STATE["used"] = today, 0
+    return max(0, DAILY_LIMIT - STATE["used"])
+
+
+# ---------- Meshy: прямой API ----------
+def api_call(method, url, body=None):
+    data = json.dumps(body).encode() if body is not None else None
+    req = urllib.request.Request(url, data=data, method=method, headers={
+        "Authorization": f"Bearer {API_KEY}", "Content-Type": "application/json"})
     try:
-        data = json.loads(out[start:]) if start >= 0 else {}
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        try:
+            msg = json.loads(e.read()).get("message")
+        except Exception:
+            msg = None
+        raise RuntimeError(msg or f"HTTP {e.code}") from None
+
+
+def download(url, dest: Path):
+    with urllib.request.urlopen(url, timeout=300) as r, open(dest, "wb") as f:
+        while chunk := r.read(1 << 16):
+            f.write(chunk)
+
+
+# ---------- Meshy: meshy-cli (локальный запуск без ключа) ----------
+def cli(*args, timeout=180):
+    p = subprocess.run(MESHY_CLI + list(args) + CLI_COMMON, capture_output=True, text=True,
+                       timeout=timeout, env=_env, cwd=str(ROOT))
+    out = p.stdout
+    try:
+        data = json.loads(out[out.find("{"):]) if "{" in out else {}
     except json.JSONDecodeError:
         data = {}
     if not data.get("ok"):
-        err = (data.get("error") or {}).get("message") or p.stderr.strip()[-300:] or "meshy error"
-        raise RuntimeError(err)
+        raise RuntimeError((data.get("error") or {}).get("message") or p.stderr.strip()[-300:] or "meshy-cli error")
     return data["result"]
 
 
-def _find(obj, key):
-    """Ищет поле по имени на любой глубине."""
+def find(obj, key):
     if isinstance(obj, dict):
         if key in obj:
             return obj[key]
-        for v in obj.values():
-            r = _find(v, key)
-            if r is not None:
-                return r
-    elif isinstance(obj, list):
+        obj = list(obj.values())
+    if isinstance(obj, list):
         for v in obj:
-            r = _find(v, key)
+            r = find(v, key)
             if r is not None:
                 return r
     return None
 
 
-def start_generation(photo: Path, texture_prompt: str) -> str:
-    args = ["image-to-3d", "create", "--image-url", str(photo),
-            "--model-type", "standard", "--should-texture", "true",
-            "--enable-pbr", "true", "--texture-resolution", "2k",
-            "--pose-mode", "a-pose", "--target-formats", "glb", "--async"]
-    if texture_prompt:
-        args += ["--texture-prompt", texture_prompt[:600]]
-    res = meshy(*args)
-    task = _find(res, "task_id") or _find(res, "id")
+# ---------- задачи ----------
+def start_task(photo_data_uri: str, photo_path: Path, prompt: str) -> str:
+    if API_KEY:
+        body = {"image_url": photo_data_uri, "should_texture": True, "enable_pbr": True,
+                "pose_mode": "a-pose", "target_formats": ["glb"]}
+        if prompt:
+            body["texture_prompt"] = prompt[:600]
+        res = api_call("POST", API, body)
+        task = res.get("result") or res.get("id")
+    else:
+        args = ["image-to-3d", "create", "--image-url", str(photo_path), "--should-texture", "true",
+                "--enable-pbr", "true", "--pose-mode", "a-pose", "--target-formats", "glb", "--async"]
+        if prompt:
+            args += ["--texture-prompt", prompt[:600]]
+        res = cli(*args)
+        task = find(res, "task_id") or find(res, "id")
     if not task:
-        raise RuntimeError("Meshy не вернул id задачи")
+        raise RuntimeError("Meshy не вернул номер задачи")
     return str(task)
+
+
+def get_task(task: str) -> dict:
+    """Статус задачи в одном виде для обоих способов."""
+    if API_KEY:
+        t = api_call("GET", f"{API}/{task}")
+        return {"status": t.get("status", ""), "progress": t.get("progress", 0),
+                "glb": (t.get("model_urls") or {}).get("glb"), "thumb": t.get("thumbnail_url"),
+                "error": (t.get("task_error") or {}).get("message")}
+    t = cli("image-to-3d", "get", task)
+    return {"status": str(find(t, "status") or ""), "progress": find(t, "progress") or 0,
+            "glb": None, "thumb": None, "error": find(t, "message")}
+
+
+def fetch_result(task: str, info: dict, job_id: str, job: dict):
+    glb, png = MODELS / f"{job_id}.glb", MODELS / f"{job_id}.png"
+    if API_KEY:
+        download(info["glb"], glb)
+        if info.get("thumb"):
+            try:
+                download(info["thumb"], png)
+                job["preview"] = f"models/{png.name}"
+            except Exception:
+                pass
+    else:
+        cli("download", "--resource", "image-to-3d", "--task-id", task, "--asset", "model.glb",
+            "--output", str(glb), "--overwrite", timeout=600)
+    job["model"] = f"models/{glb.name}"
 
 
 def poll_job(job_id: str):
     job = JOBS[job_id]
-    while job["status"] not in ("SUCCEEDED", "FAILED", "CANCELED", "ERROR"):
-        time.sleep(8)
+    fails = 0
+    while job["status"] not in DONE:
+        time.sleep(6)
         try:
-            res = meshy("image-to-3d", "get", job["task"])
-            status = str(_find(res, "status") or "").upper()
-            job["progress"] = int(_find(res, "progress") or job.get("progress", 0))
-            if status:
-                job["status"] = status
-        except Exception as e:  # сеть моргнула — пробуем ещё
+            info = get_task(job["task"])
+            fails = 0
+        except Exception as e:
+            fails += 1
             job["note"] = str(e)[:200]
+            if fails > 20:
+                job["status"], job["error"] = "ERROR", "Нет связи с Meshy"
             continue
-        if job["status"] == "SUCCEEDED":
-            out = MODELS / f"{job_id}.glb"
-            prev = MODELS / f"{job_id}.png"
+        job["progress"] = int(info["progress"] or 0)
+        status = str(info["status"]).upper()
+        if status == "SUCCEEDED":
             try:
-                meshy("download", "--resource", "image-to-3d", "--task-id", job["task"],
-                      "--asset", "model.glb", "--output", str(out), "--overwrite", timeout=600)
-                job["model"] = f"models/{out.name}"
-                try:
-                    meshy("download", "--resource", "image-to-3d", "--task-id", job["task"],
-                          "--asset", "thumbnail.primary", "--output", str(prev), "--overwrite")
-                    job["preview"] = f"models/{prev.name}"
-                except Exception:
-                    pass
-                job["credits"] = _find(res, "consumed_credits")
+                fetch_result(job["task"], info, job_id, job)
+                job["status"] = "SUCCEEDED"
             except Exception as e:
-                job["status"] = "ERROR"
-                job["error"] = f"Модель готова, но не скачалась: {e}"
-        elif job["status"] in ("FAILED", "CANCELED"):
-            job["error"] = str(_find(res, "message") or "Meshy не смог построить модель")
-        _save_jobs()
+                job["status"], job["error"] = "ERROR", f"Модель готова, но не скачалась: {e}"
+        elif status in ("FAILED", "CANCELED"):
+            job["status"], job["error"] = status, info.get("error") or "Meshy не смог построить модель"
+        elif status:
+            job["status"] = status
+        save_state()
 
 
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *a, **kw):
         super().__init__(*a, directory=str(ROOT), **kw)
 
+    def log_message(self, fmt, *args):  # без фото и лишнего в логах
+        if not self.path.startswith("/api/model/"):
+            super().log_message(fmt, *args)
+
     def end_headers(self):
         self.send_header("Cache-Control", "no-cache")
+        self.send_header("X-Content-Type-Options", "nosniff")
         super().end_headers()
 
     def _json(self, code, data):
@@ -153,18 +221,25 @@ class Handler(SimpleHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_GET(self):
-        if self.path == "/api/status":
-            return self._json(200, {"generation": True, "left": MAX_GENERATIONS - _generations})
-        m = re.fullmatch(r"/api/model/([a-f0-9]{32})", self.path)
+        path = self.path.split("?")[0]
+        if path == "/api/status":
+            return self._json(200, {"generation": True, "left": left_today(), "code": bool(ACCESS_CODE)})
+        m = re.fullmatch(r"/api/model/([a-f0-9]{32})", path)
         if m:
             job = JOBS.get(m.group(1))
-            return self._json(200 if job else 404, job or {"error": "нет такой задачи"})
-        if self.path.startswith(("/uploads/", "/server.py", "/.git")):
+            if not job:
+                return self._json(404, {"error": "нет такой задачи"})
+            return self._json(200, {k: job.get(k) for k in ("status", "progress", "model", "preview", "error")})
+        if path.startswith(("/uploads", "/server.py", "/.git", "/models/state.json", "/render.yaml")) or "/." in path:
             return self._json(403, {"error": "forbidden"})
         return super().do_GET()
 
+    def do_HEAD(self):
+        if self.path.split("?")[0].startswith(("/uploads", "/server.py", "/.git", "/models/state.json")):
+            return self._json(403, {"error": "forbidden"})
+        return super().do_HEAD()
+
     def do_POST(self):
-        global _generations
         if self.path != "/api/model":
             return self._json(404, {"error": "not found"})
         length = int(self.headers.get("Content-Length") or 0)
@@ -172,7 +247,8 @@ class Handler(SimpleHTTPRequestHandler):
             return self._json(413, {"error": "Фото слишком большое (до 12 МБ)"})
         try:
             data = json.loads(self.rfile.read(length))
-            m = re.match(r"data:image/(jpeg|png);base64,(.+)", data.get("photo", ""), re.S)
+            uri = data.get("photo", "")
+            m = re.match(r"data:image/(jpeg|png);base64,(.+)", uri, re.S)
             if not m:
                 return self._json(400, {"error": "Нужно фото в формате JPG или PNG"})
             raw = base64.b64decode(m.group(2))
@@ -180,28 +256,35 @@ class Handler(SimpleHTTPRequestHandler):
                 return self._json(413, {"error": "Фото слишком большое (до 12 МБ)"})
         except Exception:
             return self._json(400, {"error": "Неверный запрос"})
+        if ACCESS_CODE and str(data.get("code", "")).strip() != ACCESS_CODE:
+            return self._json(403, {"error": "Неверный код доступа"})
         with _lock:
-            if _generations >= MAX_GENERATIONS:
-                return self._json(429, {"error": "Лимит генераций на этот запуск исчерпан"})
-            _generations += 1
+            if left_today() <= 0:
+                return self._json(429, {"error": "На сегодня лимит моделей исчерпан, попробуйте завтра"})
+            STATE["used"] += 1
         job_id = uuid.uuid4().hex
         photo = UPLOADS / f"{job_id}.{'jpg' if m.group(1) == 'jpeg' else 'png'}"
         photo.write_bytes(raw)
         try:
-            task = start_generation(photo, str(data.get("outfit", "")))
+            task = start_task(uri, photo, str(data.get("outfit", "")))
         except Exception as e:
             with _lock:
-                _generations -= 1
+                STATE["used"] -= 1
             return self._json(502, {"error": f"Meshy: {e}"})
+        finally:
+            if API_KEY:
+                photo.unlink(missing_ok=True)  # фото уже у Meshy, у себя не храним
         JOBS[job_id] = {"task": task, "status": "PENDING", "progress": 0, "created": time.time()}
-        _save_jobs()
+        save_state()
         threading.Thread(target=poll_job, args=(job_id,), daemon=True).start()
         return self._json(202, {"job": job_id})
 
 
 if __name__ == "__main__":
-    for jid, j in JOBS.items():  # досматриваем задачи, начатые до перезапуска
-        if j.get("status") not in ("SUCCEEDED", "FAILED", "CANCELED", "ERROR"):
+    for jid, j in list(JOBS.items()):  # досматриваем задачи, начатые до перезапуска
+        if j.get("status") not in DONE:
             threading.Thread(target=poll_job, args=(jid,), daemon=True).start()
-    print(f"Сайт: http://localhost:{PORT}  (генераций доступно: {MAX_GENERATIONS})")
+    mode = "API-ключ Meshy" if API_KEY else "meshy-cli (локальный вход)"
+    print(f"Сайт: http://localhost:{PORT} · генерация: {mode} · лимит в сутки: {DAILY_LIMIT}"
+          + (" · нужен код доступа" if ACCESS_CODE else ""), flush=True)
     ThreadingHTTPServer(("0.0.0.0", PORT), Handler).serve_forever()

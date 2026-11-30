@@ -262,6 +262,7 @@ function draw3D() {
 
 function outfitPrompt() {
   const o = state.outfits[state.active];
+  if (!o) return ""; // образы ещё не подобраны — одежда как на фото
   const who = prefs().gender === "f" ? "woman" : "man";
   const en = (it) => it ? `${it.name} (colour ${it.color})` : "";
   return `Realistic ${who} wearing: ${Object.values(o.items).filter(Boolean).map(en).join("; ")}. Keep the face, skin tone and hair from the photo. Natural fabric texture.`;
@@ -269,14 +270,15 @@ function outfitPrompt() {
 
 async function makeRealModel() {
   const box = $("#realStatus");
+  if (!state.photo) { box.textContent = "Сначала загрузите фото выше."; return; }
   if (!state.backend) {
-    box.innerHTML = `Генерация по фото работает, когда сайт запущен с сервером (<code>python3 server.py</code>). Здесь показан пример модели.`;
+    box.textContent = "Эта копия сайта — витрина: здесь нет сервера, который строит модели. Постройте модель на основном сайте.";
     return;
   }
   $("#makeReal").disabled = true;
   box.textContent = "Отправляю фото…";
   try {
-    const r = await fetch("api/model", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ photo: state.photo, outfit: outfitPrompt() }) });
+    const r = await fetch("api/model", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ photo: state.photo, outfit: outfitPrompt(), code: $("#accessCode").value }) });
     const d = await r.json();
     if (!r.ok) throw new Error(d.error || r.status);
     state.job = { id: d.job };
@@ -388,7 +390,13 @@ async function main() {
   setupCheckout();
   renderCart();
 
-  try { const r = await fetch("api/status"); state.backend = r.ok && (await r.json()).generation; } catch { state.backend = false; }
+  try {
+    const r = await fetch("api/status");
+    const st = r.ok ? await r.json() : {};
+    state.backend = !!st.generation;
+    $("#codeBox").hidden = !st.code;
+    if (state.backend) $("#realStatus").textContent = `Сегодня можно построить моделей: ${st.left}.`;
+  } catch { state.backend = false; }
 
   // пример реалистичной модели, если есть (models/demo.glb)
   const demo = await fetch("models/demo.glb", { method: "HEAD" }).then((r) => r.ok).catch(() => false);

@@ -1,0 +1,20 @@
+# Render Blueprint: сайт «Персональный имидж» (папка stylist-site).
+# Render → New → Blueprint → выберите этот репозиторий и ветку.
+services:
+  - type: web
+    name: stylist-site
+    runtime: python
+    plan: free
+    rootDir: stylist-site
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 server.py
+    healthCheckPath: /api/status
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: MESHY_API_KEY   # ключ Meshy (msy_...), вводится в панели Render
+        sync: false
+      - key: ACCESS_CODE     # код для кнопки «Построить 3D»; пусто — без кода
+        sync: false
+      - key: DAILY_LIMIT     # моделей в сутки
+        value: "5"
