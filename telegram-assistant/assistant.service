@@ -1,0 +1,17 @@
+# systemd-сервис для запуска без Docker.
+# Скопируйте в /etc/systemd/system/assistant.service, поправьте пути и пользователя, затем:
+#   sudo systemctl daemon-reload && sudo systemctl enable --now assistant
+[Unit]
+Description=Telegram assistant (Claude)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=assistant
+WorkingDirectory=/opt/telegram-assistant
+ExecStart=/opt/telegram-assistant/venv/bin/python main.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
