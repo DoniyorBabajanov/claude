@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Персональный имидж</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three/build/three.module.js",
+  "three/addons/": "./vendor/three/addons/"
+} }
+</script>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#">Имидж<span>.</span></a>
+  <div class="top-right">
+    <select id="currency" aria-label="Валюта">
+      <option value="UZS">сум</option><option value="RUB">₽</option><option value="KZT">₸</option>
+      <option value="USD">$</option><option value="EUR">€</option>
+    </select>
+    <button id="cartBtn" class="cart-btn">Корзина <b id="cartCount">0</b></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Ваш стиль — по&nbsp;одному фото</h1>
+      <p>Загрузите фото. Мы определим цветотип, подберём три образа, покажем их в&nbsp;3D и&nbsp;найдём, где купить.</p>
+
+      <label id="drop" class="drop">
+        <input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden>
+        <img id="preview" alt="Ваше фото" hidden>
+        <span id="dropHint"><b>Выберите фото</b><br><small>лучше в полный рост, при дневном свете</small></span>
+      </label>
+      <p class="muted small">Фото обрабатывается в браузере. На сервер оно уходит, только если вы нажмёте «Построить 3D по фото».</p>
+    </div>
+
+    <div class="hero-side" id="prefs">
+      <div id="analysisBox" class="card" hidden>
+        <h3>Анализ внешности</h3>
+        <div id="analysis"></div>
+      </div>
+      <div class="card">
+        <h3>О вас</h3>
+        <div class="grid2">
+          <label>Пол<select id="gender"><option value="m">Мужской</option><option value="f">Женский</option></select></label>
+          <label>Рост, см<input id="height" type="number" min="140" max="210" value="175"></label>
+          <label>Телосложение<select id="build"><option value="slim">Худощавое</option><option value="normal" selected>Среднее</option><option value="athletic">Спортивное</option><option value="full">Полное</option></select></label>
+          <label>Стиль<select id="style"><option value="classic">Деловой</option><option value="casual">Повседневный</option><option value="evening">Вечерний</option><option value="sport">Спортивный</option></select></label>
+          <label>Погода<select id="weather"><option value="hot">Жарко</option><option value="mild">Тепло</option><option value="cool" selected>Прохладно</option><option value="cold">Холодно</option></select></label>
+          <label>Бюджет<select id="budget"><option value="low">Экономный</option><option value="mid" selected>Средний</option><option value="high">Без ограничений</option></select></label>
+        </div>
+        <button id="go" class="primary" disabled>Подобрать образы</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="stage">
+    <div class="viewer-wrap">
+      <div id="viewer" class="viewer"></div>
+      <div class="viewer-bar">
+        <button data-view="front">Спереди</button><button data-view="three">¾</button>
+        <button data-view="side">Сбоку</button><button data-view="back">Сзади</button>
+        <button id="spin" class="on" title="Вращение">⟳</button>
+      </div>
+    </div>
+    <div class="real card">
+      <h3>Реалистичная 3D-модель</h3>
+      <p class="muted">Нейросеть Meshy строит по вашему фото 3D-модель с вашим лицом, причёской и фигурой. Одежда на модели — выбранный образ.</p>
+      <label id="codeBox" class="code" hidden>Код доступа<input id="accessCode" autocomplete="off"></label>
+      <button id="makeReal" class="primary">Построить 3D по фото</button>
+      <div id="realStatus" class="status"></div>
+    </div>
+  </section>
+
+  <section id="result" hidden>
+    <h2>Ваши образы</h2>
+    <div id="outfits" class="looks"></div>
+    <p id="why" class="why"></p>
+    <div class="items-head"><h3>Где купить</h3><button id="buyLook" class="ghost">Весь образ в корзину</button></div>
+    <div id="items" class="items"></div>
+  </section>
+
+  <section id="cart" class="card cart">
+    <h2>Корзина</h2>
+    <ul id="cartList" class="cart-list"></ul>
+    <fieldset class="del"><legend>Получение</legend>
+      <label><input type="radio" name="del" value="courier" checked> Курьером</label>
+      <label><input type="radio" name="del" value="pickup"> Самовывоз из магазина</label>
+    </fieldset>
+    <dl class="sum"><dt>Товары</dt><dd id="sumGoods">0</dd><dt>Доставка</dt><dd id="sumDel">—</dd><dt><b>Итого</b></dt><dd><b id="sumAll">0</b></dd></dl>
+    <button id="checkout" class="primary" disabled>Оформить заказ</button>
+  </section>
+</main>
+
+<footer class="muted small">Магазины, цены и курсы валют — демонстрационные. Оплата в тестовом режиме.</footer>
+
+<dialog id="payDlg">
+  <form id="payForm" method="dialog">
+    <h3>Оплата <span class="muted">(тестовый режим)</span></h3>
+    <p>К оплате: <b id="payTotal"></b></p>
+    <label>Имя<input name="name" required autocomplete="name"></label>
+    <label>Телефон<input name="phone" type="tel" required autocomplete="tel" placeholder="+998 __ ___ __ __"></label>
+    <label>Адрес доставки<input name="addr" autocomplete="street-address"></label>
+    <label>Карта (тест: 8600 0000 0000 0000)<input name="card" inputmode="numeric" required maxlength="19" placeholder="8600 0000 0000 0000"></label>
+    <div class="row"><button type="button" class="ghost" data-close>Отмена</button><button class="primary">Оплатить</button></div>
+  </form>
+</dialog>
+<dialog id="doneDlg"><h3>Спасибо!</h3><p id="doneText"></p><button class="primary" data-close>Хорошо</button></dialog>
+<div id="toast" class="toast" role="status"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

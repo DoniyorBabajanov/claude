@@ -1,0 +1,5 @@
+uploads/
+models/*
+!models/demo.glb
+!models/demo.png
+__pycache__/
