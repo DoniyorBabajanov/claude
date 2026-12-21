@@ -1,0 +1,101 @@
+% =====================================================================
+\section{Magnit tormozlanish (sinxrotron) nurlanishi}
+\asl{§74. Магнитотормозное излучение}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Bir jinsli $\vH$ da aylanma harakat: $I=\dfrac{2e^4H^2v^2}{3m^2c^5(1-v^2/c^2)}$.
+  \item Garmonikalar $n\omega_H$, $\omega_H=\frac{ecH}{\mathcal E}$; ultrarelyativistik holda spektr $\omega\sim\omega_H\gamma^3$ da maksimumga ega.
+  \item Spektr: $\dd I=\frac{\sqrt3}{2\pi}\frac{e^3H}{mc^2}F\bigl(\frac{\omega}{\omega_c}\bigr)\dd\omega$, $F(x)=x\int_x^\infty K_{5/3}(\xi)\dd\xi$, $\omega_c=\frac32\frac{eH}{mc}\bigl(\frac{\mathcal E}{mc^2}\bigr)^2$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{To'liq intensivlik}
+
+$\vv\perp\vH$, $\vE=0$. \eqref{eq:73-maydon} da $(\vv\times\vH)^2=v^2H^2$:
+\begin{equation}
+  I=\frac{2e^4H^2v^2}{3m^2c^5(1-v^2/c^2)}=\frac{2e^4H^2}{3m^2c^3}\,\frac{\mathcal E^2-m^2c^4}{m^2c^4} .
+  \label{eq:74-I}
+\end{equation}
+(Ikkinchi ko'rinishda $\frac{v^2/c^2}{1-v^2/c^2}=\gamma^2\beta^2=\frac{\mathcal E^2-m^2c^4}{m^2c^4}$.) Aylanish chastotasi §21 dan $\omega_H=\frac{ecH}{\mathcal E}$.
+
+\begin{masala}
+Ultrarelyativistik bo'lishi shart bo'lmagan zarra magnit maydonda nurlanish tufayli energiya yo'qotadi. $\mathcal E(t)$ ni toping.
+\end{masala}
+\begin{yechim}
+$\dv{\mathcal E}{t}=-I=-\frac{2e^4H^2}{3m^4c^7}(\mathcal E^2-m^2c^4)$. O'zgaruvchilarni ajratamiz:
+\[
+  \int\frac{\dd\mathcal E}{\mathcal E^2-m^2c^4}=\frac{1}{2mc^2}\ln\frac{\mathcal E-mc^2}{\mathcal E+mc^2}=-\frac{2e^4H^2}{3m^4c^7}t+\const .
+\]
+$\frac{\mathcal E-mc^2}{\mathcal E+mc^2}=\e^{-2x}$ dan $\mathcal E=mc^2\coth x$:
+\[
+  \frac{\mathcal E}{mc^2}=\coth\Bigl(\frac{2e^4H^2}{3m^3c^5}\,t+\const\Bigr).
+\]
+Katta $t$ da $\mathcal E\to mc^2$ eksponensial ravishda. Elektron uchun $H=10^4$\,E da xarakterli vaqt $\frac{3m^3c^5}{2e^4H^2}\approx5$\,s.
+Ultrarelyativistik bosqichda ($\coth x\approx1/x$) esa $\mathcal E\approx\frac{3m^4c^7}{2e^4H^2t}$ --- energiya boshlang'ich qiymatdan qat'i nazar $1/t$ kabi kamayadi.
+\end{yechim}
+
+\subsection{Garmonikalar}
+
+Zarra davriy harakat qiladi, shuning uchun nurlanish $n\omega_H$ chastotalarda. Aylana harakat uchun \eqref{eq:66-zaryad} integralini aniq hisoblash mumkin
+(Shott formulasi; $\theta$ --- $\vb n$ va $\vH$ orasidagi burchak):
+\begin{equation}
+  \frac{\dd I_n}{\dd\Omega}=\frac{e^2\omega_H^2n^2}{2\pi c}\Bigl[\cot^2\theta\,J_n^2(n\beta\sin\theta)+\beta^2J_n'^2(n\beta\sin\theta)\Bigr].
+  \label{eq:74-shott}
+\end{equation}
+\textbf{Tekshirish:} $\beta\ll1$ da $J_1(z)\approx z/2$, faqat $n=1$: $\frac{\dd I_1}{\dd\Omega}=\frac{e^2\omega_H^2\beta^2}{8\pi c}(1+\cos^2\theta)$ --- aylanuvchi dipol (§67 masala) \ensuremath{\checkmark}.
+$\beta\ll1$ da $J_n(n\beta)\sim(n\beta/2)^n$, ya'ni yuqori garmonikalar $\beta^{2n}$ kabi kichik.
+
+\subsection{Ultrarelyativistik hol: nega $\omega\sim\omega_H\gamma^3$?}
+
+\begin{ochib}[xarakterli chastotani fizik baholash]
+\textbf{1.} Nurlanish $\vv$ atrofidagi $\sim1/\gamma$ konusga yig'ilgan (§73). Konus kuzatuvchi ustidan zarra trayektoriyaning $\Delta\varphi\sim2/\gamma$ burchakli yoyini
+o'tayotganda o'tadi: zarra vaqtida $\Delta t'\sim\frac{2}{\gamma\omega_H}$.
+
+\textbf{2.} Kuzatuvchi vaqtida bu oraliq qisqaradi: $\Delta t=(1-\beta)\Delta t'\approx\frac{1}{2\gamma^2}\Delta t'\sim\frac{1}{\gamma^3\omega_H}$ (zarra o'zi chiqargan
+nurlanish orqasidan deyarli $c$ tezlikda quvadi).
+
+\textbf{3.} Davomiyligi $\Delta t$ bo'lgan impulsning spektri $\omega\sim1/\Delta t\sim\gamma^3\omega_H$ gacha yetadi.
+\end{ochib}
+
+Aniq hisob (\eqref{eq:66-zaryad} da fazani vaqt bo'yicha kub tartibgacha yoyish va Eyri integrallari, §77) natijasi --- barcha burchaklar bo'yicha yig'ilgan,
+garmonikalar zich bo'lgani uchun uzluksiz spektr:
+\begin{equation}
+  \dd I=\frac{\sqrt3}{2\pi}\,\frac{e^3H}{mc^2}\,F\Bigl(\frac{\omega}{\omega_c}\Bigr)\dd\omega,\qquad
+  F(x)=x\int_x^\infty K_{5/3}(\xi)\,\dd\xi,\qquad \omega_c=\frac32\,\frac{eH}{mc}\Bigl(\frac{\mathcal E}{mc^2}\Bigr)^2 ,
+  \label{eq:74-spektr}
+\end{equation}
+$K_\nu$ --- Makdonald funksiyasi. ($\frac{eH}{mc}\gamma^2=\omega_H\gamma^3$ ekanini ko'rish oson.) Asimptotikalar:
+\[
+  F(x)\approx2{,}15\,x^{1/3}\quad(x\ll1),\qquad F(x)\approx\sqrt{\frac{\pi x}{2}}\,\e^{-x}\quad(x\gg1).
+\]
+\textbf{Tekshirish:} $\int_0^\infty F(x)\dd x=\frac{8\pi}{9\sqrt3}$, va $\int\dd I=\frac{\sqrt3}{2\pi}\frac{e^3H}{mc^2}\omega_c\frac{8\pi}{9\sqrt3}=\frac{2e^4H^2}{3m^2c^3}\gamma^2$ --- \eqref{eq:74-I}
+($\beta\to1$) \ensuremath{\checkmark}.
+
+\begin{center}
+\begin{tikzpicture}
+  \begin{axis}[width=10cm,height=5cm,axis lines=left,xlabel={$x=\omega/\omega_c$},ylabel={$F(x)$},xmin=0,xmax=5,ymin=0,ymax=1,
+     xtick={0,1,2,3,4,5},ytick={0,0.5,1}]
+    \addplot[bobrang,very thick,smooth] coordinates {
+      (0,0) (0.001,0.2131) (0.01,0.445) (0.03,0.6136) (0.05,0.7016) (0.1,0.8182) (0.15,0.8747) (0.2,0.9034) (0.25,0.9158) (0.29,0.918)
+      (0.35,0.9124) (0.4,0.9019) (0.5,0.8708) (0.7,0.7879) (1,0.6514) (1.3,0.525) (1.6,0.4167) (2,0.3016) (2.5,0.1981) (3,0.1286)
+      (3.5,0.0827) (4,0.0528) (5,0.0212)};
+  \end{axis}
+\end{tikzpicture}
+\captionof{figure}{Sinxrotron nurlanishning universal spektral funksiyasi $F(x)$; maksimum $x\approx0{,}29$ da.}
+\label{fig:74-F}
+\end{center}
+
+\begin{manosi}
+Sinxrotron nurlanish --- astrofizikada (Qisqichbaqasimon tumanlik, radiogalaktikalar, pulsarlar) va tezlatgichlarda (sinxrotron nurlanish manbalari ---
+yuqori intensiv rentgen manbalari) asosiy nurlanish mexanizmlaridan biri. Elektron tezlatgichlarning energiyasini aynan shu yo'qotishlar ($\propto\gamma^4$
+bir aylanishga) cheklaydi.
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $I=\frac{2e^4H^2}{3m^4c^7}(\mathcal E^2-m^2c^4)$; garmonikalar --- Shott formulasi.
+  \item Ultrarelyativistik: uzluksiz spektr $F(\omega/\omega_c)$, $\omega_c=\frac32\omega_H\gamma^3$.
+\end{itemize}
+\end{xulosa}

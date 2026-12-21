@@ -1,0 +1,77 @@
+% =====================================================================
+\section{Kichik chastotali tormozlanish nurlanishi}
+\asl{§69. Тормозное излучение малых частот}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item To'qnashuv davomiyligi $\tau$ dan sekin ($\omega\tau\ll1$) chastotalarda spektr faqat tezliklarning boshlang'ich va oxirgi qiymatlariga bog'liq.
+  \item Norelyativistik: $\dd\mathcal E_\omega=\frac{2}{3\pi c^3}\bigl(\sum e\Delta\vv\bigr)^2\dd\omega$.
+  \item Relyativistik: $\dd\mathcal E_{\vb n\omega}=\frac{e^2}{4\pi^2c}\Bigl[\frac{\vv_2\times\vb n}{c-\vb n\cdot\vv_2}-\frac{\vv_1\times\vb n}{c-\vb n\cdot\vv_1}\Bigr]^2\dd\Omega\,\dd\omega$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Norelyativistik hol}
+
+To'qnashuv $\tau$ vaqt davom etadi; undan oldin va keyin zarralar tekis harakatlanadi ($\ddot{\vb d}=0$).
+
+\begin{ochib}[nega spektr past chastotalarda doimiy?]
+$\ddot{\vb d}_\omega=\int\ddot{\vb d}\,\e^{\iu\omega t}\dd t$. $\ddot{\vb d}$ faqat $\tau$ oraliqda noldan farqli; $\omega\tau\ll1$ da shu oraliqda $\e^{\iu\omega t}\approx1$:
+\[
+  \ddot{\vb d}_\omega\approx\int\ddot{\vb d}\,\dd t=\dot{\vb d}(+\infty)-\dot{\vb d}(-\infty)=\sum e\,\Delta\vv .
+\]
+\eqref{eq:67-spektr} da $\omega^4|\vb d_\omega|^2=|\ddot{\vb d}_\omega|^2$:
+\end{ochib}
+\begin{equation}
+  \dd\mathcal E_\omega=\frac{2}{3\pi c^3}\Bigl(\sum e\,\Delta\vv\Bigr)^2\dd\omega .
+  \label{eq:69-norel}
+\end{equation}
+Spektral zichlik $\omega\to0$ da \emph{chekli} va doimiy.
+
+\begin{manosi}
+\textbf{Infraqizil «falokat».} $\dd\mathcal E_\omega/\dd\omega\to\const$ bo'lsa, kvant tilida nurlangan fotonlar soni $\frac{\dd\mathcal E_\omega}{\hbar\omega}\propto\frac{\dd\omega}{\omega}$ ---
+logarifmik uzoqlashadi: har qanday to'qnashuvda cheksiz ko'p yumshoq foton chiqadi (lekin chekli energiya). Bu kvant elektrodinamikada muhim hodisa.
+\end{manosi}
+
+\subsection{Relyativistik hol}
+
+\begin{ochib}[\eqref{eq:66-zaryad} dan]
+To'qnashuv $t=0$ atrofida bo'lsin; $t<0$ da tezlik $\vv_1$, $t>0$ da $\vv_2$ ($\omega\tau\ll1$ da to'qnashuvning ichki tuzilishi ahamiyatsiz).
+$\vr_0(t)=\vv_{1,2}t$; integral:
+\[
+  \int_{-\infty}^0\vb k\times\vv_1\,\e^{\iu\omega(1-\vb n\cdot\vv_1/c)t}\dd t+\int_0^\infty\vb k\times\vv_2\,\e^{\iu\omega(1-\vb n\cdot\vv_2/c)t}\dd t .
+\]
+Yaqinlashuvchi qilish uchun $\e^{\mp\epsilon t}$ ko'paytuvchi bilan: $\int_0^\infty\e^{\iu\beta t}\dd t=\frac{\iu}{\beta}$, $\int_{-\infty}^0\e^{\iu\beta t}\dd t=-\frac{\iu}{\beta}$.
+$\vb k=\omega\vb n/c$ bilan natija $\frac{\iu}{c}\Bigl[\frac{\vb n\times\vv_2}{1-\vb n\cdot\vv_2/c}-\frac{\vb n\times\vv_1}{1-\vb n\cdot\vv_1/c}\Bigr]$, chastotaga bog'liq emas.
+\end{ochib}
+\begin{equation}
+  \dd\mathcal E_{\vb n\omega}=\frac{e^2}{4\pi^2c}\Bigl[\frac{\vv_2\times\vb n}{c-\vb n\cdot\vv_2}-\frac{\vv_1\times\vb n}{c-\vb n\cdot\vv_1}\Bigr]^2\dd\Omega\,\dd\omega .
+  \label{eq:69-rel}
+\end{equation}
+$v\ll c$ da maxrajlar $c$ ga teng, va burchak bo'yicha integrallab \eqref{eq:69-norel} hosil bo'ladi.
+
+\begin{masala}
+Zaryadli zarra birdaniga $\vv$ tezlik bilan paydo bo'ladi (masalan, $\beta$-yemirilishda elektron). Kichik chastotalardagi nurlanish spektrini toping.
+\end{masala}
+\begin{yechim}
+\eqref{eq:69-rel} da $\vv_1=0$, $\vv_2=\vv$; $\theta$ --- $\vb n$ va $\vv$ orasidagi burchak:
+\[
+  \dd\mathcal E_{\vb n\omega}=\frac{e^2}{4\pi^2c}\,\frac{v^2\sin^2\theta}{(c-v\cos\theta)^2}\,\dd\Omega\,\dd\omega .
+\]
+Burchak bo'yicha integral ($x=\cos\theta$, $\beta=v/c$, $u=1-\beta x$ almashtirish bilan):
+\[
+  \int_{-1}^1\frac{\beta^2(1-x^2)}{(1-\beta x)^2}\dd x=\frac1\beta\Bigl[\frac{1-\beta^2}{u}+2\ln u-u\Bigr]_{1-\beta}^{1+\beta}=\frac2\beta\ln\frac{1+\beta}{1-\beta}-4 .
+\]
+Natija:
+\[
+  \dd\mathcal E_\omega=\frac{e^2}{\pi c}\Bigl[\frac cv\ln\frac{c+v}{c-v}-2\Bigr]\dd\omega .
+\]
+Tekshirish: $v\ll c$ da qavs $\approx\frac{2v^2}{3c^2}$ va $\dd\mathcal E_\omega=\frac{2e^2v^2}{3\pi c^3}\dd\omega$ --- \eqref{eq:69-norel} \ensuremath{\checkmark}.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\omega\tau\ll1$: $\dd\mathcal E_\omega=\frac{2}{3\pi c^3}(\sum e\Delta\vv)^2\dd\omega$ --- chastotaga bog'liq emas.
+  \item Relyativistik umumlashma \eqref{eq:69-rel}; yumshoq fotonlar soni logarifmik uzoqlashadi.
+\end{itemize}
+\end{xulosa}

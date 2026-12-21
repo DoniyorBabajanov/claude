@@ -1,0 +1,92 @@
+% =====================================================================
+\section{Kvadrupol va magnit dipol nurlanish}
+\asl{§71. Квадрупольное и магнитно-дипольное излучения}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $a/\lambda$ bo'yicha keyingi tartib: $\vH=\frac{1}{c^2R_0}\Bigl\{\ddot{\vb d}\times\vb n+\frac{1}{6c}\dddot{\vb D}\times\vb n+(\ddot{\vb m}\times\vb n)\times\vb n\Bigr\}$, $D_\alpha=D_{\alpha\beta}n_\beta$.
+  \item $I=\frac{2}{3c^3}\ddot{\vb d}^2+\frac{1}{180c^5}\dddot D_{\alpha\beta}^2+\frac{2}{3c^3}\ddot{\vb m}^2$.
+  \item Bir xil $e/m$ li zarralar uchun faqat kvadrupol nurlanish qoladi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Keyingi yaqinlashish}
+
+\eqref{eq:66-A} dagi integral ostidagi funksiyani $\frac{\vr\cdot\vb n}{c}$ bo'yicha yoyamiz:
+\[
+  \vA=\frac{1}{cR_0}\sum e\vv+\frac{1}{c^2R_0}\pdv{}{t}\sum e\vv(\vr\cdot\vb n)+\dots
+\]
+(nuqtaviy zaryadlar uchun $\int\vb j\dd V\to\sum e\vv$).
+
+\begin{ochib}[$\sum e\vv(\vr\cdot\vb n)$ ni simmetrik va antisimmetrik qismlarga ajratish]
+Ayniyat:
+\[
+  \vv(\vr\cdot\vb n)=\frac12\dv{}{t}\bigl[\vr(\vr\cdot\vb n)\bigr]+\frac12\bigl[\vv(\vr\cdot\vb n)-\vr(\vv\cdot\vb n)\bigr]
+  =\frac12\dv{}{t}\bigl[\vr(\vr\cdot\vb n)\bigr]+\frac12(\vr\times\vv)\times\vb n .
+\]
+(Tekshirish: birinchi qavs $\frac12[\vv(\vr\cdot\vb n)+\vr(\vv\cdot\vb n)]$; ikkalasini qo'shsak $\vv(\vr\cdot\vb n)$.) Magnit moment $\vb m=\frac{1}{2c}\sum e\,\vr\times\vv$ (§44) bilan:
+\[
+  \sum e\vv(\vr\cdot\vb n)=\frac12\dv{}{t}\sum e\vr(\vr\cdot\vb n)+c\,\vb m\times\vb n .
+\]
+Endi kvadrupol tenzor $D_{\alpha\beta}=\sum e(3x_\alpha x_\beta-r^2\delta_{\alpha\beta})$ (§41) ni kiritamiz:
+$\sum e\,x_\alpha x_\beta n_\beta=\frac13D_{\alpha\beta}n_\beta+\frac13n_\alpha\sum er^2$. Oxirgi had $\vb n$ ga parallel --- u $\vH=\frac1c\dot\vA\times\vb n$ ga hissa qo'shmaydi.
+\end{ochib}
+
+Natija ($\vb D$ --- komponentalari $D_\alpha=D_{\alpha\beta}n_\beta$ bo'lgan vektor):
+\begin{equation}
+  \vA=\frac{\dot{\vb d}}{cR_0}+\frac{\ddot{\vb D}}{6c^2R_0}+\frac{\dot{\vb m}\times\vb n}{cR_0},\qquad
+  \vH=\frac{1}{c^2R_0}\Bigl\{\ddot{\vb d}\times\vb n+\frac{1}{6c}\dddot{\vb D}\times\vb n+(\ddot{\vb m}\times\vb n)\times\vb n\Bigr\}.
+  \label{eq:71-H}
+\end{equation}
+
+\begin{manosi}
+Magnit dipol hadining $\vb m\leftrightarrow\vb d$ almashtirishdagi o'xshashligi: elektr dipol uchun $\vH\propto\ddot{\vb d}\times\vb n$, $\vE\propto(\ddot{\vb d}\times\vb n)\times\vb n$;
+magnit dipol uchun aksincha, $\vE\propto\vb n\times\ddot{\vb m}$, $\vH\propto(\ddot{\vb m}\times\vb n)\times\vb n$ --- elektr-magnit ikkiligi. Magnit dipol va kvadrupol hadlari
+elektr dipolga nisbatan $v/c\sim a/\lambda$ marta kichik.
+\end{manosi}
+
+\subsection{Intensivlik}
+
+\eqref{eq:66-dI} da $H^2$ ni hisoblab, yo'nalishlar bo'yicha integrallaymiz. Turli multipollar orasidagi interferensiya hadlari integrallashda yo'qoladi.
+
+\begin{ochib}[kvadrupol hadi]
+$\dd I_Q=\frac{1}{144\pi c^5}(\dddot{\vb D}\times\vb n)^2\dd\Omega$, $(\dddot{\vb D}\times\vb n)^2=\dddot D_{\alpha\beta}\dddot D_{\alpha\gamma}n_\beta n_\gamma-(\dddot D_{\alpha\beta}n_\alpha n_\beta)^2$.
+Yo'nalishlar bo'yicha o'rtachalar: $\overline{n_\beta n_\gamma}=\frac13\delta_{\beta\gamma}$,
+$\overline{n_\alpha n_\beta n_\gamma n_\delta}=\frac{1}{15}(\delta_{\alpha\beta}\delta_{\gamma\delta}+\delta_{\alpha\gamma}\delta_{\beta\delta}+\delta_{\alpha\delta}\delta_{\beta\gamma})$. $D$ izsiz va
+simmetrik bo'lgani uchun
+\[
+  \int(\dddot{\vb D}\times\vb n)^2\dd\Omega=4\pi\Bigl(\frac13-\frac{2}{15}\Bigr)\dddot D_{\alpha\beta}^2=\frac{4\pi}{5}\dddot D_{\alpha\beta}^2,\qquad
+  I_Q=\frac{1}{144\pi c^5}\cdot\frac{4\pi}{5}\dddot D_{\alpha\beta}^2 .
+\]
+\end{ochib}
+\begin{equation}
+  \boxed{\ I=\frac{2}{3c^3}\ddot{\vb d}^{\,2}+\frac{1}{180c^5}\dddot D_{\alpha\beta}^{\,2}+\frac{2}{3c^3}\ddot{\vb m}^{\,2}\ }
+  \label{eq:71-I}
+\end{equation}
+
+\begin{diqqat}[bir xil $e/m$]
+Agar barcha zarralarda $e/m$ bir xil bo'lsa: $\ddot{\vb d}=0$ (§67), $\vb m=\frac{e}{2mc}\sum m\,\vr\times\vv=\frac{e}{2mc}\vb M$ va impuls momenti saqlanadi, $\ddot{\vb m}=0$.
+Faqat kvadrupol nurlanish qoladi --- u $(v/c)^2$ marta kuchsizroq.
+\end{diqqat}
+
+\begin{masala}
+Ikkita bir xil zaryad $e$ bir-biridan $2r$ masofada, umumiy markaz atrofida $\omega$ burchak tezlik bilan aylanadi. Nurlanish intensivligini toping.
+\end{masala}
+\begin{yechim}
+$\vb d=0$, $\vb m\propto\vb M=\const$ --- faqat kvadrupol. Zaryadlar $\pm r(\cos\omega t,\sin\omega t,0)$ da:
+$D_{xx}=2e(3r^2\cos^2\omega t-r^2)=3er^2\cos2\omega t+\const$, $D_{yy}=-3er^2\cos2\omega t+\const$, $D_{xy}=3er^2\sin2\omega t$, $D_{zz}=\const$.
+Uchinchi hosilalar amplitudasi $3er^2(2\omega)^3=24er^2\omega^3$:
+\[
+  \dddot D_{\alpha\beta}^2=\dddot D_{xx}^2+\dddot D_{yy}^2+2\dddot D_{xy}^2=2(24er^2\omega^3)^2,\qquad
+  I=\frac{1152\,e^2r^4\omega^6}{180c^5}=\frac{32}{5}\,\frac{e^2r^4\omega^6}{c^5} .
+\]
+Nurlanish $2\omega$ chastotada (sistema yarim aylanishda o'z-o'ziga o'tadi). Xuddi shu tuzilishdagi formula qo'sh yulduzlarning gravitatsion nurlanishini beradi (§110).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $I=I_d+I_Q+I_m$ \eqref{eq:71-I}; $I_Q,I_m\sim(v/c)^2I_d$.
+  \item Bir xil $e/m$: faqat kvadrupol.
+\end{itemize}
+\end{xulosa}

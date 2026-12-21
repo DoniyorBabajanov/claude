@@ -1,0 +1,60 @@
+% =====================================================================
+\section{Katta chastotali to'lqinlarning sochilishi}
+\asl{§80. Рассеяние волн с большими частотами}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $\omega\gg\omega_0$: elektronlar deyarli erkin, har biri Tomson bo'yicha sochadi, lekin sistema o'lchami $\lambda$ bilan solishtirsa bo'ladi --- interferensiya.
+  \item $\dd\sigma=r_e^2\sin^2\theta\,\Bigl\langle\Bigl|\sum_a\e^{-\iu\vb q\cdot\vr_a}\Bigr|^2\Bigr\rangle\dd\Omega$, $\vb q=\vb k'-\vb k$, $|\vb q|=2k\sin\frac\vartheta2$.
+  \item Kichik burchaklarda kogerent ($\propto Z^2$), katta burchaklarda nokogerent ($\propto Z$). Kristallda --- Bregg sharti.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Interferensiya ko'paytuvchisi}
+
+Endi teskari chegara: $\omega\gg\omega_0$. Bitta tebranish davrida elektronlar deyarli siljimaydi va ularni bog'lovchi kuchlar to'lqin kuchidan kichik --- har bir
+elektron erkin zaryad kabi (§78) sochadi. Lekin sistema o'lchami $a$ endi $\lambda$ dan kichik bo'lishi shart emas.
+
+\begin{ochib}[sochilgan maydonlarni qo'shish]
+$a$-elektronga tushgan to'lqin fazasi $\vb k\cdot\vr_a$. Uning sochgan to'lqini kuzatish nuqtasiga $\vb n$ yo'nalishda qo'shimcha $-\vb k'\cdot\vr_a$ faza bilan yetadi
+($\vb k'=k\vb n$; \eqref{eq:66-R} bilan solishtiring). Demak to'liq sochilgan maydon
+\[
+  \vH'=\frac{e^2}{mc^2R_0}(\vE_0\times\vb n)\,\e^{\iu(kR_0-\omega t)}\sum_a\e^{-\iu(\vb k'-\vb k)\cdot\vr_a} .
+\]
+Kvadratga ko'tarib, ichki harakat bo'yicha o'rtachalab va $\bar S$ ga bo'lib:
+\end{ochib}
+\begin{equation}
+  \dd\sigma=r_e^2\sin^2\theta\;\Bigl\langle\Bigl|\sum_a\e^{-\iu\vb q\cdot\vr_a}\Bigr|^2\Bigr\rangle\dd\Omega,\qquad \vb q=\vb k'-\vb k,\quad q=2k\sin\frac\vartheta2 .
+  \label{eq:80-sigma}
+\end{equation}
+($\vartheta$ --- sochilish burchagi; $q$ ifodasi $|\vb k'|=|\vb k|$ dan: sochilgan chastota o'zgarmaydi.)
+
+\subsection{Chegaraviy hollar}
+
+\begin{ochib}[$\langle|\sum\e^{-\iu\vb q\vr_a}|^2\rangle$ ni ochish]
+$\Bigl|\sum_a\e^{-\iu\vb q\vr_a}\Bigr|^2=\sum_a1+\sum_{a\neq b}\e^{-\iu\vb q(\vr_a-\vr_b)}=Z+\sum_{a\neq b}\e^{-\iu\vb q(\vr_a-\vr_b)}$.
+\begin{itemize}
+  \item $qa\ll1$ (kichik burchaklar yoki $\lambda\gg a$): barcha eksponentalar $\approx1$, yig'indi $Z^2$ --- \emph{kogerent} sochilish, $Z$ elektron bitta zaryad $Ze$
+        (massa $Zm$) kabi: $\dd\sigma=Z^2r_e^2\sin^2\theta\,\dd\Omega$.
+  \item $qa\gg1$: $a\neq b$ hadlar tez tebranadi va o'rtachada yo'qoladi; yig'indi $Z$ --- \emph{nokogerent} sochilish, elektronlar mustaqil.
+\end{itemize}
+Oraliq sohada elektron zichligi $n(\vr)$ ning Furye obrazi --- \textbf{forma-faktor} $F(\vb q)=\int n(\vr)\e^{-\iu\vb q\vr}\dd V$ kogerent qismni beradi:
+$|F(\vb q)|^2$.
+\end{ochib}
+
+\begin{manosi}
+\textbf{Rentgen difraksiyasi.} Kristallda atomlar davriy panjarada joylashgan. $\sum_n\e^{-\iu\vb q\cdot\vb R_n}$ yig'indi $\vb q$ teskari panjara vektoriga teng bo'lgandagina
+katta (Laue sharti). Tekisliklar oralig'i $d$ bo'lgan oila uchun $q=\frac{2\pi n}{d}$, ya'ni $2k\sin\frac\vartheta2=\frac{2\pi n}{d}$:
+\[
+  2d\sin\frac{\vartheta}{2}=n\lambda\qquad\text{(Bregg sharti).}
+\]
+Shu orqali kristall tuzilishi aniqlanadi; forma-faktor esa atom ichidagi elektron taqsimotini ko'rsatadi.
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\dd\sigma=r_e^2\sin^2\theta\langle|\sum\e^{-\iu\vb q\vr_a}|^2\rangle\dd\Omega$; $qa\ll1$: $Z^2$, $qa\gg1$: $Z$.
+  \item Kristallda $2d\sin(\vartheta/2)=n\lambda$.
+\end{itemize}
+\end{xulosa}

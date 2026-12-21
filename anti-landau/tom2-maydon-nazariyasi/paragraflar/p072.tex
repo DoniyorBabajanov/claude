@@ -1,0 +1,68 @@
+% =====================================================================
+\section{Nurlanish maydoni yaqin masofalarda}
+\asl{§72. Поле излучения на близких расстояниях}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Dipol maydoni ixtiyoriy $R\gg a$ masofada (to'lqin zonasi shart emas):
+        $\vH=\frac{\ddot{\vb d}\times\vb n}{c^2R}+\frac{\dot{\vb d}\times\vb n}{cR^2}$, $\vE=\frac{(\ddot{\vb d}\times\vb n)\times\vb n}{c^2R}+\frac{3\vb n(\vb n\cdot\dot{\vb d})-\dot{\vb d}}{cR^2}+\frac{3\vb n(\vb n\cdot\vb d)-\vb d}{R^3}$.
+  \item Uch zona: yaqin ($R\ll\lambda$, kvazistatik), oraliq, to'lqin ($R\gg\lambda$).
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Potensiallar}
+
+§67 da faqat to'lqin zonasini qaradik. Endi $a\ll R$ va $a\ll\lambda$, lekin $R$ va $\lambda$ orasidagi munosabat ixtiyoriy. Kechikuvchi potensialda
+sistema ichidagi kechikish farqlarini tashlaymiz, lekin $R$ ni aniq saqlaymiz:
+\begin{equation}
+  \vA=\frac{\dot{\vb d}(t-R/c)}{cR} .
+  \label{eq:72-A}
+\end{equation}
+
+\begin{ochib}[$\varphi$ ni Lorents shartidan topish]
+$\frac1c\pdv\varphi t+\divg\vA=0$. $\vA=\frac1c\pdv{}{t}\frac{\vb d(t-R/c)}{R}$ bo'lgani uchun $\varphi=-\divg\frac{\vb d(t-R/c)}{R}$ shartni qanoatlantiradi.
+(Statik holda bu $\frac{\vb d\cdot\vb n}{R^2}$ --- dipol potensiali, §40 \ensuremath{\checkmark}.)
+\end{ochib}
+
+\subsection{Maydonlar}
+
+\begin{ochib}[$\vH=\rot\vA$]
+$\rot\bigl(f(R)\,\vb F(t-R/c)\bigr)=\nabla f\times\vb F+f\,\nabla\times\vb F$. Bu yerda $\nabla\frac1R=-\frac{\vb n}{R^2}$ va
+$\nabla\times\dot{\vb d}(t-R/c)=\nabla\bigl(t-\frac Rc\bigr)\times\ddot{\vb d}=-\frac{\vb n}{c}\times\ddot{\vb d}$. Demak
+$\vH=\frac1c\Bigl[-\frac{\vb n}{R^2}\times\dot{\vb d}+\frac{1}{R}\frac{\ddot{\vb d}\times\vb n}{c}\Bigr]$.
+$\vE$ uchun $\vE=-\frac1c\dot\vA-\grad\varphi$ ni xuddi shunday hisoblaymiz (uzunroq, lekin bir xil qoida bilan).
+\end{ochib}
+\begin{equation}
+\begin{aligned}
+  \vH&=\frac{1}{c^2R}\,\ddot{\vb d}\times\vb n+\frac{1}{cR^2}\,\dot{\vb d}\times\vb n,\\
+  \vE&=\frac{1}{c^2R}\,(\ddot{\vb d}\times\vb n)\times\vb n+\frac{3\vb n(\vb n\cdot\dot{\vb d})-\dot{\vb d}}{cR^2}+\frac{3\vb n(\vb n\cdot\vb d)-\vb d}{R^3},
+\end{aligned}
+  \label{eq:72-EH}
+\end{equation}
+barcha kattaliklar $t-R/c$ paytda.
+
+\subsection{Monoxromatik dipol va zonalar}
+
+$\vb d=\vb d_0\e^{-\iu\omega t}$ bo'lsin, $k=\omega/c$. $\dot{\vb d}=-\iu\omega\vb d$, $\ddot{\vb d}=-\omega^2\vb d$:
+\begin{equation}
+  \vH=k^2\,(\vb n\times\vb d_0)\Bigl(1+\frac{\iu}{kR}\Bigr)\frac{\e^{\iu(kR-\omega t)}}{R} .
+  \label{eq:72-mono}
+\end{equation}
+$\vE$ da $1$, $\frac{1}{kR}$, $\frac{1}{(kR)^2}$ tartibli hadlar bor. Zonalar:
+\begin{itemize}
+  \item \textbf{yaqin zona} $R\ll\lambda$ ($kR\ll1$): $\vE\approx\frac{3\vb n(\vb n\cdot\vb d)-\vb d}{R^3}$ --- bir lahzali statik dipol maydoni; $\vH\sim kR\cdot E$ --- kichik;
+  \item \textbf{to'lqin zonasi} $R\gg\lambda$: faqat $1/R$ hadlar, \eqref{eq:67-HE};
+  \item \textbf{oraliq zona} $R\sim\lambda$: barcha hadlar bir tartibda.
+\end{itemize}
+
+\begin{manosi}
+Energiyaning cheksizlikka ketadigan oqimini faqat $1/R$ hadlar beradi ($\oint S\,R^2\dd\Omega$ da ular $R$ ga bog'liq bo'lmagan hissa beradi). Yaqin zonadagi
+kuchli maydon energiyasi sistema bilan «bog'langan» --- har davrda manba va maydon orasida oldinga-orqaga almashinadi (antennaning reaktiv maydoni).
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Dipolning to'liq maydoni \eqref{eq:72-EH}: $1/R$ (nurlanish), $1/R^2$ (induksiya), $1/R^3$ (statik) hadlar.
+\end{itemize}
+\end{xulosa}

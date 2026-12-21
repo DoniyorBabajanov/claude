@@ -1,0 +1,83 @@
+% =====================================================================
+\section{Kulon o'zaro ta'sirida nurlanish}
+\asl{§70. Излучение в случае кулонова взаимодействия}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Ikki zaryad, $U=-\alpha/r$ (tortishish) yoki $+\alpha/r$ (itarish), dipol yaqinlashish.
+  \item Elliptik orbita: garmonikalar $I_n\propto n^2\bigl[J_n'^2(ne)+\frac{1-e^2}{e^2}J_n^2(ne)\bigr]$ (Bessel funksiyalari; $e$ --- ekssentrisitet).
+  \item Itarishda effektiv nurlanish $\varkappa=\frac{8\pi}{9}\frac{\alpha\mu v}{c^3}\bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\bigr)^2$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Elliptik orbita: garmonikalar}
+
+I tom §15 dan Kepler masalasining parametrik yechimi ($a$ --- katta yarim o'q, $e$ --- ekssentrisitet, $\xi$ --- yordamchi parametr):
+\[
+  x=a(\cos\xi-e),\qquad y=a\sqrt{1-e^2}\,\sin\xi,\qquad \omega_0t=\xi-e\sin\xi,\qquad \omega_0=\sqrt{\frac{\alpha}{\mu a^3}} .
+\]
+Dipol moment $\vb d=\mu\bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\bigr)\vr$, shuning uchun \eqref{eq:67-garmonika} uchun $\vr$ ning Furye komponentalari kerak.
+
+\begin{ochib}[$x_n$ va $y_n$ ni Bessel funksiyalari orqali topish]
+$x_n=\frac1T\int_0^Tx\,\e^{\iu n\omega_0t}\dd t$. Bo'laklab integrallaymiz (chegaraviy had davriylik tufayli nol):
+\[
+  x_n=-\frac{1}{\iu n\omega_0T}\int_0^T\dot x\,\e^{\iu n\omega_0t}\dd t=-\frac{1}{2\pi\iu n}\int_0^{2\pi}\dv x\xi\,\e^{\iu n(\xi-e\sin\xi)}\dd\xi
+  =\frac{a}{2\pi\iu n}\int_0^{2\pi}\sin\xi\,\e^{\iu n(\xi-e\sin\xi)}\dd\xi .
+\]
+Butun tartibli Bessel funksiyasining integral ko'rinishi (Bessel ta'rifi): $J_n(z)=\frac1{2\pi}\int_0^{2\pi}\e^{\iu(n\xi-z\sin\xi)}\dd\xi$. $z$ bo'yicha differensiallasak,
+$J_n'(z)=\frac{1}{2\pi}\int(-\iu\sin\xi)\e^{\iu(n\xi-z\sin\xi)}\dd\xi$. Demak integral $2\pi\iu J_n'(ne)$ va $x_n=\frac anJ_n'(ne)$.
+
+$y_n$ uchun xuddi shunday $\cos\xi$ li integral chiqadi. Hiyla: $\int_0^{2\pi}(1-e\cos\xi)\e^{\iu n(\xi-e\sin\xi)}\dd\xi=\int_0^{2\pi}\e^{\iu n\tau}\dd\tau=0$ ($\tau=\xi-e\sin\xi$),
+shuning uchun $\int\cos\xi\,\e^{\iu n(\xi-e\sin\xi)}\dd\xi=\frac{2\pi}{e}J_n(ne)$.
+\end{ochib}
+\[
+  x_n=\frac{a}{n}J_n'(ne),\qquad y_n=\frac{\iu a\sqrt{1-e^2}}{ne}\,J_n(ne) .
+\]
+\eqref{eq:67-garmonika} ga qo'yamiz:
+\begin{equation}
+  I_n=\frac{4\omega_0^4\mu^2a^2n^2}{3c^3}\Bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\Bigr)^2\Bigl[J_n'^2(ne)+\frac{1-e^2}{e^2}J_n^2(ne)\Bigr] .
+  \label{eq:70-In}
+\end{equation}
+\textbf{Tekshirish:} aylana orbita ($e\to0$): $J_1(z)\approx z/2$, faqat $n=1$ qoladi, qavs $\frac14+\frac14=\frac12$, $I_1=\frac{2\omega_0^4\mu^2a^2}{3c^3}(\dots)^2$ ---
+aylanuvchi dipol (§67 masala) \ensuremath{\checkmark}. Ekssentrisitet ortishi bilan yuqori garmonikalar kuchayadi (zarra perigeliyda tez «burilib» o'tadi).
+
+\begin{masala}
+Elliptik orbita bo'ylab harakatda o'rtacha (davr bo'yicha) nurlanish intensivligini toping.
+\end{masala}
+\begin{yechim}
+$\ddot{\vb d}^2=\bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\bigr)^2\frac{\alpha^2}{r^4}$. O'rtacha $\overline{r^{-4}}=\frac1T\int\frac{\dd t}{r^4}$; $\dd t=\frac{\mu r^2}{M}\dd\varphi$ (impuls momenti
+$M=\mu r^2\dot\varphi$) va $\frac1r=\frac{1+e\cos\varphi}{p}$, $p=\frac{M^2}{\mu\alpha}$:
+\[
+  \overline{r^{-4}}=\frac{\mu}{MT}\int_0^{2\pi}\frac{(1+e\cos\varphi)^2}{p^2}\dd\varphi=\frac{2\pi\mu}{MTp^2}\Bigl(1+\frac{e^2}{2}\Bigr).
+\]
+$T=2\pi\sqrt{\mu a^3/\alpha}$, $a=\frac{\alpha}{2|\mathcal E|}$, $e^2=1-\frac{2|\mathcal E|M^2}{\mu\alpha^2}$ ni qo'yib soddalashtirsak:
+\[
+  \bar I=\frac{2^{3/2}(-\mathcal E)^{3/2}\mu^{3/2}\alpha}{3c^3M^5}\Bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\Bigr)^2\bigl(3\mu\alpha^2+2\mathcal EM^2\bigr)\qquad(\mathcal E<0).
+\]
+\end{yechim}
+
+\subsection{Itarishda effektiv nurlanish}
+
+\begin{ochib}[\eqref{eq:68-kappa-markaziy} integrali]
+$U=\alpha/r$, $U'^2=\alpha^2/r^4$, $1-\frac{2U}{\mu v^2}=1-\frac{r_0}{r}$, $r_0=\frac{2\alpha}{\mu v^2}$. $s=r_0/r$ almashtirish:
+\[
+  \int_{r_0}^\infty\frac{\alpha^2}{r^2}\sqrt{1-\frac{r_0}{r}}\,\dd r=\frac{\alpha^2}{r_0}\int_0^1\sqrt{1-s}\,\dd s=\frac{2\alpha^2}{3r_0}=\frac{\alpha\mu v^2}{3} .
+\]
+\end{ochib}
+\begin{equation}
+  \varkappa=\frac{8\pi}{9}\,\frac{\alpha\mu v}{c^3}\Bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\Bigr)^2 .
+  \label{eq:70-kappa}
+\end{equation}
+
+\begin{diqqat}[tortishish holi]
+$U=-\alpha/r$ da \eqref{eq:68-kappa-markaziy} integrali $r\to0$ da uzoqlashadi (markaziy to'qnashuvda zarralar ixtiyoriy yaqinlashadi va tezlik cheksiz o'sadi) ---
+dipol va norelyativistik yaqinlashishlar buziladi. Bu holni to'g'ri tahlil qilish kvant nazariyasini talab qiladi.
+\end{diqqat}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Elliptik orbita: $I_n$ \eqref{eq:70-In} --- Bessel funksiyalari orqali.
+  \item Itarishda $\varkappa=\frac{8\pi\alpha\mu v}{9c^3}\bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\bigr)^2$.
+\end{itemize}
+\end{xulosa}

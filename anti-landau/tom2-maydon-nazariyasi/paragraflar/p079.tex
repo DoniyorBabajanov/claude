@@ -1,0 +1,58 @@
+% =====================================================================
+\section{Kichik chastotali to'lqinlarning sochilishi}
+\asl{§79. Рассеяние волн с малыми частотами}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Tushuvchi to'lqin chastotasi sistemaning xususiy chastotalaridan ancha kichik: sistema maydonga «statik» javob beradi, $\vb d'=\alpha\vE$.
+  \item $\dd\sigma=\Bigl(\dfrac{\omega}{c}\Bigr)^4\alpha^2\sin^2\theta\,\dd\Omega$, $\sigma=\frac{8\pi}{3}\bigl(\frac\omega c\bigr)^4\alpha^2$ --- \textbf{Reley qonuni} ($\propto\omega^4$).
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Induksiyalangan dipol}
+
+Neytral sistema (atom, molekula) xususiy chastotalari $\omega_0$ bo'lsin, va $\omega\ll\omega_0$. Bunda maydon sistema uchun sekin o'zgaradi va har lahzada
+sistema statik maydondagidek qutblanadi: $d'_\alpha=\alpha_{\alpha\beta}E_\beta$ ($\alpha_{\alpha\beta}$ --- qutblanuvchanlik tenzori, o'lchami hajm).
+
+\begin{ochib}[kesim]
+$\ddot{\vb d}'=-\omega^2\alpha\vE$ (izotrop sistema). \eqref{eq:67-dI}: $\dd I=\frac{\omega^4\alpha^2E^2}{4\pi c^3}\sin^2\theta\,\dd\Omega$. $\bar S=\frac{c}{4\pi}\overline{E^2}$ ga bo'lib:
+\end{ochib}
+\begin{equation}
+  \dd\sigma=\Bigl(\frac{\omega}{c}\Bigr)^4\alpha^2\sin^2\theta\,\dd\Omega,\qquad \sigma=\frac{8\pi}{3}\Bigl(\frac\omega c\Bigr)^4\alpha^2 .
+  \label{eq:79-reley}
+\end{equation}
+Bu --- §78 dagi ossillyator kesimining $\omega\ll\omega_0$ chegarasi bilan mos (ossillyator qutblanuvchanligi $\alpha=\frac{e^2}{m\omega_0^2}$).
+
+\begin{manosi}
+\textbf{Nega osmon ko'k?} Havo molekulalari uchun ko'rinadigan yorug'lik $\omega\ll\omega_0$ (molekula rezonanslari ultrabinafsha sohada). Sochilish $\omega^4$ ga
+proporsional: binafsha--ko'k ($\lambda\approx450$\,nm) yorug'lik qizilga ($\lambda\approx700$\,nm) nisbatan $(700/450)^4\approx5{,}9$ marta kuchli sochiladi. Quyosh botishida
+nur uzun yo'l o'tadi va ko'k qismi sochilib ketadi --- Quyosh qizaradi.
+\end{manosi}
+
+\subsection{Zaryadlangan sistema}
+
+\begin{ochib}[agar sistemaning to'liq zaryadi $Q\neq0$ bo'lsa]
+Sistemaning massasi $\mathcal M$. Dipol moment koordinata boshiga nisbatan $\vb d=Q\vb R+\vb d'$ ($\vb R$ --- inersiya markazi). Butun sistema tezlanadi:
+$\mathcal M\ddot{\vb R}=Q\vE$, ya'ni $\ddot{\vb d}=\frac{Q^2}{\mathcal M}\vE+\ddot{\vb d}'$. Kichik chastotalarda ikkinchi had $\omega^2$ marta kichik, va sistema butunligicha
+Tomson bo'yicha sochadi: $\sigma=\frac{8\pi}{3}\bigl(\frac{Q^2}{\mathcal Mc^2}\bigr)^2$.
+\end{ochib}
+
+\begin{masala}
+Radiusi $a$, dielektrik singdiruvchanligi $\varepsilon$ bo'lgan kichik ($a\ll\lambda$) shar uchun sochilish kesimini toping.
+\end{masala}
+\begin{yechim}
+Bir jinsli maydondagi dielektrik shar elektrostatikasidan (VIII tomga qarang; bu yerda faqat natija) $\vb d=\frac{\varepsilon-1}{\varepsilon+2}a^3\vE$, ya'ni
+$\alpha=\frac{\varepsilon-1}{\varepsilon+2}a^3$:
+\[
+  \sigma=\frac{8\pi}{3}\Bigl(\frac\omega c\Bigr)^4a^6\Bigl(\frac{\varepsilon-1}{\varepsilon+2}\Bigr)^2 .
+\]
+O'tkazuvchi shar uchun ($\varepsilon\to\infty$) $\alpha=a^3$, lekin bunda magnit dipol hadi ham bir xil tartibda va uni alohida hisoblash kerak.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\omega\ll\omega_0$: $\sigma=\frac{8\pi}{3}(\omega/c)^4\alpha^2$ --- Reley, $\propto\lambda^{-4}$.
+  \item Zaryadlangan sistema butunligicha Tomson bo'yicha sochadi.
+\end{itemize}
+\end{xulosa}

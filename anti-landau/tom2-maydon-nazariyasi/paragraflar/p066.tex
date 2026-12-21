@@ -1,0 +1,93 @@
+% =====================================================================
+\section{Zaryadlar sistemasining uzoq masofalardagi maydoni}
+\asl{§66. Поле системы зарядов на далёких расстояниях}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item To'lqin zonasi: $R_0\gg a$ (sistema o'lchami) va $R_0\gg\lambda$. U yerda maydon lokal yassi to'lqin:
+        $\vH=\frac1c\dot\vA\times\vb n$, $\vE=\vH\times\vb n$.
+  \item $\vA=\dfrac{1}{cR_0}\displaystyle\int\vb j\Bigl(\vr,\,t-\frac{R_0}{c}+\frac{\vr\cdot\vb n}{c}\Bigr)\dd V$.
+  \item Intensivlik $\dd I=\frac{c}{4\pi}H^2R_0^2\dd\Omega$; spektral: $\dd\mathcal E_{\vb n\omega}=\frac{c}{2\pi}|\vH_\omega|^2R_0^2\dd\Omega\frac{\dd\omega}{2\pi}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{To'lqin zonasi}
+
+Koordinata boshini sistema ichida olamiz; kuzatish nuqtasigacha masofa $R_0$, yo'nalish $\vb n$. Sistema nuqtasi $\vr$ dan kuzatish nuqtasigacha:
+\begin{equation}
+  R=|\vb R_0-\vr|\approx R_0-\vr\cdot\vb n\qquad(R_0\gg a) .
+  \label{eq:66-R}
+\end{equation}
+
+\begin{ochib}[qaysi yerda $\vr\cdot\vb n$ ni tashlab bo'lmaydi?]
+Kechikuvchi potensial \eqref{eq:62-kechikuvchi} da $R$ ikki joyda: maxrajda va kechikkan vaqtda.
+\begin{itemize}
+  \item \textbf{Maxrajda} $\frac1R=\frac1{R_0}\bigl(1+\frac{\vr\cdot\vb n}{R_0}+\dots\bigr)$: tuzatma $a/R_0$ tartibida --- tashlaymiz.
+  \item \textbf{Vaqtda} $t-\frac Rc=t-\frac{R_0}c+\frac{\vr\cdot\vb n}{c}$: tuzatma $a/c$ vaqt; uni sistemaning xarakterli vaqti ($\sim1/\omega$) bilan solishtirish kerak,
+        $R_0$ bilan emas. $a/c$ ni tashlash mumkin faqat $a\ll\lambda$ bo'lganda (§67). Hozircha saqlaymiz.
+  \item $R^2$ hadi: $t-\frac Rc$ ga $\frac{a^2}{cR_0}$ hissa qo'shadi --- $R_0\gg a^2/\lambda$ da tashlanadi (Fraungofer sharti, §61 bilan solishtiring).
+\end{itemize}
+\end{ochib}
+
+\begin{equation}
+  \vA=\frac{1}{cR_0}\int\vb j\Bigl(\vr,\,t-\frac{R_0}{c}+\frac{\vr\cdot\vb n}{c}\Bigr)\dd V ,
+  \label{eq:66-A}
+\end{equation}
+va xuddi shunday $\varphi$. $\vA$ ning $R_0$ ga bog'liqligi asosan $t-R_0/c$ kombinatsiyasi orqali: $\frac{1}{R_0}$ ko'paytuvchi sekin o'zgaradi.
+Demak katta bo'lmagan sohada $\vA$ --- $\vb n$ bo'ylab tarqaluvchi \emph{yassi to'lqin}.
+
+\begin{ochib}[maydonlar: yassi to'lqin formulalari]
+Yassi to'lqinda (§47) barcha kattaliklar $t-\frac{\vb n\cdot\vr}{c}$ ning funksiyasi, shuning uchun $\nabla\to-\frac{\vb n}{c}\pdv{}{t}$:
+\[
+  \vH=\rot\vA=\nabla\times\vA\to-\frac1c\,\vb n\times\dot\vA=\frac1c\,\dot\vA\times\vb n .
+\]
+$\vE$ ni $\varphi$ siz topish qulay: yassi to'lqinda $\vE=\vH\times\vb n$ (§47). Natija:
+\end{ochib}
+\begin{equation}
+  \boxed{\ \vH=\frac1c\,\dot\vA\times\vb n,\qquad \vE=\frac1c\,(\dot\vA\times\vb n)\times\vb n\ }
+  \label{eq:66-HE}
+\end{equation}
+Maydon faqat $\vA$ ning $\vb n$ ga perpendikulyar komponentasi bilan aniqlanadi.
+
+\subsection{Nurlanish intensivligi}
+
+Energiya oqimi $\vb S=\frac{c}{4\pi}\vE\times\vH=\frac{c}{4\pi}H^2\vb n$. $\dd\Omega$ jism burchak ichida $R_0^2\dd\Omega$ yuzadan vaqt birligida o'tadigan energiya:
+\begin{equation}
+  \dd I=\frac{c}{4\pi}H^2R_0^2\,\dd\Omega .
+  \label{eq:66-dI}
+\end{equation}
+$H\propto1/R_0$ bo'lgani uchun $\dd I$ masofaga bog'liq emas: energiya haqiqatan cheksizlikka ketadi. Bu --- \emph{nurlanish}.
+
+\subsection{Spektral yoyilma}
+
+Maydonni Furye integraliga yoyamiz (§49). Monoxromatik komponent uchun \eqref{eq:64-omega} va \eqref{eq:66-R} dan:
+\begin{equation}
+  \vA_\omega=\frac{\e^{\iu kR_0}}{cR_0}\int\vb j_\omega\,\e^{-\iu\vb k\cdot\vr}\dd V,\qquad \vb k=k\vb n,\qquad
+  \vH_\omega=\iu\,\vb k\times\vA_\omega .
+  \label{eq:66-Aomega}
+\end{equation}
+
+\begin{ochib}[nurlangan energiyaning spektral taqsimoti]
+To'liq energiya $\dd\Omega$ ga: $\frac{c}{4\pi}R_0^2\dd\Omega\int_{-\infty}^{\infty}H^2\dd t$. Parseval tengligi (§49):
+$\int H^2\dd t=\int_{-\infty}^\infty|\vH_\omega|^2\frac{\dd\omega}{2\pi}=2\int_0^\infty|\vH_\omega|^2\frac{\dd\omega}{2\pi}$ (chunki $\vH_{-\omega}=\vH_\omega^*$).
+\end{ochib}
+\begin{equation}
+  \dd\mathcal E_{\vb n\omega}=\frac{c}{2\pi}|\vH_\omega|^2R_0^2\,\dd\Omega\,\frac{\dd\omega}{2\pi} .
+  \label{eq:66-spektr}
+\end{equation}
+
+\paragraph{Nuqtaviy zaryad.} $\vb j=e\vv\delta(\vr-\vr_0(t))$ bo'lsa, \eqref{eq:66-Aomega} dagi integral trayektoriya bo'yicha integralga aylanadi (§64):
+$\vA_\omega=\frac{e\,\e^{\iu kR_0}}{cR_0}\int\vv\,\e^{\iu(\omega t-\vb k\cdot\vr_0(t))}\dd t$. \eqref{eq:66-spektr} ga qo'yib:
+\begin{equation}
+  \dd\mathcal E_{\vb n\omega}=\frac{e^2}{4\pi^2c}\,\Bigl|\int\e^{\iu(\omega t-\vb k\cdot\vr_0(t))}\,\vb k\times\dd\vr_0\Bigr|^2\dd\Omega\,\dd\omega .
+  \label{eq:66-zaryad}
+\end{equation}
+Bu umumiy formula; keyingi paragraflarda undan turli xususiy hollar chiqariladi.
+
+\begin{xulosa}
+\begin{itemize}
+  \item To'lqin zonasida $\vH=\frac1c\dot\vA\times\vb n$, $\vE=\vH\times\vb n$, $\dd I=\frac{c}{4\pi}H^2R_0^2\dd\Omega$.
+  \item Kechikishdagi $\vr\cdot\vb n/c$ hadini faqat $a\ll\lambda$ da tashlash mumkin.
+\end{itemize}
+\end{xulosa}

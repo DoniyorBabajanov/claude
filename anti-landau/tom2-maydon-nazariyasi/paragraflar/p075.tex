@@ -1,0 +1,97 @@
+% =====================================================================
+\section{Nurlanish bilan tormozlanish}
+\asl{§75. Торможение излучением}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Kechikuvchi potensiallarni $1/c^3$ tartibgacha yoyish nurlanayotgan sistemaga ta'sir qiluvchi kuchni beradi: $\vb f=\frac{2e^2}{3c^3}\ddot\vv$ (Abraham--Lorents kuchi).
+  \item O'rtacha bajarilgan ish nurlangan energiyaga teng.
+  \item Qo'llanish sharti: $\lambda\gg r_e=\frac{e^2}{mc^2}$, vaqtlar $\gg r_e/c\sim10^{-23}$\,s.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Uchinchi tartibli hadlar}
+
+§65 da potensiallarni $1/c^2$ tartibgacha yoydik va Lagranj funksiyasini oldik. Endi keyingi had --- u energiya saqlanishini buzadi (energiya nurlanib ketadi).
+
+\begin{ochib}[kerakli hadlarni ajratish]
+\eqref{eq:62-kechikuvchi} ni yoyishda (§65 dagi kabi):
+\begin{itemize}
+  \item $\varphi$ da uchinchi tartibli had: $\varphi^{(3)}=-\frac{1}{6c^3}\frac{\partial^3}{\partial t^3}\int\rho R^2\dd V$;
+  \item $\vA$ da ikkinchi tartibli had (oldidagi $1/c$ bilan): $\vA^{(2)}=-\frac{1}{c^2}\pdv{}{t}\int\vb j\,\dd V=-\frac{1}{c^2}\ddot{\vb d}$ (chunki $\int\vb j\dd V=\dot{\vb d}$).
+\end{itemize}
+\textbf{Kalibrlash:} $f=-\frac{1}{6c^2}\frac{\partial^2}{\partial t^2}\int\rho R^2\dd V$ bilan $\varphi'=\varphi^{(3)}-\frac1c\dot f=0$. Vektor potensial:
+\[
+  \vA'=-\frac{\ddot{\vb d}}{c^2}+\nabla f=-\frac{\ddot{\vb d}}{c^2}-\frac{1}{6c^2}\frac{\partial^2}{\partial t^2}\int\rho\,\nabla R^2\,\dd V' .
+\]
+$\nabla R^2=2(\vr-\vr')$; $\int\rho\cdot2(\vr-\vr')\dd V'=2\vr\sum e-2\vb d$, birinchi had vaqtga bog'liq emas. Demak
+$\vA'=-\frac{\ddot{\vb d}}{c^2}+\frac{\ddot{\vb d}}{3c^2}=-\frac{2}{3c^2}\ddot{\vb d}$.
+\end{ochib}
+\begin{equation}
+  \vA'=-\frac{2}{3c^2}\,\ddot{\vb d},\qquad \varphi'=0,\qquad
+  \vE=-\frac1c\dot\vA'=\frac{2}{3c^3}\,\dddot{\vb d},\qquad \vH=\rot\vA'=0 .
+  \label{eq:75-E}
+\end{equation}
+Bu maydon fazoda bir jinsli (koordinataga bog'liq emas). U har bir zaryadga $e\vE$ kuch bilan ta'sir qiladi.
+
+\subsection{Tormozlovchi kuch}
+
+Tashqi maydondagi bitta zaryad uchun $\vb d=e\vr$:
+\begin{equation}
+  \boxed{\ \vb f=\frac{2e^2}{3c^3}\,\ddot\vv\ }
+  \label{eq:75-f}
+\end{equation}
+
+\begin{ochib}[energiya balansi]
+Kuch bajargan ish: $\vb f\cdot\vv=\frac{2e^2}{3c^3}\ddot\vv\cdot\vv=\frac{2e^2}{3c^3}\Bigl[\dv{}{t}(\vv\cdot\dot\vv)-\dot\vv^2\Bigr]$. Davriy (yoki chegaralangan)
+harakatda to'liq hosilaning o'rtachasi nol:
+\[
+  \overline{\vb f\cdot\vv}=-\frac{2e^2}{3c^3}\overline{\dot\vv^2}=-\bar I .
+\]
+Tormozlovchi kuch zaryaddan o'rtacha hisobda aynan nurlangan energiyani oladi \ensuremath{\checkmark}.
+\end{ochib}
+
+\subsection{Qo'llanish chegarasi}
+
+\begin{ochib}[qachon $\vb f$ kichik tuzatma?]
+Zaryad $\omega$ chastotada harakatlansin. $f\sim\frac{e^2}{c^3}\omega^2v$, tashqi kuch $F\sim m\omega v$. $f\ll F$ shart:
+\[
+  \frac{e^2\omega}{mc^3}\ll1\iff\lambda\sim\frac c\omega\gg\frac{e^2}{mc^2}=r_e .
+\]
+Tashqi maydon nuqtai nazaridan: $\vb f\approx\frac{2e^3}{3mc^3}\dot\vE$ (birinchi yaqinlashishda $m\dot\vv=e\vE$), va $f\ll eE$ talab qilinadi.
+\end{ochib}
+
+\begin{diqqat}[«o'z-o'zidan tezlanuvchi» yechimlar]
+$m\dot\vv=\vb F+\frac{2e^2}{3c^3}\ddot\vv$ tenglama uchinchi tartibli; $\vb F=0$ da $\dot\vv\propto\e^{t/\tau}$, $\tau=\frac{2e^2}{3mc^3}$ --- fizik bo'lmagan
+yechim. Sabab: \eqref{eq:75-f} faqat kichik tuzatma sifatida ma'noli. To'g'ri yo'l: o'ng tomonda $\ddot\vv$ ni birinchi yaqinlashishdagi ifoda bilan
+almashtirish, $\ddot\vv\approx\frac1m\dot{\vb F}$. Bundan tashqari, $r_e$ masofada klassik elektrodinamika ichki ziddiyatli bo'lib qoladi (xususiy energiya,
+§37); amalda kvant effektlari ancha oldin, $\hbar/mc=137\,r_e$ masofada boshlanadi.
+\end{diqqat}
+
+\begin{masala}
+Elastik kuch ta'siridagi zaryadli ossillyator (xususiy chastotasi $\omega_0$) nurlanishi tufayli so'nadi. Spektral chiziq kengligini toping.
+\end{masala}
+\begin{yechim}
+$m\ddot x+m\omega_0^2x=\frac{2e^2}{3c^3}\dddot x$. Birinchi yaqinlashishda $\dddot x\approx-\omega_0^2\dot x$:
+\[
+  \ddot x+\gamma\dot x+\omega_0^2x=0,\qquad \gamma=\frac{2e^2\omega_0^2}{3mc^3} .
+\]
+Yechim $x=x_0\e^{-\gamma t/2}\cos\omega_0t$ ($\gamma\ll\omega_0$); energiya $\propto\e^{-\gamma t}$. Furye komponentasi $\omega\approx\omega_0$ atrofida
+$x_\omega\approx\frac{x_0}{2}\,\frac{\iu}{\omega-\omega_0+\iu\gamma/2}$, demak nurlangan energiya spektri (Lorents shakli)
+\[
+  \dd\mathcal E_\omega=\mathcal E_0\,\frac{\gamma}{2\pi}\,\frac{\dd\omega}{(\omega-\omega_0)^2+\gamma^2/4} .
+\]
+Chiziqning yarim balandlikdagi kengligi $\Delta\omega=\gamma$; to'lqin uzunliklarida
+\[
+  \Delta\lambda=\frac{2\pi c}{\omega_0^2}\Delta\omega=\frac{4\pi}{3}\,\frac{e^2}{mc^2}=\frac{4\pi}{3}r_e\approx1{,}2\cdot10^{-12}\ \text{sm}
+\]
+--- chastotaga bog'liq bo'lmagan universal kattalik (tabiiy kenglik).
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\vb f=\frac{2e^2}{3c^3}\ddot\vv$; o'rtacha ishi $=-\bar I$.
+  \item Faqat kichik tuzatma sifatida; $\lambda\gg r_e$. Ossillyator chizig'i kengligi $\Delta\lambda=\frac{4\pi}3r_e$.
+\end{itemize}
+\end{xulosa}

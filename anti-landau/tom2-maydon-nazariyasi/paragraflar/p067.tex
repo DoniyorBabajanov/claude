@@ -1,0 +1,118 @@
+% =====================================================================
+\section{Dipol nurlanish}
+\asl{§67. Дипольное излучение}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Sekin zaryadlar ($v\ll c$, ya'ni $a\ll\lambda$): $\vH=\frac{1}{c^2R_0}\ddot{\vb d}\times\vb n$.
+  \item $\dd I=\frac{\ddot{\vb d}^2}{4\pi c^3}\sin^2\theta\,\dd\Omega$, to'liq $I=\frac{2\ddot{\vb d}^2}{3c^3}$; bitta zaryad uchun Larmor formulasi $I=\frac{2e^2w^2}{3c^3}$.
+  \item Spektr: $\dd\mathcal E_\omega=\frac{4\omega^4}{3c^3}|\vb d_\omega|^2\frac{\dd\omega}{2\pi}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Dipol yaqinlashish}
+
+\begin{ochib}[nega $v\ll c$ da $a\ll\lambda$?]
+Sistemada zaryadlar $a$ masofani $T\sim a/v$ vaqtda o'tadi; nurlanish chastotasi $\omega\sim1/T$, to'lqin uzunligi $\lambda\sim cT\sim a\,c/v$. Demak $v\ll c$ da
+$\lambda\gg a$: kechikishdagi $\vr\cdot\vb n/c\sim a/c$ vaqt sistema harakat vaqti $T$ dan ancha kichik va uni tashlash mumkin.
+\end{ochib}
+
+\eqref{eq:66-A} da $\vr\cdot\vb n/c$ ni tashlaymiz: $\vA=\frac{1}{cR_0}\int\vb j\,\dd V=\frac{1}{cR_0}\sum e\vv=\frac{\dot{\vb d}}{cR_0}$, bu yerda
+$\vb d=\sum e\vr$ --- dipol moment (barcha kattaliklar $t'=t-R_0/c$ paytda). \eqref{eq:66-HE} dan:
+\begin{equation}
+  \vH=\frac{1}{c^2R_0}\,\ddot{\vb d}\times\vb n,\qquad \vE=\frac{1}{c^2R_0}\,(\ddot{\vb d}\times\vb n)\times\vb n .
+  \label{eq:67-HE}
+\end{equation}
+
+\subsection{Intensivlik}
+
+\eqref{eq:66-dI} ga qo'yamiz; $\theta$ --- $\ddot{\vb d}$ va $\vb n$ orasidagi burchak, $(\ddot{\vb d}\times\vb n)^2=\ddot{\vb d}^2\sin^2\theta$:
+\begin{equation}
+  \dd I=\frac{\ddot{\vb d}^2}{4\pi c^3}\sin^2\theta\,\dd\Omega .
+  \label{eq:67-dI}
+\end{equation}
+
+\begin{ochib}[to'liq intensivlik]
+$\int\sin^2\theta\,\dd\Omega=2\pi\int_0^\pi\sin^3\theta\,\dd\theta=2\pi\cdot\frac43=\frac{8\pi}{3}$. Demak $I=\frac{\ddot{\vb d}^2}{4\pi c^3}\cdot\frac{8\pi}{3}$:
+\end{ochib}
+\begin{equation}
+  \boxed{\ I=\frac{2}{3c^3}\,\ddot{\vb d}^{\,2}\ }
+  \label{eq:67-I}
+\end{equation}
+Bitta zaryad, tezlanishi $\vb w$: $\ddot{\vb d}=e\vb w$,
+\begin{equation}
+  I=\frac{2e^2w^2}{3c^3}\qquad\text{(Larmor formulasi).}
+  \label{eq:67-larmor}
+\end{equation}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.3]
+  \draw[->,gray] (-2.2,0)--(2.4,0) node[right]{$\ddot{\vb d}$};
+  \draw[->,gray] (0,-1.3)--(0,1.4);
+  \draw[bobrang,very thick,smooth,domain=0:360,samples=181,variable=\t]
+     plot ({1.6*(sin(\t))^2*cos(\t)},{1.6*(sin(\t))^2*sin(\t)});
+  \draw[->,thick] (0,0)--(40:1.3) node[above right]{$\vb n$};
+  \draw (0.5,0) arc (0:40:0.5) node[midway,right]{\small$\theta$};
+  \node at (2.3,1.1) {\small $\dd I\propto\sin^2\theta$};
+\end{tikzpicture}
+\captionof{figure}{Dipol nurlanishning burchak taqsimoti (kesimi; uch o'lchovda --- $\ddot{\vb d}$ o'qi atrofida aylanish jismi, «tor»). $\ddot{\vb d}$ bo'ylab nurlanish yo'q.}
+\label{fig:67-dipol}
+\end{center}
+
+\begin{diqqat}[dipol nurlanish yo'q bo'ladigan hol]
+Agar barcha zarralarning $e/m$ nisbati bir xil bo'lsa, $\vb d=\sum e\vr=\frac em\sum m\vr=\frac{e}{m}\mathcal M\vb R_{\text{m}}$ (inersiya markazi). Yopiq sistemada
+inersiya markazi tekis harakatlanadi, $\ddot{\vb d}=0$. Masalan, ikki elektron to'qnashuvida dipol nurlanish yo'q --- keyingi tartib (§71) kerak.
+\end{diqqat}
+
+\subsection{Spektral taqsimot}
+
+\begin{ochib}[$\dd\mathcal E_\omega$ ni chiqarish]
+To'liq nurlangan energiya $\int I\dd t=\frac{2}{3c^3}\int\ddot{\vb d}^2\dd t=\frac{2}{3c^3}\int_{-\infty}^\infty|\ddot{\vb d}_\omega|^2\frac{\dd\omega}{2\pi}$ (Parseval).
+$\ddot{\vb d}_\omega=-\omega^2\vb d_\omega$, va manfiy chastotalarni musbatlarga qo'shib (ikkilantirib):
+\end{ochib}
+\begin{equation}
+  \dd\mathcal E_\omega=\frac{4\omega^4}{3c^3}\,|\vb d_\omega|^2\,\frac{\dd\omega}{2\pi} .
+  \label{eq:67-spektr}
+\end{equation}
+\textbf{Davriy harakat} (chastota $\omega_0$): $\vb d=\sum_{n=-\infty}^{\infty}\vb d_n\e^{-\iu n\omega_0t}$, $\vb d_{-n}=\vb d_n^*$. O'rtacha
+$\overline{\ddot{\vb d}^2}=\sum_n(n\omega_0)^4|\vb d_n|^2$, demak $I=\sum_{n\ge1}I_n$,
+\begin{equation}
+  I_n=\frac{4(n\omega_0)^4}{3c^3}\,|\vb d_n|^2 .
+  \label{eq:67-garmonika}
+\end{equation}
+Nurlanish faqat $n\omega_0$ chastotalarda --- garmonikalar.
+
+\begin{masala}
+Doimiy kattalikdagi $\vb d$ dipol tekislikda $\omega$ burchak tezlik bilan aylanadi. Nurlanishning burchak taqsimotini va to'liq intensivligini toping.
+\end{masala}
+\begin{yechim}
+$\vb d=d_0(\cos\omega t,\sin\omega t,0)$, $\ddot{\vb d}=-\omega^2\vb d$. $\vb n$ aylanish o'qi $z$ bilan $\theta$ burchak tashkil qilsin. Vaqt bo'yicha o'rtacha:
+$\overline{(\ddot{\vb d}\times\vb n)^2}=\ddot{\vb d}^2-\overline{(\ddot{\vb d}\cdot\vb n)^2}=\omega^4d_0^2\bigl(1-\tfrac12\sin^2\theta\bigr)=\tfrac12\omega^4d_0^2(1+\cos^2\theta)$. Demak
+\[
+  \overline{\dd I}=\frac{\omega^4d_0^2}{8\pi c^3}(1+\cos^2\theta)\,\dd\Omega,\qquad I=\frac{2\omega^4d_0^2}{3c^3}
+\]
+($\int(1+\cos^2\theta)\dd\Omega=4\pi+\frac{4\pi}{3}=\frac{16\pi}{3}$). O'q bo'ylab ($\theta=0$) nurlanish doiraviy qutblangan, tekislikda ($\theta=\pi/2$) --- chiziqli.
+\end{yechim}
+
+\begin{masala}
+Klassik vodorod atomi: elektron yadro atrofida radiusi $r_0=0{,}53\cdot10^{-8}$\,sm bo'lgan aylana bo'ylab harakatlanadi. Nurlanish tufayli u qancha vaqtda
+yadroga «quladi»?
+\end{masala}
+\begin{yechim}
+Har bir aylanishda energiya kam yo'qoladi, shuning uchun orbita sekin kichrayuvchi aylanalar ketma-ketligi. Energiya $\mathcal E=-\frac{e^2}{2r}$,
+tezlanish $w=\frac{e^2}{mr^2}$. Energiya balansi $\dv{\mathcal E}{t}=-I$:
+\[
+  \frac{e^2}{2r^2}\dv rt=-\frac{2e^2}{3c^3}\frac{e^4}{m^2r^4}\ \Longrightarrow\ r^2\dd r=-\frac{4e^4}{3m^2c^3}\dd t .
+\]
+$r_0$ dan $0$ gacha integrallab: $\tau=\frac{m^2c^3r_0^3}{4e^4}=\frac{r_0^3}{4c\,r_e^2}$, $r_e=\frac{e^2}{mc^2}=2{,}82\cdot10^{-13}$\,sm. Son qiymati
+$\tau\approx1{,}6\cdot10^{-11}$\,s. Klassik atom beqaror --- bu kvant mexanikasiga o'tishning asosiy sabablaridan biri.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $I=\frac{2\ddot{\vb d}^2}{3c^3}$, $\dd I\propto\sin^2\theta$; bitta zaryad: $I=\frac{2e^2w^2}{3c^3}$.
+  \item $\dd\mathcal E_\omega=\frac{4\omega^4}{3c^3}|\vb d_\omega|^2\frac{\dd\omega}{2\pi}$; davriy harakatda garmonikalar.
+  \item Bir xil $e/m$ li zarralar sistemasi dipol nurlamaydi.
+\end{itemize}
+\end{xulosa}

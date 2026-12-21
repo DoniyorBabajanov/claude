@@ -1,0 +1,94 @@
+% =====================================================================
+\section{Erkin zaryadlarda sochilish}
+\asl{§78. Рассеяние свободными зарядами}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item To'lqin maydonida tebranuvchi zaryad xuddi shu chastotada nurlaydi --- to'lqin sochiladi.
+  \item Effektiv kesim $\dd\sigma=\dfrac{\overline{\dd I}}{\bar S}$; erkin zaryad uchun $\dd\sigma=r_e^2\sin^2\theta\,\dd\Omega$, $\sigma_T=\frac{8\pi}{3}r_e^2$ (Tomson).
+  \item Qutblanmagan nur: $\dd\sigma=r_e^2\frac{1+\cos^2\vartheta}{2}\dd\Omega$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Effektiv kesim}
+
+Tushayotgan to'lqin energiya oqimi zichligi $\bar S$, sochilgan nurlanish intensivligi $\dd\Omega$ ga $\overline{\dd I}$. Nisbat
+\begin{equation}
+  \dd\sigma=\frac{\overline{\dd I}}{\bar S}
+  \label{eq:78-ta'rif}
+\end{equation}
+yuza o'lchamiga ega --- \textbf{effektiv sochilish kesimi}: zaryad to'lqindan $\dd\sigma$ yuzaga tushadigan energiyani «ushlab» $\dd\Omega$ ga qayta chiqaradi.
+
+\subsection{Tomson sochilishi}
+
+\begin{ochib}[erkin elektron uchun hisob]
+\textbf{1.} Zaryad tezligi kichik bo'lsa ($v\sim\frac{eE_0}{m\omega}\ll c$, ya'ni to'lqin kuchsiz), magnit kuch $\frac{v}{c}$ marta kichik, va
+$m\dot\vv=e\vE$, $\vE=\vE_0\cos(\vb k\cdot\vr-\omega t+\alpha)$. Zaryad siljishi $\sim\frac{eE_0}{m\omega^2}\ll\lambda$ bo'lsa, $\vb k\cdot\vr$ ni o'zgarmas deb olish mumkin.
+
+\textbf{2.} Dipol moment $\vb d=e\vr$, $\ddot{\vb d}=\frac{e^2}{m}\vE$. \eqref{eq:67-dI}: $\dd I=\frac{e^4}{4\pi m^2c^3}E^2\sin^2\theta\,\dd\Omega$, $\theta$ --- $\vE$ va $\vb n$
+orasidagi burchak.
+
+\textbf{3.} $\bar S=\frac{c}{4\pi}\overline{E^2}$. Nisbat:
+\end{ochib}
+\begin{equation}
+  \dd\sigma=\Bigl(\frac{e^2}{mc^2}\Bigr)^2\sin^2\theta\,\dd\Omega,\qquad
+  \boxed{\ \sigma_T=\frac{8\pi}{3}\Bigl(\frac{e^2}{mc^2}\Bigr)^2=\frac{8\pi}{3}r_e^2\ }
+  \label{eq:78-tomson}
+\end{equation}
+Elektron uchun $\sigma_T=0{,}665\cdot10^{-24}$\,sm$^2$. Kesim chastotaga bog'liq emas.
+
+\begin{ochib}[qutblanmagan nur]
+$\vb k$ ga perpendikulyar barcha $\vE$ yo'nalishlari bo'yicha o'rtachalaymiz. $\vartheta$ --- sochilish burchagi ($\vb k$ va $\vb n$ orasidagi). $\vE$ ni
+$\vb k$, $\vb n$ tekisligidagi va unga perpendikulyar komponentalarga ajratamiz: birinchisi uchun $\sin^2\theta=\cos^2\vartheta$, ikkinchisi uchun $\sin^2\theta=1$.
+O'rtacha $\frac{1+\cos^2\vartheta}{2}$.
+\end{ochib}
+\begin{equation}
+  \dd\sigma=r_e^2\,\frac{1+\cos^2\vartheta}{2}\,\dd\Omega .
+  \label{eq:78-qutbsiz}
+\end{equation}
+
+\begin{manosi}
+\textbf{Nurlanish bosimi.} Sochilish simmetrik (oldinga va orqaga bir xil), shuning uchun sochilgan nurlanish o'rtacha impuls olib ketmaydi. Zaryad to'lqindan
+vaqt birligida $\sigma_T\bar S/c$ impuls oladi: $\vb F=\sigma_T\overline W\,\frac{\vb k}{k}$ ($\overline W$ --- to'lqin energiya zichligi). Yulduzlarda bu kuchning
+gravitatsiya bilan muvozanati \emph{Eddington chegarasi}ni beradi.
+\end{manosi}
+
+\begin{diqqat}[klassik tavsif chegarasi]
+Kvant nazariyada foton energiyasi $\hbar\omega\gtrsim mc^2$ bo'lganda elektron sezilarli tepki oladi va sochilgan chastota o'zgaradi (Kompton effekti); kesim
+Kleyn--Nishina formulasi bilan beriladi. Klassik natija $\hbar\omega\ll mc^2$ da to'g'ri.
+\end{diqqat}
+
+\begin{masala}
+Qutblanmagan nur sochilganda sochilgan nurning qutblanish darajasini toping.
+\end{masala}
+\begin{yechim}
+Sochilish tekisligiga perpendikulyar qutblangan komponent intensivligi $\propto1$, tekislikdagi $\propto\cos^2\vartheta$. Qutblanish darajasi
+\[
+  P=\frac{1-\cos^2\vartheta}{1+\cos^2\vartheta}=\frac{\sin^2\vartheta}{1+\cos^2\vartheta};
+\]
+$\vartheta=90^\circ$ da sochilgan nur to'liq chiziqli qutblangan (osmon nurining qutblanishi).
+\end{yechim}
+
+\begin{masala}
+Elastik kuchli ossillyator (xususiy chastota $\omega_0$) da sochilish kesimini nurlanish so'nishini hisobga olib toping.
+\end{masala}
+\begin{yechim}
+$\ddot x+\omega_0^2x=\frac emE_0\e^{-\iu\omega t}+\frac{2e^2}{3mc^3}\dddot x$. Majburiy tebranishda $\dddot x=\iu\omega^3x$:
+\[
+  x=\frac{eE_0/m}{\omega_0^2-\omega^2-\iu\omega\gamma}\e^{-\iu\omega t},\qquad \gamma=\frac{2e^2\omega^2}{3mc^3} .
+\]
+$\ddot{\vb d}=-\omega^2e\vb x$, demak
+\[
+  \sigma=\frac{8\pi}{3}r_e^2\,\frac{\omega^4}{(\omega_0^2-\omega^2)^2+\omega^2\gamma^2} .
+\]
+Chegaralar: $\omega\gg\omega_0$ --- Tomson; $\omega\ll\omega_0$ --- $\sigma\propto\omega^4$ (Reley, §79); rezonansda
+$\sigma=\frac{8\pi}{3}r_e^2\frac{\omega_0^2}{\gamma^2}=\frac{6\pi c^2}{\omega_0^2}=\frac{3\lambda^2}{2\pi}$ --- kesim $r_e^2$ dan emas, $\lambda^2$ dan iborat, ya'ni ulkan.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\dd\sigma=r_e^2\sin^2\theta\dd\Omega$, $\sigma_T=\frac{8\pi}3r_e^2$; qutblanmagan: $r_e^2\frac{1+\cos^2\vartheta}2\dd\Omega$.
+  \item Ossillyator: $\sigma=\sigma_T\frac{\omega^4}{(\omega_0^2-\omega^2)^2+\omega^2\gamma^2}$.
+\end{itemize}
+\end{xulosa}

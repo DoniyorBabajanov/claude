@@ -1,0 +1,68 @@
+% =====================================================================
+\section{Ultrarelyativistik holda nurlanishning spektral yoyilmasi}
+\asl{§77. Спектральное разложение излучения в ультрарелятивистском случае}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Ultrarelyativistik zarra nurlanishi trayektoriyaning $\sim\rho/\gamma$ uzunlikdagi qismida «shakllanadi» ($\rho$ --- egrilik radiusi).
+  \item Agar maydon bu uzunlikda deyarli o'zgarmasa, spektr lokal ravishda sinxrotron spektri (§74) bilan bir xil, $\omega_c=\frac32\gamma^3\frac c\rho$.
+  \item Burchak--chastota taqsimoti Makdonald funksiyalari $K_{1/3}$, $K_{2/3}$ orqali ifodalanadi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Shakllanish uzunligi}
+
+\eqref{eq:66-zaryad} dagi integralda faza $\Phi(t)=\omega\bigl(t-\frac{\vb n\cdot\vr_0(t)}{c}\bigr)$. Ultrarelyativistik zarra uchun integralga faqat $\vv$ deyarli
+$\vb n$ bo'ylab yo'nalgan kichik vaqt oralig'i hissa qo'shadi; boshqa joylarda faza tez tebranadi.
+
+\begin{ochib}[fazani yoyish]
+Trayektoriya $xy$ tekisligida, $t=0$ da tezlik $x$ o'qi bo'ylab yo'nalgan; $\vb n$ esa $x$ o'qi bilan trayektoriya tekisligidan tashqariga kichik $\psi$
+burchak tashkil qilsin.
+Trayektoriyani egrilik radiusi $\rho$ bo'lgan aylana yoyi bilan almashtiramiz: $\vr_0(t)=\rho\bigl(\sin\frac{vt}{\rho},\,1-\cos\frac{vt}{\rho},\,0\bigr)$,
+$\vb n=(\cos\psi,0,\sin\psi)$. Unda
+\[
+  \vb n\cdot\vr_0=\rho\cos\psi\,\sin\frac{vt}{\rho}\approx\Bigl(1-\frac{\psi^2}{2}\Bigr)\Bigl(vt-\frac{v^3t^3}{6\rho^2}\Bigr) .
+\]
+$1-\beta\approx\frac{1}{2\gamma^2}$ va $v\approx c$ ni hisobga olib, kichik hadlarning ko'paytmalarini tashlab:
+\[
+  \Phi(t)\approx\frac\omega2\Bigl[\Bigl(\frac{1}{\gamma^2}+\psi^2\Bigr)t+\frac{c^2t^3}{3\rho^2}\Bigr].
+\]
+Chiziqli va kub hadlar $t\sim\frac{\rho}{c}\sqrt{\gamma^{-2}+\psi^2}$ da tenglashadi. Muhim vaqt $\Delta t\sim\frac{\rho}{c\gamma}$, unga mos yo'l
+--- \textbf{shakllanish uzunligi} $l_f\sim\rho/\gamma$, burchaklar $\psi\lesssim1/\gamma$, chastotalar $\omega\lesssim\gamma^3c/\rho$.
+\end{ochib}
+
+\subsection{Spektr}
+
+Kub fazali integrallar Eyri funksiyalariga, ular esa $K_{1/3}$, $K_{2/3}$ ga keltiriladi. Natija (bir marta o'tishda nurlangan energiya; $\vb n$ ning trayektoriya
+tekisligidagi va unga perpendikulyar qutblanishlari ikki had beradi):
+\begin{equation}
+  \frac{\dd^2\mathcal E}{\dd\omega\,\dd\Omega}=\frac{e^2}{3\pi^2c}\Bigl(\frac{\omega\rho}{c}\Bigr)^2\Bigl(\frac{1}{\gamma^2}+\psi^2\Bigr)^2
+  \Bigl[K_{2/3}^2(\xi)+\frac{\psi^2}{\gamma^{-2}+\psi^2}K_{1/3}^2(\xi)\Bigr],\qquad
+  \xi=\frac{\omega\rho}{3c}\Bigl(\frac1{\gamma^2}+\psi^2\Bigr)^{3/2}.
+  \label{eq:77-burchak}
+\end{equation}
+$\psi$ bo'yicha integrallab va vaqt birligiga o'tib, §74 dagi universal spektrni olamiz, faqat $H$ o'rnida lokal egrilik turadi:
+\begin{equation}
+  \dd I=\frac{\sqrt3}{2\pi}\,\frac{e^2\gamma}{\rho}\,F\Bigl(\frac{\omega}{\omega_c}\Bigr)\dd\omega,\qquad \omega_c=\frac32\,\gamma^3\frac{c}{\rho} .
+  \label{eq:77-spektr}
+\end{equation}
+
+\begin{ochib}[ixtiyoriy maydonda egrilik radiusi]
+Ultrarelyativistik zarra uchun $\frac{\dd\vp}{\dd t}$ ning tezlikka perpendikulyar qismi $p\frac{v^2}{\rho}\cdot\frac1v=\frac{\mathcal E}{\rho}$ ($p\approx\mathcal E/c$, $v\approx c$).
+U Lorents kuchining ko'ndalang qismi $eF_\perp$ ga teng ($F_\perp=|\vE_\perp+\frac1c\vv\times\vH|$). Demak $\rho=\frac{\mathcal E}{eF_\perp}$. Magnit maydonda
+$\rho=\frac{\mathcal E}{eH}$ va \eqref{eq:77-spektr} aynan \eqref{eq:74-spektr} ga o'tadi \ensuremath{\checkmark}.
+\end{ochib}
+
+\begin{diqqat}[qachon «lokal» tavsif yaroqsiz?]
+\eqref{eq:77-spektr} maydon shakllanish uzunligi $l_f\sim\rho/\gamma$ da deyarli o'zgarmasa to'g'ri. Teskari holda (masalan, davri $l_f$ dan kichik bo'lgan
+davriy magnit tizimi --- \emph{ondulyator}) zarra og'ish burchagi $1/\gamma$ dan kichik va nurlanishni zarra o'rtacha tinch sistemasida dipol nurlanish sifatida,
+so'ng Dopler siljishi bilan hisoblash kerak: chastota $\sim2\gamma^2\cdot\frac{2\pi c}{\lambda_u}$.
+\end{diqqat}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Shakllanish uzunligi $\rho/\gamma$, burchak $1/\gamma$, xarakterli chastota $\gamma^3c/\rho$.
+  \item Lokal sinxrotron spektri \eqref{eq:77-spektr}, $\rho=\mathcal E/eF_\perp$.
+\end{itemize}
+\end{xulosa}

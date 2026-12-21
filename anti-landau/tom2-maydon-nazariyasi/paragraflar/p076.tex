@@ -1,0 +1,79 @@
+% =====================================================================
+\section{Relyativistik holda nurlanish bilan tormozlanish}
+\asl{§76. Торможение излучением в релятивистском случае}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item 4-kuch: $g^i=\frac{2e^2}{3c}\Bigl(\dfrac{\dd^2u^i}{\dd s^2}-u^iu^k\dfrac{\dd^2u_k}{\dd s^2}\Bigr)$ --- tinch sistemada §75 ga o'tadi.
+  \item Ultrarelyativistik holda asosiy had tezlikka teskari yo'nalgan va $\gamma^2$ kabi o'sadi; laboratoriya sistemasida u Lorents kuchidan katta bo'lishi mumkin.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Kovariant ifoda}
+
+\begin{ochib}[4-vektorni qurish]
+\textbf{1.} Zaryad bir lahzada tinch turgan sistemada kuch $\vb f=\frac{2e^2}{3c^3}\ddot\vv$ ma'lum (§75). 4-kuch $g^i$ ($mc\frac{\dd u^i}{\dd s}=g^i$) uchun
+tinch sistemada $g^\alpha=f^\alpha/c$, $g^0=0$ (§9; $g^iu_i=0$ dan).
+
+\textbf{2.} Tinch sistemada ($v=0$ lahzasida $\dot\gamma=0$) $\frac{\dd^2u^\alpha}{\dd s^2}=\frac{\ddot v^\alpha}{c^3}$. Demak $\frac{2e^2}{3c}\frac{\dd^2u^\alpha}{\dd s^2}$ fazoviy qismni
+to'g'ri beradi. Lekin uning vaqt komponentasi $\frac{\dd^2u^0}{\dd s^2}=\frac{\dot v^2}{c^4}\neq0$.
+
+\textbf{3.} Tuzatish: $u^i$ ga proporsional had qo'shamiz, u tinch sistemada faqat $g^0$ ni o'zgartiradi. $g^iu_i=0$ shartidan koeffitsient aniqlanadi:
+$-u^iu^k\frac{\dd^2u_k}{\dd s^2}$. ($u^ku_k=1$ ni ikki marta differensiallab: $u^k\frac{\dd^2u_k}{\dd s^2}=-\frac{\dd u_k}{\dd s}\frac{\dd u^k}{\dd s}$.)
+\end{ochib}
+\begin{equation}
+  g^i=\frac{2e^2}{3c}\Bigl(\frac{\dd^2u^i}{\dd s^2}-u^iu^k\frac{\dd^2u_k}{\dd s^2}\Bigr)=\frac{2e^2}{3c}\Bigl(\frac{\dd^2u^i}{\dd s^2}+u^i\,\frac{\dd u_k}{\dd s}\frac{\dd u^k}{\dd s}\Bigr).
+  \label{eq:76-g}
+\end{equation}
+Ikkinchi had --- §73 dagi nurlangan 4-impuls oqimi bilan bog'liq: zaryad vaqt birligida nurlanishga beradigan 4-impuls.
+
+\subsection{Tashqi maydon orqali}
+
+Birinchi yaqinlashishda $mc\frac{\dd u^i}{\dd s}=\frac ecF^{ik}u_k$ dan hosilalarni ifodalaymiz:
+\[
+  \frac{\dd^2u^i}{\dd s^2}=\frac{e}{mc^2}\pdv{F^{ik}}{x^l}u_ku^l+\frac{e^2}{m^2c^4}F^{ik}F_{kl}u^l .
+\]
+\eqref{eq:76-g} ga qo'yib:
+\begin{equation}
+  g^i=\frac{2e^3}{3mc^3}\pdv{F^{ik}}{x^l}u_ku^l-\frac{2e^4}{3m^2c^5}F^{il}F_{kl}u^k+\frac{2e^4}{3m^2c^5}(F_{kl}u^l)(F^{km}u_m)\,u^i .
+  \label{eq:76-gF}
+\end{equation}
+Uch o'lchovli ko'rinishda (uzun, lekin to'g'ridan-to'g'ri hisob; $\gamma=(1-v^2/c^2)^{-1/2}$):
+\begin{equation}
+\begin{aligned}
+  \vb f&=\frac{2e^3}{3mc^3}\,\gamma\Bigl\{\Bigl(\pdv{}{t}+\vv\cdot\nabla\Bigr)\vE+\frac1c\,\vv\times\Bigl(\pdv{}{t}+\vv\cdot\nabla\Bigr)\vH\Bigr\}\\
+  &\quad+\frac{2e^4}{3m^2c^4}\Bigl\{\vE\times\vH+\frac1c\,\vH\times(\vH\times\vv)+\frac1c\,\vE(\vv\cdot\vE)\Bigr\}\\
+  &\quad-\frac{2e^4}{3m^2c^5}\,\gamma^2\,\vv\Bigl\{\Bigl(\vE+\frac1c\vv\times\vH\Bigr)^2-\frac{1}{c^2}(\vE\cdot\vv)^2\Bigr\}.
+\end{aligned}
+  \label{eq:76-f3}
+\end{equation}
+
+\subsection{Ultrarelyativistik hol}
+
+\begin{ochib}[qaysi had ustun?]
+$\gamma\gg1$ da oxirgi had $\gamma^2$ ga proporsional, qolganlari ko'pi bilan $\gamma$ ga. Demak
+$\vb f\approx-\frac{2e^4}{3m^2c^4}\gamma^2\,\frac{\vv}{c}\,F_\perp^2$, bu yerda $F_\perp^2=\bigl(\vE+\frac1c\vv\times\vH\bigr)^2-\frac1{c^2}(\vE\cdot\vv)^2$ ---
+zaryadning tinch sistemasidagi elektr maydoni kvadratining $\gamma^{-2}$ qismi. Bu kuchning $|\vv|$ ga ko'paytmasi nurlanish intensivligi \eqref{eq:73-maydon} ga teng.
+
+Lorents kuchi bilan nisbati $\sim\frac{e^3\gamma^2F_\perp}{m^2c^4}$. Klassik nazariya sharti zaryad tinch sistemasida maydon kichikligi: $\gamma F_\perp\ll\frac{m^2c^4}{e^3}$.
+Bu shart bajarilganda ham nisbat $\gamma\cdot\frac{e^3\gamma F_\perp}{m^2c^4}$ birdan katta bo'lishi mumkin.
+\end{ochib}
+
+\begin{masala}
+Ultrarelyativistik zarra kengligi chekli magnit maydon sohasidan (maydon tezlikka perpendikulyar komponentasi $H_\perp(x)$) o'tadi. Chiqishdagi energiyani toping.
+\end{masala}
+\begin{yechim}
+$\dv{\mathcal E}{t}=-I=-\frac{2e^4H_\perp^2}{3m^2c^3}\gamma^2=-\frac{2e^4H_\perp^2}{3m^4c^7}\mathcal E^2$; trayektoriya deyarli to'g'ri, $\dd x=c\,\dd t$:
+\[
+  \dv{\mathcal E}{x}=-\frac{2e^4}{3m^4c^8}H_\perp^2\mathcal E^2\ \Longrightarrow\ \frac{1}{\mathcal E}=\frac{1}{\mathcal E_0}+\frac{2e^4}{3m^4c^8}\int H_\perp^2\,\dd x .
+\]
+$\mathcal E_0\to\infty$ da ham chiqish energiyasi chekli: $\mathcal E<\frac{3m^4c^8}{2e^4\int H_\perp^2\dd x}$ --- maydon sohasi «energiya cheklagichi» bo'ladi.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $g^i=\frac{2e^2}{3c}\bigl(\ddot u^i+u^i\dot u_k\dot u^k\bigr)$ (nuqta --- $s$ bo'yicha hosila).
+  \item Ultrarelyativistik: $\vb f\approx-\frac{2e^4\gamma^2}{3m^2c^4}F_\perp^2\frac{\vv}{c}$.
+\end{itemize}
+\end{xulosa}

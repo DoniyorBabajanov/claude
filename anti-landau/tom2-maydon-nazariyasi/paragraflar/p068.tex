@@ -1,0 +1,60 @@
+% =====================================================================
+\section{To'qnashuvlardagi dipol nurlanish}
+\asl{§68. Дипольное излучение при столкновениях}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Ikki zarra to'qnashuvi: inersiya markazi sistemasida $\vb d=\mu\Bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\Bigr)\vr$.
+  \item \emph{Effektiv nurlanish} $\varkappa=\int\Delta\mathcal E\,2\pi\rho\,\dd\rho$ --- dastaning birlik oqim zichligiga to'g'ri keladigan nurlangan energiya.
+  \item Markaziy maydonda: $\varkappa=\dfrac{8\pi}{3c^3v}\Bigl(\dfrac{e_1}{m_1}-\dfrac{e_2}{m_2}\Bigr)^2\displaystyle\int_{r_0}^\infty\Bigl(\dv Ur\Bigr)^2\sqrt{1-\frac{2U}{\mu v^2}}\,r^2\dd r$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Ikki zarra dipol momenti}
+
+Inersiya markazi sistemasida $\vr_1=\frac{m_2}{m_1+m_2}\vr$, $\vr_2=-\frac{m_1}{m_1+m_2}\vr$ ($\vr=\vr_1-\vr_2$; I tom §13). Demak
+\[
+  \vb d=e_1\vr_1+e_2\vr_2=\frac{e_1m_2-e_2m_1}{m_1+m_2}\,\vr=\mu\Bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\Bigr)\vr,\qquad \mu=\frac{m_1m_2}{m_1+m_2} .
+\]
+Nisbiy harakat tenglamasi $\mu\ddot\vr=-\dv Ur\frac{\vr}{r}$ bo'lgani uchun $\ddot{\vb d}^2=\bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\bigr)^2U'^2$, va bitta to'qnashuvda nurlangan energiya
+\begin{equation}
+  \Delta\mathcal E=\frac{2}{3c^3}\Bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\Bigr)^2\int_{-\infty}^\infty\Bigl(\dv Ur\Bigr)^2\dd t .
+  \label{eq:68-dE}
+\end{equation}
+
+\subsection{Effektiv nurlanish}
+
+Zarralar dastasi (oqim zichligi --- birlik vaqtda birlik yuzadan o'tuvchi zarralar soni $N$) nishon zarrasiga tushadi. Nishon parametrlari $\rho$ va $\rho+\dd\rho$
+orasidagi zarralar soni birlik vaqtda $N\cdot2\pi\rho\,\dd\rho$. Birlik vaqtda nurlangan energiya $N\varkappa$, bu yerda
+\begin{equation}
+  \varkappa=\int_0^\infty\Delta\mathcal E(\rho)\,2\pi\rho\,\dd\rho
+  \label{eq:68-kappa}
+\end{equation}
+--- \textbf{effektiv nurlanish} (o'lchami: energiya$\times$yuza). U sochilish kesimiga o'xshash (I tom §18).
+
+\begin{ochib}[markaziy maydon uchun $\varkappa$ ni hisoblash]
+\textbf{1.} $\dd t$ dan $\dd r$ ga o'tamiz. I tom §14 dan radial tezlik
+$|\dot r|=v\sqrt{1-\frac{\rho^2}{r^2}-\frac{2U}{\mu v^2}}$ ($v$ --- cheksizlikdagi tezlik; $M=\mu v\rho$). Trayektoriyada $r$ ikki marta $r_{\min}$ dan cheksizgacha o'tadi:
+\[
+  \Delta\mathcal E=\frac{2}{3c^3}\Bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\Bigr)^2\cdot2\int_{r_{\min}(\rho)}^\infty\frac{U'^2\,\dd r}{v\sqrt{1-\frac{\rho^2}{r^2}-\frac{2U}{\mu v^2}}} .
+\]
+\textbf{2.} $\varkappa$ dagi ikki karrali integralda tartibni almashtiramiz: avval $\rho$ bo'yicha ($r$ tayin), $\rho$ esa $0$ dan
+$\rho_{\max}(r)=r\sqrt{1-2U/\mu v^2}$ gacha (ildiz ostidagi ifoda musbat bo'lishi kerak). Belgilash: $\alpha=1-\frac{2U}{\mu v^2}$.
+\[
+  \int_0^{r\sqrt\alpha}\frac{2\pi\rho\,\dd\rho}{\sqrt{\alpha-\rho^2/r^2}}=2\pi r^2\Bigl[-\sqrt{\alpha-\rho^2/r^2}\Bigr]_0^{r\sqrt\alpha}=2\pi r^2\sqrt\alpha .
+\]
+\textbf{3.} $r$ bo'yicha integral $r_0$ dan --- $\alpha(r_0)=0$ nuqtadan (markaziy to'qnashuvda eng yaqin kelish masofasi).
+\end{ochib}
+\begin{equation}
+  \varkappa=\frac{8\pi}{3c^3v}\Bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\Bigr)^2\int_{r_0}^\infty\Bigl(\dv Ur\Bigr)^2\sqrt{1-\frac{2U}{\mu v^2}}\;r^2\dd r .
+  \label{eq:68-kappa-markaziy}
+\end{equation}
+Kulon itarishi uchun bu integral §70 da hisoblanadi.
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\vb d=\mu\bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\bigr)\vr$; $\Delta\mathcal E=\frac{2}{3c^3}\bigl(\frac{e_1}{m_1}-\frac{e_2}{m_2}\bigr)^2\int U'^2\dd t$.
+  \item Effektiv nurlanish $\varkappa=\int\Delta\mathcal E\,2\pi\rho\,\dd\rho$, markaziy maydon uchun \eqref{eq:68-kappa-markaziy}.
+\end{itemize}
+\end{xulosa}
