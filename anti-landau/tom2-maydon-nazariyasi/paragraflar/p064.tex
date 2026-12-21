@@ -1,0 +1,39 @@
+% =====================================================================
+\section{Kechikuvchi potensiallarning spektral yoyilmasi}
+\asl{§64. Спектральное разложение запаздывающих потенциалов}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Monoxromatik manbalar uchun: $\varphi_\omega=\displaystyle\int\rho_\omega\frac{\e^{\iu kR}}{R}\dd V$, $\vA_\omega=\frac1c\displaystyle\int\vb j_\omega\frac{\e^{\iu kR}}{R}\dd V$, $k=\omega/c$.
+  \item Nuqtaviy zaryad: $\vA_\omega=\frac ec\displaystyle\int\vv(t)\frac{\e^{\iu(\omega t+kR(t))}}{R(t)}\dd t$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Monoxromatik komponentalar}
+
+\begin{ochib}[Furye yoyilmasi kechikuvchi potensialga]
+$\rho(\vr,t)=\int\rho_\omega(\vr)\e^{-\iu\omega t}\frac{\dd\omega}{2\pi}$. \eqref{eq:62-kechikuvchi} ga qo'yamiz: $\rho(\vr',t-R/c)$ da
+$\e^{-\iu\omega(t-R/c)}=\e^{-\iu\omega t}\e^{\iu kR}$. Demak $\varphi$ ning $\omega$-komponentasi:
+\end{ochib}
+\begin{equation}
+  \varphi_\omega=\int\rho_\omega\frac{\e^{\iu kR}}{R}\dd V,\qquad \vA_\omega=\frac1c\int\vb j_\omega\frac{\e^{\iu kR}}{R}\dd V .
+  \label{eq:64-omega}
+\end{equation}
+$\frac{\e^{\iu kR}}{R}$ --- Gelmgols tenglamasi $\Delta\varphi_\omega+k^2\varphi_\omega=-4\pi\rho_\omega$ ning tarqaluvchi sferik to'lqin Grin funksiyasi.
+
+\subsection{Nuqtaviy zaryad}
+
+$\vb j=e\vv\delta(\vr-\vr_0(t))$, $\vb j_\omega=\int e\vv\delta(\vr-\vr_0(t))\e^{\iu\omega t}\dd t$. \eqref{eq:64-omega} da hajm bo'yicha integral delta-funksiyani yo'qotadi:
+\begin{equation}
+  \vA_\omega=\frac ec\int_{-\infty}^\infty\vv(t)\,\frac{\e^{\iu[\omega t+kR(t)]}}{R(t)}\dd t,\qquad
+  \varphi_\omega=e\int\frac{\e^{\iu[\omega t+kR(t)]}}{R(t)}\dd t ,
+  \label{eq:64-nuqta}
+\end{equation}
+$R(t)$ --- zaryaddan kuzatish nuqtasigacha masofa. Bu formulalar nurlanish spektrini hisoblashda (IX bob, §69, §77) ishlatiladi.
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\varphi_\omega=\int\rho_\omega\frac{\e^{\iu kR}}R\dd V$; nuqtaviy zaryad: $\vA_\omega=\frac ec\int\vv\frac{\e^{\iu(\omega t+kR)}}{R}\dd t$.
+\end{itemize}
+\end{xulosa}

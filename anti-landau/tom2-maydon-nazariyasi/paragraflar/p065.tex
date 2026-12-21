@@ -1,0 +1,82 @@
+% =====================================================================
+\section{Ikkinchi tartibli hadlar aniqligidagi Lagranj funksiyasi}
+\asl{§65. Функция Лагранжа с точностью до членов второго порядка}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Zaryadlar sistemasini, nurlanishni hisobga olmasdan, faqat zarralar orqali tavsiflash mumkinmi? $v/c$ ning ikkinchi tartibigacha --- ha.
+  \item \emph{Darvin Lagranj funksiyasi} \eqref{eq:65-darvin}: erkin zarralar hadlari, Kulon o'zaro ta'siri va $\frac{e_ae_b}{2c^2R_{ab}}\bigl[\vv_a\cdot\vv_b+(\vv_a\cdot\vb n_{ab})(\vv_b\cdot\vb n_{ab})\bigr]$
+        ko'rinishidagi magnit-kechikish tuzatmasi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Muammo}
+
+Klassik mexanikada zaryadlar sistemasi $L=\sum\frac{mv^2}2-\sum\frac{e_ae_b}{R_{ab}}$ bilan tavsiflanadi. Relyativistik nazariyada umuman olganda bunday Lagranj
+funksiyasi yo'q: maydonning o'z erkinlik darajalari bor va kechikish tufayli harakat tenglamalari bir lahzali emas. Lekin $v/c$ bo'yicha yoyilmada ikkinchi tartibgacha
+kechikishni bir lahzali hadlar bilan almashtirish mumkin. Nurlanish esa faqat uchinchi tartibda paydo bo'ladi (§75).
+
+\subsection{Bitta zaryadning maydoni ikkinchi tartibda}
+
+\begin{ochib}[kechikuvchi potensiallarni yoyish]
+$\varphi=\int\frac{\rho(\vr',t-R/c)}{R}\dd V'$. $R/c$ kichik (sekin harakat): Teylor bo'yicha
+\[
+  \rho\Bigl(t-\frac Rc\Bigr)=\rho(t)-\frac Rc\pdv\rho t+\frac{R^2}{2c^2}\frac{\partial^2\rho}{\partial t^2}-\dots
+\]
+\[
+  \varphi=\int\frac{\rho\,\dd V}{R}-\frac1c\pdv{}{t}\int\rho\,\dd V+\frac{1}{2c^2}\frac{\partial^2}{\partial t^2}\int\rho R\,\dd V .
+\]
+Ikkinchi had nol (zaryad saqlanadi). $\vA$ ning bosh hadi $\frac1c\int\frac{\vb j\,\dd V}{R}$ (u allaqachon $1/c$, va $L$ da $\frac ec\vA\cdot\vv$ ko'rinishida yana $1/c$ bilan keladi;
+shuning uchun $\vA$ da kechikishni hisobga olish kerak emas).
+
+\textbf{Kalibrlash.} Ikkinchi tartibli $\varphi$ hadini yo'qotish uchun $f=\frac{1}{2c}\pdv{}{t}\int\rho R\,\dd V$ bilan almashtiramiz: $\varphi'=\varphi-\frac1c\partial_tf$,
+$\vA'=\vA+\grad f$. Natijada $\varphi'=\int\frac{\rho\dd V}{R}$ (Kulon), va
+$\vA'=\frac1c\int\frac{\vb j\dd V}{R}+\frac{1}{2c}\nabla\pdv{}{t}\int\rho R\,\dd V$.
+
+\textbf{Nuqtaviy zaryad uchun} ($\rho=e\delta(\vr'-\vr_0(t))$): $\int\rho R\,\dd V=eR$, $\partial_t R=-\vb n\cdot\vv$, va
+$\nabla(-\vb n\cdot\vv)=-\frac{\vv-\vb n(\vb n\cdot\vv)}{R}$. Natija:
+\[
+  \varphi'=\frac eR,\qquad
+  \vA'=\frac{e\vv}{cR}-\frac{e}{2cR}\bigl[\vv-\vb n(\vb n\cdot\vv)\bigr]=\frac{e}{2cR}\bigl[\vv+\vb n(\vb n\cdot\vv)\bigr].
+\]
+\end{ochib}
+
+Zaryad $e_a$ boshqa zaryad $e_b$ maydonida: $L_a=-m_ac^2\sqrt{1-v_a^2/c^2}-e_a\varphi_b+\frac{e_a}{c}\vA_b\cdot\vv_a$. Ikkinchi tartibgacha
+$-mc^2\sqrt{1-v^2/c^2}\approx-mc^2+\frac{mv^2}{2}+\frac{mv^4}{8c^2}$.
+
+\subsection{Natija}
+
+Barcha zarralar va juftlar bo'yicha yig'ib (o'zaro ta'sir hadi ikkala zaryadga simmetrik; $-mc^2$ konstantalar tashlanadi):
+\begin{equation}
+\begin{aligned}
+  L&=\sum_a\frac{m_av_a^2}{2}+\sum_a\frac{m_av_a^4}{8c^2}-\sum_{a>b}\frac{e_ae_b}{R_{ab}}\\
+   &\quad+\sum_{a>b}\frac{e_ae_b}{2c^2R_{ab}}\bigl[\vv_a\cdot\vv_b+(\vv_a\cdot\vb n_{ab})(\vv_b\cdot\vb n_{ab})\bigr]
+\end{aligned}
+  \label{eq:65-darvin}
+\end{equation}
+Bu --- \textbf{Darvin Lagranj funksiyasi} (C.~G.~Darvin, 1920). Unda maydon yo'q --- faqat zarralar.
+
+\begin{manosi}
+Kvant mexanikasida \eqref{eq:65-darvin} dan Breyt gamiltoniani kelib chiqadi --- atom spektrlarining nozik strukturasidagi relyativistik va elektronlararo magnit
+tuzatishlar. Gravitatsiyada xuddi shunday yoyilma (§106) Merkuriy perigeliyining siljishini va qo'sh pulsar orbitalarini tavsiflaydi.
+\end{manosi}
+
+\begin{masala}
+Ikki zaryad sistemasi uchun ikkinchi tartibli Gamilton funksiyasini toping (inersiya markazi sistemasida).
+\end{masala}
+\begin{yechim}
+I tom §40 dagi qoidaga ko'ra kichik qo'shimcha $L'$ ga Gamilton funksiyasidagi $H'=-L'$ qo'shimcha mos keladi (o'zgaruvchilar mos ravishda $p,q$ va $q,\dot q$).
+Shuning uchun qo'shimcha hadlarga birinchi yaqinlashishdagi $\vv=\vp/m$ ni qo'yamiz. Inersiya markazida $\vp_1=-\vp_2=\vp$:
+\[
+  \mathcal H=\frac{p^2}{2}\Bigl(\frac1{m_1}+\frac1{m_2}\Bigr)+\frac{e_1e_2}{R}-\frac{p^4}{8c^2}\Bigl(\frac{1}{m_1^3}+\frac{1}{m_2^3}\Bigr)
+  +\frac{e_1e_2}{2m_1m_2c^2R}\bigl[p^2+(\vp\cdot\vb n)^2\bigr].
+\]
+(Oxirgi hadda $\vv_1\cdot\vv_2=-\frac{p^2}{m_1m_2}$, $(\vv_1\cdot\vb n)(\vv_2\cdot\vb n)=-\frac{(\vp\cdot\vb n)^2}{m_1m_2}$, va $L\to H$ da ishora yana almashadi.)
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $v^2/c^2$ gacha: Darvin funksiyasi \eqref{eq:65-darvin}; nurlanish uchinchi tartibda.
+\end{itemize}
+\end{xulosa}

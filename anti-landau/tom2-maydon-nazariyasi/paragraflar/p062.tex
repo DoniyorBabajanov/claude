@@ -1,0 +1,55 @@
+% =====================================================================
+\section{Kechikuvchi potensiallar}
+\asl{§62. Запаздывающие потенциалы}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Lorents shartidagi tenglamalar $\Box\varphi=4\pi\rho$, $\Box\vA=\frac{4\pi}{c}\vb j$ ning yechimi:
+        $\varphi(\vr,t)=\displaystyle\int\frac{\rho\bigl(\vr',t-\frac Rc\bigr)}{R}\dd V'$, $\vA=\frac1c\displaystyle\int\frac{\vb j\bigl(\vr',t-\frac Rc\bigr)}{R}\dd V'$.
+  \item Maydon zaryadlarning $R/c$ vaqt oldingi holati bilan aniqlanadi; ilg'or potensiallar sababiyatga zid.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Nuqtaviy manba}
+
+\eqref{eq:46-manbali}: $\Delta\varphi-\frac{1}{c^2}\ddot\varphi=-4\pi\rho$. Chiziqli tenglama, shuning uchun avval o'zgaruvchan nuqtaviy zaryad $e(t)$ uchun yechamiz:
+$\rho=e(t)\delta(\vr)$.
+
+\begin{ochib}[yechimni topish]
+\textbf{1.} Koordinata boshidan tashqarida $\rho=0$; yechim sferik simmetrik $\varphi(R,t)$. Laplasian sferik koordinatalarda:
+$\Delta\varphi=\frac1R\frac{\partial^2(R\varphi)}{\partial R^2}$. Tenglama $\frac{\partial^2(R\varphi)}{\partial R^2}-\frac{1}{c^2}\frac{\partial^2(R\varphi)}{\partial t^2}=0$ ---
+$R\varphi$ uchun bir o'lchovli to'lqin tenglamasi (§47):
+\[
+  \varphi=\frac{\chi_1(t-R/c)}{R}+\frac{\chi_2(t+R/c)}{R} .
+\]
+\textbf{2.} Fizik shart: maydon manbadan \emph{chiqadi}, kelmaydi. Shuning uchun $\chi_2=0$ (sababiyat).
+
+\textbf{3.} $\chi_1$ ni topish. $R\to0$ da $\varphi\to\infty$ va hosilalar $R$ bo'yicha vaqt bo'yicha hosilalardan ancha katta; tenglama $\Delta\varphi\approx-4\pi\rho$ ga keladi,
+yechimi $\frac{e(t)}{R}$ (Kulon). Solishtirib: $\chi_1(t)=e(t)$.
+\end{ochib}
+
+Nuqtaviy manba: $\varphi=\frac{e(t-R/c)}{R}$. Ixtiyoriy taqsimot uchun superpozitsiya (\emph{va} bir jinsli tenglamaning yechimi --- tashqi to'lqinlar):
+\begin{equation}
+  \boxed{\ \varphi(\vr,t)=\int\frac{\rho\bigl(\vr',\,t-\frac{R}{c}\bigr)}{R}\dd V',\qquad
+  \vA(\vr,t)=\frac1c\int\frac{\vb j\bigl(\vr',\,t-\frac{R}{c}\bigr)}{R}\dd V'\ }
+  \label{eq:62-kechikuvchi}
+\end{equation}
+$R=|\vr-\vr'|$. Bu --- \textbf{kechikuvchi potensiallar}.
+
+\begin{manosi}
+$t$ paytda $\vr$ nuqtadagi maydon zaryadlarning $t-R/c$ paytdagi holatiga bog'liq: signal $c$ tezlikda keladi. Statik holda \eqref{eq:36-yechim} ga va
+\eqref{eq:43-A} ga o'tadi. Matematik jihatdan $\chi_2$ ga mos «ilg'or» potensiallar ham yechim, lekin ular kelajakdagi zaryad holatiga bog'liq --- sababiyatga zid.
+Kechikuvchi va ilg'or potensiallar orasidagi tanlov --- vaqt yo'nalishi bilan bog'liq chuqur masala (Uiler--Feynman nazariyasi).
+\end{manosi}
+
+\begin{diqqat}[Lorents sharti bajariladimi?]
+\eqref{eq:62-kechikuvchi} Lorents shartini \eqref{eq:46-lorents} uzluksizlik tenglamasi tufayli avtomatik qanoatlantiradi (tekshirish: hosilani $R$ orqali $t'$ ga
+o'tkazib, bo'laklab integrallash). Shuning uchun undan olingan $\vE$, $\vH$ to'liq Maksvell tenglamalarini qanoatlantiradi.
+\end{diqqat}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\varphi=\int\frac{\rho(\vr',t-R/c)}{R}\dd V'$, $\vA=\frac1c\int\frac{\vb j(\vr',t-R/c)}{R}\dd V'$.
+\end{itemize}
+\end{xulosa}

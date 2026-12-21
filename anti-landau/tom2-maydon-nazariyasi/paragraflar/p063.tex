@@ -1,0 +1,77 @@
+% =====================================================================
+\section{Liyenar--Vixert potensiallari}
+\asl{§63. Потенциалы Лиенара--Вихерта}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Ixtiyoriy harakatlanuvchi nuqtaviy zaryad: $\varphi=\dfrac{e}{R-\frac{\vv\cdot\vb R}{c}}$, $\vA=\dfrac{e\vv}{c\bigl(R-\frac{\vv\cdot\vb R}{c}\bigr)}$ (kechikkan paytda).
+  \item Kovariant ko'rinish $A^i=\dfrac{eu^i}{R_ku^k}$.
+  \item Maydon ikki qismdan: tezlikka bog'liq ($\sim1/R^2$) va tezlanishga bog'liq ($\sim1/R$) --- nurlanish maydoni.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Potensiallar}
+
+Zaryad $\vr_0(t)$ trayektoriya bo'ylab harakatlanadi. Kuzatish nuqtasi $\vr$, payt $t$. Kechikkan payt $t'$:
+\begin{equation}
+  t'+\frac{R(t')}{c}=t,\qquad \vb R(t')=\vr-\vr_0(t') .
+  \label{eq:63-tprime}
+\end{equation}
+
+\begin{ochib}[kovariant usul --- eng qisqa yo'l]
+\textbf{1.} Zaryad bir lahzada tinch turgan sistemada (shu kechikkan paytda) potensiallar Kulonnikiga teng: $\varphi=e/R$, $\vA=0$ (tezlanish potensialga ta'sir
+qilmaydi --- potensial faqat kechikkan paytdagi holat va tezlikka bog'liq; buni \eqref{eq:62-kechikuvchi} dan ham ko'rish mumkin).
+
+\textbf{2.} 4-vektor qurish: $R^k=(c(t-t'),\vb R)=(R,\vb R)$ --- yorug'liksimon 4-vektor (kechikkan hodisadan kuzatish hodisasigacha). Zaryad tinch sistemada
+$u^k=(1,0)$, va $R_ku^k=R$. Demak tinch sistemada $A^i=\frac{eu^i}{R_ku^k}$ --- bu 4-vektor ifoda, u istalgan sistemada to'g'ri.
+
+\textbf{3.} Istalgan sistemada: $u^k=(\gamma,\gamma\vv/c)$, $R_ku^k=\gamma\bigl(R-\frac{\vb R\cdot\vv}{c}\bigr)$. $\gamma$ qisqaradi.
+\end{ochib}
+
+\begin{equation}
+  \boxed{\ \varphi=\frac{e}{R-\frac{\vv\cdot\vb R}{c}},\qquad \vA=\frac{e\vv}{c\bigl(R-\frac{\vv\cdot\vb R}{c}\bigr)}\ }
+  \label{eq:63-LV}
+\end{equation}
+Barcha kattaliklar kechikkan paytda $t'$. Bular --- \textbf{Liyenar--Vixert potensiallari}.
+
+\begin{ochib}[maxrajdagi $R-\vv\cdot\vb R/c$ qayerdan?]
+\eqref{eq:62-kechikuvchi} dan to'g'ridan-to'g'ri: $\varphi=\int\frac{\rho(\vr',t-|\vr-\vr'|/c)}{|\vr-\vr'|}\dd V'$, $\rho=e\delta(\vr'-\vr_0(t''))$. Integralni
+$\delta(t''-t+R/c)$ bilan vaqt bo'yicha yozsak, delta-funksiya argumentining hosilasi $\frac{\dd}{\dd t''}\bigl(t''+\frac{|\vr-\vr_0(t'')|}{c}\bigr)=1-\frac{\vb n\cdot\vv}{c}$
+maxrajga chiqadi. Fizik ma'no: zaryad kuzatuvchiga qarab harakatlansa, uning «signali» qisqa vaqt oralig'ida to'planadi (Dopler effekti kabi).
+\end{ochib}
+
+\subsection{Maydonlar}
+
+$\vE=-\frac1c\pdv\vA t-\grad\varphi$, $\vH=\rot\vA$. Hisoblashda qiyinchilik: potensiallar $t'$ orqali $t$ va $\vr$ ga bog'liq.
+
+\begin{ochib}[kerakli hosilalar]
+\eqref{eq:63-tprime} ni differensiallaymiz. $\pdv{R}{t'}=-\frac{\vb R\cdot\vv}{R}$:
+\[
+  \pdv{t'}{t}=\frac{1}{1-\frac{\vb n\cdot\vv}{c}},\qquad \nabla t'=-\frac{\vb n/c}{1-\frac{\vb n\cdot\vv}{c}},\qquad \vb n=\frac{\vb R}{R} .
+\]
+Bular bilan $\vA$ va $\varphi$ ni differensiallash uzun, lekin to'g'ridan-to'g'ri hisob (Landauda ham shunday).
+\end{ochib}
+
+\begin{equation}
+  \vE=e\frac{\bigl(1-\frac{v^2}{c^2}\bigr)\bigl(\vb R-\frac{\vv}{c}R\bigr)}{\bigl(R-\frac{\vb R\cdot\vv}{c}\bigr)^3}
+   +\frac{e}{c^2}\,\frac{\vb R\times\Bigl[\bigl(\vb R-\frac{\vv}{c}R\bigr)\times\dot\vv\Bigr]}{\bigl(R-\frac{\vb R\cdot\vv}{c}\bigr)^3},
+  \qquad \vH=\vb n\times\vE .
+  \label{eq:63-EH}
+\end{equation}
+
+\begin{manosi}
+\begin{itemize}
+  \item \textbf{Birinchi had} (tezlanishga bog'liq emas) $\sim1/R^2$: tekis harakatda §38 dagi maydonga teng (kechikkan nuqtadan «hozirgi» nuqtaga o'tib;
+        $\vb R-\vv R/c$ --- zaryad tekis harakatlanganda uning hozirgi o'rnidan kuzatish nuqtasigacha vektor).
+  \item \textbf{Ikkinchi had} (tezlanishga proporsional) $\sim1/R$: uzoq masofalarda ustun keladi; u $\vb n$ ga perpendikulyar, va $\vH=\vb n\times\vE$ ---
+        tarqalayotgan to'lqin. Bu --- \textbf{nurlanish maydoni}. Faqat tezlanuvchi zaryad nurlaydi (IX bob).
+\end{itemize}
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $A^i=\frac{eu^i}{R_ku^k}$: $\varphi=\frac{e}{R-\vv\cdot\vb R/c}$, $\vA=\frac{\vv}{c}\varphi$ (kechikkan paytda).
+  \item $\vE=$ (tezlik qismi $\sim R^{-2}$) $+$ (tezlanish qismi $\sim R^{-1}$); $\vH=\vb n\times\vE$.
+\end{itemize}
+\end{xulosa}
