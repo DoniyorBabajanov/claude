@@ -37,7 +37,7 @@
         <img id="preview" alt="Ваше фото" hidden>
         <span id="dropHint"><b>Выберите фото</b><br><small>лучше в полный рост, при дневном свете</small></span>
       </label>
-      <p class="muted small">Фото обрабатывается в браузере. На сервер оно уходит, только если вы нажмёте «Построить 3D по фото».</p>
+      <p class="muted small">Фото обрабатывается в браузере. 3D-модель тоже строится на вашем устройстве — фото никуда не отправляется.</p>
     </div>
 
     <div class="hero-side" id="prefs">
@@ -64,17 +64,21 @@
     <div class="viewer-wrap">
       <div id="viewer" class="viewer"></div>
       <div class="viewer-bar">
-        <button data-view="front">Спереди</button><button data-view="three">¾</button>
+        <button data-view="face">Лицо</button><button data-view="front">Спереди</button><button data-view="three">¾</button>
         <button data-view="side">Сбоку</button><button data-view="back">Сзади</button>
         <button id="spin" class="on" title="Вращение">⟳</button>
       </div>
     </div>
     <div class="real card">
-      <h3>Реалистичная 3D-модель</h3>
-      <p class="muted">Нейросеть Meshy строит по вашему фото 3D-модель с вашим лицом, причёской и фигурой. Одежда на модели — выбранный образ.</p>
-      <label id="codeBox" class="code" hidden>Код доступа<input id="accessCode" autocomplete="off"></label>
+      <h3>3D-модель по вашему фото</h3>
+      <p class="muted">Бесплатно и прямо в браузере: нейросеть находит на фото 478 точек лица и строит по ним объёмное лицо с вашей кожей. Фигура — по росту и телосложению из анкеты, одежда — выбранный образ.</p>
       <button id="makeReal" class="primary">Построить 3D по фото</button>
       <div id="realStatus" class="status"></div>
+      <div id="meshyBox" hidden>
+        <p class="muted small">Полная модель всего тела через Meshy (платно, 2–4 минуты). <span id="meshyLeft"></span></p>
+        <label id="codeBox" class="code" hidden>Код доступа<input id="accessCode" autocomplete="off"></label>
+        <button id="makeMeshy" class="ghost">Модель всего тела (Meshy)</button>
+      </div>
     </div>
   </section>
 

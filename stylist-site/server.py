@@ -223,7 +223,7 @@ class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
         path = self.path.split("?")[0]
         if path == "/api/status":
-            return self._json(200, {"generation": True, "left": left_today(), "code": bool(ACCESS_CODE)})
+            return self._json(200, {"generation": bool(API_KEY), "left": left_today(), "code": bool(ACCESS_CODE)})
         m = re.fullmatch(r"/api/model/([a-f0-9]{32})", path)
         if m:
             job = JOBS.get(m.group(1))

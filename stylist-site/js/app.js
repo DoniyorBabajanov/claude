@@ -1,12 +1,13 @@
 import { ITEMS, SHOPS, SEASONS, RATES, CURRENCY, STYLE_NAMES } from "./data.js";
 import { initViewer, showMannequin, loadModel, setView, toggleRotate } from "./viewer.js";
+import { buildFace, preloadFace } from "./avatar.js";
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
 const state = {
   photo: null, analysis: null, outfits: [], active: 0,
-  currency: safeGet("cur") || "UZS", cart: [], backend: false, job: null,
+  currency: safeGet("cur") || "UZS", cart: [], backend: false, job: null, face: null, img: null,
 };
 
 function safeGet(k) { try { return localStorage.getItem(k); } catch { return null; } }
@@ -254,10 +255,39 @@ function toast(t) {
 }
 
 // ---------- 3D ----------
+const DEFAULT_OUTFIT = { outer: { color: "#1F2A44" }, top: { color: "#A9C4E0" }, bottom: { color: "#1F2A44" }, shoes: { color: "#111" } };
+
+// Бесплатная 3D-модель: лицо из фото на 3D-голове, тело по анкете.
+async function makeFaceModel() {
+  const box = $("#realStatus");
+  if (!state.img) { box.textContent = "Сначала загрузите фото выше."; return; }
+  $("#makeReal").disabled = true;
+  box.textContent = "Строю 3D-модель по фото…";
+  try {
+    const face = await buildFace(state.img);
+    if (!face) {
+      box.textContent = "На фото не нашлось лица. Нужен снимок, где лицо видно спереди и хорошо освещено.";
+      return;
+    }
+    state.face?.geometry.dispose(); state.face?.texture.dispose();
+    state.face = face;
+    state.job = null;
+    draw3D();
+    setView("front");
+    box.textContent = "Готово: 3D-модель с вашим лицом. Вращайте пальцем или мышью, переключайте образы ниже.";
+  } catch (e) {
+    console.error(e);
+    box.textContent = "Не получилось построить модель: " + (e.message || e);
+  } finally {
+    $("#makeReal").disabled = false;
+  }
+}
+
 function draw3D() {
   if (state.job?.model) return;
   const p = prefs();
-  showMannequin({ skin: state.analysis.skin, hair: state.analysis.hair, height: p.height, build: p.build, gender: p.gender, outfit: state.outfits[state.active].items });
+  const outfit = state.outfits[state.active]?.items || DEFAULT_OUTFIT;
+  showMannequin({ skin: state.face?.skin || state.analysis.skin, hair: state.analysis.hair, height: p.height, build: p.build, gender: p.gender, outfit, face: state.face });
 }
 
 function outfitPrompt() {
@@ -268,14 +298,10 @@ function outfitPrompt() {
   return `Realistic ${who} wearing: ${Object.values(o.items).filter(Boolean).map(en).join("; ")}. Keep the face, skin tone and hair from the photo. Natural fabric texture.`;
 }
 
-async function makeRealModel() {
+async function makeMeshyModel() {
   const box = $("#realStatus");
   if (!state.photo) { box.textContent = "Сначала загрузите фото выше."; return; }
-  if (!state.backend) {
-    box.textContent = "Эта копия сайта — витрина: здесь нет сервера, который строит модели. Постройте модель на основном сайте.";
-    return;
-  }
-  $("#makeReal").disabled = true;
+  $("#makeMeshy").disabled = true;
   box.textContent = "Отправляю фото…";
   try {
     const r = await fetch("api/model", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ photo: state.photo, outfit: outfitPrompt(), code: $("#accessCode").value }) });
@@ -285,7 +311,7 @@ async function makeRealModel() {
     pollJob();
   } catch (e) {
     box.textContent = "Не получилось: " + e.message;
-    $("#makeReal").disabled = false;
+    $("#makeMeshy").disabled = false;
   }
 }
 
@@ -298,12 +324,12 @@ async function pollJob() {
     state.job.model = j.model;
     await loadModel(j.model);
     box.textContent = "Реалистичная модель по вашему фото. Вращайте пальцем или мышью.";
-    $("#makeReal").disabled = false;
+    $("#makeMeshy").disabled = false;
     return;
   }
   if (["FAILED", "CANCELED", "ERROR"].includes(j.status)) {
     box.textContent = "Ошибка: " + (j.error || j.status);
-    $("#makeReal").disabled = false;
+    $("#makeMeshy").disabled = false;
     return;
   }
   box.innerHTML = `Строю 3D-модель по фото… ${j.progress || 0}% <small class="muted">(обычно 2–4 минуты)</small><progress max="100" value="${j.progress || 0}"></progress>`;
@@ -345,6 +371,8 @@ function loadPhoto(file) {
       $("#dropHint").hidden = true;
       state.analysis = analyzeImage(img);
       state.job = null;
+      state.img = img;
+      makeFaceModel(); // бесплатно и сразу: лицо из фото на 3D-модели
       renderAnalysis();
       $("#go").disabled = false;
       $("#analysisBox").hidden = false;
@@ -385,7 +413,9 @@ async function main() {
   $$("#prefs select, #prefs input").forEach((el) => (el.onchange = () => state.outfits.length && generate()));
   $$("[data-view]").forEach((b) => (b.onclick = () => setView(b.dataset.view)));
   $("#spin").onclick = () => { $("#spin").classList.toggle("on", toggleRotate()); };
-  $("#makeReal").onclick = makeRealModel;
+  $("#makeReal").onclick = makeFaceModel;
+  $("#makeMeshy").onclick = makeMeshyModel;
+  preloadFace();
   $("#cartBtn").onclick = () => $("#cart").scrollIntoView({ behavior: "smooth" });
   setupCheckout();
   renderCart();
@@ -395,7 +425,8 @@ async function main() {
     const st = r.ok ? await r.json() : {};
     state.backend = !!st.generation;
     $("#codeBox").hidden = !st.code;
-    if (state.backend) $("#realStatus").textContent = `Сегодня можно построить моделей: ${st.left}.`;
+    $("#meshyBox").hidden = !state.backend;
+    if (state.backend) $("#meshyLeft").textContent = `Сегодня осталось: ${st.left}.`;
   } catch { state.backend = false; }
 
   // пример реалистичной модели, если есть (models/demo.glb)
@@ -404,7 +435,7 @@ async function main() {
     await loadModel("models/demo.glb").catch(() => {});
     $("#realStatus").textContent = "Пример: реалистичная 3D-модель, построенная по одному фото.";
   } else {
-    showMannequin({ outfit: { outer: { color: "#1F2A44" }, top: { color: "#A9C4E0" }, bottom: { color: "#1F2A44" }, shoes: { color: "#111" } } });
+    showMannequin({ outfit: DEFAULT_OUTFIT });
   }
 }
 main();
