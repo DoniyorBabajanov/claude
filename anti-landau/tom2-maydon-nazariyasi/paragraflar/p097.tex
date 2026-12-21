@@ -1,0 +1,72 @@
+% =====================================================================
+\section{Sinxron sanoq sistemasi}
+\asl{§97. Синхронная система отсчета}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $g_{00}=1$, $g_{0\alpha}=0$: $\dd s^2=c^2\dd t^2-\gamma_{\alpha\beta}\dd x^\alpha\dd x^\beta$. Vaqt chiziqlari --- geodezik, $t$ --- xususiy vaqt.
+  \item $\varkappa_{\alpha\beta}=\pdv{\gamma_{\alpha\beta}}{t}$ orqali Eynshteyn tenglamalari: $R^0_0=-\frac12\partial_t\varkappa^\alpha_\alpha-\frac14\varkappa^\beta_\alpha\varkappa^\alpha_\beta$, \dots
+  \item Materiya bilan sinxron sistemada $\gamma=|\gamma_{\alpha\beta}|$ chekli vaqtda albatta nolga aylanadi --- fiktiv (koordinata) singulyarlik.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Qurilishi}
+
+\begin{ochib}[har doim mumkinmi? --- ha]
+Biror fazosimon gipersirt olamiz va uning har bir nuqtasidan unga \emph{ortogonal} geodezik chiziqlar o'tkazamiz. Bu chiziqlarni vaqt chiziqlari ($x^\alpha=\const$) deb,
+vaqt koordinatasi sifatida ular bo'ylab xususiy vaqtni olamiz. Unda $g_{00}=1$ (vaqt chizig'i bo'ylab $\dd s=c\,\dd t$). Geodeziklar boshlang'ich gipersirtga ortogonal,
+va geodezik bo'ylab parallel ko'chirilgan to'rt-tezlik $u^i=(1,0,0,0)$ bilan ko'chirilgan fazoviy vektorlar ortogonalligi saqlanadi --- shuning uchun $g_{0\alpha}=0$
+hamma joyda.
+\end{ochib}
+\begin{equation}
+  \dd s^2=c^2\dd t^2-\gamma_{\alpha\beta}\,\dd x^\alpha\dd x^\beta .
+  \label{eq:97-ds}
+\end{equation}
+Sinxron sistemadagi soatlar butun fazoda sinxronlangan ($g_\alpha=0$, §84), va $x^\alpha=\const$ bo'lgan zarralar erkin tushadi (vaqt chiziqlari geodezik).
+
+\subsection{Eynshteyn tenglamalari}
+
+Qisqalik uchun $c=1$, $\varkappa_{\alpha\beta}=\pdv{\gamma_{\alpha\beta}}{t}$, indekslar $\gamma_{\alpha\beta}$ bilan ko'tariladi; $P_{\alpha\beta}$ --- $\gamma_{\alpha\beta}$ metrikali uch o'lchovli
+fazoning Richchi tenzori; «;» --- shu metrika bo'yicha kovariant hosila.
+
+\begin{ochib}[Kristoffel simvollari]
+\eqref{eq:86-gamma} dan: $\Gamma^0_{00}=\Gamma^\alpha_{00}=\Gamma^0_{0\alpha}=0$, $\Gamma^0_{\alpha\beta}=\frac12\varkappa_{\alpha\beta}$, $\Gamma^\alpha_{0\beta}=\frac12\varkappa^\alpha_\beta$,
+$\Gamma^\alpha_{\beta\gamma}=\lambda^\alpha_{\beta\gamma}$ (uch o'lchovli simvollar). $\Gamma^\alpha_{00}=0$ --- vaqt chiziqlari geodezik ekanining tasdig'i.
+Bularni \eqref{eq:92-richchi} ga qo'yamiz.
+\end{ochib}
+\begin{gather}
+  R^0_0=-\frac12\pdv{\varkappa^\alpha_\alpha}{t}-\frac14\varkappa^\beta_\alpha\varkappa^\alpha_\beta ,\qquad
+  R^0_\alpha=\frac12\bigl(\varkappa^\beta_{\alpha;\beta}-\varkappa^\beta_{\beta;\alpha}\bigr),\notag\\
+  R^\beta_\alpha=-P^\beta_\alpha-\frac{1}{2\sqrt\gamma}\pdv{}{t}\bigl(\sqrt\gamma\,\varkappa^\beta_\alpha\bigr).
+  \label{eq:97-R}
+\end{gather}
+Eynshteyn tenglamalari \eqref{eq:95-ekv} ko'rinishida: $R^i_k=8\pi k\bigl(T^i_k-\frac12\delta^i_kT\bigr)$.
+
+\subsection{Fiktiv singulyarlik}
+
+\begin{ochib}[$\gamma\to0$ ni isbotlash]
+\textbf{1.} Odatiy materiya uchun $T^0_0-\frac12T\ge0$ (ideal suyuqlik tinch sistemasida $\frac12(\varepsilon+3p)>0$). Demak $R^0_0\ge0$:
+\[
+  \frac12\pdv{\varkappa}{t}+\frac14\varkappa^\beta_\alpha\varkappa^\alpha_\beta\le0,\qquad \varkappa\equiv\varkappa^\alpha_\alpha=\pdv{\ln\gamma}{t} .
+\]
+\textbf{2.} Algebraik tengsizlik: simmetrik matritsa uchun $\varkappa^\beta_\alpha\varkappa^\alpha_\beta\ge\frac13\varkappa^2$ (xos qiymatlar kvadratlari yig'indisi va
+yig'indining kvadrati). Demak $\pdv\varkappa t+\frac16\varkappa^2\le0$, ya'ni
+\[
+  \pdv{}{t}\Bigl(\frac1\varkappa\Bigr)\ge\frac16 .
+\]
+\textbf{3.} Agar biror paytda $\varkappa<0$ bo'lsa (siqilish), $1/\varkappa$ manfiy va kamida $\frac16$ tezlik bilan o'sadi --- ko'pi bilan $6/|\varkappa|$ vaqtda nolga yetadi:
+$\varkappa\to-\infty$, $\gamma\to0$. Agar $\varkappa>0$ bo'lsa, xuddi shu narsa o'tmishda sodir bo'lgan.
+\end{ochib}
+
+\begin{manosi}
+Bu singulyarlik fizik emas: u vaqt chiziqlari (erkin tushayotgan zarralar) oilasining kesishishidan --- \emph{kaustikadan} --- iborat (ikki o'lchovda sinxron sistema
+xuddi linzadagi nurlar kabi fokuslanadi). Koordinatalarni almashtirish bilan u yo'qoladi. Haqiqiy fizik singulyarliklar (§102, §118) bilan adashtirmaslik kerak.
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\dd s^2=\dd t^2-\gamma_{\alpha\beta}\dd x^\alpha\dd x^\beta$; tenglamalar \eqref{eq:97-R}.
+  \item $\varepsilon+3p>0$ da $\gamma\to0$ chekli vaqtda --- koordinata singulyarligi.
+\end{itemize}
+\end{xulosa}

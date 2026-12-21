@@ -1,0 +1,54 @@
+% =====================================================================
+\section{Eynshteyn tenglamalarining tetrad ko'rinishi}
+\asl{§98. Тетрадное представление уравнений Эйнштейна}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Har nuqtada to'rtta ortonormal vektor --- \textbf{tetrad} $e^i_{(a)}$: $e^i_{(a)}e_{(b)i}=\eta_{ab}=\mathrm{diag}(1,-1,-1,-1)$.
+  \item Tenzorlarning tetrad komponentalari skalyarlar: $A_{(a)}=e^i_{(a)}A_i$.
+  \item Richchi aylanish koeffitsientlari $\gamma_{(a)(b)(c)}=e_{(a)i;k}e^i_{(b)}e^k_{(c)}$ Kristoffel simvollari o'rnini bosadi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Tetrad}
+
+Har bir nuqtada to'rtta chiziqli bog'liq bo'lmagan 4-vektor tanlaymiz $e^i_{(a)}$, $a=0,1,2,3$ (tetrad raqami qavsda), ortonormal:
+\begin{equation}
+  e^i_{(a)}e_{(b)i}=\eta_{ab},\qquad e^i_{(a)}e^{(a)}_k=\delta^i_k,\qquad g_{ik}=e_{(a)i}e^{(a)}_k ,
+  \label{eq:98-tetrad}
+\end{equation}
+tetrad indekslari $\eta_{ab}$ bilan ko'tariladi/tushiriladi. Fizik ma'no: tetrad --- lokal kuzatuvchining ortonormal bazisi ($e_{(0)}$ --- uning 4-tezligi). Tetrad komponentalari
+$A_{(a)}=e^i_{(a)}A_i$ --- koordinata almashtirishlariga nisbatan skalyarlar, lekin tetradning o'zini nuqtadan nuqtaga burish (lokal Lorents almashtirishi)ga
+nisbatan vektor.
+
+\subsection{Aylanish koeffitsientlari}
+
+\begin{equation}
+  \gamma_{(a)(b)(c)}=e_{(a)i;k}\,e^i_{(b)}e^k_{(c)},\qquad \gamma_{(a)(b)(c)}=-\gamma_{(b)(a)(c)} .
+  \label{eq:98-gamma}
+\end{equation}
+\begin{ochib}[antisimmetriya va oddiy hosilalar orqali ifoda]
+$e_{(a)i}e^i_{(b)}=\eta_{ab}=\const$ ni kovariant differensiallasak: $e_{(a)i;k}e^i_{(b)}+e_{(a)i}e^i_{(b);k}=0$, ya'ni birinchi ikki indeks bo'yicha antisimmetriya.
+
+Kovariant hosilalardan qochish uchun $\lambda_{(a)(b)(c)}=\bigl(e_{(a)i,k}-e_{(a)k,i}\bigr)e^i_{(b)}e^k_{(c)}$ kiritamiz (rotor --- Kristoffel simvollari qisqaradi).
+$\lambda_{abc}=\gamma_{abc}-\gamma_{acb}$. Antisimmetriyadan foydalanib teskari munosabat:
+\[
+  \gamma_{(a)(b)(c)}=\frac12\bigl(\lambda_{(a)(b)(c)}+\lambda_{(b)(c)(a)}-\lambda_{(c)(a)(b)}\bigr)
+\]
+(tekshirish: o'ng tomonni $\gamma$ orqali yozib, $\gamma_{bac}=-\gamma_{abc}$ va h.k. dan $2\gamma_{abc}$ qoladi).
+\end{ochib}
+
+Egrilik tenzorining tetrad komponentalari $R_{(a)(b)(c)(d)}$ ni $\gamma$ va ularning tetrad bo'ylab hosilalari $\gamma_{abc,d}=e^i_{(d)}\partial_i\gamma_{abc}$ orqali yozish
+mumkin; Eynshteyn tenglamalari $R_{(a)(b)}=8\pi k\bigl(T_{(a)(b)}-\frac12\eta_{ab}T\bigr)$ ko'rinishini oladi.
+
+\begin{manosi}
+Tetrad usuli (1) spinorli maydonlarni (elektron) egri fazo-vaqtga kiritish uchun zarur; (2) bir jinsli kosmologik modellarda (§116) fazoning simmetriya
+vektorlari bilan bog'langan tetrad tenglamalarni oddiy differensial tenglamalarga keltiradi; (3) Veyl tenzori tasnifi (§92) tetrad tilida tabiiy ifodalanadi.
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Tetrad $e^i_{(a)}$, $\eta_{ab}$; $\gamma_{abc}=\frac12(\lambda_{abc}+\lambda_{bca}-\lambda_{cab})$.
+\end{itemize}
+\end{xulosa}

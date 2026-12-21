@@ -1,0 +1,81 @@
+% =====================================================================
+\section{Egrilik tenzorining xossalari}
+\asl{§92. Свойства тензора кривизны}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Simmetriyalar: $R_{iklm}=-R_{kilm}=-R_{ikml}=R_{lmik}$, $R_{iklm}+R_{imkl}+R_{ilmk}=0$. To'rt o'lchovda 20 ta mustaqil komponenta.
+  \item Bianki ayniyati: $R^n_{\;ikl;m}+R^n_{\;imk;l}+R^n_{\;ilm;k}=0$; undan $\bigl(R^k_i-\frac12\delta^k_iR\bigr)_{;k}=0$.
+  \item Richchi tenzori $R_{ik}=R^l_{\;ilk}$, skalyar egrilik $R=g^{ik}R_{ik}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Kovariant komponentalar}
+
+$R_{iklm}=g_{in}R^n_{\;klm}$. Lokal Galiley sistemasida ($\Gamma=0$) \eqref{eq:91-R} va \eqref{eq:86-gamma} dan faqat ikkinchi hosilalar qoladi:
+\begin{equation}
+  R_{iklm}=\frac12\Bigl(\frac{\partial^2g_{im}}{\partial x^k\partial x^l}+\frac{\partial^2g_{kl}}{\partial x^i\partial x^m}-\frac{\partial^2g_{il}}{\partial x^k\partial x^m}-\frac{\partial^2g_{km}}{\partial x^i\partial x^l}\Bigr)
+  +g_{np}\bigl(\Gamma^n_{kl}\Gamma^p_{im}-\Gamma^n_{km}\Gamma^p_{il}\bigr).
+  \label{eq:92-Rkov}
+\end{equation}
+(Ikkinchi qator umumiy sistemada qo'shiladi.)
+
+\subsection{Simmetriyalar}
+
+\begin{ochib}[\eqref{eq:92-Rkov} dan to'g'ridan-to'g'ri ko'rinadi]
+\begin{itemize}
+  \item $i\leftrightarrow k$ almashtirsak, qavsdagi had ishorasini o'zgartiradi: $R_{iklm}=-R_{kilm}$; xuddi shunday $R_{iklm}=-R_{ikml}$.
+  \item $(ik)\leftrightarrow(lm)$ juftlarni almashtirsak, qavs o'zgarmaydi: $R_{iklm}=R_{lmik}$.
+  \item Uch oxirgi indeks bo'yicha aylanma yig'indi: $R_{iklm}+R_{imkl}+R_{ilmk}=0$ (hadlar juft-jufti bilan qisqaradi).
+\end{itemize}
+\end{ochib}
+
+\begin{ochib}[mustaqil komponentalar soni]
+$R_{iklm}$ antisimmetrik juftlar $(ik)$ va $(lm)$ ning simmetrik matritsasi. $n$ o'lchovda antisimmetrik juftlar soni $N=\frac{n(n-1)}{2}$, simmetrik matritsa
+$\frac{N(N+1)}{2}$ komponentali. Aylanma ayniyat qo'shimcha $\binom n4$ ta shart beradi. Natija $\frac{n^2(n^2-1)}{12}$: $n=2$ da 1, $n=3$ da 6, $n=4$ da 20.
+\end{ochib}
+
+Ikki o'lchovli sirtda yagona komponenta $R_{1212}$ Gauss egriligi bilan bog'liq: $K=R_{1212}/g$ ($g$ --- determinant). Uch o'lchovda Riman tenzori to'liq Richchi
+tenzori orqali ifodalanadi (ikkalasida 6 ta komponenta).
+
+\subsection{Richchi tenzori va Bianki ayniyati}
+
+\begin{equation}
+  R_{ik}=g^{lm}R_{limk}=R^l_{\;ilk},\qquad R_{ik}=R_{ki},\qquad R=g^{ik}R_{ik} ,
+  \label{eq:92-richchi}
+\end{equation}
+\[
+  R_{ik}=\pdv{\Gamma^l_{ik}}{x^l}-\pdv{\Gamma^l_{il}}{x^k}+\Gamma^l_{ik}\Gamma^m_{lm}-\Gamma^m_{il}\Gamma^l_{km} .
+\]
+Boshqa qisqartirishlar nol yoki $\pm R_{ik}$ beradi.
+
+\begin{ochib}[Bianki ayniyati]
+Lokal Galiley sistemasida $R^n_{\;ikl;m}=\partial_mR^n_{\;ikl}=\partial_m\partial_k\Gamma^n_{il}-\partial_m\partial_l\Gamma^n_{ik}$ (bu nuqtada $\Gamma=0$, lekin hosilalari emas).
+$k,l,m$ bo'yicha aylanma yig'indi oladigan bo'lsak, hadlar juft-juft qisqaradi:
+\end{ochib}
+\begin{equation}
+  R^n_{\;ikl;m}+R^n_{\;imk;l}+R^n_{\;ilm;k}=0 .
+  \label{eq:92-bianki}
+\end{equation}
+\begin{ochib}[qisqartirilgan Bianki ayniyati]
+\eqref{eq:92-bianki} ni $n$ va $k$ bo'yicha qisqartiramiz: $R_{il;m}-R_{im;l}+R^n_{\;ilm;n}=0$. Yana $g^{il}$ bilan qisqartirsak:
+$R_{;m}-R^l_{m;l}-R^n_{m;n}=0$, ya'ni $R^l_{m;l}=\frac12\partial_mR$.
+\end{ochib}
+\begin{equation}
+  \Bigl(R^k_i-\frac12\delta^k_iR\Bigr)_{;k}=0 .
+  \label{eq:92-bianki2}
+\end{equation}
+Bu ayniyat Eynshteyn tenglamalari (§95) uchun hal qiluvchi: chap tomon avtomatik «saqlanadi».
+
+\subsection{Algebraik tasnif (qisqacha)}
+
+Bo'shliqda ($R_{ik}=0$, §95) Riman tenzori o'z izsiz qismiga --- \textbf{Veyl tenzori}ga teng (10 ta komponent). Uni bir nuqtada «xos bivektorlar» bo'yicha
+tasniflash mumkin --- Petrov turlari I, D, II, N, III. Masalan, Shvarsshild maydoni D turiga, yassi gravitatsion to'lqin N turiga mansub.
+
+\begin{xulosa}
+\begin{itemize}
+  \item Simmetriyalar va 20 ta komponenta; Bianki ayniyati.
+  \item $R_{ik}=R^l_{\;ilk}$, $(R^k_i-\frac12\delta^k_iR)_{;k}=0$.
+\end{itemize}
+\end{xulosa}

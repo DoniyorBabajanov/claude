@@ -1,0 +1,75 @@
+% =====================================================================
+\section{Eynshteyn tenglamalari}
+\asl{§95. Уравнения Эйнштейна}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $\delta(S_g+S_m)=0$ $\Rightarrow$ $R_{ik}-\frac12g_{ik}R=\frac{8\pi k}{c^4}T_{ik}$, yoki $R_{ik}=\frac{8\pi k}{c^4}\bigl(T_{ik}-\frac12g_{ik}T\bigr)$.
+  \item Bo'shliqda $R_{ik}=0$. Tenglamalar chiziqli emas; materiya harakat tenglamalari ulardan kelib chiqadi.
+  \item 10 tenglama, 4 Bianki ayniyati, 4 koordinata erkinligi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Variatsiya}
+
+\begin{ochib}[$\delta\int R\sqrt{-g}\,\dd\Omega$]
+$R\sqrt{-g}=g^{ik}R_{ik}\sqrt{-g}$. Uch qismga ajratamiz:
+\[
+  \delta(R\sqrt{-g})=R_{ik}\sqrt{-g}\,\delta g^{ik}+R\,\delta\sqrt{-g}+g^{ik}\sqrt{-g}\,\delta R_{ik} .
+\]
+\textbf{1.} $\delta\sqrt{-g}=-\frac12\sqrt{-g}\,g_{ik}\delta g^{ik}$ (chunki $\dd g=g\,g^{ik}\dd g_{ik}=-g\,g_{ik}\dd g^{ik}$).
+
+\textbf{2.} $\delta R_{ik}$: lokal Galiley sistemasida ($\Gamma=0$) \eqref{eq:92-richchi} dan $\delta R_{ik}=\partial_l\delta\Gamma^l_{ik}-\partial_k\delta\Gamma^l_{il}$. $\delta\Gamma$ ---
+tenzor (ikki bog'lanish ayirmasi), shuning uchun umumiy sistemada
+\[
+  \delta R_{ik}=(\delta\Gamma^l_{ik})_{;l}-(\delta\Gamma^l_{il})_{;k}\qquad(\text{Palatini ayniyati}).
+\]
+Demak $g^{ik}\delta R_{ik}=w^l_{\;;l}$, $w^l=g^{ik}\delta\Gamma^l_{ik}-g^{il}\delta\Gamma^k_{ik}$ --- vektor divergensiyasi; $\sqrt{-g}$ bilan ko'paytmasi to'liq hosila
+\eqref{eq:86-div} va integralda yo'qoladi.
+
+\textbf{3.} Natija: $\delta\int R\sqrt{-g}\,\dd\Omega=\int\bigl(R_{ik}-\frac12g_{ik}R\bigr)\delta g^{ik}\sqrt{-g}\,\dd\Omega$.
+\end{ochib}
+
+To'liq variatsiya:
+\[
+  \delta(S_g+S_m)=\int\Bigl[-\frac{c^3}{16\pi k}\Bigl(R_{ik}-\frac12g_{ik}R\Bigr)+\frac{1}{2c}T_{ik}\Bigr]\delta g^{ik}\sqrt{-g}\,\dd\Omega=0 .
+\]
+Ixtiyoriy $\delta g^{ik}$ uchun:
+\begin{equation}
+  \boxed{\ R_{ik}-\frac12g_{ik}R=\frac{8\pi k}{c^4}\,T_{ik}\ }
+  \label{eq:95-eynshteyn}
+\end{equation}
+
+\begin{ochib}[iz va ekvivalent ko'rinish]
+$g^{ik}$ bilan qisqartiramiz: $R-2R=\frac{8\pi k}{c^4}T$, ya'ni $R=-\frac{8\pi k}{c^4}T$, $T=T^i_i$. Qayta qo'yib:
+\end{ochib}
+\begin{equation}
+  R_{ik}=\frac{8\pi k}{c^4}\Bigl(T_{ik}-\frac12g_{ik}T\Bigr).
+  \label{eq:95-ekv}
+\end{equation}
+\textbf{Bo'shliqda} ($T_{ik}=0$): $R_{ik}=0$. Bu fazo-vaqt tekisligini \emph{bildirmaydi}: $R_{iklm}$ ning Veyl qismi noldan farqli bo'lishi mumkin (§92).
+
+\subsection{Tenglamalarning xossalari}
+
+\begin{enumerate}
+  \item \textbf{Chiziqli emas} --- superpozitsiya prinsipi yo'q (elektrodinamikadan asosiy farq). Gravitatsion maydon energiyasi o'zi ham gravitatsiya manbai.
+  \item \textbf{Materiya harakat tenglamalari maydon tenglamalaridan kelib chiqadi}: \eqref{eq:92-bianki2} bo'yicha chap tomon divergensiyasi aynan nol, demak
+        $T^k_{i;k}=0$ shart. Masalan, chang ($p=0$, $T^{ik}=\mu c^2u^iu^k$) uchun undan geodezik harakat chiqadi.
+  \item \textbf{Mustaqil tenglamalar soni}: 10 ta tenglama, lekin 4 ta Bianki ayniyati bilan bog'langan; 10 ta $g_{ik}$ dan 4 tasi koordinata tanlash erkinligi
+        bilan ixtiyoriy. Demak 6 ta mustaqil tenglama 6 ta «fizik» funksiya uchun.
+  \item Boshlang'ich shartlar: 4 ta tenglama ($R^0_i-\frac12\delta^0_iR=\frac{8\pi k}{c^4}T^0_i$) ikkinchi vaqt hosilasini o'z ichiga olmaydi --- ular boshlang'ich shartlarga
+        cheklovlar (elektrodinamikadagi $\divg\vE=4\pi\rho$ kabi). Gravitatsion maydon erkin holda har nuqtada 4 ta ixtiyoriy funksiya (2 ta qutblanish $\times$
+        koordinata va tezlik) bilan aniqlanadi.
+\end{enumerate}
+
+\begin{diqqat}[$\Lambda$ bilan]
+Kosmologik doimiy bilan: $R_{ik}-\frac12g_{ik}R-\Lambda g_{ik}=\frac{8\pi k}{c^4}T_{ik}$ (ishora Landau konvensiyasida $R\to R+2\Lambda$ ga mos).
+\end{diqqat}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $R_{ik}-\frac12g_{ik}R=\frac{8\pi k}{c^4}T_{ik}$; bo'shliqda $R_{ik}=0$.
+  \item Chiziqsiz; $T^k_{i;k}=0$ avtomatik; 6 ta mustaqil tenglama.
+\end{itemize}
+\end{xulosa}

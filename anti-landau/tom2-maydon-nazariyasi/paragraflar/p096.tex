@@ -1,0 +1,63 @@
+% =====================================================================
+\section{Gravitatsion maydonning energiya-impuls psevdotenzori}
+\asl{§96. Энергия-импульс псевдотензор гравитационного поля}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $(-g)(T^{ik}+t^{ik})=\pdv{h^{ikl}}{x^l}$, $h^{ikl}=\frac{c^4}{16\pi k}\pdv{}{x^m}\bigl[(-g)(g^{ik}g^{lm}-g^{il}g^{km})\bigr]$ --- $k,l$ bo'yicha antisimmetrik.
+  \item Demak $\partial_k\bigl[(-g)(T^{ik}+t^{ik})\bigr]=0$ --- haqiqiy saqlanish qonuni; $t^{ik}$ --- simmetrik, lekin tenzor emas (psevdotenzor).
+  \item To'liq 4-impuls $P^i=\frac1c\int(-g)(T^{i0}+t^{i0})\dd V=\frac1c\oint h^{i0\alpha}\dd f_\alpha$ --- uzoqdagi maydon orqali.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Muammo va g'oya}
+
+$T^k_{i;k}=0$ integral saqlanish qonunini bermaydi (§94). Gravitatsion maydonning o'z «energiya-impulsi»ni qo'shish kerak. Lekin ekvivalentlik prinsipiga
+ko'ra bir nuqtada maydonni yo'qotish mumkin --- demak gravitatsion energiya \emph{lokal} bo'la olmaydi, va uni ifodalovchi kattalik tenzor bo'la olmaydi.
+
+\begin{ochib}[konstruksiya]
+\textbf{1.} Lokal Galiley sistemasida ($\partial g=0$ shu nuqtada) $T^{ik}_{\ \ ,k}=0$ oddiy hosila bilan.
+
+\textbf{2.} Eynshteyn tenglamalaridan $T^{ik}=\frac{c^4}{8\pi k}\bigl(R^{ik}-\frac12g^{ik}R\bigr)$. Shu nuqtada (\eqref{eq:92-Rkov} bilan, faqat ikkinchi hosilalar) to'g'ridan-to'g'ri
+hisoblash ko'rsatadiki
+\[
+  T^{ik}=\pdv{}{x^l}\Bigl\{\frac{c^4}{16\pi k}\,\frac{1}{(-g)}\pdv{}{x^m}\bigl[(-g)(g^{ik}g^{lm}-g^{il}g^{km})\bigr]\Bigr\}.
+\]
+$\partial g=0$ nuqtada $\frac{1}{(-g)}$ ni hosila ostidan chiqarish mumkin: $(-g)T^{ik}=\partial_lh^{ikl}$ shu nuqtada.
+
+\textbf{3.} Ixtiyoriy sistemada ayirmani yangi kattalik bilan belgilaymiz: $(-g)t^{ik}\equiv\partial_lh^{ikl}-(-g)T^{ik}$. Lokal Galiley sistemasida $t^{ik}=0$ ---
+tenzor bo'lsa hamma joyda nol bo'lardi, demak tenzor emas.
+
+\textbf{4.} $h^{ikl}=-h^{ilk}$ bo'lgani uchun $\partial_k\partial_lh^{ikl}=0$.
+\end{ochib}
+\begin{equation}
+  \pdv{}{x^k}\Bigl[(-g)\bigl(T^{ik}+t^{ik}\bigr)\Bigr]=0 .
+  \label{eq:96-saqlanish}
+\end{equation}
+$t^{ik}$ ni $g$ va $\Gamma$ orqali (ikkinchi hosilalarsiz) aniq ifodalash mumkin; u simmetrik, $\Gamma$ larning kvadrati tartibida (Landau--Lifshits psevdotenzori;
+ifoda uzun, bu yerda keltirmaymiz).
+
+\subsection{To'liq 4-impuls}
+
+\eqref{eq:96-saqlanish} dan
+\begin{equation}
+  P^i=\frac1c\int(-g)\bigl(T^{i0}+t^{i0}\bigr)\dd V=\frac1c\int\pdv{h^{i0\alpha}}{x^\alpha}\dd V=\frac1c\oint h^{i0\alpha}\,\dd f_\alpha
+  \label{eq:96-P}
+\end{equation}
+($h^{i00}=0$ antisimmetriya tufayli). Sistemani o'rab olgan uzoq sirt bo'yicha integral --- uni faqat \emph{asimptotik} maydon aniqlaydi. Uzoqda maydon zaif va
+Galiley koordinatalariga aylansa, $P^i$ 4-vektor kabi almashadi (Lorents almashtirishlariga nisbatan).
+
+\begin{manosi}
+Shunday qilib, gravitatsion maydon energiyasi fazoning ma'lum qismiga «joylashtirilmaydi» (lokallashmaydi), lekin \emph{yopiq} sistemaning to'liq energiyasi
+aniq ma'noga ega. Uni o'lchash usuli --- uzoqdagi sinov jismlari orbitalari (Kepler qonuni orqali massa). §105 da $P^0$ ning Nyuton massasiga tengligini ko'ramiz.
+\end{manosi}
+
+Impuls momenti ham shunday: $M^{ik}=\frac1c\int\bigl[x^i(T^{k0}+t^{k0})-x^k(T^{i0}+t^{i0})\bigr](-g)\,\dd V$ (psevdotenzor simmetrik bo'lgani uchun u saqlanadi).
+
+\begin{xulosa}
+\begin{itemize}
+  \item $(-g)(T^{ik}+t^{ik})=\partial_lh^{ikl}$; $\partial_k[(-g)(T+t)^{ik}]=0$.
+  \item $P^i=\frac1c\oint h^{i0\alpha}\dd f_\alpha$ --- uzoqdagi maydon bilan aniqlanadi.
+\end{itemize}
+\end{xulosa}

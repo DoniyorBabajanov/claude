@@ -1,0 +1,54 @@
+% =====================================================================
+\section{Gravitatsion maydon uchun ta'sir}
+\asl{§93. Действие для гравитационного поля}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $S_g=-\dfrac{c^3}{16\pi k}\displaystyle\int R\sqrt{-g}\,\dd\Omega$ (Eynshteyn--Gilbert ta'siri).
+  \item $R$ ikkinchi hosilalarni chiziqli o'z ichiga oladi; ular to'liq divergensiyaga yig'iladi: $\int R\sqrt{-g}\,\dd\Omega=\int G\sqrt{-g}\,\dd\Omega+$sirt integrali.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Qanday skalyar kerak?}
+
+\begin{ochib}[mulohaza]
+Elektrodinamikada ta'sir maydon kuchlanganligining kvadrati $F_{ik}F^{ik}$ edi --- potensiallarning birinchi hosilalari. Maydon tenglamalari ikkinchi tartibli bo'lishi
+uchun gravitatsiyada ham Lagranj zichligi $g_{ik}$ va uning birinchi hosilalaridan iborat bo'lishi kerak. Lekin bunday \emph{skalyar} yo'q: har bir nuqtada
+$\partial g=0$ qilish mumkin (§85), demak skalyar faqat $g_{ik}$ ning o'zidan iborat bo'lar edi --- konstanta.
+
+Yechim: ikkinchi hosilalarni \emph{chiziqli} o'z ichiga olgan skalyar --- egrilik skalyari $R$. Chiziqli hadlar bo'laklab integrallash orqali sirt integraliga
+o'tadi va variatsiyaga ta'sir qilmaydi.
+\end{ochib}
+
+\begin{equation}
+  S_g=-\frac{c^3}{16\pi k}\int R\sqrt{-g}\,\dd\Omega .
+  \label{eq:93-S}
+\end{equation}
+Koeffitsient Nyuton chegarasidan aniqlanadi (§99); ishora energiyaning musbatligidan.
+
+\begin{ochib}[$R\sqrt{-g}$ ni ajratish]
+\eqref{eq:92-richchi} dan $\sqrt{-g}R=\sqrt{-g}g^{ik}\bigl(\partial_l\Gamma^l_{ik}-\partial_k\Gamma^l_{il}+\dots\bigr)$. Ikkinchi hosilali hadlarni bo'laklaymiz:
+\[
+  \sqrt{-g}g^{ik}\partial_l\Gamma^l_{ik}=\partial_l\bigl(\sqrt{-g}g^{ik}\Gamma^l_{ik}\bigr)-\Gamma^l_{ik}\partial_l\bigl(\sqrt{-g}g^{ik}\bigr),
+\]
+va xuddi shunday ikkinchisini. $\partial_l(\sqrt{-g}g^{ik})$ ni \eqref{eq:86-gamma} va $g^{ik}_{\;\;;l}=0$ yordamida $\Gamma$ lar orqali ifodalab, natijada:
+\end{ochib}
+\begin{equation}
+  \sqrt{-g}\,R=\sqrt{-g}\,G+\pdv{\bigl[\sqrt{-g}\bigl(g^{ik}\Gamma^l_{ik}-g^{il}\Gamma^k_{ik}\bigr)\bigr]}{x^l},\qquad
+  G=g^{ik}\bigl(\Gamma^m_{il}\Gamma^l_{km}-\Gamma^l_{ik}\Gamma^m_{lm}\bigr).
+  \label{eq:93-G}
+\end{equation}
+To'liq divergensiya integrali sirt integraliga aylanadi va variatsiyada nol. Demak $S_g=-\frac{c^3}{16\pi k}\int G\sqrt{-g}\,\dd\Omega$ --- faqat birinchi hosilalar,
+lekin $G$ skalyar emas.
+
+\begin{manosi}
+\textbf{Kosmologik doimiy.} $R$ ga konstanta qo'shish mumkin: $R\to R+2\Lambda$. Bu Eynshteyn tenglamalarida $\Lambda g_{ik}$ hadni beradi. Zamonaviy kuzatuvlar
+(Koinotning tezlanuvchan kengayishi) $\Lambda>0$ ni ko'rsatadi; kosmologik masshtablardan boshqa joyda u sezilmaydi.
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $S_g=-\frac{c^3}{16\pi k}\int R\sqrt{-g}\dd\Omega$; ikkinchi hosilalar sirt hadiga o'tadi.
+\end{itemize}
+\end{xulosa}

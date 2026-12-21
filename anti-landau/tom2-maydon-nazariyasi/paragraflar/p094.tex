@@ -1,0 +1,66 @@
+% =====================================================================
+\section{Energiya-impuls tenzori}
+\asl{§94. Тензор энергии-импульса}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Materiya ta'sirining metrika bo'yicha variatsiyasi: $\delta S_m=\frac{1}{2c}\int T_{ik}\,\delta g^{ik}\sqrt{-g}\,\dd\Omega$ --- $T_{ik}$ ning umumiy ta'rifi.
+  \item $\frac12\sqrt{-g}\,T_{ik}=\pdv{(\sqrt{-g}\Lambda)}{g^{ik}}-\pdv{}{x^l}\pdv{(\sqrt{-g}\Lambda)}{(\partial_lg^{ik})}$; avtomatik simmetrik.
+  \item Koordinata almashtirishiga invariantlikdan: $T^k_{i;k}=0$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Metrik ta'rif}
+
+Materiya (yoki elektromagnit maydon) ta'siri $S_m=\frac1c\int\Lambda\sqrt{-g}\,\dd\Omega$, $\Lambda$ --- skalyar Lagranj zichligi, $g_{ik}$ va uning birinchi hosilalariga
+bog'liq. Koordinatalar o'zgarmas, $g^{ik}\to g^{ik}+\delta g^{ik}$:
+\begin{ochib}[variatsiya]
+\[
+  \delta S_m=\frac1c\int\Bigl[\pdv{(\sqrt{-g}\Lambda)}{g^{ik}}\delta g^{ik}+\pdv{(\sqrt{-g}\Lambda)}{(\partial_lg^{ik})}\partial_l\delta g^{ik}\Bigr]\dd\Omega .
+\]
+Ikkinchi hadni bo'laklab integrallaymiz (chegarada $\delta g=0$). Natijani $\frac{1}{2c}\int T_{ik}\delta g^{ik}\sqrt{-g}\,\dd\Omega$ ko'rinishida yozamiz.
+\end{ochib}
+\begin{equation}
+  \delta S_m=\frac{1}{2c}\int T_{ik}\,\delta g^{ik}\sqrt{-g}\,\dd\Omega,\qquad
+  \frac12\sqrt{-g}\,T_{ik}=\pdv{(\sqrt{-g}\Lambda)}{g^{ik}}-\pdv{}{x^l}\pdv{(\sqrt{-g}\Lambda)}{(\partial g^{ik}/\partial x^l)} .
+  \label{eq:94-T}
+\end{equation}
+$g^{ik}$ simmetrik bo'lgani uchun $T_{ik}$ avtomatik simmetrik (§32 dagi qo'shimcha simmetrizatsiya kerak emas).
+
+\subsection{Saqlanish qonuni}
+
+\begin{ochib}[$T^k_{i;k}=0$ ni chiqarish]
+Cheksiz kichik koordinata almashtirishi $x'^i=x^i+\xi^i$. Bunda $g^{ik}$ o'zgaradi: $\delta g^{ik}=\xi^{i;k}+\xi^{k;i}$ (tekshirish: tenzor qonunidan, $\xi$ bo'yicha
+birinchi tartibda). Ta'sir skalyar --- koordinata almashtirishida o'zgarmaydi (materiya maydonlari tenglamalari bajarilganda faqat $g$ ning o'zgarishi qoladi):
+\[
+  0=\delta S_m=\frac{1}{2c}\int T_{ik}\bigl(\xi^{i;k}+\xi^{k;i}\bigr)\sqrt{-g}\,\dd\Omega=\frac1c\int T_{ik}\xi^{i;k}\sqrt{-g}\,\dd\Omega .
+\]
+Bo'laklab: $T_i^k\xi^i_{\;;k}=(T^k_i\xi^i)_{;k}-T^k_{i;k}\xi^i$. Birinchi had divergensiya (\eqref{eq:86-div}) --- sirt integraliga o'tadi. Ixtiyoriy $\xi^i$ uchun:
+\end{ochib}
+\begin{equation}
+  T^k_{i;k}=\frac{1}{\sqrt{-g}}\pdv{\bigl(\sqrt{-g}\,T^k_i\bigr)}{x^k}-\frac12\pdv{g_{kl}}{x^i}T^{kl}=0 .
+  \label{eq:94-saqlanish}
+\end{equation}
+
+\begin{diqqat}[bu «haqiqiy» saqlanish emas]
+\eqref{eq:94-saqlanish} dagi ikkinchi had tufayli $\partial_k(\sqrt{-g}T^k_i)\neq0$ --- integral saqlanish qonuni yo'q. Fizik ma'no: materiya energiya-impulsi
+gravitatsion maydon bilan almashinadi. To'liq saqlanish qonuni uchun gravitatsion maydon «energiyasi» ham kerak (§96).
+\end{diqqat}
+
+\subsection{Misollar}
+
+\textbf{Elektromagnit maydon.} $\Lambda=-\frac{1}{16\pi}F_{lm}F^{lm}=-\frac{1}{16\pi}F_{lm}F_{np}g^{ln}g^{mp}$, $\partial g$ ga bog'liq emas. \eqref{eq:94-T} va
+$\delta\sqrt{-g}=-\frac12\sqrt{-g}\,g_{ik}\delta g^{ik}$ (§86 dagi $\dd g$ formulasidan):
+\[
+  T_{ik}=\frac{1}{4\pi}\Bigl(-F_{il}F_k^{\ l}+\frac14g_{ik}F_{lm}F^{lm}\Bigr)
+\]
+--- §33 dagi ifoda \ensuremath{\checkmark}.
+
+\textbf{Makroskopik jism} (ideal suyuqlik, §35): $T_{ik}=(p+\varepsilon)u_iu_k-pg_{ik}$, $u^iu_i=1$.
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\delta S_m=\frac1{2c}\int T_{ik}\delta g^{ik}\sqrt{-g}\dd\Omega$; $T^k_{i;k}=0$.
+\end{itemize}
+\end{xulosa}

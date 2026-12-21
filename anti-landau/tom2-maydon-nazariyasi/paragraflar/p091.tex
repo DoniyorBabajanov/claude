@@ -1,0 +1,75 @@
+% =====================================================================
+\section{Egrilik tenzori}
+\asl{§91. Тензор кривизны}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Vektorni yopiq kontur bo'ylab parallel ko'chirsak, egri fazoda u boshlang'ich holatiga qaytmaydi: $\Delta A_k=\frac12R^i_{\;klm}A_i\Delta f^{lm}$.
+  \item $R^i_{\;klm}=\partial_l\Gamma^i_{km}-\partial_m\Gamma^i_{kl}+\Gamma^i_{nl}\Gamma^n_{km}-\Gamma^i_{nm}\Gamma^n_{kl}$; kovariant hosilalar kommutatori: $A_{i;k;l}-A_{i;l;k}=A_mR^m_{\;ikl}$.
+  \item $R^i_{\;klm}=0$ $\iff$ fazo tekis (Galiley koordinatalari mavjud). Geodezik og'ish: $\frac{D^2\eta^i}{\dd s^2}=R^i_{\;klm}u^ku^l\eta^m$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Yopiq kontur bo'ylab parallel ko'chirish}
+
+Tekis fazoda vektorni yopiq kontur bo'ylab parallel ko'chirsak, u o'z-o'ziga qaytadi. Egri sirtda (masalan, sferada) bunday emas: ekvatordan qutbga, qutbdan
+ekvatorning boshqa nuqtasiga va ekvator bo'ylab orqaga ko'chirilgan vektor burilgan bo'ladi.
+
+\begin{ochib}[$\Delta A_k$ ni hisoblash]
+Parallel ko'chirishda $\delta A_k=\Gamma^i_{kl}A_i\dd x^l$ (§85). Kichik kontur bo'ylab $\Delta A_k=\oint\Gamma^i_{kl}A_i\dd x^l$. Stoks teoremasi bilan yuza integraliga
+o'tamiz ($\Delta f^{lm}$ --- kontur yuzasi elementi, antisimmetrik):
+\[
+  \Delta A_k\approx\frac12\Bigl[\pdv{(\Gamma^i_{km}A_i)}{x^l}-\pdv{(\Gamma^i_{kl}A_i)}{x^m}\Bigr]\Delta f^{lm} .
+\]
+Kontur ichida $A_i$ ham parallel ko'chirish qonuni bo'yicha o'zgaradi: $\pdv{A_i}{x^l}=\Gamma^n_{il}A_n$. Qo'yib va indekslarni qayta nomlab:
+\[
+  \Delta A_k=\frac12\Bigl(\partial_l\Gamma^i_{km}-\partial_m\Gamma^i_{kl}+\Gamma^n_{km}\Gamma^i_{nl}-\Gamma^n_{kl}\Gamma^i_{nm}\Bigr)A_i\,\Delta f^{lm} .
+\]
+\end{ochib}
+$\Delta A_k$ vektor, $\Delta f^{lm}$ tenzor, demak qavsdagi kattalik tenzor:
+\begin{equation}
+  \boxed{\ R^i_{\;klm}=\pdv{\Gamma^i_{km}}{x^l}-\pdv{\Gamma^i_{kl}}{x^m}+\Gamma^i_{nl}\Gamma^n_{km}-\Gamma^i_{nm}\Gamma^n_{kl}\ }
+  \label{eq:91-R}
+\end{equation}
+--- \textbf{egrilik tenzori} (Riman tenzori), $\Delta A_k=\frac12R^i_{\;klm}A_i\Delta f^{lm}$.
+
+\subsection{Kovariant hosilalar kommutatori}
+
+\begin{ochib}[ikkinchi usul]
+$A_{i;k;l}$ ni \eqref{eq:85-ko} bo'yicha ikki marta hisoblab, $k\leftrightarrow l$ almashtirilganini ayiramiz. Ikkinchi hosilalar $\partial_k\partial_lA_i$ va
+$\Gamma\,\partial A$ hadlar qisqaradi; faqat $A_m$ ga proporsional hadlar qoladi:
+\end{ochib}
+\begin{equation}
+  A_{i;k;l}-A_{i;l;k}=A_mR^m_{\;ikl},\qquad A^i_{\;;k;l}-A^i_{\;;l;k}=-A^mR^i_{\;mkl} .
+  \label{eq:91-kommutator}
+\end{equation}
+Tekis fazoda kovariant hosilalar o'rin almashadi --- oddiy hosilalar kabi.
+
+\begin{teorema}
+Fazo-vaqt tekis (butun sohada $g_{ik}$ ni Galiley ko'rinishiga keltiruvchi koordinatalar mavjud) bo'lishi uchun $R_{iklm}=0$ zarur va yetarli.
+\end{teorema}
+\begin{ochib}[isbot g'oyasi]
+Zarurlik: Galiley koordinatalarida $\Gamma=0$, demak $R=0$ va tenzor sifatida hamma sistemada. Yetarlilik: $R=0$ bo'lsa, parallel ko'chirish yo'ldan bog'liq
+emas; bir nuqtada tanlangan to'rtta ortonormal vektorni butun fazoga ko'chirib, koordinata bazisini qurish mumkin, unda $g_{ik}=\const$.
+\end{ochib}
+
+\subsection{Geodezik og'ish}
+
+Yaqin turgan ikki geodezik chiziq (erkin tushayotgan ikki zarra) orasidagi cheksiz kichik vektor $\eta^i$. Uning «nisbiy tezlanishi»:
+\begin{equation}
+  \frac{D^2\eta^i}{\dd s^2}=R^i_{\;klm}u^ku^l\eta^m .
+  \label{eq:91-ogish}
+\end{equation}
+\begin{manosi}
+Bu --- \textbf{to'lqin (tidal) kuchlar}ning relyativistik ifodasi. Nyuton chegarasida $\ddot\eta^\alpha=-\frac{\partial^2\varphi}{\partial x^\alpha\partial x^\beta}\eta^\beta$: erkin tushayotgan
+liftdagi ikki jism bir-biriga nisbatan harakatlanadi, chunki maydon bir jinsli emas. Ekvivalentlik prinsipi bilan yo'qotib bo'lmaydigan narsa --- aynan
+egrilik. Sferada ($R>0$) ekvatordan chiqqan meridianlar (geodezik) qutbda yaqinlashadi --- \eqref{eq:91-ogish} da manfiy «tiklovchi kuch».
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $R^i_{\;klm}$ \eqref{eq:91-R}: parallel ko'chirishning yo'lga bog'liqligi, kovariant hosilalar kommutatori.
+  \item $R=0\iff$ tekis; geodezik og'ish --- to'lqin kuchlari.
+\end{itemize}
+\end{xulosa}
