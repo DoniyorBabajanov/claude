@@ -1,0 +1,75 @@
+% =====================================================================
+\section{Gravitatsion maydonda zarraning harakati}
+\asl{§87. Движение частицы в гравитационном поле}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $\delta\int\dd s=0$ $\Rightarrow$ geodezik chiziq tenglamasi $\dfrac{\dd^2x^i}{\dd s^2}+\Gamma^i_{kl}\dfrac{\dd x^k}{\dd s}\dfrac{\dd x^l}{\dd s}=0$.
+  \item Kovariant komponentalar uchun: $\dfrac{\dd u_i}{\dd s}=\frac12\pdv{g_{kl}}{x^i}u^ku^l$ --- metrika $x^i$ ga bog'liq bo'lmasa, $u_i$ saqlanadi.
+  \item Norelyativistik chegara: $\ddot\vr=-\nabla\varphi$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Geodezik chiziq}
+
+Erkin zarra ta'siri $S=-mc\int\dd s$ (§8) --- endi $\dd s^2=g_{ik}\dd x^i\dd x^k$. Gravitatsion maydondagi zarra harakati $\delta\int\dd s=0$ dan topiladi: zarra
+fazo-vaqtdagi \emph{ekstremal} (geodezik) chiziq bo'ylab harakatlanadi.
+
+\begin{ochib}[variatsiya]
+$\dd s^2=g_{ik}\dd x^i\dd x^k$ ni variatsiyalaymiz: $2\dd s\,\delta\dd s=\dd x^i\dd x^k\partial_lg_{ik}\delta x^l+2g_{ik}\dd x^i\dd\delta x^k$. Demak
+\[
+  \delta S=-mc\int\Bigl[\frac12\pdv{g_{ik}}{x^l}u^iu^k\delta x^l+g_{ik}u^i\dv{\delta x^k}{s}\Bigr]\dd s,\qquad u^i=\dv{x^i}{s} .
+\]
+Ikkinchi hadni bo'laklab integrallaymiz (chegaralarda $\delta x=0$): $-\int\dv{}{s}(g_{ik}u^i)\delta x^k\dd s$. Indekslarni moslab:
+\[
+  \frac12\pdv{g_{ik}}{x^l}u^iu^k-\dv{}{s}(g_{il}u^i)=0,\qquad \dv{}{s}(g_{il}u^i)=g_{il}\dv{u^i}{s}+\pdv{g_{il}}{x^k}u^iu^k .
+\]
+Oxirgi hadni simmetrik yozamiz: $\pdv{g_{il}}{x^k}u^iu^k=\frac12\bigl(\partial_kg_{il}+\partial_ig_{kl}\bigr)u^iu^k$. Natija:
+$g_{il}\dv{u^i}{s}+\Gamma_{l,ik}u^iu^k=0$, $g^{ml}$ ga ko'paytirib:
+\end{ochib}
+\begin{equation}
+  \boxed{\ \frac{\dd^2x^i}{\dd s^2}+\Gamma^i_{kl}\,\frac{\dd x^k}{\dd s}\frac{\dd x^l}{\dd s}=0\ }
+  \label{eq:87-geodezik}
+\end{equation}
+Boshqacha: $\frac{Du^i}{\dd s}=0$ --- 4-tezlik parallel ko'chiriladi. $-mc\Gamma^i_{kl}u^ku^l$ ni «gravitatsion kuch» deb qarash mumkin: $g_{ik}$ potensial, $\Gamma$
+kuchlanganlik rolini o'ynaydi. Lokal Galiley sistemasida $\Gamma=0$ va zarra to'g'ri chiziq bo'ylab tekis harakatlanadi (erkin tushish).
+
+\subsection{Kovariant shakl va saqlanish qonunlari}
+
+\begin{ochib}[$\dd u_i/\dd s$ uchun]
+Yuqoridagi oraliq tenglama $\dv{u_l}{s}=\frac12\partial_lg_{ik}u^iu^k$ ning o'zi ($u_l=g_{il}u^i$) --- tayyor natija.
+\end{ochib}
+\begin{equation}
+  \dv{u_i}{s}=\frac12\,\pdv{g_{kl}}{x^i}\,u^ku^l .
+  \label{eq:87-kovariant}
+\end{equation}
+Agar $g_{kl}$ biror $x^i$ ga bog'liq bo'lmasa, $p_i=mcu_i$ saqlanadi. Masalan, statsionar maydonda ($g_{ik}$ vaqtga bog'liq emas) $p_0$ --- energiya (§88).
+
+\subsection{Norelyativistik chegara}
+
+\begin{ochib}[Nyuton tenglamasini qayta olish]
+Sekin zarra: $u^0\approx1$, $u^\alpha\ll1$. \eqref{eq:87-geodezik} ning fazoviy qismida faqat $\Gamma^\alpha_{00}$ muhim. Statik maydonda $g_{00}=1+2\varphi/c^2$,
+$g_{\alpha\beta}\approx-\delta_{\alpha\beta}$: $\Gamma^\alpha_{00}=g^{\alpha\alpha}\Gamma_{\alpha,00}=-\bigl(-\frac12\partial_\alpha g_{00}\bigr)=\frac{1}{c^2}\pdv{\varphi}{x^\alpha}$.
+$\dd s\approx c\,\dd t$ bilan $\frac{1}{c^2}\frac{\dd^2x^\alpha}{\dd t^2}=-\frac{1}{c^2}\pdv\varphi{x^\alpha}$ \ensuremath{\checkmark}.
+\end{ochib}
+
+\subsection{Hamilton--Yakobi tenglamasi va yorug'lik}
+
+$p_i=-\pdv{S}{x^i}$ va $g^{ik}p_ip_k=m^2c^2$ dan (§9 ning umumlashmasi):
+\begin{equation}
+  g^{ik}\pdv{S}{x^i}\pdv{S}{x^k}-m^2c^2=0 .
+  \label{eq:87-HY}
+\end{equation}
+Yorug'lik nuri uchun ($m=0$, $\dd s=0$) $s$ o'rniga ixtiyoriy parametr $\lambda$ va to'lqin vektori $k^i=\dv{x^i}{\lambda}$ olinadi:
+\begin{equation}
+  \dv{k^i}{\lambda}+\Gamma^i_{kl}k^kk^l=0,\qquad g^{ik}\pdv{\psi}{x^i}\pdv{\psi}{x^k}=0 \quad(\text{eykonal}).
+  \label{eq:87-nur}
+\end{equation}
+
+\begin{xulosa}
+\begin{itemize}
+  \item Geodezik \eqref{eq:87-geodezik}; $\dot u_i=\frac12\partial_ig_{kl}u^ku^l$.
+  \item $g^{ik}\partial_iS\partial_kS=m^2c^2$; nur uchun nol geodezik.
+\end{itemize}
+\end{xulosa}

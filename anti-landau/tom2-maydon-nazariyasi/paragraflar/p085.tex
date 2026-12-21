@@ -1,0 +1,76 @@
+% =====================================================================
+\section{Kovariant differensiallash}
+\asl{§85. Ковариантное дифференцирование}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Vektor komponentalarining oddiy differensiali $\dd A^i$ tenzor emas: turli nuqtalardagi vektorlar turlicha almashadi.
+  \item Kovariant hosila: $A^i_{\;;l}=\pdv{A^i}{x^l}+\Gamma^i_{kl}A^k$, $A_{i;l}=\pdv{A_i}{x^l}-\Gamma^k_{il}A_k$.
+  \item Kristoffel simvollari $\Gamma^i_{kl}=\Gamma^i_{lk}$ tenzor emas; lokal Galiley sistemasida nolga aylanadi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Muammo}
+
+\begin{ochib}[nega $\partial_kA_i$ tenzor emas?]
+$A_i=\pdv{x'^k}{x^i}A'_k$ ni $x^l$ bo'yicha differensiallaymiz:
+\[
+  \pdv{A_i}{x^l}=\pdv{x'^k}{x^i}\pdv{x'^m}{x^l}\pdv{A'_k}{x'^m}+\frac{\partial^2x'^k}{\partial x^i\partial x^l}A'_k .
+\]
+Ikkinchi had almashtirish chiziqli bo'lmasa noldan farqli --- $\partial_lA_i$ tenzor qonuni bo'yicha almashmaydi. Sabab: $\dd A_i$ ikki \emph{turli nuqtadagi}
+vektorlar ayirmasi, egri chiziqli koordinatalarda esa turli nuqtalarda almashtirish koeffitsientlari turlicha.
+\end{ochib}
+
+\subsection{Parallel ko'chirish}
+
+Vektorlarni solishtirish uchun $\vb A(x)$ ni $x+\dd x$ nuqtaga \emph{parallel ko'chiramiz} (Galiley koordinatalarida komponentalari o'zgarmaydi). Egri
+koordinatalarda bu ko'chirishda komponentalar $\delta A^i$ ga o'zgaradi; $\delta A^i$ chiziqli $A^k$ va $\dd x^l$ ga:
+\[
+  \delta A^i=-\Gamma^i_{kl}A^k\dd x^l .
+\]
+Tenzor bo'ladigan ayirma: $DA^i=\dd A^i-\delta A^i$. Natijada
+\begin{equation}
+  DA^i=A^i_{\;;l}\dd x^l,\qquad A^i_{\;;l}=\pdv{A^i}{x^l}+\Gamma^i_{kl}A^k .
+  \label{eq:85-kontra}
+\end{equation}
+
+\begin{ochib}[kovariant vektor uchun ishora]
+Skalyar $A^iB_i$ parallel ko'chirishda o'zgarmaydi: $\delta(A^iB_i)=0$, ya'ni $B_i\delta A^i+A^i\delta B_i=0$. $\delta A^i$ ni qo'yib:
+$A^i\delta B_i=B_i\Gamma^i_{kl}A^k\dd x^l$, indekslarni qayta nomlab $\delta B_i=\Gamma^k_{il}B_k\dd x^l$. Demak:
+\end{ochib}
+\begin{equation}
+  A_{i;l}=\pdv{A_i}{x^l}-\Gamma^k_{il}A_k .
+  \label{eq:85-ko}
+\end{equation}
+Tenzor uchun --- har bir indeksga mos had: masalan $A^i_{\;k;l}=\partial_lA^i_k+\Gamma^i_{ml}A^m_k-\Gamma^m_{kl}A^i_m$. Skalyarning kovariant hosilasi --- oddiy hosila.
+Ko'paytmaning hosilasi uchun Leybnits qoidasi saqlanadi.
+
+\subsection{Kristoffel simvollarining xossalari}
+
+\begin{ochib}[simmetriklik $\Gamma^i_{kl}=\Gamma^i_{lk}$]
+$A_{k;i}-A_{i;k}$ ni hisoblaymiz: $\partial_iA_k-\partial_kA_i-(\Gamma^l_{ki}-\Gamma^l_{ik})A_l$. Gradient vektor uchun ($A_k=\partial_k\varphi$) chap tomon tenzor.
+Galiley koordinatalarida $\Gamma=0$ va $A_{k;i}=\partial_iA_k=\partial_i\partial_k\varphi$ --- simmetrik, ya'ni ayirma nol. Tenzor bir sistemada nol bo'lsa, hamma
+sistemada nol. Demak $(\Gamma^l_{ki}-\Gamma^l_{ik})\partial_l\varphi=0$ ixtiyoriy $\varphi$ uchun.
+\end{ochib}
+
+\textbf{Almashtirish qonuni} (tenzor emas!): \eqref{eq:85-kontra} tenzor ekanligidan
+\begin{equation}
+  \Gamma'^i_{kl}=\pdv{x'^i}{x^m}\pdv{x^n}{x'^k}\pdv{x^p}{x'^l}\Gamma^m_{np}+\pdv{x'^i}{x^m}\frac{\partial^2x^m}{\partial x'^k\partial x'^l} .
+  \label{eq:85-almash}
+\end{equation}
+Ikkinchi (bir jinsli bo'lmagan) had tufayli $\Gamma$ ni har qanday nuqtada nolga aylantirish mumkin.
+
+\begin{ochib}[lokal Galiley sistemasi qanday quriladi]
+$P$ nuqtada ($x^i_P$) yangi koordinatalar:
+$x'^i=(x^i-x^i_P)+\frac12\Gamma^i_{kl}(P)(x^k-x^k_P)(x^l-x^l_P)$. Bu almashtirishda \eqref{eq:85-almash} ga ko'ra $P$ da $\Gamma'=0$. Qo'shimcha chiziqli
+almashtirish bilan $g'_{ik}(P)$ ni $\mathrm{diag}(1,-1,-1,-1)$ ga keltiramiz. §86 da ko'ramizki, $\Gamma=0$ metrikaning birinchi hosilalari nolga teng
+ekanini bildiradi --- bu erkin tushayotgan lift.
+\end{ochib}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $A^i_{;l}=\partial_lA^i+\Gamma^i_{kl}A^k$, $A_{i;l}=\partial_lA_i-\Gamma^k_{il}A_k$.
+  \item $\Gamma^i_{kl}$ simmetrik, tenzor emas; nuqtada nolga keltiriladi.
+\end{itemize}
+\end{xulosa}

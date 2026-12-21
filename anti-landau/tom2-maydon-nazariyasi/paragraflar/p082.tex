@@ -1,0 +1,79 @@
+% =====================================================================
+\section{Relyativistik mexanikada gravitatsion maydon}
+\asl{§82. Гравитационное поле в релятивистской механике}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Noinersial sistemada interval umumiy kvadratik forma $\dd s^2=g_{ik}\dd x^i\dd x^k$; ekvivalentlik prinsipiga ko'ra gravitatsion maydon ham shunday.
+  \item Gravitatsion maydon = metrik tenzor $g_{ik}$. Uni butun fazoda Galiley ko'rinishiga keltirib bo'lmaydi --- fazo-vaqt \textbf{egri}.
+  \item Norelyativistik chegara: $g_{00}=1+\frac{2\varphi}{c^2}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Noinersial sistemada interval}
+
+Inersial sistemada $\dd s^2=c^2\dd t^2-\dd x^2-\dd y^2-\dd z^2$. Noinersial sistemaga o'tamiz.
+
+\begin{misol}[aylanuvchi sistema]
+$z$ o'qi atrofida $\Omega$ burchak tezlik bilan aylanuvchi sistema: $x=x'\cos\Omega t-y'\sin\Omega t$, $y=x'\sin\Omega t+y'\cos\Omega t$, $z=z'$.
+Differensiallab $\dd x^2+\dd y^2$ ni hisoblaymiz:
+\[
+  \dd x^2+\dd y^2=\dd x'^2+\dd y'^2+\Omega^2(x'^2+y'^2)\dd t^2+2\Omega(x'\dd y'-y'\dd x')\dd t .
+\]
+Natijada
+\begin{equation}
+  \dd s^2=\bigl[c^2-\Omega^2(x'^2+y'^2)\bigr]\dd t^2-2\Omega(x'\dd y'-y'\dd x')\dd t-\dd x'^2-\dd y'^2-\dd z'^2 .
+  \label{eq:82-aylanma}
+\end{equation}
+Bu --- $g_{ik}$ koordinatalarga bog'liq va $g_{0\alpha}\neq0$ bo'lgan kvadratik forma.
+\end{misol}
+
+Umuman, noinersial sistemada
+\begin{equation}
+  \dd s^2=g_{ik}\,\dd x^i\dd x^k ,
+  \label{eq:82-ds}
+\end{equation}
+$g_{ik}$ --- \textbf{metrik tenzor}, simmetrik ($g_{ik}=g_{ki}$), 10 ta mustaqil komponenta. Ekvivalentlik prinsipiga ko'ra, gravitatsion maydondagi fizik
+hodisalar ham shunday tavsiflanadi: \emph{gravitatsion maydon fazo-vaqt metrikasining o'zgarishidan iborat}.
+
+\subsection{Egri fazo-vaqt}
+
+\begin{ochib}[noinersial sistema va haqiqiy maydon matematik farqi]
+Noinersial sistemada $g_{ik}$ ni koordinata almashtirish bilan butun fazoda $\mathrm{diag}(1,-1,-1,-1)$ ga qaytarish mumkin (inersial sistemaga qaytamiz).
+Haqiqiy gravitatsion maydonda bu \emph{mumkin emas} --- shunday fazo-vaqt \textbf{egri} deyiladi (egrilikning aniq mezoni --- §91 dagi egrilik tenzori).
+Biroq har bir \emph{nuqtada} $g_{ik}$ ni Galiley ko'rinishiga va uning birinchi hosilalarini nolga keltirish mumkin (§85) --- bu lokal inersial (erkin
+tushayotgan) sistema, ekvivalentlik prinsipining matematik ifodasi.
+\end{ochib}
+
+\begin{diqqat}[koordinatalarning ma'nosi]
+Umumiy holda $x^0,\dots,x^3$ --- shunchaki nuqtalarni belgilovchi sonlar, ularning o'zi masofa yoki vaqt emas. Haqiqiy masofa va vaqtni $g_{ik}$ beradi (§84).
+Qanday koordinatalar tanlanishi ixtiyoriy --- fizik qonunlar barcha koordinatalarda bir xil ko'rinishda yozilishi kerak (umumiy kovariantlik).
+\end{diqqat}
+
+$g_{ik}$ ning diagonal ko'rinishdagi ishoralari har nuqtada $(+,-,-,-)$; shuning uchun determinant $g=|g_{ik}|<0$.
+
+\subsection{Norelyativistik chegara}
+
+\begin{ochib}[$g_{00}$ va Nyuton potensiali]
+Erkin zarra ta'siri $S=-mc\int\dd s$ (§8). Nyuton chegarasida u $\int(-mc^2+\frac{mv^2}{2}-m\varphi)\dd t$ ga o'tishi kerak (§8 dagi $-mc^2$ qo'shimcha bilan).
+Demak $\dd s=\bigl(c-\frac{v^2}{2c}+\frac{\varphi}{c}\bigr)\dd t$. Kvadratga ko'tarib, $1/c^2$ tartibli hadlarni saqlab:
+\[
+  \dd s^2=(c^2+2\varphi)\dd t^2-\dd\vr^2 .
+\]
+(Tekshirish: $\dd s=c\,\dd t\sqrt{1+\frac{2\varphi}{c^2}-\frac{v^2}{c^2}}\approx c\,\dd t\bigl(1+\frac{\varphi}{c^2}-\frac{v^2}{2c^2}\bigr)$ \ensuremath{\checkmark}.)
+\end{ochib}
+\begin{equation}
+  g_{00}=1+\frac{2\varphi}{c^2} .
+  \label{eq:82-g00}
+\end{equation}
+Sekin zarralar uchun faqat $g_{00}$ ga tuzatma muhim; $g_{\alpha\beta}$ ga tuzatmalar ham $\varphi/c^2$ tartibida, lekin harakat tenglamasiga $v^2/c^2$ ko'paytuvchi bilan
+kiradi.
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\dd s^2=g_{ik}\dd x^i\dd x^k$; gravitatsiya = metrika.
+  \item Haqiqiy maydon $\Leftrightarrow$ egri fazo-vaqt; lokal inersial sistema doim mavjud.
+  \item $g_{00}\approx1+2\varphi/c^2$.
+\end{itemize}
+\end{xulosa}

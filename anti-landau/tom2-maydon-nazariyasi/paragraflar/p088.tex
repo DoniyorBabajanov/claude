@@ -1,0 +1,90 @@
+% =====================================================================
+\section{O'zgarmas gravitatsion maydon}
+\asl{§88. Постоянное гравитационное поле}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Statsionar maydon: $g_{ik}$ vaqtga bog'liq emas; statik: qo'shimcha $g_{0\alpha}=0$.
+  \item Gravitatsion qizil siljish: $\omega=\dfrac{\omega_0}{\sqrt{g_{00}}}$ ($\omega_0$ --- nur bo'ylab saqlanadigan chastota).
+  \item Energiya $\mathcal E_0=\dfrac{mc^2\sqrt{g_{00}}}{\sqrt{1-v^2/c^2}}$ saqlanadi; statik maydonda Ferma prinsipi $\delta\int\frac{\dd l}{\sqrt{g_{00}}}=0$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Statsionar va statik maydon}
+
+$g_{ik}$ vaqtga ($x^0$) bog'liq bo'lmagan maydon \textbf{statsionar} deyiladi. Agar qo'shimcha $g_{0\alpha}=0$ bo'lsa (yoki shunday koordinatalar tanlansa) ---
+\textbf{statik}. Statik maydonda vaqt yo'nalishi (o'tmish--kelajak) almashtirishiga nisbatan simmetriya bor; statsionar, lekin statik bo'lmagan maydon --- masalan, aylanuvchi
+jism maydoni (§104).
+
+Belgilash: $h=g_{00}$, $g_\alpha=-\frac{g_{0\alpha}}{g_{00}}$ (§84). Interval:
+\begin{equation}
+  \dd s^2=h\,(\dd x^0-g_\alpha\dd x^\alpha)^2-\dd l^2 .
+  \label{eq:88-ds}
+\end{equation}
+
+\begin{ochib}[\eqref{eq:88-ds} ni tekshirish]
+Qavsni ochamiz: $h(\dd x^0)^2-2hg_\alpha\dd x^\alpha\dd x^0+hg_\alpha g_\beta\dd x^\alpha\dd x^\beta-\gamma_{\alpha\beta}\dd x^\alpha\dd x^\beta$. $-hg_\alpha=g_{0\alpha}$ \ensuremath{\checkmark};
+$hg_\alpha g_\beta-\gamma_{\alpha\beta}=\frac{g_{0\alpha}g_{0\beta}}{g_{00}}+g_{\alpha\beta}-\frac{g_{0\alpha}g_{0\beta}}{g_{00}}=g_{\alpha\beta}$ \ensuremath{\checkmark}.
+\end{ochib}
+
+\subsection{Gravitatsion qizil siljish}
+
+\begin{ochib}[nur bo'ylab nima saqlanadi?]
+Statsionar maydonda to'lqin fazasi $\psi$ uchun eykonal tenglamasi \eqref{eq:87-nur} koeffitsientlari vaqtga bog'liq emas. Shuning uchun $\psi=-\omega_0t+\psi_1(x^\alpha)$
+ko'rinishidagi yechim bor: $\omega_0=-\pdv\psi t$ --- \emph{koordinata vaqti} bo'yicha chastota butun nur bo'ylab o'zgarmas.
+
+Lekin biror nuqtada turgan kuzatuvchi \emph{xususiy vaqt} $\tau$ bo'yicha o'lchaydi: $\dd\tau=\frac1c\sqrt h\,\dd x^0=\sqrt h\,\dd t$ \eqref{eq:84-tau}. Demak u o'lchaydigan chastota
+$\omega=-\pdv{\psi}{\tau}=\frac{\omega_0}{\sqrt h}$.
+\end{ochib}
+\begin{equation}
+  \omega=\frac{\omega_0}{\sqrt{g_{00}}}\approx\omega_0\Bigl(1-\frac{\varphi}{c^2}\Bigr).
+  \label{eq:88-qizil}
+\end{equation}
+Atom o'z sistemasida doim bir xil xususiy chastota $\omega_{\text{at}}$ chiqaradi. Yulduz sirtida ($\varphi_1<0$) chiqqan nur uchun
+$\omega_0=\omega_{\text{at}}\sqrt{h_1}$; uzoqdagi ($\varphi=0$) kuzatuvchi $\omega_0<\omega_{\text{at}}$ ni ko'radi:
+\[
+  \frac{\Delta\omega}{\omega}=\frac{\varphi_1}{c^2}=-\frac{km}{c^2r}\qquad\text{(qizil siljish).}
+\]
+Quyosh uchun $2\cdot10^{-6}$, oq mitti uchun $\sim10^{-4}$. Yer sharoitida Paund--Rebka tajribasi (1960): balandligi $h=22{,}5$\,m minorada
+$\frac{\Delta\omega}{\omega}=\frac{gh}{c^2}\approx2{,}5\cdot10^{-15}$. GPS sun'iy yo'ldoshlari soatlari ham bu effekt uchun tuzatiladi.
+
+\subsection{Zarra energiyasi}
+
+\begin{ochib}[$\mathcal E_0=cp_0$ ni fizik kattaliklar orqali]
+Statsionar maydonda $p_0=mcu_0$ saqlanadi \eqref{eq:87-kovariant}. $u_0=g_{0k}u^k=h\bigl(u^0-g_\alpha u^\alpha\bigr)$.
+Lokal kuzatuvchi o'lchaydigan tezlik: masofa $\dd l$ ni sinxronlangan xususiy vaqt $\frac{\sqrt h}{c}(\dd x^0-g_\alpha\dd x^\alpha)$ ga bo'lamiz:
+\[
+  v=\frac{c\,\dd l}{\sqrt h(\dd x^0-g_\alpha\dd x^\alpha)} .
+\]
+\eqref{eq:88-ds} dan $\dd s=\sqrt h(\dd x^0-g_\alpha\dd x^\alpha)\sqrt{1-v^2/c^2}$. Demak $u_0=\frac{h(\dd x^0-g_\alpha\dd x^\alpha)}{\dd s}=\frac{\sqrt h}{\sqrt{1-v^2/c^2}}$.
+\end{ochib}
+\begin{equation}
+  \mathcal E_0=\frac{mc^2\sqrt{g_{00}}}{\sqrt{1-v^2/c^2}}=\const .
+  \label{eq:88-energiya}
+\end{equation}
+Norelyativistik chegarada $\mathcal E_0\approx mc^2+\frac{mv^2}{2}+m\varphi$ \ensuremath{\checkmark}.
+
+\begin{manosi}
+\textbf{Issiqlik muvozanati (Tolman).} Muvozanatdagi jism ichida harorat bir xil emas: $T\sqrt{g_{00}}=\const$. Sabab: issiqlik nurlanishi chastotalari \eqref{eq:88-qizil}
+bo'yicha siljiydi, va muvozanatda Plank taqsimotlari mos kelishi uchun $T$ ham xuddi shunday «siljishi» kerak.
+\end{manosi}
+
+\subsection{Ferma prinsipi}
+
+\begin{ochib}[statik maydonda nur yo'li]
+Statik maydonda $\dd s^2=h(\dd x^0)^2-\dd l^2=0$ dan nur uchun $\dd x^0=\frac{\dd l}{\sqrt h}$. Nurning bir nuqtadan ikkinchisiga yetish \emph{koordinata} vaqti
+$\int\frac{\dd l}{\sqrt h}$ (Ferma prinsipi, §53 ning umumlashmasi) ekstremal:
+\end{ochib}
+\begin{equation}
+  \delta\int\frac{\dd l}{\sqrt{g_{00}}}=0\qquad\text{(statik)},\qquad \delta\int\Bigl(\frac{\dd l}{\sqrt{h}}+g_\alpha\dd x^\alpha\Bigr)=0\qquad\text{(statsionar)} .
+  \label{eq:88-ferma}
+\end{equation}
+Statik gravitatsion maydon yorug'lik uchun sindirish ko'rsatkichi $n=1/\sqrt{g_{00}}$ bo'lgan muhitga o'xshaydi; $\varphi<0$ da $n>1$ --- nur massa tomonga egiladi (§101).
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\omega=\omega_0/\sqrt{g_{00}}$; $\mathcal E_0=mc^2\sqrt{g_{00}}/\sqrt{1-v^2/c^2}$.
+  \item Ferma: $\delta\int\dd l/\sqrt{g_{00}}=0$.
+\end{itemize}
+\end{xulosa}

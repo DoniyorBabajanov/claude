@@ -1,0 +1,72 @@
+% =====================================================================
+\section{Egri chiziqli koordinatalar}
+\asl{§83. Криволинейные координаты}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Kontravariant vektor: $A^i=\pdv{x^i}{x'^k}A'^k$ (koordinata differensiallari kabi); kovariant: $A_i=\pdv{x'^k}{x^i}A'_k$ (skalyar gradienti kabi).
+  \item $A_i=g_{ik}A^k$, $A^i=g^{ik}A_k$, $g_{ik}g^{kl}=\delta_i^l$.
+  \item Invariant hajm elementi $\sqrt{-g}\,\dd\Omega$; birlik antisimmetrik tenzor $E^{iklm}=\frac{1}{\sqrt{-g}}e^{iklm}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Vektorlar va tenzorlar}
+
+Ixtiyoriy koordinata almashtirishi $x^i=f^i(x'^0,\dots,x'^3)$. Koordinata differensiallari:
+\[
+  \dd x^i=\pdv{x^i}{x'^k}\dd x'^k .
+\]
+\begin{tarif}
+\textbf{Kontravariant vektor} --- $\dd x^i$ kabi almashuvchi to'rtta kattalik: $A^i=\pdv{x^i}{x'^k}A'^k$.
+\textbf{Kovariant vektor} --- skalyar gradienti $\pdv{\varphi}{x^i}=\pdv{x'^k}{x^i}\pdv{\varphi}{x'^k}$ kabi: $A_i=\pdv{x'^k}{x^i}A'_k$.
+\end{tarif}
+
+\begin{ochib}[skalyar ko'paytma invariant]
+$A^iB_i=\pdv{x^i}{x'^k}\pdv{x'^l}{x^i}A'^kB'_l$. Zanjir qoidasi: $\pdv{x^i}{x'^k}\pdv{x'^l}{x^i}=\pdv{x'^l}{x'^k}=\delta_k^l$. Demak $A^iB_i=A'^kB'_k$ \ensuremath{\checkmark}.
+Tenzorlar --- har bir indeks bo'yicha mos ravishda almashuvchi kattaliklar: $A^{ik}$, $A_{ik}$, $A^i_k$.
+\end{ochib}
+
+\subsection{Metrik tenzor}
+
+$\dd s^2=g_{ik}\dd x^i\dd x^k$ invariant va $\dd x^i$ kontravariant, demak $g_{ik}$ --- kovariant tenzor (simmetrik qismi; antisimmetrik qism $\dd s^2$ ga hissa
+qo'shmaydi). Teskari matritsa $g^{ik}$:
+\begin{equation}
+  g_{ik}g^{kl}=\delta_i^l ,
+  \label{eq:83-teskari}
+\end{equation}
+--- kontravariant tenzor. Indekslarni ko'tarish va tushirish: $A_i=g_{ik}A^k$, $A^i=g^{ik}A_k$. Xususan $g^i_k=g^{il}g_{lk}=\delta^i_k$.
+
+\begin{ochib}[ko'tarish--tushirish izchilmi?]
+$A^i=g^{ik}A_k=g^{ik}g_{kl}A^l=\delta^i_lA^l=A^i$ \ensuremath{\checkmark}. $A_iB^i=g_{ik}A^kB^i$ --- ikki kontravariant vektorning skalyar ko'paytmasi metrika orqali.
+\end{ochib}
+
+\subsection{Hajm elementi va antisimmetrik tenzor}
+
+\begin{ochib}[nega $\sqrt{-g}\,\dd\Omega$ invariant?]
+$\dd\Omega=\dd x^0\dd x^1\dd x^2\dd x^3$ almashtirishda Yakobian bilan ko'paytiriladi: $\dd\Omega=J\,\dd\Omega'$, $J=\Bigl|\pdv{x^i}{x'^k}\Bigr|$.
+Metrika $g'_{ik}=\pdv{x^l}{x'^i}\pdv{x^m}{x'^k}g_{lm}$, determinantlarni olsak $g'=J^2g$. Demak $\sqrt{-g'}=J\sqrt{-g}$ va
+\[
+  \sqrt{-g'}\,\dd\Omega'=J\sqrt{-g}\cdot\frac{\dd\Omega}{J}=\sqrt{-g}\,\dd\Omega\ \ \text{\checkmark}
+\]
+Galiley koordinatalarida $\sqrt{-g}=1$ va $\sqrt{-g}\,\dd\Omega$ odatiy 4-hajm.
+\end{ochib}
+
+Galiley koordinatalarida $e^{iklm}$ (§6) tenzor edi. Egri koordinatalarda $e^{iklm}$ ($e^{0123}=1$) endi tenzor emas --- uni hamma joyda bir xil son sifatida aniqlasak,
+almashtirishda determinant ko'paytuvchisi paydo bo'ladi. Haqiqiy tenzor:
+\begin{equation}
+  E^{iklm}=\frac{1}{\sqrt{-g}}\,e^{iklm},\qquad E_{iklm}=\sqrt{-g}\,e_{iklm} .
+  \label{eq:83-E}
+\end{equation}
+
+\begin{tarif}
+$\sqrt{-g}$ ga ko'paytirilganda tenzorga aylanuvchi kattalik \textbf{tenzor zichligi} deyiladi. Masalan, $\sqrt{-g}A^i$ --- vektor zichligi; $\int\sqrt{-g}A^i\dd S_i$
+ko'rinishidagi integrallar invariant bo'ladi.
+\end{tarif}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $A^i\sim\dd x^i$, $A_i\sim\partial_i\varphi$; $g^{ik}$ --- $g_{ik}$ ga teskari.
+  \item $\sqrt{-g}\,\dd\Omega$ invariant; $E^{iklm}=e^{iklm}/\sqrt{-g}$.
+\end{itemize}
+\end{xulosa}

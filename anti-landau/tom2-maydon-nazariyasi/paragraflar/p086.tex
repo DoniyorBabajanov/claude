@@ -1,0 +1,92 @@
+% =====================================================================
+\section{Kristoffel simvollarining metrik tenzor bilan bog'lanishi}
+\asl{§86. Связь символов Кристоффеля с метрическим тензором}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item $g_{ik;l}=0$; bundan $\Gamma_{i,kl}=\frac12\bigl(\partial_lg_{ik}+\partial_kg_{il}-\partial_ig_{kl}\bigr)$, $\Gamma^i_{kl}=g^{im}\Gamma_{m,kl}$.
+  \item $\Gamma^i_{ki}=\partial_k\ln\sqrt{-g}$; divergensiya $A^i_{\;;i}=\frac{1}{\sqrt{-g}}\partial_i\bigl(\sqrt{-g}A^i\bigr)$.
+  \item Skalyar uchun Dalamber operatori: $\Box\varphi=\frac{1}{\sqrt{-g}}\partial_i\bigl(\sqrt{-g}\,g^{ik}\partial_k\varphi\bigr)$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Metrik tenzorning kovariant hosilasi nol}
+
+\begin{ochib}[nima uchun $g_{ik;l}=0$?]
+$DA_i=g_{ik}DA^k$ munosabat --- $DA_i$ va $DA^k$ bir vektor, faqat indeks tushirilgan. Lekin $A_i=g_{ik}A^k$ dan
+$DA_i=D(g_{ik}A^k)=g_{ik}DA^k+A^kDg_{ik}$. Ixtiyoriy $A^k$ uchun $Dg_{ik}=0$. Boshqacha: lokal Galiley sistemasida $\partial g=0$ va $\Gamma=0$, demak
+$g_{ik;l}=0$; tenzor tenglik hamma sistemada to'g'ri.
+\end{ochib}
+
+\subsection{$\Gamma$ ni $g$ orqali ifodalash}
+
+Belgilash: $\Gamma_{i,kl}=g_{im}\Gamma^m_{kl}$ (birinchi indeksni tushirish). $g_{ik;l}=0$ ni yozamiz:
+\[
+  \pdv{g_{ik}}{x^l}=\Gamma_{k,il}+\Gamma_{i,kl} .
+\]
+\begin{ochib}[uch tenglamani birlashtirish]
+Indekslarni aylanma almashtirib yana ikki tenglama:
+\[
+  \pdv{g_{li}}{x^k}=\Gamma_{i,lk}+\Gamma_{l,ik},\qquad -\pdv{g_{kl}}{x^i}=-\Gamma_{l,ki}-\Gamma_{k,li} .
+\]
+Uchalasini qo'shamiz va $\Gamma_{m,kl}=\Gamma_{m,lk}$ ni hisobga olamiz: $\Gamma_{k,il}$ va $\Gamma_{k,li}$, $\Gamma_{l,ik}$ va $\Gamma_{l,ki}$ qisqaradi, $\Gamma_{i,kl}$
+ikki marta qoladi.
+\end{ochib}
+\begin{equation}
+  \boxed{\ \Gamma_{i,kl}=\frac12\Bigl(\pdv{g_{ik}}{x^l}+\pdv{g_{il}}{x^k}-\pdv{g_{kl}}{x^i}\Bigr),\qquad \Gamma^i_{kl}=g^{im}\Gamma_{m,kl}\ }
+  \label{eq:86-gamma}
+\end{equation}
+Demak metrik tenzor birinchi hosilalari nolga teng nuqtada $\Gamma=0$ va aksincha. Gravitatsion maydon tilida: $g_{ik}$ --- potensiallar, $\Gamma^i_{kl}$ --- maydon
+kuchlanganligi.
+
+\subsection{Qisqartirilgan simvol va divergensiya}
+
+\begin{ochib}[$\Gamma^i_{ki}=\partial_k\ln\sqrt{-g}$]
+\eqref{eq:86-gamma} da $i=l$ bo'yicha yig'amiz: $\Gamma^i_{ki}=\frac12g^{im}\bigl(\partial_ig_{mk}+\partial_kg_{mi}-\partial_mg_{ki}\bigr)$. Birinchi va uchinchi had
+($g^{im}$ simmetrik) qisqaradi: $\Gamma^i_{ki}=\frac12g^{im}\partial_kg_{im}$.
+
+Determinantning differensiali: $\dd g=g\,g^{im}\dd g_{im}$ (har bir element bo'yicha hosila --- uning algebraik to'ldiruvchisi $=g\,g^{im}$). Demak
+$\frac12g^{im}\partial_kg_{im}=\frac{1}{2g}\partial_kg=\partial_k\ln\sqrt{-g}$.
+\end{ochib}
+\begin{equation}
+  \Gamma^i_{ki}=\pdv{\ln\sqrt{-g}}{x^k},\qquad
+  A^i_{\;;i}=\pdv{A^i}{x^i}+\Gamma^i_{ki}A^k=\frac{1}{\sqrt{-g}}\pdv{\bigl(\sqrt{-g}\,A^i\bigr)}{x^i} .
+  \label{eq:86-div}
+\end{equation}
+Antisimmetrik tenzor uchun ham xuddi shunday (simmetrik $\Gamma$ va antisimmetrik $A^{ik}$ ko'paytmasi nol):
+\begin{equation}
+  A^{ik}_{\;\;;k}=\frac{1}{\sqrt{-g}}\pdv{\bigl(\sqrt{-g}\,A^{ik}\bigr)}{x^k} .
+  \label{eq:86-antisim}
+\end{equation}
+Simmetrik tenzor uchun esa qo'shimcha had qoladi:
+\begin{equation}
+  A^k_{i;k}=\frac{1}{\sqrt{-g}}\pdv{\bigl(\sqrt{-g}\,A^k_i\bigr)}{x^k}-\frac12\pdv{g_{kl}}{x^i}A^{kl} .
+  \label{eq:86-sim}
+\end{equation}
+Gradientning divergensiyasi (skalyar Dalamber operatori):
+\begin{equation}
+  \varphi_{;i}^{\;\;;i}=\frac{1}{\sqrt{-g}}\pdv{}{x^i}\Bigl(\sqrt{-g}\,g^{ik}\pdv{\varphi}{x^k}\Bigr).
+  \label{eq:86-laplas}
+\end{equation}
+Gauss teoremasi: $\int A^i_{\;;i}\sqrt{-g}\,\dd\Omega=\int\partial_i(\sqrt{-g}A^i)\dd\Omega=\oint A^i\sqrt{-g}\,\dd S_i$.
+
+\begin{masala}
+\eqref{eq:86-laplas} dan sferik koordinatalarda Laplas operatorini toping.
+\end{masala}
+\begin{yechim}
+Uch o'lchovli fazo, $\dd l^2=\dd r^2+r^2\dd\theta^2+r^2\sin^2\theta\,\dd\phi^2$ (musbat metrika, $\sqrt{g}$ bilan): $\sqrt g=r^2\sin\theta$,
+$g^{rr}=1$, $g^{\theta\theta}=r^{-2}$, $g^{\phi\phi}=(r\sin\theta)^{-2}$:
+\[
+  \Delta\varphi=\frac{1}{r^2\sin\theta}\Bigl[\pdv{}{r}\Bigl(r^2\sin\theta\pdv\varphi r\Bigr)+\pdv{}{\theta}\Bigl(\sin\theta\pdv\varphi\theta\Bigr)
+  +\pdv{}{\phi}\Bigl(\frac{1}{\sin\theta}\pdv\varphi\phi\Bigr)\Bigr]
+\]
+--- ma'lum formula, hech qanday vektor tahlilsiz.
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\Gamma_{i,kl}=\frac12(\partial_lg_{ik}+\partial_kg_{il}-\partial_ig_{kl})$.
+  \item $A^i_{;i}=\frac{1}{\sqrt{-g}}\partial_i(\sqrt{-g}A^i)$; $\Box\varphi=\frac{1}{\sqrt{-g}}\partial_i(\sqrt{-g}g^{ik}\partial_k\varphi)$.
+\end{itemize}
+\end{xulosa}

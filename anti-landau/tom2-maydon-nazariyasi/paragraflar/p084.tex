@@ -1,0 +1,89 @@
+% =====================================================================
+\section{Masofalar va vaqt oraliqlari}
+\asl{§84. Расстояния и промежутки времени}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Bir nuqtadagi xususiy vaqt: $\dd\tau=\frac1c\sqrt{g_{00}}\,\dd x^0$.
+  \item Fazoviy masofa: $\dd l^2=\gamma_{\alpha\beta}\dd x^\alpha\dd x^\beta$, $\gamma_{\alpha\beta}=-g_{\alpha\beta}+\dfrac{g_{0\alpha}g_{0\beta}}{g_{00}}$.
+  \item Soatlarni sinxronlash: $\Delta x^0=-\frac{g_{0\alpha}}{g_{00}}\dd x^\alpha$; yopiq kontur bo'ylab umuman sinxronlab bo'lmaydi.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Xususiy vaqt}
+
+Fazoning bir nuqtasida ($\dd x^\alpha=0$) turgan soat ko'rsatadigan vaqt --- xususiy vaqt: $\dd s=c\,\dd\tau$ (§3). Demak $c^2\dd\tau^2=g_{00}(\dd x^0)^2$:
+\begin{equation}
+  \dd\tau=\frac1c\sqrt{g_{00}}\,\dd x^0 .
+  \label{eq:84-tau}
+\end{equation}
+Haqiqiy vaqt mavjud bo'lishi uchun $g_{00}>0$ kerak. (Aylanuvchi sistemada $r>c/\Omega$ da $g_{00}<0$ --- u yerda «tinch» jism bo'la olmaydi: uning tezligi
+$c$ dan oshgan bo'lar edi.)
+
+\subsection{Fazoviy masofa}
+
+Maxsus nisbiylik nazariyasida masofani yorug'lik signali bilan o'lchash mumkin: signal yuborilib, qaytib kelgan vaqtning yarmi $\times c$. Shu ta'rifni umumlashtiramiz.
+
+\begin{ochib}[$\dd l$ ni yorug'lik signali bilan topish]
+\textbf{1.} $B$ nuqta ($x^\alpha+\dd x^\alpha$) dan $A$ nuqta ($x^\alpha$) ga signal yuboriladi va qaytariladi. Yorug'lik uchun $\dd s^2=0$:
+\[
+  g_{00}(\dd x^0)^2+2g_{0\alpha}\dd x^\alpha\dd x^0+g_{\alpha\beta}\dd x^\alpha\dd x^\beta=0 .
+\]
+\textbf{2.} $\dd x^0$ ga nisbatan kvadrat tenglama; ikki ildiz (u yoqqa va bu yoqqa):
+\[
+  \dd x^{0(1,2)}=\frac{1}{g_{00}}\Bigl[-g_{0\alpha}\dd x^\alpha\mp\sqrt{(g_{0\alpha}g_{0\beta}-g_{\alpha\beta}g_{00})\dd x^\alpha\dd x^\beta}\Bigr].
+\]
+\textbf{3.} Signal $B$ dan $x^0+\dd x^{0(1)}$ da ketib, $x^0+\dd x^{0(2)}$ da qaytadi; $x^0$ bo'yicha farq $\dd x^{0(2)}-\dd x^{0(1)}=\frac{2}{g_{00}}\sqrt{\dots}$.
+$B$ dagi xususiy vaqt bo'yicha \eqref{eq:84-tau}: $\frac{\sqrt{g_{00}}}{c}\cdot\frac{2}{g_{00}}\sqrt{\dots}$. Masofa $=$ shu vaqtning yarmi $\times c$.
+\end{ochib}
+\begin{equation}
+  \dd l^2=\gamma_{\alpha\beta}\,\dd x^\alpha\dd x^\beta,\qquad \gamma_{\alpha\beta}=-g_{\alpha\beta}+\frac{g_{0\alpha}g_{0\beta}}{g_{00}} .
+  \label{eq:84-gamma}
+\end{equation}
+$\gamma_{\alpha\beta}$ --- \textbf{uch o'lchovli fazoviy metrik tenzor}.
+
+\begin{ochib}[foydali munosabatlar]
+$g_{ik}g^{kl}=\delta_i^l$ ni komponentalarga ajratib, $\gamma^{\alpha\beta}$ ($\gamma_{\alpha\beta}$ ga teskari) uchun:
+\[
+  \gamma^{\alpha\beta}=-g^{\alpha\beta},\qquad g_\alpha\equiv-\frac{g_{0\alpha}}{g_{00}},\qquad g^\alpha=\gamma^{\alpha\beta}g_\beta=-g^{0\alpha},\qquad -g=g_{00}\,\gamma ,
+\]
+$\gamma=|\gamma_{\alpha\beta}|$. Oxirgisi: $g$ determinantni birinchi satr bo'yicha (Gauss usulida) yoyib olinadi.
+\end{ochib}
+
+\begin{diqqat}[fazo-vaqt egri bo'lmasa ham fazo egri bo'lishi mumkin]
+$\gamma_{\alpha\beta}$ vaqtga bog'liq bo'lsa, masofani faqat cheksiz kichik masofalar uchun ma'noli aniqlash mumkin; chekli masofa sinxronlashga bog'liq.
+\end{diqqat}
+
+\subsection{Sinxronlash}
+
+\begin{ochib}[ikki yaqin nuqtadagi soatlarni moslash]
+$B$ dagi «$A$ da signal qaytgan payt»ga mos payt --- ketish va qaytish paytlarining o'rtasi: $x^0+\frac12(\dd x^{0(1)}+\dd x^{0(2)})=x^0-\frac{g_{0\alpha}}{g_{00}}\dd x^\alpha$.
+\end{ochib}
+\begin{equation}
+  \Delta x^0=-\frac{g_{0\alpha}\dd x^\alpha}{g_{00}}=g_\alpha\dd x^\alpha .
+  \label{eq:84-sinxron}
+\end{equation}
+Shu tarzda chiziq bo'ylab soatlarni ketma-ket sinxronlash mumkin. Lekin yopiq kontur bo'ylab qaytib kelganda $\oint g_\alpha\dd x^\alpha\neq0$ bo'lishi mumkin ---
+butun fazoda sinxronlash umuman mumkin emas (agar $g_{0\alpha}$ ni koordinata almashtirish bilan yo'qotib bo'lmasa).
+
+\begin{masala}
+Aylanuvchi sistemada (\eqref{eq:82-aylanma}) radiusi $r$ bo'lgan aylana uzunligini toping.
+\end{masala}
+\begin{yechim}
+Silindrik koordinatalarda ($x^0=ct$): $\dd s^2=\bigl(1-\frac{\Omega^2r^2}{c^2}\bigr)c^2\dd t^2-\frac{2\Omega r^2}{c}\dd\phi\,c\dd t-\dd r^2-r^2\dd\phi^2-\dd z^2$.
+Demak $g_{00}=1-\frac{\Omega^2r^2}{c^2}$, $g_{0\phi}=-\frac{\Omega r^2}{c}$, $g_{\phi\phi}=-r^2$. \eqref{eq:84-gamma}:
+\[
+  \gamma_{\phi\phi}=r^2+\frac{\Omega^2r^4/c^2}{1-\Omega^2r^2/c^2}=\frac{r^2}{1-\Omega^2r^2/c^2},\qquad
+  l=\frac{2\pi r}{\sqrt{1-\Omega^2r^2/c^2}}>2\pi r .
+\]
+Radius esa o'zgarmaydi ($\gamma_{rr}=1$). Aylana uzunligining radiusga nisbati $2\pi$ dan katta --- aylanuvchi sistemadagi fazo geometriyasi Evklid emas.
+(Sodda tushuntirish: aylana bo'ylab qo'yilgan o'lchov chizg'ichlari Lorents qisqarishiga uchraydi, radial chizg'ichlar esa yo'q.)
+\end{yechim}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\dd\tau=\frac1c\sqrt{g_{00}}\dd x^0$; $\dd l^2=\gamma_{\alpha\beta}\dd x^\alpha\dd x^\beta$.
+  \item Sinxronlash $\Delta x^0=g_\alpha\dd x^\alpha$; $-g=g_{00}\gamma$.
+\end{itemize}
+\end{xulosa}

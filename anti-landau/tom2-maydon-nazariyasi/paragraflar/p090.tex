@@ -1,0 +1,78 @@
+% =====================================================================
+\section{Gravitatsion maydon mavjudligida elektrodinamika tenglamalari}
+\asl{§90. Уравнения электродинамики при наличии гравитационного поля}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Birinchi juft: $\partial_lF_{ik}+\partial_iF_{kl}+\partial_kF_{li}=0$ (Kristoffel simvollari qisqaradi).
+  \item Ikkinchi juft: $\frac{1}{\sqrt{-g}}\partial_k\bigl(\sqrt{-g}F^{ik}\bigr)=-\frac{4\pi}{c}j^i$, $j^i=\frac{\rho c}{\sqrt{g_{00}}}\dv{x^i}{x^0}$.
+  \item Statik maydon elektrodinamika uchun $\varepsilon=\mu=1/\sqrt{g_{00}}$ bo'lgan muhitga ekvivalent.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Ta'sir}
+
+Maxsus nisbiylikdagi ta'sirni (§27) umumiy kovariant shaklga keltiramiz: $\dd\Omega\to\sqrt{-g}\,\dd\Omega$, Galiley metrikasi $\to g_{ik}$:
+\begin{equation}
+  S=-\sum\int mc\,\dd s-\sum\int\frac ecA_k\dd x^k-\frac{1}{16\pi c}\int F_{ik}F^{ik}\sqrt{-g}\,\dd\Omega .
+  \label{eq:90-S}
+\end{equation}
+$F_{ik}=\partial_iA_k-\partial_kA_i$ --- oddiy hosilalar bilan, chunki $A_{k;i}-A_{i;k}=\partial_iA_k-\partial_kA_i$ (simmetrik $\Gamma$ qisqaradi).
+
+\subsection{Maksvell tenglamalari}
+
+\textbf{Birinchi juft} $F_{ik}$ ta'rifidan avtomatik:
+\begin{equation}
+  \pdv{F_{ik}}{x^l}+\pdv{F_{kl}}{x^i}+\pdv{F_{li}}{x^k}=0 .
+  \label{eq:90-birinchi}
+\end{equation}
+
+\begin{ochib}[4-tok zichligi]
+Zarralar bilan o'zaro ta'sir hadi $-\sum\frac ec\int A_k\dd x^k$ ni maydon hadi ko'rinishida yozishimiz kerak: $-\frac{1}{c^2}\int A_kj^k\sqrt{-g}\,\dd\Omega$. Solishtirsak,
+$\frac{1}{c}\sqrt{-g}\,j^k\dd V=\sum e\,\delta(\vr-\vr_a)\dv{x^k}{x^0}\dd V$. Zaryad zichligi $\rho$ ni $e=\int\rho\sqrt\gamma\,\dd V$ (haqiqiy hajm $\sqrt\gamma\dd V$) orqali
+aniqlasak, $\rho=\sum\frac{e\,\delta(\vr-\vr_a)}{\sqrt\gamma}$ va $-g=g_{00}\gamma$ dan:
+\end{ochib}
+\begin{equation}
+  j^i=\frac{\rho c}{\sqrt{g_{00}}}\,\dv{x^i}{x^0} .
+  \label{eq:90-j}
+\end{equation}
+$A_i$ bo'yicha variatsiya (§30 dagi kabi) ikkinchi juftni beradi; \eqref{eq:86-antisim} bilan:
+\begin{equation}
+  \frac{1}{\sqrt{-g}}\pdv{}{x^k}\bigl(\sqrt{-g}\,F^{ik}\bigr)=-\frac{4\pi}{c}\,j^i .
+  \label{eq:90-ikkinchi}
+\end{equation}
+$F^{ik}$ antisimmetrik bo'lgani uchun $\partial_i\partial_k(\sqrt{-g}F^{ik})=0$, va undan uzluksizlik tenglamasi:
+$\frac{1}{\sqrt{-g}}\partial_i\bigl(\sqrt{-g}\,j^i\bigr)=0$.
+
+\subsection{Uch o'lchovli ko'rinish}
+
+\begin{ochib}[maydon vektorlarini aniqlash]
+Statsionar maydonda quyidagi uch o'lchovli kattaliklarni kiritamiz (bu Landau tanlovi; ular lokal kuzatuvchi o'lchaydigan maydonlarga mos keladi):
+\[
+  E_\alpha=F_{0\alpha},\qquad D^\alpha=-\sqrt h\,F^{0\alpha},\qquad B^{\alpha\beta}=F_{\alpha\beta},\qquad H^{\alpha\beta}=\sqrt h\,F^{\alpha\beta},
+\]
+($B^{\alpha\beta}$, $H^{\alpha\beta}$ antisimmetrik tenzorlar mos aksial vektorlarga $\gamma$-metrika orqali dual). $F^{ik}=g^{il}g^{km}F_{lm}$ dan bu vektorlar orasidagi bog'lanish chiqadi.
+\end{ochib}
+Natijada \eqref{eq:90-birinchi}, \eqref{eq:90-ikkinchi} $\gamma_{\alpha\beta}$ metrikali uch o'lchovli fazoda (div, rot shu metrikada):
+\[
+  \divg\vb B=0,\quad \rot\vE=-\frac1c\pdv{\vb B}{t},\quad \divg\vb D=4\pi\rho,\quad \rot\vH=\frac1c\pdv{\vb D}{t}+\frac{4\pi}{c}\vb s ,
+\]
+$\vb s$ --- tok zichligi, va «moddiy tenglamalar»
+\begin{equation}
+  \vb D=\frac{\vE}{\sqrt h}+\vH\times\vb g,\qquad \vb B=\frac{\vH}{\sqrt h}+\vb g\times\vE .
+  \label{eq:90-moddiy}
+\end{equation}
+
+\begin{manosi}
+Statik maydonda ($\vb g=0$) $\vb D=\varepsilon\vE$, $\vb B=\mu\vH$ bilan $\varepsilon=\mu=\frac{1}{\sqrt{g_{00}}}$: gravitatsion maydon elektrodinamika uchun
+sindirish ko'rsatkichi $n=\sqrt{\varepsilon\mu}=1/\sqrt{g_{00}}$ bo'lgan muhit kabi --- §88 dagi Ferma prinsipi bilan to'liq mos. $\vb g\neq0$ hadlar aylanuvchi
+(«girotrop») muhitga o'xshaydi.
+\end{manosi}
+
+\begin{xulosa}
+\begin{itemize}
+  \item $\partial_{[l}F_{ik]}=0$; $\frac{1}{\sqrt{-g}}\partial_k(\sqrt{-g}F^{ik})=-\frac{4\pi}cj^i$.
+  \item Statik maydon $\equiv$ $\varepsilon=\mu=1/\sqrt{g_{00}}$ muhit.
+\end{itemize}
+\end{xulosa}

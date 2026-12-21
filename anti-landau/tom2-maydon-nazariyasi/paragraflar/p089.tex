@@ -1,0 +1,58 @@
+% =====================================================================
+\section{Aylanish}
+\asl{§89. Вращение}
+% =====================================================================
+
+\begin{qisqacha}
+\begin{itemize}
+  \item Aylanuvchi sistema --- statsionar, lekin statik emas maydon ($g_{0\phi}\neq0$).
+  \item Aylanuvchi sistemada saqlanadigan «energiya» $\mathcal E_0=\mathcal E-\Omega M_z$.
+  \item Sagnak effekti: qarama-qarshi yo'nalishdagi nurlarning aylanish vaqtlari farqi $\Delta t=\frac{4\Omega S}{c^2}$.
+\end{itemize}
+\end{qisqacha}
+
+\subsection{Aylanuvchi sistema metrikasi}
+
+\eqref{eq:82-aylanma} silindrik koordinatalarda ($r,\phi,z$, aylanuvchi sistemada):
+\begin{equation}
+  \dd s^2=(c^2-\Omega^2r^2)\dd t^2-2\Omega r^2\dd\phi\,\dd t-\dd z^2-r^2\dd\phi^2-\dd r^2 .
+  \label{eq:89-ds}
+\end{equation}
+Bu sistemani faqat $r<c/\Omega$ sohada ishlatish mumkin: undan tashqarida $g_{00}<0$ (qattiq aylanuvchi sistema relyativistik nazariyada faqat chekli sohada mavjud).
+
+\subsection{Energiya va impuls momenti}
+
+\begin{ochib}[$\mathcal E_0=\mathcal E-\Omega M_z$]
+Inersial sistemada Hamilton--Yakobi funksiyasi $S(t,r,\phi,z)$; $\mathcal E=-\pdv St$, $M_z=\pdv S\phi$. Aylanuvchi sistema burchagi $\phi'=\phi-\Omega t$. $S$ ni
+$(t,\phi')$ orqali ifodalasak, $\pdv{S}{t}\Big|_{\phi'}=\pdv St+\Omega\pdv S\phi=-\mathcal E+\Omega M_z$. Aylanuvchi sistemada maydon statsionar --- shu kattalik saqlanadi:
+\end{ochib}
+\begin{equation}
+  \mathcal E_0=\mathcal E-\Omega M_z .
+  \label{eq:89-E0}
+\end{equation}
+Bu I tom §39 dagi klassik natija bilan aynan bir xil, lekin endi aniq relyativistik formula.
+
+\subsection{Sagnak effekti}
+
+\begin{ochib}[yopiq kontur bo'ylab sinxronlash farqi]
+\eqref{eq:84-sinxron}: yopiq kontur bo'ylab soatlar sinxronlashining «qoldig'i» $\Delta x^0=\oint g_\alpha\dd x^\alpha$. \eqref{eq:89-ds} da ($x^0=ct$)
+$g_{00}=1-\frac{\Omega^2r^2}{c^2}$, $g_{0\phi}=-\frac{\Omega r^2}{c}$, ya'ni $g_\phi=\frac{\Omega r^2/c}{1-\Omega^2r^2/c^2}\approx\frac{\Omega r^2}{c}$.
+\[
+  \oint g_\phi\,\dd\phi\approx\frac{\Omega}{c}\oint r^2\dd\phi=\frac{2\Omega S}{c},
+\]
+$S$ --- kontur o'rab olgan yuzaning aylanish o'qiga perpendikulyar proyeksiyasi. Nur kontur bo'ylab bir yo'nalishda aylanib chiqqanda koordinata vaqti $\oint\frac{\dd l}{c\sqrt h}+\frac1c\oint g_\alpha\dd x^\alpha$,
+teskari yo'nalishda --- ikkinchi had ishorasi teskari.
+\end{ochib}
+\begin{equation}
+  \Delta t=\frac{2}{c}\cdot\frac{2\Omega S}{c}=\frac{4\Omega S}{c^2}\qquad\text{(Sagnak effekti).}
+  \label{eq:89-sagnak}
+\end{equation}
+Bu effekt lazerli va optik-tolali giroskoplarda aylanishni o'lchash uchun ishlatiladi; inersial sistemada esa u shunchaki ko'zgularning nur yo'lida siljishi
+sifatida tushuntiriladi.
+
+\begin{xulosa}
+\begin{itemize}
+  \item Aylanuvchi sistema $r<c/\Omega$ da; $\mathcal E_0=\mathcal E-\Omega M_z$.
+  \item Sagnak: $\Delta t=4\Omega S/c^2$.
+\end{itemize}
+\end{xulosa}
