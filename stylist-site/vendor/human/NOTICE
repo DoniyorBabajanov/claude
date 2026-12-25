@@ -1,0 +1,3 @@
+Body mesh (hm08 base mesh, body group) and macro targets from MakeHuman 1.3.2.
+Released as CC0 by the MakeHuman Team (www.makehumancommunity.org). Free for any use, including commercial.
+Baked into human.bin / human.json (positions, triangles, body-part labels, sparse targets).
